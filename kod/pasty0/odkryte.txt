@@ -1,0 +1,6 @@
+# Rozmowy z fabula/v4/bariera_dialogi.txt, ktore maja kwestie na rozdzial 0, wiec w wersji z past zostaja
+DIA_SLD_7_PEOPLE
+DIA_VLK_1_STANDARD
+DIA_VLK_6_STANDARD
+DIA_OUT_1_STANDARD
+DIA_PAL_12_STANDARD

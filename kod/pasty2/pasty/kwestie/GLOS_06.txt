@@ -1,0 +1,73 @@
+# Merdarion (GLOS_06)
+DIA_Addon_Merdarion_ADWHello_06_01	Słyszysz? Ciii. Dziwne, prawda?
+DIA_Addon_Merdarion_ADWHello_06_03	Kamienie teleportacyjne nie działają, a dalej szumią. Cronos mówi, że to moje ucho. Ale mam dwoje i oba słyszą.
+DIA_Addon_Merdarion_ADWHello_06_04	Są wyłączone, ale drzemie w nich energia. Trochę jak w Gornie po obiedzie.
+DIA_Addon_Merdarion_ADWHello_focus_06_01	Przychodzi mi do głowy tylko jedno.
+DIA_Addon_Merdarion_ADWHello_focus_06_02	Myślę o kamieniu ogniskującym. O jednym z tych pięciu, z których zrobiono Barierę w Górniczej Dolinie. Mam nadzieję, że te są prawdziwe.
+DIA_Addon_Merdarion_ADWHello_focus_06_03	O ile pamiętam, to ty miałeś je kiedyś dla nas zebrać.
+DIA_Addon_Merdarion_ADWHello_focusProof_06_01	Trzeba włożyć kamień ogniskujący do kamienia teleportacyjnego.
+DIA_Addon_Merdarion_ADWHello_focusProof_06_02	Tylko nie wiem gdzie. Próbowałem z góry, z boku i prośbą.
+DIA_Addon_Merdarion_ADWHello_focusWo_06_01	Mam je u siebie. Kazano mi pilnować, aż do czegoś się przydadzą. Śpię na nich. Kręgosłup mi świeci.
+DIA_Addon_Merdarion_ADWHello_focusWo_06_02	Wygląda na to, że właśnie się przydadzą.
+DIA_Addon_Merdarion_ADWHello_reaktor_06_01	Budowniczowie byli od nas o wiele mądrzejsi. Nikt nie musiał im mówić, z której strony postawić Barierę.
+DIA_Addon_Merdarion_ADWHello_reaktor_06_02	Używali magii tak, jak my nigdy nie widzieliśmy. Na przykład z sensem.
+DIA_Addon_Merdarion_ADWHello_reaktor_06_03	Zrobili całą sieć kamieni teleportacyjnych, żeby szybko poruszać się po mieście. Tysiąc lat temu! A my dalej chodzimy pieszo i narzekamy na buty.
+DIA_Addon_Merdarion_ADWHello_reaktor_06_04	Kamienie TUTAJ wyglądają na główny węzeł. Przesiadka.
+DIA_Addon_Merdarion_ADWHello_was_06_01	Podejrzewam coś. Brakuje mi tylko dowodu. W Nowym Obozie zaczynaliśmy bez dowodu i wiesz, jak wyszło.
+DIA_Addon_Merdarion_ADWHello_was_06_02	Parę dni temu przypomniało mi się, że już gdzieś coś takiego widziałem.
+DIA_Addon_Merdarion_ADWHello_was_06_03	Myślę, że trzeba w nie wpompować ogrom energii magicznej. Drugiego kopca nie mamy, dziękujemy ci bardzo.
+DIA_Addon_Merdarion_ADWHello_wo_06_01	Przecież też byłeś w Kolonii. Nic cię tam nie dziwiło w tych kamieniach? Połowa ludzi suszyła na nich onuce.
+DIA_Addon_Merdarion_ADWHello_wo_06_02	Na pewno dalej tam stoją.
+DIA_Addon_Merdarion_ADW_PreTeachMana_06_01	Mogę ci pokazać, jak zwiększyć magiczną moc. Swoją. Nie zabierając jej nikomu innemu.
+DIA_Addon_Merdarion_ADW_TEACH_MANA_06_00	Tego nie mogę dla ciebie zrobić.
+DIA_Addon_Merdarion_ADW_TEACH_MANA_06_01	Więcej już cię nie nauczę. Masz więcej mocy niż nasz kopiec. Zastanawiam się, skąd.
+DIA_Addon_Merdarion_ActivateTeleports_06_02	Oczywiście. Proszę. Jeszcze ciepły, bo na nim siedziałem.
+DIA_Addon_Merdarion_ActivateTeleports_06_03	Trudno było?
+DIA_Addon_Merdarion_ActivateTeleports_06_05	Mogę ci dać trochę złota. To pomoże?
+DIA_Addon_Merdarion_ActivateTeleports_06_07	Niech zobaczę...
+DIA_Addon_Merdarion_ActivateTeleports_06_08	Świetna robota! Naprawdę. Gratuluję. I nic nie zgasło!
+DIA_Addon_Merdarion_ActivateTeleports_06_09	Działają już wszystkie! Piękny widok, prawda? I jak szumią! Teraz nawet Cronos słyszy!
+DIA_Addon_Merdarion_ActivateTeleports_06_10	Masz tu trochę złota.
+DIA_Addon_Merdarion_ActivateTeleports_06_11	I zanim zapomnę... Saturas chce cię widzieć. Nie, nie jest czerwony. Pytałem.
+DIA_Addon_Merdarion_ActivateTeleports_06_12	Idź do niego jak najszybciej.
+DIA_Addon_Merdarion_Aufgabe_06_01	Próbuję ustalić, dokąd prowadzi ten okrągły portal. Na razie wiem, że nie do kuchni.
+DIA_Addon_Merdarion_Aufgabe_06_02	Pomagam też Nefariusowi szukać zaginionego ornamentu.
+DIA_Addon_Merdarion_Aufgabe_06_03	Na pewno prowadzi na inną część wyspy. Taką, której jeszcze nie znamy.
+DIA_Addon_Merdarion_Aufgabe_06_04	Nigdy o niej nie czytałem ani nie słyszałem. A ja słyszę nawet kamienie.
+DIA_Addon_Merdarion_Bedrohung_06_01	Wywołuje je coś po drugiej stronie.
+DIA_Addon_Merdarion_Bedrohung_06_02	Kamienni strażnicy pewnie obudzili się z tego samego powodu. Mnie też budzi.
+DIA_Addon_Merdarion_Bedrohung_06_03	Ale to nie moja działka. Saturas i Cronos powiedzą ci więcej. Saturas powie, a Cronos za to przeprosi.
+DIA_Addon_Merdarion_DaDurch_06_01	Pewnie! O ile znajdziemy brakujący ornament. Dziesięć lat siedziałem pod jedną kopułą. Teraz przejdę przez wszystko, co się otwiera.
+DIA_Addon_Merdarion_DaDurch_06_02	Przyznaję, to dość niebezpieczne.
+DIA_Addon_Merdarion_DaDurch_06_03	Ale najpierw musimy wiedzieć, skąd te trzęsienia ziemi. Nie wchodzi się do domu, który kicha.
+DIA_Addon_Merdarion_FirstFocus_06_01	Widzę. Czyli miałem rację! Możesz to powtórzyć przy Nefariusie?
+DIA_Addon_Merdarion_FirstFocus_06_02	Rozmawiałem już o tym z innymi.
+DIA_Addon_Merdarion_FirstFocus_06_03	Chcemy, żebyś uruchomił wszystkie kamienie teleportacyjne.
+DIA_Addon_Merdarion_FirstFocus_06_04	Do badań bardzo się nam przyda szybkie przechodzenie z jednej dzielnicy do drugiej. Riordian ma już pęcherze.
+DIA_Addon_Merdarion_FirstFocus_06_05	Proszę, następny kamień ogniskujący.
+DIA_Addon_Merdarion_FirstFocus_06_06	Postaraj się uruchomić wszystkie.
+DIA_Addon_Merdarion_FokusGeben_06_01	No... dobrze. Ale uważaj na nie! Najpierw kopiec, teraz kamienie. Jesteśmy bardzo ufnym kręgiem.
+DIA_Addon_Merdarion_FokusGeben_06_02	Gdybyśmy je stracili, Saturas skróciłby mnie o głowę. A potem powiedział, że to Cronos.
+DIA_Addon_Merdarion_Hallo_06_01	Te krypty to dla mnie zagadka. Nie rozumiem, czemu tak długo nikt ich nie znalazł.
+DIA_Addon_Merdarion_Hallo_06_02	Wejście odkopaliśmy bez trudu. Jednego popołudnia. Z przerwą na obiad.
+DIA_Addon_Merdarion_Hallo_06_03	Ludzie mieli tyle swoich spraw, że nikt się tym budynkom nie przyjrzał. „O, stoi. No to niech stoi.”
+DIA_Addon_Merdarion_Hallo_06_04	Inaczej tego nie umiem wytłumaczyć.
+DIA_Addon_Merdarion_PERM_06_01	Jak będziemy po drugiej stronie, to chętnie. Teraz nasłuchuję.
+DIA_Addon_Merdarion_Teleportstein_06_01	Wróć tą samą drogą, którą przyszedłeś.
+DIA_Addon_Merdarion_Teleportstein_06_02	Albo mógłbyś... Nie. Nie, nie. Za groźne. Nic nie mówiłem. Dobrze, prawie powiedziałem.
+DIA_Addon_Merdarion_Teleportstein_06_04	No dobrze. Ci, którzy zbudowali te sale, podróżowali po swojemu.
+DIA_Addon_Merdarion_Teleportstein_06_05	O ile wiemy, umieli się teleportować.
+DIA_Addon_Merdarion_Teleportstein_06_07	W Khorinis znaleźliśmy kamienie teleportacyjne.
+DIA_Addon_Merdarion_Teleportstein_06_08	Ten ukryty w tych salach przenosi chyba prosto do portu. Chyba do portu. Chyba nie pod port.
+DIA_Addon_Merdarion_Teleportstein_06_09	Tylko nikt z nas nie miał odwagi wejść. Ciągnęliśmy słomki. Potem uciekliśmy ze słomkami.
+DIA_Addon_Merdarion_TeleportsteinSuccess_06_01	Naprawdę?! Wszedłeś w to? I masz wszystko? Pokaż ręce!
+DIA_Addon_Merdarion_TeleportsteinSuccess_06_03	Niewiarygodne. Muszę się temu później przyjrzeć. Z daleka.
+DIA_Addon_Merdarion_Teleportstein_ich_06_01	Trudno powiedzieć. Za mało o tym wiemy. Możliwe, że nie przeżyjesz. Możliwe też, że przeżyjesz, ale w częściach.
+DIA_Addon_Merdarion_Teleportstein_key_06_01	Naprawdę? Tylko ja za to nie odpowiadam. Jakby co, to Cronos.
+DIA_Addon_Merdarion_Teleportstein_key_06_03	Skoro nalegasz. Trzymaj.
+DIA_Addon_Merdarion_Teleportstein_wo_06_01	W sali ze zbiornikiem są drzwi. Kamień jest za nimi. Jak będziesz blisko, posłuchaj. Szumi!
+DIA_Addon_Merdarion_WHereOtherTeleports_06_01	Znaleźliśmy tylko jeszcze jeden. Mniej więcej na środku Khorinis.
+DIA_Addon_Merdarion_WHereOtherTeleports_06_02	Koło karczmy Martwa Harpia. Karczmarz trzyma tam beczki, więc nie bierz wszystkiego, co szumi, za magię.
+DIA_Addon_Merdarion_Wasdahinter2_06_01	Sam nie jestem pewien.
+DIA_Addon_Merdarion_Wasdahinter2_06_02	Chyba będzie tam budynek podobny do tego... i drugi portal.
+DIA_Addon_Merdarion_Wasdahinter2_06_03	Reszta wyjdzie na miejscu. Najwyżej wyjdzie na nas.

@@ -1,0 +1,8 @@
+name: Pomysł
+description: Propozycja do moda
+labels: [enhancement]
+body:
+  - type: textarea
+    id: pomysl
+    attributes: { label: Co dodać lub zmienić }
+    validations: { required: true }

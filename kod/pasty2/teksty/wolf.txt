@@ -1,0 +1,63 @@
+1|Tak, to prawda. Skąd wiesz?
+2|Jasne. Przynieś mi tylko 10 pancerzy pełzaczy. Pomysł był twój, pamiętasz? Dziesięć lat Kolonii i żaden z nas na to nie wpadł.
+3|Daj spokój. Od starego kumpla pieniędzy nie wezmę.
+4|Spokojnie, zrobię ją. Jutro będzie gotowa.
+5|Już skończona. Proszę.
+6|Moim zdaniem całkiem niezła. Bennet takiej nie umie. Nie, żebym patrzył.
+7|Nie ma sprawy.
+8|Żartujesz? A gdzie pancerze pełzaczy? Z powietrza to może Bennet robi.
+9|Słucham.
+10|To brzmi nieźle! Nie musiałbym tu siedzieć i patrzeć na kuźnię. Na moją... To znaczy na kuźnię.
+11|W porządku. Jesteś jednym z nas, więc dam ci dobrą cenę. 300 sztuk złota i idę.
+12|W porządku. To będzie kosztować... 800 sztuk złota.
+13|No cóż, swojemu policzyłbym mniej niż połowę. Ale tobie...
+14|Świetnie. Zanim pójdę do Bengara, pomyślę, kogo wziąć ze sobą. Byle nie kowala.
+15|Do zobaczenia!
+16|Gdybyś miał pieniądze, mógłbym iść od razu.
+17|Jak chcesz. Tylko mnie nie zawiedź!
+18|Świetnie! Pokaż. Ładne sztuki. Zostało coś dla innych?
+19|Cholera! Musiałeś brać Benneta?!
+20|Ech... nie, żaden. Żaden problem. Statek jest długi. Zrób swoje i wynośmy się stąd, dobra?
+21|Kuźnia tu jest marna, ale zrobię, co się da. I nie pytaj Benneta o zdanie.
+22|Przykro mi, ale nie tymi narzędziami. Poczekaj, aż dopłyniemy na kontynent.
+23|A czego dokładnie?
+24|Łuk to nie kusza, potrzebuje miejsca. Trzymaj się z daleka od tego, do kogo strzelasz. To też zdrowsze.
+25|Cięciwa ma ci się prześlizgnąć między palcami. Jak zaciśniesz je kurczowo, strzała poleci, gdzie sama chce.
+26|Z kuszą musisz stać zupełnie nieruchomo. Dlatego spust naciskaj powoli.
+27|Dobry strzelec patrzy, skąd wieje, i nie strzela pod wiatr. Z innymi rzeczami pod wiatr też tak jest.
+28|U mnie tak, a u ciebie? Ciężko było, co?
+29|Gdziekolwiek, byle nie z powrotem. Khorinis mam po dziurki w nosie.
+30|Wszystko mi jedno dokąd, byle daleko stąd. I niech tam nie mają kowala.
+31|Hej, ja cię znam! Byłeś w Kolonii! Dolina po tobie była pusta. Zębacze liczyłem na palcach, a potem nie było po co wyjmować ręki.
+32|Czego tu szukasz?
+33|To na co czekamy? Po drodze poduczę cię jeszcze strzelać z łuku i z kuszy.
+34|A więc tak?! Najpierw obiecujesz złote góry, a potem mam spadać?
+35|Spływaj! Oby ta twoja balia zatonęła w pół drogi.
+36|Wiesz co? Nie wierzę ci już w ani jedno słowo. Zejdź mi z oczu.
+37|Już idę.
+38|Najpierw robisz mi nadzieję, a potem mam spadać? Taki drań jak ty to rzadkość. Zapłacisz mi za to.
+39|Jeszcze nie. Jakbyś miał dla mnie robotę, to mów. Wczoraj z nudów uszyłem pancerz dla psa.
+40|Bengar nie żyje. I co teraz? No, zawsze chciałem mieć własną farmę. Tylko nie tak.
+41|Tak, cisza i spokój. Nikt nie kuje.
+42|Nie, już nie. Znalazłem swoje miejsce. Może innym razem.
+43|Jasne, czemu nie. Chętnie się stąd wyniosę. Mogę pilnować statku zamiast rzepy. Dokąd płyniemy?
+44|Odwal się, sukinsynu.
+45|W mieście? Końmi musiałbyś mnie tam ciągnąć.
+46|A co, może mam iść do straży? Taaa... Już to widzę: ja w mundurze! Kto by mi go uszył? Bo ja nie!
+47|I ciągle ktoś by mi rozkazywał. Nie ma mowy. Na farmie roboty jest mało, ale przynajmniej nikt mną nie pomiata.
+48|Czego mam cię nauczyć?
+49|To proste. Pancerz trzyma się ciała tylko na brzegach. Bierzesz ostry nóż i wycinasz dookoła.
+50|Zapamiętałeś?
+51|No właśnie. Wszyscy to teraz mówią. A dziesięć lat chodziliśmy obok.
+52|No proszę. Od razu lepiej trafiasz.
+53|Nawet nie pytaj.
+54|Bronią i pancerzami zajmuje się tu teraz jeden z nowych, Bennet.
+55|W Kolonii miałem całą zbrojownię Lee! A tu zjawia się zawodowy kowal i rach-ciach, nie mam roboty. Zawodowy. Słyszysz, jak to brzmi?
+56|Potrzebuję jakiejś porządnej roboty, mogę nawet pilnować farmy.
+57|Byle nie siedzieć tu z założonymi rękami i nie słuchać, jak on kuje. Równo kuje, drań.
+58|Czemu nie. Nic do ciebie nie mam. Pomogłeś nam wtedy odbić kopalnię strażnikom.
+59|Tylko nie myśl, że z innymi pójdzie tak łatwo.
+60|Jest wielu nowych, a część starych może cię już nie pamiętać.
+61|Nawet ja ledwo cię poznałem. Cały w kurzu, kucyk w gruzie, tylko bary te same. Coś ty robił?
+62|To i tak miałeś szczęście.
+63|Jak chcesz, pokażę ci, jak lepiej strzelać z łuku. I tak nie mam nic do roboty. Pytałem. Kilka razy.

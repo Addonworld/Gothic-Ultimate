@@ -1,0 +1,66 @@
+# Myxir (GLOS_12)
+DIA_Addon_Myxir_ADWHello_12_01	Budowniczowie tych ruin są fascynujący! Dziś odczytałem całe zdanie. Trzy dni nad nim siedziałem. Brzmi: „Zamykać drzwi”.
+DIA_Addon_Myxir_ADWHello_12_02	Szkoda, że ich język jest tak samo martwy jak oni.
+DIA_Addon_Myxir_ADWHello_12_03	Mieli potężne rytuały i przywołania, a nic im to nie pomogło.
+DIA_Addon_Myxir_ADWHello_12_05	Budowniczowie mocno związali się ze światem duchów.
+DIA_Addon_Myxir_ADWHello_12_06	Jeśli dobrze rozumiem, wierzyli, że cały czas mają kontakt ze swoimi przodkami. Święta rodzinne musiały trwać wieki.
+DIA_Addon_Myxir_ADWHello_12_07	Żeby dostać radę albo przepowiednię, regularnie odprawiali rytuały i wzywali przodków. Przodkowie pewnie mówili to, co zawsze: ubierz się cieplej.
+DIA_Addon_Myxir_ADWHello_Watt_12_01	Budowniczowie nie robili bezmyślnych ożywieńców, jak zombie i inne paskudztwo.
+DIA_Addon_Myxir_ADWHello_Watt_12_02	Duchy to dusze wielkich wojowników, kapłanów i władców. Umieją składać zdania. Lepiej niż połowa Nowego Obozu.
+DIA_Addon_Myxir_ADWHello_Watt_12_03	Nie wątpię, że naprawdę istnieją.
+DIA_Addon_Myxir_ADWHello_wie_12_01	Strażnicy umarłych znali specjalne zaklęcia, żeby duchy się nie gniewały. Też szukam takiego na Saturasa.
+DIA_Addon_Myxir_ADWHello_wie_12_02	Opisy, które tu znalazłem, są raczej mętne. Rzadko dostaję jasną odpowiedź. Ale przywykłem, pracuję z magami.
+DIA_Addon_Myxir_CITY_HelloCITY_12_01	Jeśli Vatras opuści miasto, jeden z nas musi zostać TUTAJ. Rzuciliśmy monetą. Moneta była Saturasa, więc zostałem ja.
+DIA_Addon_Myxir_CITY_HelloCITY_12_02	Chcę ci powiedzieć jeszcze jedno.
+DIA_Addon_Myxir_CITY_HelloCITY_12_03	To, czego dokonałeś w Jarkendarze, to było prawdziwe bohaterstwo. Zapisałem je w trzech językach. W jednym z nich nie ma słowa „kopiec”.
+DIA_Addon_Myxir_CITY_HelloCITY_12_05	Jestem pewien, że sobie poradzisz, Strażniku.
+DIA_Addon_Myxir_GeistPerm_12_01	Znajdź jego grób i wezwij ducha słowami strażnika umarłych.
+DIA_Addon_Myxir_GeistPerm_12_02	Masz je zapisane. Wystarczy głośno przeczytać. I z uczuciem, to stary człowiek. Bardzo stary.
+DIA_Addon_Myxir_GeistTafel_12_03	O Adanosie!
+DIA_Addon_Myxir_GeistTafel_12_04	Kruk musiał wezwać ducha najwyższego kapłana Khardimona i od niego się dowiedzieć, jak wejść do świątyni. Bez szacunku, bez wstępu, bez „przepraszam, że budzę”.
+DIA_Addon_Myxir_GeistTafel_12_05	Według zapisków grób tego kapłana jest w jaskiniach pod fortecą!
+DIA_Addon_Myxir_GeistTafel_12_06	Musisz zrobić to samo.
+DIA_Addon_Myxir_GeistTafel_12_07	Ale Khardimona już nie zapytasz...
+DIA_Addon_Myxir_GeistTafel_12_08	W zachodniej części doliny jest grób wodza Quarhodrona.
+DIA_Addon_Myxir_GeistTafel_12_09	Musisz go znaleźć... i obudzić Quarhodrona.
+DIA_Addon_Myxir_GeistTafel_12_10	W tych napisach jest powiedziane, jak wyznawca Adanosa może wezwać ducha.
+DIA_Addon_Myxir_GeistTafel_12_12	Czytałem wiele rzeczy, które sobie przeczą.
+DIA_Addon_Myxir_GeistTafel_12_13	Na przykład pisma Y'Beriona, przywódcy Bractwa Śniącego. Na jednej stronie wizja końca świata, na drugiej lista zakupów. Głównie ciastka.
+DIA_Addon_Myxir_GeistTafel_12_14	Ale temu, kto napisał TO, wierzę w każde słowo!
+DIA_Addon_Myxir_GeistTafel_Khardimon_12_01	Kruk na pewno zbezcześcił jego grób, kiedy go wzywał. Ja bym się po czymś takim też nie odezwał.
+DIA_Addon_Myxir_GeistTafel_Khardimon_12_02	Musimy poszukać innego ducha.
+DIA_Addon_Myxir_GeistTafel_geist_12_01	Trzeba sprawdzić wszystko. Każdy kąt.
+DIA_Addon_Myxir_GeistTafel_geist_12_02	Jeśli jest choć cień szansy, że porozmawiamy z jednym z budowniczych, to musimy ją wykorzystać. Cień, duch, rozumiesz? Długo nad tym pracowałem.
+DIA_Addon_Myxir_GeistTafel_geist_12_03	Kruk właśnie tak zrobił.
+DIA_Addon_Myxir_GeistTafel_psi_12_01	Nie chodzi o same kłamstwa. Chodzi o to, jak oni to pisali.
+DIA_Addon_Myxir_GeistTafel_psi_12_02	Mętnie! Bagienne ziele mąciło im w głowach. Raz przez pół strony opisywali własną rękę.
+DIA_Addon_Myxir_GeistTafel_psi_12_03	Słowa na tej kamiennej tablicy są poważne i podniosłe. Dlatego wierzę, że autor mówi prawdę. I nie ma na niej okruszków.
+DIA_Addon_Myxir_GeistTafel_wie_12_01	Znajdź grobowiec Quarhodrona na zachodzie doliny.
+DIA_Addon_Myxir_GeistTafel_wie_12_02	Wezwij ducha słowami strażników umarłych. Zapisałem ci je tutaj. Wyraźnie, nie jak Riordian.
+DIA_Addon_Myxir_GeistTafel_wie_12_03	To wszystko. Teraz trzeba już tylko znaleźć jego grób.
+DIA_Addon_Myxir_GeistTafel_wie_12_04	Powodzenia, synu!
+DIA_Addon_Myxir_Hallo_12_01	Odważny jesteś, że się tu pokazujesz. Znam „zdrajcę” w czterech językach i wszystkie słyszałem o tobie od Saturasa.
+DIA_Addon_Myxir_PermADW_12_01	Tak, koniecznie. I zapytaj go, jak się wymawia trzecia runa od lewej!
+DIA_Addon_Myxir_Steintafeln_12_01	Jest w nich cała wiedza starożytnych.
+DIA_Addon_Myxir_Steintafeln_12_02	Niektórzy z nich za pomocą zaklęć uczyli się z nich magii i walki. My po dziesięciu latach nauczyliśmy się układać rudę w stożek.
+DIA_Addon_Myxir_Steintafeln_12_03	Kto umie te tablice odczytać, ma w ręku skarb.
+DIA_Addon_Myxir_TalkedToGhost_12_01	Naprawdę wezwałeś go z krainy umarłych? I przyszedł?
+DIA_Addon_Myxir_TalkedToGhost_12_02	Niesamowite! Podziwiam tych budowniczych coraz bardziej.
+DIA_Addon_Myxir_TalkedToGhost_12_03	Kto wie, do czego by doszli, gdyby dalej istnieli...
+DIA_Addon_Myxir_TalkedToGhost_12_04	I co powiedział duch? Słowo w słowo! Z akcentem!
+DIA_Addon_Myxir_TalkedToGhost_12_06	To idź prosto do Saturasa. On chce to usłyszeć pierwszy. Będę udawał, że jeszcze nic nie wiem.
+DIA_Addon_Myxir_TeachL1_12_00	Zacznijmy od czegoś łatwego. Nauczę cię języka wieśniaków.
+DIA_Addon_Myxir_TeachL1_12_01	Wieśniacy pisali o zwykłych rzeczach: o pracy, miłości, zapasach i jedzeniu. Głównie o tym, kto komu nie oddał.
+DIA_Addon_Myxir_TeachL1_12_02	W mieście używali go wszyscy, więc zrozumiesz większość tekstów, które tam znajdziesz.
+DIA_Addon_Myxir_TeachL2_12_00	Język wieśniaków już znasz. Język wojowników jest trochę trudniejszy. Mają siedem słów na „uderzyć” i ani jednego na „przepraszam”.
+DIA_Addon_Myxir_TeachL2_12_01	Teksty wojowników mówią o wojnie i broni. Nauczysz się z nich wielu przydatnych rzeczy.
+DIA_Addon_Myxir_TeachL3_12_00	Język kapłanów jest bardzo trudny, ale chętnie ci go wytłumaczę. Czasownik stoi na końcu. Czasem na końcu następnej tablicy.
+DIA_Addon_Myxir_TeachL3_12_01	W języku kapłanów zapisano święte pisma o historii i magii budowniczych.
+DIA_Addon_Myxir_TeachL3_12_02	Każdy taki tekst to skarb, jeśli ktoś umie go zrozumieć.
+DIA_Addon_Myxir_TeachNoMore_12_00	Na razie nic więcej ci nie pokażę. Znasz już język budowniczych. Możemy się kłócić po starożytnemu.
+DIA_Addon_Myxir_Teach_LANGUAGE_X_12_00	Idź i sprawdź, co umiesz. Zobaczysz, że pisma budowniczych nie są już dla ciebie zagadką.
+DIA_Addon_Myxir_WasMachstDu_12_01	Uczę się języka budowniczych. Mówię do ściany. Cronos twierdzi, że ściana ma lepszą wymowę.
+DIA_Addon_Myxir_WasMachstDu_12_02	Język to klucz do wiedzy tego starego ludu.
+DIA_Addon_Myxir_WasMachstDu_12_03	Każdy z nas musi się go nauczyć, inaczej ta wyprawa skończy się, zanim się zacznie. Nefarius zna już „tak”, „nie” i „nie dotykaj”.
+DIA_Addon_Myxir_WasMachstDu_12_04	Budowniczowie zapisywali wiedzę na kamiennych tabliczkach. Niestety wiele z nich dawno ktoś zniszczył albo ukradł.
+DIA_Addon_Myxir_WillYouTeachMe_12_01	Czemu nie? Przekażę ci, co wiem. Nareszcie ktoś, kto pyta, a nie wzdycha.

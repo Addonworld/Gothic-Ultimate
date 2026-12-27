@@ -1,0 +1,72 @@
+1|Mów mi po prostu Angar. Bractwa Śniącego już nie ma, więc i tytułu nie ma czego pilnować.
+2|Znam tę twarz... Zaraz. Mam to na końcu języka. Pogadajmy chwilę, wróci samo. U mnie wszystko wraca, tylko powoli.
+3|Ech, od dawna porządnie nie spałem. Koszmary. Dawniej mówiłem, że boli mnie głowa, kiedy nie chciałem gdzieś iść. Teraz boli naprawdę.
+4|Ciii... Teraz... Słyszysz?
+5|Tylko... śmierć i zniszczenie. Muszę się stąd wydostać!
+6|Spróbuję. Tym razem naprawdę idę, widzisz? Ale ostrożnie.
+7|Słyszysz to? Nigdy w życiu nie słyszałem niczego tak strasznego.
+8|Wszystko tu cuchnie śmiercią. Wejścia do tej krypty pilnują potworne istoty.
+9|Kryje się tu mroczna, zła siła. To jej słudzy nawiedzają nasz świat.
+10|Jestem prawie pewien, że mój amulet jest gdzieś tutaj.
+11|Tak. Liczyłem, że znajdę wśród nich coś takiego jak nasze Bractwo.
+12|A to dzika zgraja osiłków bez rozumu. Pytali, ile płacą za smoka. Zapytałem o ideę. Śmiali się do wieczora. To nie dla mnie.
+13|Coś nie pozwala mi podejść do wejścia! Dawniej sam bym wymyślił taką wymówkę. Teraz to prawda.
+14|Jaskini pilnuje jakaś magiczna istota. Widziałem w nocy, jak przeszukiwała okolicę. Straszna... ohydna.
+15|Sunie między drzewami tam i z powrotem. Do czego się zbliży, z tego jakby wysysała życie.
+16|O czym ty mówisz?!
+17|Bogowie! Czemu byłem taki ślepy?! Kazałem im wierzyć i pilnować bramy. Nigdy więcej. Przysięgam!
+18|Powodzenia.
+19|Jasne. Zostawanie mam przećwiczone.
+20|Ty przodem.
+21|Aaargh! Moja głowa! Zaraz oszaleję!
+22|Odkąd wylądowaliśmy na tej wyspie, głowa boli mnie tak, że nie da się wytrzymać.
+23|Cholera. To się musi wreszcie skończyć.
+24|Nie martw się o mnie. Wynośmy się stąd!
+25|Szybciej, do diaska! Następnego ataku orków możemy nie przeżyć.
+26|To rób więcej!
+27|Dobrze. Pomogę. No, idź, ja za tobą! Naprawdę idę!
+28|Łatwo ci mówić, a ja tu odchodzę od zmysłów.
+29|Możemy się stąd wreszcie wynieść?
+30|To nie traćmy czasu. Idź do kapitana i każ mu podnieść kotwicę.
+31|Wszystko możliwe. Poszukiwacze dobrze znają swoją robotę. Mało brakowało, a też bym im uległ. Kto wie, czym bym teraz był.
+32|Może osiądę gdzieś na wsi i zostanę rolnikiem? Rzepy nie trzeba przekonywać do żadnej idei. Mam dość wojaczki.
+33|Czemu nie. Pomoc się przyda.
+34|Pogadam z nimi później. Może potrzebują kogoś takiego jak ja. Umiem stać i patrzeć przed siebie.
+35|Uważaj na siebie.
+36|Jak tylko wrócą mi siły. Wiem, jak to brzmi. Dziesięć lat „już wychodziłem”. Tym razem pójdę.
+37|Pójdę na południe, tam, skąd przyszedłem.
+38|Jest tam jaskinia między głazami, a w niej grobowiec...
+39|Dzięki! Już myślałem, że go nigdy nie zobaczę!
+40|To prezent... Resztę zostawię dla siebie.
+41|Wynieść się z tej przeklętej doliny! I tym razem nikt nie musi mnie wyganiać.
+42|Kto wie, może się jeszcze spotkamy. Bywaj!
+43|Nie najgorzej, tylko głowa dalej boli. Ale odkąd wyszedłem z Górniczej Doliny, jest dużo lepiej.
+44|Zostanę tutaj. Gdybyś mnie potrzebował, wiesz, gdzie stoję.
+45|Hmmm. Im dalej od Górniczej Doliny, tym lepiej. Kiedy ruszamy? Ja już właściwie wychodzę.
+46|Jak chcesz. Wiesz, gdzie mnie szukać.
+47|W porządku.
+48|W porządku. Idę. Widzisz? Idę!
+49|W porządku. Może tak będzie lepiej.
+50|Jesteś jeszcze gorszy ode mnie! Idź, zostań, wróć. Zdecyduj się wreszcie! Bywaj.
+51|Oczywiście. Idź śmiało. W czekaniu jestem najlepszy.
+52|Nie mogę iść z tobą dalej.
+53|Coś mi mówi, że nie wyszedłbym z tego żywy.
+54|Nie umiem tego wytłumaczyć, ale...
+55|Muszę stąd uciekać, i to szybko, zanim skończę jak moi dawni ludzie.
+56|Za każdym razem, kiedy walczę z tymi... upiorami... czuję się, jakbym bił się z własnymi braćmi. Połowę z nich sam uczyłem trzymać miecz.
+57|Szedłem na przełęcz i wpadłem na bandę orków. Myślałem, że już się nie wywinę!
+58|Trochę odczekam i spróbuję jeszcze raz. Zobaczymy się po drugiej stronie!
+59|Kiedy padła Bariera, ukryłem się w górach. Potem postanowiłem coś ze sobą zrobić.
+60|Kilka dni błąkałem się po okolicy, aż obudziłem się w zamku. Nie pytaj, co było pomiędzy, bo nie wiem. I nie, nic nie paliłem.
+61|Co gorsza, zgubiłem gdzieś amulet, który miałem od lat. Oszaleję, jeśli go nie znajdę.
+62|Gdzieś na południu, zanim trafiłem do zamku.
+63|Musi być gdzieś tutaj.
+64|Myślę, że ktoś mi go ukradł. Muszę go odzyskać!
+65|Pamiętam jeszcze, jak padała Bariera. I ten krzyk. Straszny, aż odbierało rozum...
+66|Upadliśmy na ziemię i wiliśmy się z bólu, a krzyk nie cichł... był coraz głośniejszy.
+67|A potem nagle się urwał. I wszyscy uciekli w noc, wrzeszcząc jak opętani. Byłem ich dowódcą. Nikogo nie zatrzymałem.
+68|Nigdy więcej ich nie widziałem.
+69|Najpierw trochę odpocznę. Potem poszukam amuletu.
+70|Słyszałem plotki o smokach.
+71|Podobno do Górniczej Doliny schodzą się wojownicy, żeby z nimi walczyć.
+72|Może się do nich przyłączę? Sam bym poszedł. Właśnie wychodziłem.

@@ -1,0 +1,53 @@
+# Fisk (STT_311_FISK)
+DIA_Addon_Fisk_AboutJuan_12_01	Dobrze, przynajmniej nie będzie mnie już wkurzał! I nie złoży reklamacji.
+DIA_Addon_Fisk_AboutJuan_12_03	Zostawiłeś tę świnię przy życiu?
+DIA_Addon_Fisk_AboutJuan_12_05	Nieważne. Ich też się pozbędę... Mam cennik.
+DIA_Addon_Fisk_Attentat_12_00	Słuchaj uważnie. Trzeba coś z tym zrobić. Jasne?
+DIA_Addon_Fisk_Attentat_12_01	Mam swoje kłopoty. Tu JA jestem poszkodowany. Jak zawsze.
+DIA_Addon_Fisk_Attentat_12_03	Słono zapłaciłem za ostatnią dostawę.
+DIA_Addon_Fisk_Attentat_12_04	I nigdy jej nie dostałem! Jakaś świnia ją zabrała!
+DIA_Addon_Fisk_Attentat_12_05	Okradli mnie. I to jeden z naszych! Najpierw wóz w Kolonii, potem cały towar w nocy, a teraz to!
+DIA_Addon_Fisk_Belohnung_12_00	A co do ciebie...
+DIA_Addon_Fisk_Belohnung_12_01	Dobrze znam Huna.
+DIA_Addon_Fisk_Belohnung_12_02	Powiem mu, żeby sprzedał ci pancerz taniej. Dla ciebie cena specjalna. Tym razem naprawdę niższa.
+DIA_Addon_Fisk_Belohnung_12_03	Ten kamień mam od Corristo.
+DIA_Addon_Fisk_Belohnung_12_04	Tylko to udało mi się wynieść z Kolonii. Worka z łyżkami nie wziąłem. Z zasady. Tobie bardziej się przyda.
+DIA_Addon_Fisk_Belohnung_12_05	Dam ci też jedną ze swoich broni. Jedyny taki egzemplarz. Mam jeszcze trzydzieści dziewięć.
+DIA_Addon_Fisk_Belohnung_12_06	Ręka rękę myje. Nic się nie zmieniło.
+DIA_Addon_Fisk_GivePaket_12_01	Naprawdę? Potrząśnij. Dobrze dzwoni. A co z Juanem?
+DIA_Addon_Fisk_GivePicks_12_01	Bardzo dobrze. Ludzie już na to czekają. Policzę jeszcze raz. Z tobą zawsze liczę jeszcze raz.
+DIA_Addon_Fisk_GivePicks_12_02	Za mało! Chyba nie chcesz zatrzymać sobie reszty? ZNOWU?!
+DIA_Addon_Fisk_Hi_12_00	Hej, jeśli szukasz uczciwego handlarza, to właśnie go znalazłeś. A ty... zaraz. Pokaż kucyk. Ty mi kiedyś sprzedałeś worek TALERZY!
+DIA_Addon_Fisk_Hi_12_01	Mam chatę zaraz za Estebanem. Jak będziesz czegoś potrzebował, wpadnij. Bez worka.
+DIA_Addon_Fisk_Inspektor_12_01	Co?
+DIA_Addon_Fisk_Inspektor_12_03	Masz rację. Ale chyba rozumiesz, czemu ci nie powiedziałem.
+DIA_Addon_Fisk_Inspektor_12_04	Cały obóz wie, że pracujesz dla Estebana.
+DIA_Addon_Fisk_Inspektor_12_05	Nie dam się w to wciągnąć tylko dlatego, że chcesz ten swój czerwony kamień.
+DIA_Addon_Fisk_Inspektor_AntiEsteban_12_01	Aha! Chcesz zrobić w konia starego głupca? To umiesz. Pamiętam łyżki.
+DIA_Addon_Fisk_Inspektor_AntiEsteban_12_02	To dam ci dobrą radę: nie chwal się tym.
+DIA_Addon_Fisk_Inspektor_AntiEsteban_12_03	Jeśli chodzi o Estebana, nie wierz tu nikomu. Nawet mnie. Zwłaszcza kiedy mówię „jedyny taki egzemplarz”.
+DIA_Addon_Fisk_Inspektor_AntiEsteban_12_04	Dobra, koniec gadania, bo ktoś nas jeszcze usłyszy!
+DIA_Addon_Fisk_Inspektor_DontBelieve_12_01	A wierz sobie, w co chcesz! Ale ostrzegam: nagadasz na mnie Estebanowi, to skopię ci tyłek! Reklamacji nie przyjmuję!
+DIA_Addon_Fisk_Inspektor_ISee_12_01	Dobrze, tylko nie tak głośno! Ktoś może słuchać.
+DIA_Addon_Fisk_Lieferung_12_01	Paczka pełna wytrychów. Miała przyjść od piratów.
+DIA_Addon_Fisk_Lieferung_12_02	Ale przejął ją niejaki Juan. A ja tyle złota za nią dałem!
+DIA_Addon_Fisk_Lieferung_12_03	Ten sukinsyn siedzi gdzieś na bagnie...
+DIA_Addon_Fisk_Meeting_12_01	Tak. Esteban mi przeszkadza.
+DIA_Addon_Fisk_Meeting_12_02	Nie wpuszcza moich ludzi do kopalni. Pilnuje, żeby wszyscy pracowali dla niego. TYLKO dla niego.
+DIA_Addon_Fisk_Meeting_12_03	Bierze haracz z handlu i tak trzyma w garści cały obóz. Bloodwyn przynajmniej miał skarbonkę.
+DIA_Addon_Fisk_Meeting_You_12_01	Nie, ja tylko handluję. Nie chcę, żeby ktoś mi się wtrącał do interesu.
+DIA_Addon_Fisk_Meeting_now_12_01	Pozbędziemy się Estebana. To znaczy ty go zabijesz i zajmiesz jego miejsce. Podział pracy.
+DIA_Addon_Fisk_Meeting_now_12_03	To zajmiemy się i nimi. Powiemy prawdę. Wiem, sam jestem w szoku.
+DIA_Addon_Fisk_Meeting_now_12_05	Zrobiłeś, co miałeś zrobić, i wiesz, że to ja stoję za zamachem.
+DIA_Addon_Fisk_Meeting_now_12_06	Powiedz to Estebanowi, a wyśle swoich zbirów, żeby mnie zabili. Będę tu na nich czekał.
+DIA_Addon_Fisk_Meeting_now_12_07	Ty załatwisz tego sukinsyna, a ja jego strażników. Hurtem.
+DIA_Addon_Fisk_Meeting_now_12_08	Esteban nie żyje. Mogę wrócić do handlu...
+DIA_Addon_Fisk_Meeting_now_12_09	Proszę, to dla ciebie... Bez dopłaty. Bierz szybko.
+DIA_Addon_Fisk_Meeting_sell_12_01	A pomyślałeś, co potem? Dostałbyś to, czego chcesz?
+DIA_Addon_Fisk_Meeting_sell_12_02	Zapomnij o tym. Mam lepszy pomysł.
+DIA_Addon_Fisk_PaketOpen_12_01	Mogłem się domyślić! Nie wytrzymałeś, co? Ty każdy worek musisz otworzyć!
+DIA_Addon_Fisk_PaketOpen_12_02	A wytrychy chociaż masz? Czy same talerze?
+DIA_Addon_Fisk_PaketOpen_12_03	I co ważniejsze: co z Juanem?
+DIA_Addon_Fisk_Sieg_12_01	Długo na to czekałem.
+DIA_Addon_Fisk_Sieg_12_02	Ty masz pewnie dużo roboty, a ja wracam do interesu.
+DIA_Addon_Fisk_Sieg_12_03	Jak będziesz czegoś potrzebował, wiesz, gdzie mnie szukać. Zwrotów nie ma.

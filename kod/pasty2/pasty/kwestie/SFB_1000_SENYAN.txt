@@ -1,0 +1,17 @@
+# Senyan (SFB_1000_SENYAN)
+DIA_Addon_Senyan_Attack_12_00	Do czego mógłbyś mi się przydać?
+DIA_Addon_Senyan_Attack_12_01	Hej, chłopaki, patrzcie, kogo tu mamy! Ten z listu! Na żywo jeszcze gorszy!
+DIA_Addon_Senyan_Attentat_12_01	Wspominał coś o próbie zabójstwa?
+DIA_Addon_Senyan_Attentat_12_03	Niewiele więcej niż ty. Sam szukam tego człowieka. Tylko że mnie się nie chce. I tu robi się ciekawie...
+DIA_Addon_Senyan_Attentat_12_05	Masz zrobić swoje, i to porządnie. Znajdź zdrajcę.
+DIA_Addon_Senyan_Attentat_12_06	A jak go znajdziesz, to go zabij. Dla mnie.
+DIA_Addon_Senyan_Attentat_12_07	Nagrodę biorę JA. Ty bierzesz robotę. Uczciwy podział, sam wymyśliłem.
+DIA_Addon_Senyan_Attentat_12_08	Nie zapominaj, że mam na ciebie list gończy. Wisi u mnie nad łóżkiem. Zrób to dobrze, bo wiesz, co będzie, jak nie zrobisz.
+DIA_Addon_Senyan_Attentat_JA_12_01	Wiedziałem, że się dogadamy. Ludzie z listów gończych są bardzo zgodni.
+DIA_Addon_Senyan_Attentat_JA_12_02	Jak się dowiesz, kto to, razem załatwimy drania. A teraz zjeżdżaj!
+DIA_Addon_Senyan_EXIT_12_00	Wiesz, co robić...
+DIA_Addon_Senyan_Erpressung_12_01	Och, nie. Szantaż? Ja? Skąd, nawet bym nie pomyślał... Nazwijmy to ochroną. Na bagnie też tak mówiliśmy.
+DIA_Addon_Senyan_Erpressung_12_03	Niedawno ktoś próbował zabić Estebana. Strażnicy zabili jego. Szybko poszło.
+DIA_Addon_Senyan_Erpressung_12_04	Idź do Estebana i z nim porozmawiaj. A potem my dwaj sobie pogadamy.
+DIA_Addon_Senyan_unterwegs_12_01	Rozmawiałeś już z nim?
+DIA_Addon_Senyan_unterwegs_12_03	Tylko się nie guzdraj.

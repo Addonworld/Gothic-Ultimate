@@ -1,0 +1,225 @@
+# Kwestie niezalezne od Bariery: rozdzial 0 i wszystkie pozniejsze
+# --- farma Lobarta i droga do miasta
+Lobart_Hallo_05_00|Kto cię tu wpuścił? Pytam, bo płot stawiałem trzy dni.
+Lobart_Hallo_05_01|Mów od razu: jesteś za chłopami czy za Królem? Muszę wiedzieć, na kogo dziś narzekam.
+Lobart_Hallo_ForThePeasants_05_01|Ha! Onar się zbuntował, a uprzejmych pytań wysłuchuję ja!
+Lobart_Hallo_ForThePeasants_05_02|Myślisz, że paladyni będą na to patrzeć bez końca? Oni na wszystko patrzą bez końca. To ich metoda.
+Lobart_Hallo_ForThePeasants_05_03|W mieście aż huczy. Radni zebrali się w tej sprawie i ustalili, że się jeszcze zbiorą.
+Lobart_Hallo_ForTheKing_05_01|„Za Króla!” Tak powiedział strażnik, zabierając mi owcę. Owca nic nie powiedziała, ale widziałem, co myśli.
+Lobart_Hallo_ForTheKing_05_02|A gdzie oni byli, kiedy przyszli bandyci? A orkowie? A ten drugi raz bandyci?
+Lobart_Hallo_ForTheKing_05_03|Powiem ci gdzie: za murem. Ładny mur, gruby. Z mojej owcy.
+Lobart_Hallo_ForTheKing_05_04|Więc z Królem daj mi spokój. Niech najpierw odda owcę.
+Lobart_Hallo_What_05_01|Co „co”? Po jednej stronie Król, po drugiej chłopi, pośrodku moja rzepa! No, po czyjej jesteś?
+Lobart_KLEIDUNG_05_01|Mam czyste ubranie robocze. Czyste, czyli widać, jaki ma kolor.
+Lobart_KLEIDUNG_05_02|Oczywiście za pieniądze. Za uśmiech ubiera się tylko strach na wróble.
+Lobart_KLEIDUNG_05_03|A jak nie masz czym płacić, to mam rzepę. Dużo rzepy. Ona sama z ziemi nie wyjdzie, próbowałem czekać.
+Lobart_WorkNOW_05_07|Trzeba zebrać rzepę z poletka przy stodole. Nie uciekaj, to spokojne warzywo.
+Maleth_Hallo_08_00|Hej, wędrowcze! Tak, ty, ten z kucykiem!
+Maleth_Hallo_08_02|Dobrze, że dziś mam dobry dzień. Trzy tygodnie temu straż kazała nam łapać każdego, kto stamtąd idzie.
+Maleth_Hallo_08_04|Wyglądasz, jakby cię goniło stado kretoszczurów i dogoniło.
+Maleth_Hallo_08_05|Jak przyszedłeś, wyglądałeś, jakby cię ktoś wrzucił do wody i powitał pięścią.
+Maleth_Hallo_08_06|Teraz to już prawie człowiek! Jeszcze buty i nikt nie zapyta.
+Maleth_Hallo_08_07|To czego tu szukasz? Tylko nie mów, że roboty, bo ci ją Lobart da.
+Maleth_BANDITS_08_01|Przeklęte śmiecie! To pewnie ci sami, co w nocy wynieśli nam owcę! Szła z nimi dobrowolnie, to boli najbardziej.
+Maleth_BANDITS_08_02|Miałeś szczęście. Od nich mało kto wraca cały. Częściami wraca już więcej osób.
+Vino_HALLO_05_02|Paladyni zajęli całe miasto. Przed orkami nas nie obronią, ale jak ork zapyta o drogę, to wskażą.
+Hilda_Hallo_17_00|A ty kto? W butach? Na świeżo zamiecione? Wynocha, nic tu dla ciebie nie ma!
+Hilda_Hallo_17_01|Tak, słucham? Tylko nie zaglądaj do kufra. Widzę, że zaglądasz.
+Canthar_Hallo_09_00|No proszę, kogo my tu mamy? Nogi brudne, kucyk równy. Ciekawe połączenie.
+Canthar_Hallo_09_01|Do miasta idziesz, prawda? Wszyscy tam idą. Rzadko który wie po co.
+Canthar_Hallo_09_03|Hmmm! Wyglądasz na zbiega. Zbiegowie zawsze patrzą na skrzynie, zanim powiedzą dzień dobry.
+Canthar_Hallo_09_05|Zresztą nieważne, skąd jesteś. Mam dla ciebie ofertę. Dobrą. Dla któregoś z nas na pewno.
+Canthar_WhatOffer_09_01|W tym stroju strażnicy cię nie wpuszczą. Oni wpuszczają ubranie, człowiek wchodzi przy okazji.
+Canthar_WhatOffer_09_04|Mam tu papier. Pieczęć prawdziwa, podpis prawdziwy, tylko gubernator o niczym nie wie.
+Canthar_WhatOffer_09_05|Z tym glejtem idziesz, gdzie chcesz, a straż udaje, że umie czytać.
+Canthar_WhatOffer_Strings_09_01|Haczyk? Jaki haczyk? Będziesz mi winien przysługę. Haczyk jest dopiero w przysłudze.
+# --- bramy
+Mil_310_Stadtwache_FirstWarn_07_00|STAĆ! Dalej jest miasto, a miasto jest dla ludzi z butami!
+Mil_310_Stadtwache_FirstWarn_07_06|A niby czemu mamy cię wpuścić? Tylko krótko, bo stoję tu od rana i wszystko już słyszałem.
+Mil_310_Stadtwache_FirstWarn_07_08|TY tu nie wejdziesz, chłopcze! Mamy limit obdartusów, dziś wyczerpany.
+Mil_310_Stadtwache_FirstWarn_07_10|Jeden rzut oka i wiem: przynosisz kłopoty. A kłopoty zgłasza się przy drugiej bramie.
+Mil_310_Stadtwache_FirstWarn_07_11|Kłopotów mamy dość własnych. Biednych też. Bogatych nam brakuje, znasz jakiegoś?
+Mil_310_Stadtwache_FirstWarn_07_15|Jesteś od Lobarta? Nie znam cię. A znam tam wszystkich, nawet owce. Zwłaszcza owce.
+Mil_310_Stadtwache_FirstWarn_07_17|Co cię sprowadza do miasta? I nie mów, że nogi, było już trzech takich.
+Mil_310_Stadtwache_FirstWarn_07_22|Chciałem tylko popatrzeć. Tu się nic nie dzieje. Wyglądasz na wypłacalnego, wchodź.
+Mil_310_Stadtwache_SecondWarn_07_00|Jeszcze jeden krok i będzie cię dwóch. Obu nie wpuszczę.
+Mil_310_Stadtwache_Bribe_07_01|To brzmi jak dokument. Wchodź.
+Mil_310_Stadtwache_Bribe_07_03|Gdzie to złoto? Nie widzę złota. Ja złoto widzę przez mur. Won!
+Mil_310_Stadtwache_Passierschein_07_01|Naprawdę masz glejt? A kogo okradłeś? Pytam z ciekawości, nie do protokołu.
+Mil_310_Stadtwache_Passierschein_07_03|Dobra, wchodź, zanim zacznę myśleć. Dziś już raz myślałem.
+Mil_310_Stadtwache_Passierschein_07_04|Pieczęć jest, literki są. Trzymam to dobrą stroną? No to wchodź.
+Mil_310_Stadtwache_Paladine_NoDragons_07_01|Jasne! A moja babka robi u orków w kancelarii.
+Mil_310_Stadtwache_Paladine_NoDragons_07_02|Z taką bajką do Lorda Hagena? On zasypia przy prawdziwych meldunkach.
+Mil_333_Stadtwache_FirstWarn_06_00|STÓJ! Ręce tam, gdzie je widzę! Nogi też!
+Mil_333_Stadtwache_FirstWarn_06_06|A niby dlaczego mamy cię wpuścić? Tamci przy drugiej bramie mają dziś dzień dobroci. My mieliśmy wczoraj.
+Mil_333_Stadtwache_FirstWarn_06_08|Wyglądasz na biedaka. Biedaków mamy komplet, zapisujemy na przyszły miesiąc.
+Mil_333_Stadtwache_FirstWarn_06_12|Heh! Tamta brama wierzy w cuda, idź tam. My wierzymy w sto sztuk złota.
+Mil_333_Stadtwache_SecondWarn_06_00|Masz coś ze słuchem? Powtórzę mieczem, on mówi wyraźniej.
+Lothar_Hallo_01_00|Stój, nieznajomy! Nie po to stoję, żebyś ty szedł!
+Lothar_Hallo_01_01|Nie widziałem, żebyś wchodził tą bramą. A patrzyłem na nią cały dzień. Nawet jak jadłem.
+Lothar_Hallo_01_03|A przy drugiej bramie mają zakaz wpuszczania kogokolwiek. Bardzo go sobie chwalą.
+Lothar_Hallo_01_05|Będę musiał rozmówić się z tymi obwiesiami! Na piśmie! W trzech kopiach!
+Lothar_Hallo_01_08|Lord Hagen kazał mi ogłaszać nowe prawa każdemu, kto wejdzie. Dziś słyszałeś je tylko ty i gołąb.
+Lothar_FirstEXIT_01_01|Zaczekaj! Jeszcze nie znasz przepisów! Jest nawet przepis o odchodzeniu w połowie!
+Lothar_FirstEXIT_01_03|I jeszcze raz usłyszę coś o smokach, to się pogniewamy. W tym mieście wolno się bać tylko rzeczy z listy.
+Lothar_ToOV_01_01|Czy ty mnie w ogóle słuchasz? Czy tylko zamierasz i patrzysz w pustkę?
+Lothar_ToOV_01_02|Nie jesteś obywatelem. Obywatel nie śpi w cudzym łóżku i nie mówi, że sprawdzał sprężyny.
+Pablo_WANTED_12_00|Hej, zaczekaj! Ja cię skądś znam. Masz taką twarz, że chce się ją narysować.
+Pablo_WANTED_12_03|Popatrz, znaleźliśmy to przy bandytach. Twój portret. Uszy ci nie wyszły, ale kucyk jak żywy.
+Pablo_WANTED_12_04|Oni cię chyba szukali. Albo ktoś ich nauczył rysować i został im tylko jeden model.
+Andre_Paladine_08_01|Nasze zadanie jest tajne. Wie o nim tylko Lord Hagen, ja i cała dzielnica portowa.
+Andre_Paladine_08_02|Miastu nic nie grozi. Sprawdziliśmy listę zagrożeń i skreśliliśmy, co się dało.
+Andre_Paladine_08_03|Nie martw się. Od martwienia się mamy osobny wydział.
+Andre_Message_Dragons_08_01|WIEM, że orków przybywa. Codziennie dostaję raport, codziennie ten sam, tylko liczba większa.
+Andre_Message_Dragons_08_03|Hagen urwałby ci głowę za marnowanie czasu. Potem spisałby protokół, a protokół marnuje go jeszcze więcej.
+# --- mieszkańcy
+VLK_1_PEOPLE_01_01|Do niedawna gubernator i sędzia. Potem przypłynęli paladyni i teraz gubernator pyta, czy może wejść do własnej sypialni.
+VLK_1_PEOPLE_01_02|Rządzi Lord Hagen. Podobno. Widziano go raz, jak wychodził na balkon i wracał z powrotem.
+VLK_1_PEOPLE_01_03|Jego prawą ręką jest Lord Andre. Lewą nikt nie chce być, bo lewa podpisuje rachunki.
+VLK_1_PEOPLE_01_04|Każdy złoczyńca staje przed Andre. Zapłacisz, jesteś niewinny. Szybki, uczciwy sąd.
+VLK_1_LOCATION_01_01|Kupisz tu wszystko. Nawet to, co ci rano ukradli, i to z rabatem dla stałych klientów.
+VLK_1_LOCATION_01_03|Jak nie masz złota, idź do lichwiarza Lehmara przy wejściu do portu. Złoto dostaniesz od ręki. O rękę zapyta później.
+VLK_16_PEOPLE_16_01|Paladyni, a siedzą w górnym mieście. Zbroje tak czyste, że aż strach zapytać, co w nich robią.
+VLK_16_LOCATION_16_01|Na targu znajdziesz wszystko. Wczoraj znalazłam tam własny garnek.
+VLK_16_STANDARD_16_01|Podobno pod murami widziano orków! Stali, popatrzyli na ceny i poszli.
+VLK_16_STANDARD_16_02|Chłopi nie przyjeżdżają na targ. Mówią, że przez orków. A ja myślę, że przez opłatę za postój.
+VLK_17_PEOPLE_17_01|Paladyni rządzą całym Khorinis. Najpierw zajęli ratusz, potem koszary, a teraz zajmują miejsca w kolejce.
+VLK_17_PEOPLE_17_02|Od prawa jest Lord Andre, siedzi w koszarach. Prawo leży obok, pod kubkiem.
+VLK_17_PEOPLE_17_03|Spotkać go można na dwa sposoby: coś ukraść albo się zaciągnąć. W obu dostaniesz łóżko i zupę.
+VLK_17_LOCATION_17_01|O rozrywki pytaj mężczyzn, i to w porcie. Wracają stamtąd weseli i bez sakiewek.
+VLK_17_LOCATION_17_02|Na zakupy idź na targ przy wschodniej bramie albo do dolnego miasta. W górnym kupują już tylko tytuły.
+VLK_17_STANDARD_17_01|Po co ci paladyni przyjechali? Zajęli ratusz, port i koszary, a zapytani mówią, że to tajne. Mój mąż też tak robi.
+VLK_17_STANDARD_17_02|Gdyby chodziło o orków, już by coś zrobili. Gdyby o bandytów, też. Moim zdaniem zgubili się i wstydzą się przyznać.
+VLK_6_PEOPLE_06_01|Popytaj u kowala albo u cieśli w dolnym mieście. Mistrzowie są tam tak szanowani, że aż nie odpowiadają na dzień dobry.
+VLK_6_PEOPLE_06_02|Poza strażą i paladynami liczy się tu tylko zdanie mistrzów. Mają je zawsze i nie trzeba pytać.
+VLK_6_LOCATION_06_01|Łatwo się tu zgubić, co? Drogowskazy stawiał mój szwagier. Wszystkie prowadzą do karczmy.
+VLK_6_LOCATION_06_02|Jak nie masz orientacji, idź do portu, do kartografa. Trafisz po zapachu ryb i atramentu.
+VLK_6_LOCATION_06_03|Mieszka przy pomoście, koło knajpy. Brahim ma mapę na wszystko, tylko okulary mu ktoś przerysował na mapę.
+VLK_8_PEOPLE_08_01|Po paladynach najważniejsi są rzemieślnicy z dolnego miasta. Bez podpisu mistrza nie wolno tu nawet kichnąć porządnie.
+VLK_8_LOCATION_08_01|W porcie stoi statek paladynów. Ogromny! Idź zobaczyć, za patrzenie jeszcze nie biorą.
+VLK_8_LOCATION_08_03|I nic dziwnego, to jedyny statek w okolicy. Reszta to deski, które się jeszcze nie dowiedziały.
+VLK_8_STANDARD_08_01|Wszyscy czekają, aż paladyni ogłoszą, po co są. Mój sąsiad czeka od tygodnia, już mu żona przyniosła krzesło.
+VLK_8_STANDARD_08_02|Może i Innos ich prowadzi, ale jak ruszą orkowie, to nie wiem, czy zdążą znaleźć właściwy formularz.
+VLK_8_STANDARD_08_04|Wiesz, co to znaczy? Król pamięta o kamieniach, a o nas zapomniał. Trzeba było się urodzić bryłką.
+VLK_8_STANDARD_08_05|Jak ten statek będzie odpływał, będę na nim! Choćby jako beczka! Ćwiczę już toczenie.
+# --- straż i paladyni
+MIL_6_PEOPLE_06_01|Paladyni? Zeszli ze statku i od razu poszli do górnego miasta. Nawet nie zapytali, gdzie jest. Poszli tam, gdzie czyściej.
+MIL_6_PEOPLE_06_02|Teraz wchodzą tam tylko obywatele i straż. Straż po to, żeby wyprosić obywateli.
+MIL_6_PEOPLE_06_03|Kilku stoi przy statku w porcie. Rozmowni jak kotwica. Kotwica przynajmniej czasem zgrzytnie.
+MIL_6_LOCATION_06_01|Miastem rządzą paladyni, a my im podlegamy. Oni wydają rozkazy, my wydajemy odgłosy.
+MIL_6_LOCATION_06_02|Lord Andre dowodzi strażą i jest też sędzią. Sam łapie, sam sądzi, sam liczy. Bardzo sprawnie to idzie.
+MIL_6_LOCATION_06_03|Jak złamiesz prawo, to się mu wytłumaczysz. Najlepiej tłumaczy się złotem.
+MIL_7_PEOPLE_07_01|O paladynach? Nikt nie wie, po co tu są. My w straży też nie. Raz zapytałem i dostałem nocną wartę.
+MIL_7_PEOPLE_07_02|Gubernatora wygonili z komnat, sędziego z urzędu. Kucharza zostawili, czyli głupi nie są.
+MIL_7_PEOPLE_07_03|Moim zdaniem dobrze zrobili. Tamci w górnym mieście nosili nosy tak wysoko, że im padało do środka.
+MIL_7_LOCATION_07_01|Nie chcesz skończyć w rynsztoku w porcie? Znajdź robotę w dolnym mieście. W rynsztoku też jest już komplet.
+MIL_7_LOCATION_07_02|Chcesz tu zostać na dłużej, to wstąp do straży. Miecz dają od razu. Drugi but po okresie próbnym.
+MIL_7_LOCATION_07_03|W koszarach szkolą nawet cywilów. Wczoraj jeden trafił w tarczę. Swoją głową, ale zaliczyli.
+MIL_7_LOCATION_07_04|Jak przyjdą orkowie, docenisz każdą godzinę treningu. Zwłaszcza bieganie.
+MIL_7_STANDARD_07_01|Chłopi się buntują! Orkowie z jednej strony, widły z drugiej, a ja mam zmianę do rana.
+PAL_12_PEOPLE_12_01|Wielmożny Lord Hagen. Ale takich jak ty przyjmuje Lord Andre. Lord Hagen przyjmuje tylko wyrazy szacunku.
+PAL_12_PEOPLE_12_02|Siedzi w koszarach. Może poświęci ci chwilę. Zapisze ją i odliczy.
+PAL_12_LOCATION_12_01|Za takie pytania ludzie trafiają na szubienicę. Szybciej niż skończą pytać o... no właśnie.
+PAL_12_LOCATION_12_02|Lord Andre nie życzy sobie szpiegów. Nasz plan jest tak tajny, że my też go nie znamy.
+PAL_12_LOCATION_12_03|Uważaj więc, o co pytasz. Ja uważam, co odpowiadam, i dlatego nic nie powiedziałem. Prawda?
+PAL_4_PEOPLE_04_01|Lord Hagen dowodzi wszystkimi oddziałami na wyspie. Póki tu jest, jest też gubernatorem. Gubernator jest tymczasem smutny.
+PAL_4_PEOPLE_04_02|Ale jest bardzo zajęty. Od rana patrzy na mapę, a mapa na niego. Z problemem idź do Lorda Andre.
+PAL_4_LOCATION_04_01|Nie wolno mi o tym mówić. O tym, że nie wolno, też mi nie wolno. Zapomnij.
+PAL_4_STANDARD_04_04|Nie mam czasu na plotki. Zwłaszcza na tę o tysiącu bryłek, których nikt nie umiał policzyć.
+PAL_9_PEOPLE_09_01|Lord Hagen. Nad nim jest już tylko Innos i cennik krawca.
+PAL_9_PEOPLE_09_03|I nikt więcej. On tu jest najwyższy, choć stoi na podwyższeniu.
+PAL_9_LOCATION_09_01|Nie twoja sprawa, kolego! Służymy Królowi i Innosowi. W tej kolejności, w dni robocze.
+PAL_9_STANDARD_09_04|Skończyłeś? To spływaj. Tarasujesz mi widok na nic.
+Herold_Announce_04_00|Słuchajcie, słuchajcie! Lord Hagen ogłasza, a ja krzyczę, bo on ma delikatne gardło!
+Herold_Announce_04_01|Dla własnego dobra nie wchodzić do lasu! Kto wszedł, niech wyjdzie! Kto nie wyszedł, niech się zgłosi!
+Herold_Announce_04_02|Zakazuje się rozmów ze zbuntowanymi chłopami! O pogodzie także! Pogoda jest po ich stronie!
+Herold_Announce_04_03|Od dziś strażą dowodzi Lord Andre! Straż została powiadomiona i w połowie się obudziła!
+Herold_Announce_04_04|Kto umie walczyć, niech wstąpi do straży! Kto nie umie, też, damy mu hełm!
+Herold_Announce_04_05|Zaostrza się środki bezpieczeństwa w górnym mieście! Były ostre, będą ostrzejsze! Uprasza się nie dotykać!
+Herold_Announce_04_06|Strażnicy przy bramach nie wpuszczą nikogo bez zezwolenia! Zezwolenia wydaje się w środku!
+# --- chłopi i najemnicy Onara
+BAU_1_PEOPLE_01_01|To farma Onara i on tu o wszystkim decyduje. O tym, że pada, też zdecydował on, tylko poniewczasie.
+BAU_1_PEOPLE_01_02|Dobra rada: nie zaczepiaj jego najemników. Oni nie lubią, jak się im staje na drodze, a stoją wszędzie.
+BAU_1_LOCATION_01_01|Dookoła pola, farmy i znowu pola. I najemnicy. Ich się nie sieje, sami wychodzą.
+BAU_1_LOCATION_01_02|Na północy jest farma Sekoba. Najemnicy chodzą tam tylko po czynsz. Sekob chodzi wtedy na grzyby.
+BAU_1_LOCATION_01_03|Na południowym zachodzie masz farmę Bengara. Widok ładny, bo wszystko inne mu zabrali.
+BAU_1_STANDARD_01_01|Onar wynajął najemników, żeby straż nie zabierała nam owiec. Teraz owce zabierają najemnicy, ale swoi.
+BAU_13_PEOPLE_13_01|Moim zdaniem rządzą najemnicy. Onar płaci, oni kiwają głowami. Jak przestanie płacić, przestaną kiwać.
+BAU_13_PEOPLE_13_02|Jak tylko któryś zacznie myśleć, Onar straci farmę. Na szczęście pilnuje, żeby mieli co pić.
+BAU_13_LOCATION_13_01|Są tu trzy farmy. Onara na wschodzie, Sekoba na północy, a trzecią znajdź sam, spacer ci nie zaszkodzi.
+BAU_13_LOCATION_13_02|Ścieżką w górę na południowy zachód dojdziesz do Bengara. Pod górę ciężko, za to z powrotem można się sturlać.
+BAU_13_STANDARD_13_01|Odkąd się bronimy, straż już nas nie okrada! Raz tylko przysłali list, że im przykro, i zabrali kopertę.
+BAU_16_PEOPLE_16_01|Kto tu rządzi? Jeśli chcesz znać moje zdanie, najemnicy. Jeśli nie chcesz, to też najemnicy.
+BAU_16_PEOPLE_16_02|Onar im płaci, a oni i tak robią, co chcą. Przeważnie nic. W tym są naprawdę dobrzy.
+BAU_16_LOCATION_16_01|Są tu trzy farmy. Onara na wschodzie, Sekoba na północy. Na każdej ta sama robota i inny właściciel narzekania.
+BAU_16_LOCATION_16_02|Ścieżką na wyżynę dojdziesz do Bengara. Pozdrów go. Albo nie, bo jeszcze poprosi, żebyś został i pracował.
+BAU_16_STANDARD_16_01|Odkąd umiemy się bronić, straż omija nas z daleka! Boją się nas. Albo Thekli, jak rozdaje zupę.
+BAU_7_PEOPLE_07_01|Duża farma jest Onara. Małe też są Onara, tylko o tym nie wiedzą, dopóki nie przyjdzie czynsz.
+BAU_7_LOCATION_07_01|Duża farma na wschodzie jest Onara. Na północ od niej siedzi Sekob i narzeka. Kieruj się na głos.
+BAU_7_LOCATION_07_02|Jest jeszcze Bengar na wzgórzu. Wejdziesz kamiennymi schodami. Jest ich dużo, liczyłem i zasnąłem.
+BAU_7_STANDARD_07_01|Ogłosiliśmy niepodległość i nie płacimy miastu! Król nic dla nas nie zrobił, a my mu teraz to samo!
+OUT_7_STANDARD_07_00|Okolica robi się niebezpieczna. Wilki, ścierwojady, poborcy. Wilkowi przynajmniej wystarczy jedna owca.
+OUT_7_STANDARD_07_01|I jeszcze płacimy miastu. Jak przestaniemy, przyślą paladynów. A paladyna trzeba nakarmić, i konia też, choć konia nie ma.
+OUT_7_STANDARD_07_02|Bunt Onara źle się skończy. Ja się nie mieszam. Buntuję się po cichu, w stodole, wieczorami.
+SLD_6_LOCATION_06_01|Chronimy farmę Onara i całą dolinę. Głównie przed nudą, i przegrywamy.
+SLD_6_LOCATION_06_02|Onar każe zajmować się każdym, kto sprawia kłopoty. A że płaci od sztuki, to rozglądamy się uważnie.
+SLD_7_PEOPLE_07_04|Sylvio to brudny typ. I nie mówię o charakterze. Trzymaj się pod wiatr.
+SLD_7_LOCATION_07_01|Pilnujemy tego, co ma Onar. A Onar ma wszystko, więc pilnujemy na siedząco.
+SLD_7_LOCATION_07_02|Nic nie kradnij i nie bij chłopów. To znaczy możesz, ale wtedy muszę wstać. A nie lubię wstawać.
+# --- przełęcz i góry
+Bengar_PALADINE_10_01|Wszystko źle! Odkąd przyszli paladyni, nic się nie poprawiło, za to ładniej błyszczy.
+Bengar_PALADINE_10_02|Straż przychodzi coraz częściej i zabiera, co widzi. A paladyni widzą, że straż widzi, i też nic.
+Bengar_PALADINE_10_04|Nie ruszyliby się, choćby nas tu straż oskubała do skarpet. Pytałem. O skarpety też.
+Gaan_HALLO_03_02|Zapytaj kogoś z konwoju o to bagno. Zbledną i nie skończą obiadu. Każdy opowiada co innego, ale za brzuch łapią się wszyscy.
+Gaan_WASMACHSTDU_03_01|Jestem Gaan, myśliwy. Poluję dla Bengara. On je, a ja biegam, taki mamy podział.
+Gaan_WASMACHSTDU_03_02|Większość dnia leżę na słońcu i czekam na zwierzynę. Raz przyszła. Nie byłem gotowy.
+Addon_Gaan_AufgabeBeimRing_03_01|Pilnuję przełęczy i zapisuję każdego, kto stamtąd wyjdzie. Kartka jest bardzo czysta.
+Malak_HALLO_08_01|Kolejny, co nie wie, gdzie się podziać? Pogadaj z Bengarem. On też nie wie, ale da ci grabie.
+Malak_WASMACHSTDU_08_01|Jestem pasterzem. Owce chodzą, ja patrzę. Czasem się zamieniamy.
+Malak_PASS_08_03|Raz karawana spóźniła się całą noc, bo komuś rozwiązał się but. Potem gadali o trzydziestu najemnikach na dwóch cieniostworach. Dobra historia, sam ją opowiadam.
+Malak_WARSTDUSCHONDA_08_01|W dolinie? Zwariowałeś? Czasem przechodzę koło przełęczy. Zawsze stoi tam dwóch paladynów i żaden nie wie, który ma drugą zmianę.
+Malak_PALADINE_08_01|Tydzień albo dwa. Nie wiem dokładnie, liczę w owcach.
+Randolph_Geschichte_06_03|Potem port stanął i trafiłem do Akila. Kopanie rzepy to też górnictwo, tylko płytkie.
+# --- targ, port, klasztor
+Hakon_Add_12_00|Jestem Hakon, handluję bronią. Ostre po tej stronie, resztki po tej.
+Hakon_Add_12_01|Dziś każdy powinien nosić broń. A kto nie nosi, powinien nosić złoto dla tych, którzy noszą.
+Hakon_Add_12_04|Po pierwsze bandyci, po drugie dzikie bestie. Po trzecie łysy z zielem, ale ten był uprzejmy.
+Jora_GREET_08_00|Niech Innos będzie z tobą! Mam wszystko dla podróżnika. Oprócz celu podróży, ten musisz mieć swój.
+Jora_GREET_08_01|Ale ostrzegam: weźmiesz coś bez płacenia, to zawołam straż. Mam ładny, donośny głos, ćwiczę go co wtorek.
+Zuris_GREET_14_00|Jestem Zuris, Mistrz Mikstur. Czerwona leczy, niebieska czaruje, a zielonej proszę nie ruszać, to moja zupa.
+Bosper_HALLO_11_00|Witaj w moim sklepie, nieznajomy! Buty wytrzyj o wilka, tego przy drzwiach. On już nic nie powie.
+Bosper_HALLO_11_01|Jestem Bosper. Robię łuki i handluję futrami. Zające mnie znają i nie pozdrawiają.
+Matteo_Paladine_09_01|Odkąd te bydlaki siedzą w mieście, mam same kłopoty. Wcześniej też miałem, ale to były moje kłopoty, kupieckie.
+Matteo_Paladine_09_06|A wczoraj zabrali mi połowę towaru! Na potrzeby Korony! Od kiedy Korona potrzebuje dwunastu patelni?
+Hanna_Hello_17_00|Ach, klient! Łóżka są na górze i za darmo, paladyni płacą. Tylko błagam, nie sprawdzaj wszystkich po kolei.
+Thorben_Hallo_06_00|O, nowa twarz! Nie jesteś z Khorinis, prawda? Tutejsi pukają, zanim zajrzą do skrzyni.
+Thorben_Hallo_06_01|Złe czasy na podróże. Bandyci, bezrobocie, chłopi się buntują. A cieśli każą robić zamki, bo ktoś ciągle otwiera cudze drzwi.
+Carl_Hallo_05_00|Mamy w mieście złodziei, okradają bogatych. Do nas nie przychodzą. Raz przyszli, popatrzyli i zostawili dwie monety.
+Carl_Hallo_05_01|Straż przeszukała cały port i nic. Znaleźli za to swój własny hełm, zaginął rok temu.
+Kardif_Hi_14_01|Pijesz, to zamawiaj. Nie pijesz, to siadaj tak, żeby wyglądało, że pijesz.
+Moe_Hallo_01_00|Hej, nie znam cię. A ja tu znam każdego, bo każdego już raz uderzyłem. Do knajpy idziesz?
+Pedro_WELCOME_09_00|Witaj w klasztorze Innosa, wędrowcze. Kasa jest po lewej, zbawienie po prawej.
+Pedro_WELCOME_09_01|Jestem brat Pedro, pokorny sługa Innosa i odźwierny. Otwieram duszom, bramę otwieram za opłatą.
+Pedro_EINLASS_09_01|Do środka wchodzą tylko słudzy Innosa. I dostawa sera.
+Pedro_EINLASS_09_02|Pomodlić się możesz przy kapliczce. Innos słyszy tam tak samo, tylko nie wystawia pokwitowania.
+ADDON_Pedro_TEMPEL_09_03|Od nowicjusza wymagamy daru dla Innosa. Dar jest dobrowolny i ma stałą cenę.
+ADDON_Pedro_TEMPEL_09_04|Owca i tysiąc sztuk złota. Kiedyś tysiąc bryłek nosiło się komuś innemu, wiem. U nas dochodzi owca.
+NOV_3_PEOPLE_03_01|My, nowicjusze, służymy Magom Ognia, a magowie Najwyższej Radzie. Rada służy Innosowi, a zamiata zawsze ten na dole.
+NOV_3_PEOPLE_03_02|Nami zajmuje się Parlan. Stoi na dziedzińcu i patrzy, czy zamiatamy. Raz mrugnął, do dziś o tym mówimy.
+NOV_3_LOCATION_03_01|Żyjemy skromnie. Hodujemy owce i robimy wino. Owce oddajemy Innosowi, a z winem bywa różnie.
+NOV_3_LOCATION_03_02|Mamy bibliotekę, ale tylko dla magów i wybranych. Ja byłem raz. Odkurzyć. Okładki bardzo pouczające.
+NOV_3_LOCATION_03_03|Dbamy, żeby magom niczego nie brakło. Wczoraj zabrakło im miotły. Przeżyłem to ciężko.
+NOV_3_STANDARD_03_04|Wkrótce próby! Trenuję już próbę cierpliwości. Długo jeszcze będziesz tak stał?
+NOV_8_PEOPLE_08_01|Najwyższa Rada, trzech najpotężniejszych magów. Siedzą, myślą i mają najwygodniejsze krzesła w całym klasztorze.
+NOV_8_PEOPLE_08_02|Wybrańcy Innosa są magami. W każdego Innos tchnął cząstkę siebie. We mnie tchnął na razie zapach stajni.
+NOV_8_LOCATION_08_01|Ta budowla jest sprzed czasów Rhobara Pierwszego. Kurz w bibliotece też, i nie wolno go ruszać.
+NOV_8_LOCATION_08_02|Pod klasztorem są katakumby, ciągną się w głąb góry. Wysłali tam raz nowicjusza po ser. Pewnie nadal szuka.
+NOV_8_STANDARD_08_03|Do Khorinis przypłynęli paladyni. Jeden modli się u nas. Tak długo, że podlewamy go razem z kwiatami.
+Vatras_GREET_05_00|Niech łaska Adanosa będzie z tobą. I wytrzyj nogi, przed chwilą było tu harmonijnie.
+# --- pozostale
+OUT_1_STANDARD_01_01|Na straż nie ma co liczyć. Przychodzą po wszystkim i pytają, czy coś zostało.
+OUT_1_STANDARD_01_02|Nie dam się wykorzystywać. Ani Królowi, ani temu tłustemu Onarowi. Wykorzystuję się sam, od świtu do nocy.
+OUT_1_STANDARD_13_00|Do niedawna orków dawało się odgonić. Teraz przychodzi ich tylu, że zaczęli się między sobą umawiać na godziny.
+OUT_1_STANDARD_13_01|Straż też nie pomaga. Przychodzą z miasta tylko po to, co my wyhodujemy. Z workiem przychodzą, więc planują.
+OUT_1_STANDARD_13_02|Onar chyba upadł na głowę, żeby się buntować, kiedy w mieście siedzą paladyni. Oni wprawdzie tylko siedzą, ale jednak.
+PAL_12_STANDARD_12_04|Chyba nie myślisz, że ci odpowiem! Sam bym się chętnie dowiedział.

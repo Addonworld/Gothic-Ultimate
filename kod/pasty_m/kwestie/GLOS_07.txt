@@ -1,0 +1,71 @@
+# Mieszkancy Khorinis, glos 07
+DIA_Mil_310_Stadtwache_Paladine_EvilArmy_07_01	W Górniczej Dolinie? Ty stamtąd idziesz? A tę armię to liczyłeś, czy tak na oko? Bo mam rubrykę.
+DIA_Mil_310_Stadtwache_Paladine_YesDragons_07_01	Kłamco! Przełęcz jest zamknięta z obu stron! Z trzeciej też, gdyby ktoś znalazł trzecią!
+DIA_Mil_310_Stadtwache_Paladine_APaladin_07_01	Hm, możliwe. Dwóch stoi przy przełęczy. Kiedyś pilnowała jej Bariera, sama jedna, i nie prosiła o żołd.
+DIA_SLD_7_PEOPLE_07_01	Szefem jest Lee, a jego prawą ręką Torlof. Jeszcze z Kolonii. Tam dowodzili samym ryżem i to ich zahartowało.
+DIA_SLD_7_PEOPLE_07_02	Jest jeszcze Sylvio ze swoją bandą. Przyszedł po Lee i od tamtej pory opowiada, że był pierwszy.
+DIA_SLD_7_PEOPLE_07_03	Mało ich, ale hałasu robią za stu. Mają własne zdanie, jedno na wszystkich, i noszą je na zmianę.
+DIA_Meldor_PERM_07_01	Straż niedawno wywróciła port do góry nogami. Potem go odwrócili, ale chyba nie tą stroną.
+DIA_Meldor_PERM_07_02	Szukali skradzionych kosztowności. W bogatych domach ginie wszystko. U mnie nawet złodziej zostawił karteczkę, że mu przykro.
+DIA_Meldor_PERM_07_03	Winę zwalają na biedotę z portu, bo jest bliżej. Do górnego miasta trzeba by iść pod górę.
+DIA_Meldor_PERM_07_04	Podobno znaleźli w kanałach kryjówkę złodziei. Nikt nie przeżył, a skarbu nikt nie widział. Straż ma za to nowe buty.
+DIA_Meldor_PERM_07_05	Podobno w Górniczej Dolinie są smoki. Paladyni mają iść, jak tylko ustalą, kto idzie pierwszy. Ustalają drugi tydzień.
+DIA_Meldor_PERM_07_06	Podobno wszystkie smoki nie żyją. Zabiło je już siedmiu różnych ludzi, z czterema piłem.
+DIA_BAU_7_STANDARD_07_02	Nic się nie dzieje. Wczoraj krowa się odwróciła, to staliśmy z całą rodziną.
+DIA_BAU_7_STANDARD_07_03	Teraz wszyscy gadają o smokach. Moim zdaniem Król je wymyślił, żeby był podatek od smoków.
+DIA_BAU_7_STANDARD_07_04	Uważaj koło przełęczy, łażą tam podejrzane typy i dzikie bestie. Bestie przynajmniej nie proszą o pożyczkę.
+DIA_BAU_7_STANDARD_07_05	Smoki nie żyją, to i paladyni nagle odważni! Wyszli za mur, popatrzyli na trawę i pogratulowali sobie.
+DIA_MIL_7_STANDARD_07_02	Czas, żeby paladyni zajęli się chłopami. Prawo trzeba szanować. Zwłaszcza to, które daje mi wolne niedziele.
+DIA_MIL_7_STANDARD_07_03	Ten najemnik od Lothara jest chyba niewinny, ktoś znalazł dowód. Dziwna metoda, u nas dotąd się głosowało.
+DIA_MIL_7_STANDARD_07_04	Najemnik Onara zabił Lothara! Drania już zamknęliśmy. A przepisy Lothara dalej obowiązują, tylko już nikt ich nie pamięta.
+DIA_MIL_7_STANDARD_07_05	Część najemników odeszła z farmy. Problem rozwiązuje się sam. Zapisałem to jako nasz sukces.
+DIA_MIL_7_STANDARD_07_06	Smoki z głowy, teraz kolej na orków! My idziemy zaraz za paladynami. Bardzo daleko zaraz.
+DIA_SLD_7_STANDARD_07_01	Odkąd do nas przystałeś, na farmie spokój i ani jednego strażnika. Boją się ciebie albo tego, że ich okradniesz.
+DIA_SLD_7_STANDARD_07_02	U nas nic. Ale w mieście podobno nie mają co jeść. My mamy. Siedzimy na tym. Dosłownie, to worek rzepy.
+DIA_SLD_7_STANDARD_07_03	W Górniczej Dolinie grasują smoki! Nie chciałbym być teraz paladynem. Wcześniej też nie chciałem, ale teraz mam powód.
+DIA_SLD_7_STANDARD_07_04	Król skopie Hagenowi tyłek, jak ten wróci bez rudy. Wytłumaczy się smokiem? Ja w Kolonii mówiłem na wszystko „ścierwojad”.
+DIA_SLD_7_STANDARD_07_05	Nie możecie wy, paladyni, zająć się tymi smokami? Zbroje macie takie, że się smok przejrzy i sam odejdzie.
+DIA_SLD_7_STANDARD_07_06	Ładnie to załatwiłeś z Bennetem. Sylvio zzieleniał ze złości. Już się ustawiał do szturmu na miasto, miał nawet przemowę.
+DIA_SLD_7_STANDARD_07_07	On ciągle próbuje ośmieszyć Lee, a Bennet był dobrym pretekstem. Lee tylko popatrzył. Po takim spojrzeniu Sylvio zawsze idzie się przejść.
+DIA_SLD_7_STANDARD_07_08	Nie wiem, czemu pomogłeś Bennetowi, ale miasto na tym skorzysta. Na przykład dalej będzie miało bramę.
+DIA_SLD_7_STANDARD_07_09	Z tym Bennetem niedobrze. Może trzeba posłuchać Sylvia i uderzyć na miasto. Pierwszy raz mówię coś takiego i już mi głupio.
+DIA_SLD_7_STANDARD_07_10	Co zrobicie z Bennetem? Albo nie mów. Jak coś wiem, to potem mnie pytają, a ja lubię spać.
+DIA_SLD_7_STANDARD_07_11	Myślałem, że poszedłeś z Sylviem do Doliny. On szedł przodem. To znaczy do pierwszego zakrętu.
+DIA_SLD_7_STANDARD_07_12	Nikt by nie płakał, gdyby Sylvio został w tej Dolinie. NA ZAWSZE. Zrobiliśmy nawet zrzutkę na prowiant w jedną stronę.
+DIA_SLD_7_STANDARD_07_13	Odważny jesteś, że się tu pokazujesz. Albo nie umiesz czytać, bo wisi kartka.
+DIA_SLD_7_STANDARD_07_14	Ale mnie to nie rusza, dopóki nie przyszedłeś po podatki. Podatki trzymamy w studni i tam się po nie chodzi.
+DIA_SLD_7_STANDARD_07_15	Mam dość! Owce, pastwiska, drzewa. Drzewa, owce, pastwiska! Zacząłem rozróżniać owce po głosie. Zabierz mnie stąd!
+DIA_Mil_310_Stadtwache_FirstWarn_07_00	STAĆ! Dalej jest miasto, a miasto jest dla ludzi z butami!
+DIA_Mil_310_Stadtwache_FirstWarn_07_06	A niby czemu mamy cię wpuścić? Tylko krótko, bo stoję tu od rana i wszystko już słyszałem.
+DIA_Mil_310_Stadtwache_FirstWarn_07_08	TY tu nie wejdziesz, chłopcze! Mamy limit obdartusów, dziś wyczerpany.
+DIA_Mil_310_Stadtwache_FirstWarn_07_10	Jeden rzut oka i wiem: przynosisz kłopoty. A kłopoty zgłasza się przy drugiej bramie.
+DIA_Mil_310_Stadtwache_FirstWarn_07_11	Kłopotów mamy dość własnych. Biednych też. Bogatych nam brakuje, znasz jakiegoś?
+DIA_Mil_310_Stadtwache_FirstWarn_07_15	Jesteś od Lobarta? Nie znam cię. A znam tam wszystkich, nawet owce. Zwłaszcza owce.
+DIA_Mil_310_Stadtwache_FirstWarn_07_17	Co cię sprowadza do miasta? I nie mów, że nogi, było już trzech takich.
+DIA_Mil_310_Stadtwache_FirstWarn_07_22	Chciałem tylko popatrzeć. Tu się nic nie dzieje. Wyglądasz na wypłacalnego, wchodź.
+DIA_Mil_310_Stadtwache_SecondWarn_07_00	Jeszcze jeden krok i będzie cię dwóch. Obu nie wpuszczę.
+DIA_Mil_310_Stadtwache_Bribe_07_01	To brzmi jak dokument. Wchodź.
+DIA_Mil_310_Stadtwache_Bribe_07_03	Gdzie to złoto? Nie widzę złota. Ja złoto widzę przez mur. Won!
+DIA_Mil_310_Stadtwache_Passierschein_07_01	Naprawdę masz glejt? A kogo okradłeś? Pytam z ciekawości, nie do protokołu.
+DIA_Mil_310_Stadtwache_Passierschein_07_03	Dobra, wchodź, zanim zacznę myśleć. Dziś już raz myślałem.
+DIA_Mil_310_Stadtwache_Passierschein_07_04	Pieczęć jest, literki są. Trzymam to dobrą stroną? No to wchodź.
+DIA_Mil_310_Stadtwache_Paladine_NoDragons_07_01	Jasne! A moja babka robi u orków w kancelarii.
+DIA_Mil_310_Stadtwache_Paladine_NoDragons_07_02	Z taką bajką do Lorda Hagena? On zasypia przy prawdziwych meldunkach.
+DIA_MIL_7_PEOPLE_07_01	O paladynach? Nikt nie wie, po co tu są. My w straży też nie. Raz zapytałem i dostałem nocną wartę.
+DIA_MIL_7_PEOPLE_07_02	Gubernatora wygonili z komnat, sędziego z urzędu. Kucharza zostawili, czyli głupi nie są.
+DIA_MIL_7_PEOPLE_07_03	Moim zdaniem dobrze zrobili. Tamci w górnym mieście nosili nosy tak wysoko, że im padało do środka.
+DIA_MIL_7_LOCATION_07_01	Nie chcesz skończyć w rynsztoku w porcie? Znajdź robotę w dolnym mieście. W rynsztoku też jest już komplet.
+DIA_MIL_7_LOCATION_07_02	Chcesz tu zostać na dłużej, to wstąp do straży. Miecz dają od razu. Drugi but po okresie próbnym.
+DIA_MIL_7_LOCATION_07_03	W koszarach szkolą nawet cywilów. Wczoraj jeden trafił w tarczę. Swoją głową, ale zaliczyli.
+DIA_MIL_7_LOCATION_07_04	Jak przyjdą orkowie, docenisz każdą godzinę treningu. Zwłaszcza bieganie.
+DIA_MIL_7_STANDARD_07_01	Chłopi się buntują! Orkowie z jednej strony, widły z drugiej, a ja mam zmianę do rana.
+DIA_BAU_7_PEOPLE_07_01	Duża farma jest Onara. Małe też są Onara, tylko o tym nie wiedzą, dopóki nie przyjdzie czynsz.
+DIA_BAU_7_LOCATION_07_01	Duża farma na wschodzie jest Onara. Na północ od niej siedzi Sekob i narzeka. Kieruj się na głos.
+DIA_BAU_7_LOCATION_07_02	Jest jeszcze Bengar na wzgórzu. Wejdziesz kamiennymi schodami. Jest ich dużo, liczyłem i zasnąłem.
+DIA_BAU_7_STANDARD_07_01	Ogłosiliśmy niepodległość i nie płacimy miastu! Król nic dla nas nie zrobił, a my mu teraz to samo!
+DIA_OUT_7_STANDARD_07_00	Okolica robi się niebezpieczna. Wilki, ścierwojady, poborcy. Wilkowi przynajmniej wystarczy jedna owca.
+DIA_OUT_7_STANDARD_07_01	I jeszcze płacimy miastu. Jak przestaniemy, przyślą paladynów. A paladyna trzeba nakarmić, i konia też, choć konia nie ma.
+DIA_OUT_7_STANDARD_07_02	Bunt Onara źle się skończy. Ja się nie mieszam. Buntuję się po cichu, w stodole, wieczorami.
+DIA_SLD_7_PEOPLE_07_04	Sylvio to brudny typ. I nie mówię o charakterze. Trzymaj się pod wiatr.
+DIA_SLD_7_LOCATION_07_01	Pilnujemy tego, co ma Onar. A Onar ma wszystko, więc pilnujemy na siedząco.
+DIA_SLD_7_LOCATION_07_02	Nic nie kradnij i nie bij chłopów. To znaczy możesz, ale wtedy muszę wstać. A nie lubię wstawać.

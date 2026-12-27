@@ -1,0 +1,40 @@
+# Mieszkancy Khorinis, glos 17
+DIA_VLK_17_STANDARD_17_03	Już wiem, chodzi o rudę! Kiedyś spływała sama, wozami. A teraz pół statku rycerzy stoi i czeka, aż przyjdzie na nogach.
+DIA_Rosi_BARRIERE_17_01	No, tej kopuły nad Górniczą Doliną. Co wieczór świeciła, szkoda, bo oszczędzałam na świecach.
+DIA_Rosi_BARRIERE_17_02	Wrzucali tam ludzi za byle co. Jeden się zaśmiał w świątyni, drugi krzywo zaparkował łódkę. Żaden nie wrócił. Ani łódka.
+DIA_Rosi_DuInBarriere_17_01	Ja? Skąd! Tylko słyszałam. Bengar z górnych pastwisk wie więcej, miał ją zaraz za płotem.
+DIA_Rosi_DuInBarriere_17_02	Jego farma leży koło przełęczy do Górniczej Doliny. Poznasz po tym, że coś go właśnie goni.
+DIA_Gritta_Perm3U4U5_16_01	Wszystko schodzi na psy. Napady, kradzieże, a teraz zabili nawet paladyna! I kto mi teraz będzie ogłaszał prawa przy bramie?
+DIA_Gritta_Perm3U4U5_16_02	Och, jak dobrze, że Lord Hagen wypuścił tego najemnika! Już się bałam, że zaczną po niego chodzić grupami.
+DIA_Gritta_Perm3U4U5_16_06	Paladyni chyba się pakują. Widziałam, jak nieśli zwinięty dywan. Dywan był ratuszowy.
+DIA_Gritta_Perm3U4U5_Rumors_16_01	Tylko to, co mówią na ulicy. A na ulicy mówią to, co ja im rano powiem.
+DIA_BAU_16_STANDARD_16_02	Ponoć w Górniczej Dolinie zbiera się armia i zaraz tu przyjdzie. Zapytałem, czy przed żniwami, czy po. Nikt nie wie, jak tu planować?
+DIA_BAU_16_STANDARD_16_03	Mówią, że w Dolinie są smoki. Nie wierzę. Wcześniej mówili, że mieszkają tam łysi na drzewach.
+DIA_BAU_16_STANDARD_16_04	Część najemników odeszła. Nie wiem, czy to dobrze. Zupy jest więcej, a ciszy się trochę boję.
+DIA_BAU_16_STANDARD_16_05	Po co tylu paladynów idzie do tej Doliny? Tam już nie ma czego pilnować, wszyscy stamtąd są teraz u nas na obiedzie.
+DIA_VLK_16_STANDARD_16_03	Ten najemnik od Lothara jest niewinny! Mówili na targu. A ja go już tak pięknie przeklęłam, i co, mam teraz odszczekać?
+DIA_VLK_16_STANDARD_16_04	To oburzające! Najemnicy zamordowali Lothara! Taki uprzejmy człowiek, każdemu czytał przepisy, nawet mojej kozie.
+DIA_VLK_16_STANDARD_16_05	Ale Innos ich dosięgnie! Rękę ma długą. A jak nie on, to ja, mam wałek.
+DIA_VLK_16_STANDARD_16_06	Podobno bandziory uciekają z farmy Onara prosto do Górniczej Doliny. Wracają do siebie, widać tęsknili.
+DIA_VLK_16_STANDARD_16_07	Słyszałam, że paladyni pokonali wszystkie smoki! Dziwne, bo mój sąsiad przysięga, że oni w tym czasie stali pod piekarnią.
+DIA_VLK_17_STANDARD_17_04	Oby te smoki były prawdziwe! Lord Hagen musiałby wreszcie coś zrobić. Mój mąż też wstaje dopiero, jak się pali.
+DIA_VLK_17_STANDARD_17_05	Skoro smoków już nie ma, to może paladyni zajmą się resztą. Zaczęłabym od dziury przed moim domem.
+DIA_Hilda_Hallo_17_00	A ty kto? W butach? Na świeżo zamiecione? Wynocha, nic tu dla ciebie nie ma!
+DIA_Hilda_Hallo_17_01	Tak, słucham? Tylko nie zaglądaj do kufra. Widzę, że zaglądasz.
+DIA_VLK_16_PEOPLE_16_01	Paladyni, a siedzą w górnym mieście. Zbroje tak czyste, że aż strach zapytać, co w nich robią.
+DIA_VLK_16_LOCATION_16_01	Na targu znajdziesz wszystko. Wczoraj znalazłam tam własny garnek.
+DIA_VLK_16_STANDARD_16_01	Podobno pod murami widziano orków! Stali, popatrzyli na ceny i poszli.
+DIA_VLK_16_STANDARD_16_02	Chłopi nie przyjeżdżają na targ. Mówią, że przez orków. A ja myślę, że przez opłatę za postój.
+DIA_VLK_17_PEOPLE_17_01	Paladyni rządzą całym Khorinis. Najpierw zajęli ratusz, potem koszary, a teraz zajmują miejsca w kolejce.
+DIA_VLK_17_PEOPLE_17_02	Od prawa jest Lord Andre, siedzi w koszarach. Prawo leży obok, pod kubkiem.
+DIA_VLK_17_PEOPLE_17_03	Spotkać go można na dwa sposoby: coś ukraść albo się zaciągnąć. W obu dostaniesz łóżko i zupę.
+DIA_VLK_17_LOCATION_17_01	O rozrywki pytaj mężczyzn, i to w porcie. Wracają stamtąd weseli i bez sakiewek.
+DIA_VLK_17_LOCATION_17_02	Na zakupy idź na targ przy wschodniej bramie albo do dolnego miasta. W górnym kupują już tylko tytuły.
+DIA_VLK_17_STANDARD_17_01	Po co ci paladyni przyjechali? Zajęli ratusz, port i koszary, a zapytani mówią, że to tajne. Mój mąż też tak robi.
+DIA_VLK_17_STANDARD_17_02	Gdyby chodziło o orków, już by coś zrobili. Gdyby o bandytów, też. Moim zdaniem zgubili się i wstydzą się przyznać.
+DIA_BAU_16_PEOPLE_16_01	Kto tu rządzi? Jeśli chcesz znać moje zdanie, najemnicy. Jeśli nie chcesz, to też najemnicy.
+DIA_BAU_16_PEOPLE_16_02	Onar im płaci, a oni i tak robią, co chcą. Przeważnie nic. W tym są naprawdę dobrzy.
+DIA_BAU_16_LOCATION_16_01	Są tu trzy farmy. Onara na wschodzie, Sekoba na północy. Na każdej ta sama robota i inny właściciel narzekania.
+DIA_BAU_16_LOCATION_16_02	Ścieżką na wyżynę dojdziesz do Bengara. Pozdrów go. Albo nie, bo jeszcze poprosi, żebyś został i pracował.
+DIA_BAU_16_STANDARD_16_01	Odkąd umiemy się bronić, straż omija nas z daleka! Boją się nas. Albo Thekli, jak rozdaje zupę.
+DIA_Hanna_Hello_17_00	Ach, klient! Łóżka są na górze i za darmo, paladyni płacą. Tylko błagam, nie sprawdzaj wszystkich po kolei.

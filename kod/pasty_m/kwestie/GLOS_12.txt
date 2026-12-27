@@ -1,0 +1,18 @@
+# Mieszkancy Khorinis, glos 12
+DIA_Hakon_Sperre_12_00	Precz, skazańcu! Canthar mi powiedział! Podobno w Kolonii zjadłeś komuś cały gar potrawki i zapytałeś o dokładkę!
+DIA_Harad_Hallo_12_00	Czego? Kuję miecze dla paladynów. Miały być z magicznej rudy. Są z dwóch podków i dobrej woli.
+DIA_PAL_12_STANDARD_12_01	Wiemy już, że czekają nas smoki. Dowódca podejmie słuszną decyzję. Na razie podjął śniadanie.
+DIA_PAL_12_STANDARD_12_02	Oddziały z Górniczej Doliny milczą. To niepokojące. Zwykle przysyłają przynajmniej skargę na jedzenie.
+DIA_PAL_12_STANDARD_12_03	Innosowi niech będą dzięki, smoków już nie ma! Od rudy dzielą nas tylko orkowie. Czyli wszyscy orkowie.
+DIA_Pablo_WANTED_12_00	Hej, zaczekaj! Ja cię skądś znam. Masz taką twarz, że chce się ją narysować.
+DIA_Pablo_WANTED_12_03	Popatrz, znaleźliśmy to przy bandytach. Twój portret. Uszy ci nie wyszły, ale kucyk jak żywy.
+DIA_Pablo_WANTED_12_04	Oni cię chyba szukali. Albo ktoś ich nauczył rysować i został im tylko jeden model.
+DIA_PAL_12_PEOPLE_12_01	Wielmożny Lord Hagen. Ale takich jak ty przyjmuje Lord Andre. Lord Hagen przyjmuje tylko wyrazy szacunku.
+DIA_PAL_12_PEOPLE_12_02	Siedzi w koszarach. Może poświęci ci chwilę. Zapisze ją i odliczy.
+DIA_PAL_12_LOCATION_12_01	Za takie pytania ludzie trafiają na szubienicę. Szybciej niż skończą pytać o... no właśnie.
+DIA_PAL_12_LOCATION_12_02	Lord Andre nie życzy sobie szpiegów. Nasz plan jest tak tajny, że my też go nie znamy.
+DIA_PAL_12_LOCATION_12_03	Uważaj więc, o co pytasz. Ja uważam, co odpowiadam, i dlatego nic nie powiedziałem. Prawda?
+DIA_Hakon_Add_12_00	Jestem Hakon, handluję bronią. Ostre po tej stronie, resztki po tej.
+DIA_Hakon_Add_12_01	Dziś każdy powinien nosić broń. A kto nie nosi, powinien nosić złoto dla tych, którzy noszą.
+DIA_Hakon_Add_12_04	Po pierwsze bandyci, po drugie dzikie bestie. Po trzecie łysy z zielem, ale ten był uprzejmy.
+DIA_PAL_12_STANDARD_12_04	Chyba nie myślisz, że ci odpowiem! Sam bym się chętnie dowiedział.

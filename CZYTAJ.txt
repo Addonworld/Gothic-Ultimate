@@ -1,0 +1,45 @@
+GOTHIC ULTIMATE
+Gothic i Gothic II: Noc Kruka jako jedna gra
+============================================
+
+O CO CHODZI
+  Jedna dluga przygoda Bezimiennego zamiast dwoch osobnych gier. Zaczynasz
+  jako skazaniec w Kolonii Karnej, a historia bez przerwy prowadzi dalej, do
+  Khorinis. Bohater zabiera ze soba to, kim sie stal i co zdobyl, a swiat
+  pamieta, co narobil.
+
+  To takze Gothic w krzywym zwierciadle. W uniwersum past znajome postacie
+  mowia po swojemu, z nowymi tekstami i glosami. Fabula idzie tez dalej niz
+  w oryginale: czyny z Kolonii maja skutki w Khorinis, a znane watki
+  potrafia skrecic w nowa strone.
+
+CO JEST W SRODKU
+  - obie gry polaczone w jedna, z przejsciem miedzy nimi w trakcie gry
+  - dialogi do wyboru: oryginalne albo z uniwersum past
+  - nowe watki i zadania, takze dla mniej waznych postaci
+  - postacie, z ktorymi mozna swobodnie rozmawiac dzieki AI, piszac lub mowiac
+  - wlasne mikstury przy stole alchemicznym
+  - wspolna gra przez siec, do 8 osob
+  - odswiezona grafika
+
+  Reszte najlepiej odkryc samemu.
+
+JAK ZACZAC
+  1. Potrzebujesz wlasnych kopii Gothic i Gothic II: Noc Kruka, Windows 10
+     lub 11 i karty graficznej z DirectX 12. Oryginalne gry zostaja bez zmian.
+  2. Uruchom "Instaluj Gothic Ultimate.exe" i wskaz foldery obu gier.
+  3. Uruchom "Gothic Ultimate Launcher.exe", wybierz ustawienia i zacznij nowa gre.
+
+  Rozmowy z AI sa dodatkiem, bez nich gra dziala normalnie. Zeby je miec, trzymaj
+  obok instalatora plik "Gothic Ultimate - model AI" (wystarczy jeden z dwoch)
+  albo pobierz model przyciskiem w instalatorze lub launcherze.
+
+NAJWAZNIEJSZE KLAWISZE
+  F1  grafika      F5  szybki zapis      F9  szybkie wczytanie
+  F6  menu postaci: chod, pozy, a w grze sieciowej handel i sojusz
+  T   napisz do postaci (AI)             V   mow do postaci (przytrzymaj)
+
+GDY COS NIE DZIALA
+  Zajrzyj do log.txt, po awarii do crash.log, a przy rozmowach do ai\most.log.
+
+  Silnik: OpenGothic (MIT) z wlasnymi zmianami. Licencje sa w folderze licencje.

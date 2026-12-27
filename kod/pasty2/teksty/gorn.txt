@@ -1,0 +1,70 @@
+1|HA! Już?! Dopiero się rozpędziłem! Resztę zrób sam, tylko porządnie, żeby było słychać. Ja wracam pilnować orków, bo jeszcze sobie pójdą.
+2|No ja myślę! Klepnąłbym cię na szczęście, ale jesteś jeszcze potrzebny.
+3|Coś cicho się zrobiło. Nikt nie ryczy. Byłeś w fortecy?
+4|HA, HA! Wiedziałem! Kamienny smok, a rozsypał się jak skała, co mnie kiedyś zaczepiła!
+5|Postoję tu jeszcze i wracam do Lee. Wpadnij, będzie ryżówka! Albo coś, co udaje ryżówkę!
+6|Nudno tu bez smoka. Zbieram manatki. Manatki to topór.
+7|TY ŻYJESZ! To dobrze, bo już ci zacząłem kopać pomnik. Głęboki wyszedł.
+8|Bo ja wiem? Jak spuszczę orków z oka, to mi się pochowają. A ja je lubię mieć policzone.
+9|Może i przesadzam. Ale jak przylezą, a ja nie ostrzegę chłopaków, to sobie nie daruję. Chociaż...
+10|A CO TAM! Po to mam topór, żeby go nosić? Dobra, przebijemy się do tej fortecy. Drzwiami, jak są. Jak nie ma, to będą.
+11|Ruch mi się przyda. A i te bestie chcę obejrzeć z bliska. Takiej łuskowatej jeszcze nie jadłem.
+12|Powiedz kiedy! Teraz? Teraz też może być!
+13|JAK ZA DAWNYCH CZASÓW! Tylko umawiamy się: to MOJA bitwa. Ja idę przodem. W Wolnej Kopalni właziłeś mi pod topór i do dziś mnie boli głowa!
+14|Poszedłem z Sylviem, bo nikt nie zna doliny tak jak ja. Większość tutejszych dziur sam zrobiłem.
+15|I wiesz co? Coś się szykuje. Tylu orków naraz jeszcze nie widziałem. Zacząłem liczyć na palcach i musiałem zdjąć buty.
+16|Garonda i jego paladynów mogło już całkiem wybić. Szkoda by było. Kuchnię mieli słabą, ale loch suchy.
+17|Uważaj na siebie. A jak nie, to krzycz. Usłyszę.
+18|Pójdę z chłopakami do Górniczej Doliny, a potem się urwę. Sylvio gada, zamiast bić. Od gadania mnie swędzi topór.
+19|Chcę wiedzieć, co orkowie kombinują. Bo że kombinują, to widać. Stoją i myślą. Ork nie powinien.
+20|Patrzę na nich od dawna. Za tą palisadą coś trzymają. Myślę, że resztę orków.
+21|Któregoś dnia przewrócą ten płot i wyleją się na nas jak ryżówka z beczki. A tego nikt nie zlizuje. Nie podoba mi się to.
+22|Jak ruszą, lecę ostrzec Lee. On i tak chce się wynieść z tej wyspy. Zawsze mówił, że wódz musi wiedzieć, kiedy iść. Teraz.
+23|Z bliska jeszcze ich nie obejrzałem. Chodzą prosto, mają łuski i skaczą po skałach jak zębacze za Miltenem.
+24|Słyszałem, jak węszą. Chyba zajęły całą górę. I nikt ich nie zameldował.
+25|Szukam! W starych ruinach w górach coś jest. W nocy świeci i wrzeszczy. Albo potwory, albo ktoś ma imieniny.
+26|Może być smok. Tamta góra jest pilnowana lepiej niż spiżarnia, odkąd raz ją odwiedziłem. A do fortecy jest tylko jedna droga.
+27|I nie tylko smoki. Reszty paskudztwa też tam pełno. Rozumiesz? Dla każdego starczy!
+28|Nie. Lester już tam nie mieszka. Zresztą on by świecił, ale nie wrzeszczał. Jemu bez różnicy.
+29|URATOWAŁEŚ MI TYŁEK! Chodź, uściskam! Co się cofasz?
+30|Nie zapomnę ci tego. A ja pamiętam rzeczy, jak ich mało.
+31|Milten mnie wyciągnął. MILTEN! Gadaniem! Mówił do Garonda tak długo, aż tamten oddał klucz.
+32|Nie zapomnę mu tego. Już się z jego odwrotów nie śmieję. Dziś.
+33|Teraz będę jadł. Wszystko. Pokaż mi, gdzie jest wszystko.
+34|A potem? Może wrócę do Kolonii. Człowiek tęskni za głupotami.
+35|Ktoś musi patrzeć na orków. Oni nie pukają. A jak pukają, to potem nie ma drzwi.
+36|JASNE! Smoki leżą, piwo stoi! Tak powinno być, a nie na odwrót!
+37|Znowu coś? U ciebie to zawsze jest jakieś „bardziej skomplikowane”. Jak będziesz to upraszczał, wołaj mnie. Upraszczam toporem.
+38|POMOCY? No nareszcie! Kogo?
+39|WYSPA I TYŁKI! Ty to umiesz człowieka zaprosić! Co mam brać? Topór już mam.
+40|Jak nie ma miejsca, wyrzuć najsłabszego. Delikatnie. Do wody jest miękko, sprawdzałem na tamie u Silasa.
+41|Na taką wyprawę trzeba ludzi, którzy lubią się bić. A nie takich, co „zabezpieczają tyły”. Milten, cześć, jak to słyszysz.
+42|W porządku. Posiedzę. Nie umiem, ale posiedzę.
+43|TY MASZ STATEK?! Swój?! Z tobą to się człowiek nigdy nie nudzi! Idę! Która to woda?
+44|Sam? Beze mnie? Kto będzie chodził przodem? No... twoja wojna. Jak zmądrzejesz, to wiesz, gdzie jem.
+45|WIEDZIAŁEM! Już myślałem, że umrę tu z nudów, a ty będziesz miał całą bitkę dla siebie! Lecę!
+46|CZEKAJ! Mam coś dla ciebie. Nie, to nie uścisk.
+47|Zbroja! Jakiś więzień schował ją w celi. Znalazłem, jak ćwiczyłem na ścianie.
+48|Na mnie za mała. Weszła jedna ręka i pół pomysłu. Ale na ciebie, chudziaku, w sam raz.
+49|NARESZCIE! Drzwi już trzy razy prosiłem, żeby się otworzyły. Jeszcze dzień i prosiłbym po swojemu.
+50|TO TY?! Cała Bariera spadła, świat się wali, a ty dalej mnie skądś wyciągasz! Chodź tu, niech cię klepnę!
+51|JA dużo jem?! Dostawałem jedną miskę! Miskę też zjadłem! Chodźmy na piwo, bo ta cela mi się nie podoba. Za cicha i nie oddaje.
+52|JASNE! Milten! Ciekawe, przy których drzwiach teraz stoi!
+53|Słuchaj, wysiedziałem się. Trzy skały w celi ćwiczyłem, dwie pękły. Chcę zobaczyć coś za doliną.
+54|Jak ty przeszedłeś przez przełęcz? Przecież tam orkowie! Mnie nie zawołałeś?
+55|Przez starą kopalnię? DOBRE! Poczekam na właściwą chwilę i wieję. Właściwa chwila to będzie po obiedzie.
+56|Podobno Lee żyje. Chcę do niego wrócić. On jeden nigdy nie kazał mi mówić ciszej.
+57|Do Onara! Na farmę! Tam mają JEDZENIE! Dzięki, przyjacielu, nie mogłeś tak od razu?
+58|MOŻESZ NA TO LICZYĆ! Tylko nie daj się wcześniej zabić, bo się obrażę.
+59|Na razie nudy. Ale coś czuję w toporze, że zaraz będzie rozróba!
+60|Jak spotkasz jeszcze jakichś orków, PRZYŚLIJ ICH DO MNIE! Tamci się skończyli, a ja ledwo zdjąłem koszulę.
+61|Oj, przyda ci się. Widziałem, jak machasz. Myślałem, że mucha.
+62|W Kolonii biłeś lepiej. Tam się ruszałeś! A teraz co? Za dużo rozmów z paladynami.
+63|WYŻEJ ten miecz! Wyżej! Tak to nie odbijesz nawet laski ślepego dziadka. A dziadek by wygrał.
+64|JASNE! Ktoś musiał pilnować. Wracasz, a tu nie ma statku, i co? Płyniesz? W tej zbroi?
+65|I co teraz? Kogo bijemy?
+66|DO DOMU? A ty masz dom? Nigdy nie mówiłeś! Ja myślałem, że ty mieszkasz w krzakach!
+67|Mam lepszy pomysł. Znajdziemy tawernę i napijemy się tak, żeby Diego płakał nad rachunkiem!
+68|No chłopie! Uśmiechnij się! Świat uratowany! Po wszystkim się PIJE, a nie patrzy w morze!
+69|I ktoś musi powiedzieć Biffowi, że odpływamy, bo chłop tu zgnije. A miał mi oddać za piwo.
+70|Nic tu po nas, wszystko już leży! Każ kapitanowi podnieść kotwicę! Albo sam podniosę, gdzie on ją ma?

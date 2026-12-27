@@ -1,0 +1,16 @@
+1|Do czego mógłbyś mi się przydać?
+2|Hej, chłopaki, patrzcie, kogo tu mamy! Ten z listu! Na żywo jeszcze gorszy!
+3|Wspominał coś o próbie zabójstwa?
+4|Niewiele więcej niż ty. Sam szukam tego człowieka. Tylko że mnie się nie chce. I tu robi się ciekawie...
+5|Masz zrobić swoje, i to porządnie. Znajdź zdrajcę.
+6|A jak go znajdziesz, to go zabij. Dla mnie.
+7|Nagrodę biorę JA. Ty bierzesz robotę. Uczciwy podział, sam wymyśliłem.
+8|Nie zapominaj, że mam na ciebie list gończy. Wisi u mnie nad łóżkiem. Zrób to dobrze, bo wiesz, co będzie, jak nie zrobisz.
+9|Wiedziałem, że się dogadamy. Ludzie z listów gończych są bardzo zgodni.
+10|Jak się dowiesz, kto to, razem załatwimy drania. A teraz zjeżdżaj!
+11|Wiesz, co robić...
+12|Och, nie. Szantaż? Ja? Skąd, nawet bym nie pomyślał... Nazwijmy to ochroną. Na bagnie też tak mówiliśmy.
+13|Niedawno ktoś próbował zabić Estebana. Strażnicy zabili jego. Szybko poszło.
+14|Idź do Estebana i z nim porozmawiaj. A potem my dwaj sobie pogadamy.
+15|Rozmawiałeś już z nim?
+16|Tylko się nie guzdraj.

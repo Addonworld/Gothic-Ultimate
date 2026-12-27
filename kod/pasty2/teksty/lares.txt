@@ -1,0 +1,239 @@
+1|Zwialiśmy z Kolonii razem, od razu jak Bariera padła. Lee wyszedł, jakby kończył zmianę. Ja zabrałem też krzesło.
+2|Teraz siedzi z chłopakami u Onara, na farmie.
+3|Mają układ: Lee pilnuje gospodarstwa, a Onar ich karmi. Połowa ludzi pierwszy raz w życiu ma umowę. Druga połowa pytała, co to.
+4|A co konkretnie? Mam wersję krótką, długą i taką dla straży.
+5|Nie żartuj sobie! Dostarcz ten ornament! Zlecenie to zlecenie!
+6|Jesteśmy na miejscu. Punktualnie, zapisz to gdzieś.
+7|Bierz ornament. Magowie Wody kręcą się gdzieś tutaj, oddasz im. Weź pokwitowanie. Nie dadzą, ale poproś.
+8|Jak wyskoczy na ciebie coś za dużego, to wiej prosto do Saturasa. W pracy nie ma wstydu, jest bilans.
+9|On sobie poradzi. Krzyknie na to. Ja muszę wracać, port sam się nie poobserwuje.
+10|I jeszcze jedno: nie zwiedzaj okolicy z ornamentem w kieszeni. Prosto do Saturasa. Znam cię, ty widzisz jaskinię i już cię nie ma.
+11|Na razie. I raport poproszę. Żartuję. Nie, nie żartuję.
+12|Jesteśmy za miastem, tu nikt nie podsłucha. Poza tym ścierwojadem. Mam ci coś do powiedzenia.
+13|Ornament trzeba zanieść Saturasowi. Pamiętasz go? Ten od kopca rudy, na którego zrzucaliśmy się dziesięć lat, a ty go zużyłeś w jeden wieczór.
+14|My z Nowego Obozu dobrze żyjemy z Magami Wody. Oni nie pytali, skąd mamy, a my nie pytaliśmy, po co im.
+15|Nawet Lee by ich bronił, jakby co. Po kopcu trochę mniej chętnie, ale by bronił.
+16|W mieście głównie pilnuję z Vatrasem, żeby był kontakt z Magami Wody. On się modli, ja noszę. Podział obowiązków.
+17|A to zbroja, każdy z nas taką dostał. Wodny Krąg nosił je jeszcze przed wojną z orkami. Moja ma w środku podpis. Nie mój.
+18|Racja, rozrośliśmy się. Nawet ja nie wiem, ilu nas jest. Prosiłem o listę, ale podobno tajna organizacja nie robi list. Bałagan.
+19|Chodźmy, wolę być dalej od miasta. Pogadamy po drodze, w ramach czasu pracy.
+20|Główny Mag Wody z Nowego Obozu. Siedział na wielkiej kupie rudy i nie pozwalał dotykać. Bariera jeszcze wtedy stała.
+21|Mieliśmy z Lee umowę z magami: my bijemy Stary Obóz, oni wysadzają Barierę. Wysadziłeś ty. Nikt nam za to nie zapłacił.
+22|Magowie Wody aż podskakują. Od tygodni kopią na północnym wschodzie. Czego szukają, nie wiem. W Kolonii kopali inni, a oni patrzyli, więc to coś ważnego.
+23|Zaczęło się od trzęsienia ziemi. Takiego jak za Bariery. Spadłem z beczki, a na niej leżały plany na cały miesiąc.
+24|A potem obudziły się kamienne maszkary i niszczyły każdego, kto podszedł na sto kroków. Lepsza ochrona, niż my mieliśmy kiedykolwiek.
+25|Magowie je rozwalili i teraz przekopują całą okolicę. Trzy lata szkolenia, a kopią jak u Ryżowego Księcia.
+26|Zresztą zobaczysz sam. Lubisz oglądać, zanim ktoś skończy mówić.
+27|Jak leci? Wszystko gra? Do raportu pytam.
+28|Dobrze wiedzieć, ale czasu to my nie mamy. Kiedyś miałem dwadzieścia dziewięć dni wolnego w miesiącu. Komu to przeszkadzało?
+29|Nie wkurzaj mnie. Mam to w planie na jutro.
+30|Wszystko gra?
+31|Uważaj, tu może być niebezpiecznie. Mówię, żeby potem nie było, że nie mówiłem.
+32|Zastępstwo! Prawdziwe zastępstwo! Dziesięć lat o to prosiłem! Wreszcie mogę odejść od tej wody.
+33|Pierścień na razie zatrzymaj.
+34|Przyda ci się, dopóki nie dostaniesz własnego. Tylko go nie sprzedaj. Znam to spojrzenie, sam takiego uczyłem.
+35|A może kiedyś się do nas przyłączysz. Nie płacą, nie wolno mówić, zebrania są w nocy. Jak dla mnie bomba.
+36|Jasne. Siła i zręczność się przydadzą. Jedną otwierasz, drugą wychodzisz.
+37|Zlecenie wykonane, resztę dasz radę sam. Zmywam się, zanim ktoś mi dołoży następne.
+38|Pospiesz się, nie chcę tu siedzieć. Tu nawet drzewa wyglądają, jakby coś planowały.
+39|Dalej chcesz, żebym szedł z tobą przez ten las? Pytam, bo może ci przeszło.
+40|Przemyślane? Na pewno tam? Nie na przykład do karczmy?
+41|Dobra, chodź za mną. Dodatek za warunki szkodliwe wpiszę sobie sam.
+42|To koniec na dziś? Świetnie. Pierwszy raz kończę o czasie.
+43|Chwila, czekamy jeszcze na kogoś. Zawsze się czeka na kogoś. Tak działa każda organizacja, nawet tajna.
+44|Mój młody przyjacielu! Zebraliśmy się dziś, żeby przyjąć cię do Wodnego Kręgu. Lista obecności jest tajna, więc jej nie ma.
+45|Ci tutaj będą mieli na ciebie oko. Wszyscy naraz.
+46|To oczywiście nie cały Krąg, więc uważaj. Każdy może być nasz. Nawet ten, co ci wczoraj ukradł sakiewkę. Zwłaszcza ten.
+47|Jak coś ci się uda, będziemy wiedzieć. Jak coś zawalisz, będziemy wiedzieć szybciej.
+48|Niniejszym wręczam ci pancerz. Rozmiar jest jeden. Kto nie pasuje, ten się dopasowuje.
+49|Noś go z dumą. Byle nie w mieście i nie przy ludziach. Czyli głównie w szafie.
+50|Nie ujawniamy się. Nikt obcy nie może wiedzieć, kto jest w Wodnym Kręgu. Ja też nie wiem i o połowę z was się dziś przestraszyłem.
+51|Pierwsza zasada Wodnego Kręgu: nie mówi się o Wodnym Kręgu. Druga jest taka sama, bo pierwszej nikt nie słuchał.
+52|Pytania? Tylko krótko, po zebraniu miała być zupa.
+53|Popracuję z tobą nad zręcznością. Szkodnikiem się bywa, ale fachu się nie zapomina.
+54|Do broni białej idź do Corda. On z ostrzem robi takie rzeczy, że ostrze samo się wstydzi.
+55|Gaan pokaże ci, jak zdejmować skóry ze zwierząt. Najpierw zwierzę ma być nieżywe. Mówię, bo były pytania.
+56|O paladynach najwięcej wie Martin. Pije z nimi. Sam mówi, że to rozpoznanie.
+57|Cavalorn umie się skradać, a przy okazji nauczy cię jednoręcznej i łuku. Ścierwojady dalej opowiadają o nim młodym.
+58|Jak nie masz gdzie spać, idź do Orlana. U nas metoda „połóż się w cudzym łóżku” już się nie sprawdza.
+59|A jeśli chodzi o magię, to Vatras. Pobłogosławi cię, czy chcesz, czy nie.
+60|Nie zatrzymuję. Zebranie skończone, a nikt nie zasnął. Rekord.
+61|Idź jak najszybciej do Vatrasa, ma dla ciebie pierwsze zlecenie. Szybko u nas awansuje się na zmęczonego.
+62|Bracia Kręgu, wracamy do pracy. Pojedynczo. Ostatnio wyszliśmy wszyscy naraz i było to mało tajne.
+63|Bandyci dalej porywają ludzi, a my dalej nie wiemy jak. Trzeba to załatwić, i to szybko.
+64|Adanosie, trzymaj ten świat w równowadze. Bo my go trzymamy tylko w dni robocze.
+65|Bronią Kręgu jest pika. Ale walcz, czym umiesz. Połowa z nas umie głównie uciekać.
+66|Masz, to jedna z naszych pik. Ja się do niej nie przyzwyczaiłem. Długa, a w okno z tym nie wejdziesz.
+67|Nie lubisz się przepracowywać, co? Od razu poznać naszego.
+68|Rozumiem. To przejdźmy do wolnych posad.
+69|Jak chcesz do Lee, mogę pogadać z najemnikami. Mam tam jeszcze nieoddane długi, to się ucieszą.
+70|Do klasztoru wkręcić cię łatwiej. Trzeba tylko udawać, że się lubi zamiatać.
+71|A najprościej do straży. Tam biorą każdego, kto ma dwie ręce. Jednego wzięli na próbę z jedną.
+72|To którą gildię wpisuję?
+73|Ognia? No to Vatras się zdziwi. Gdyby wiedział, nie przysłałby cię do mnie, tylko do lekarza.
+74|Wejście do klasztoru kosztuje. My braliśmy na wyjściu, ale co kto lubi.
+75|Bez daniny nawet cię nie wpuszczą. Owca i złoto. Owcy też nie wpuszczają dwa razy.
+76|Może to załatwić tylko Vatras. Pogadaj z nim i zrób smutną minę. Nie taką. Smutną.
+77|Tak, rozumiem, co cię ciągnie. Pouczać innych o prawie i kraść przy tym na potęgę. Dziesięć lat się męczyłem bez munduru, a tu można było z mundurem.
+78|W porcie jest magazyn paladynów. Kwatermistrz to mój dobry znajomy. On pilnuje towaru, ja pilnuję, żeby pamiętał, że się znamy.
+79|Nazywa się Martin. Może ci pomoże. Idź przed południem, po południu to już on potrzebuje pomocy.
+80|Lee cię weźmie na pewno. On pamięta, kto mu wysadził Barierę.
+81|Idź na farmę Onara i pogadaj z Cordem.
+82|Powiedz, że jesteś ode mnie. On będzie wiedział. Najwyżej westchnie.
+83|Tylko najpierw jest próba. Wszędzie teraz są próby. Kiedyś wystarczyła lista od Diego.
+84|Cord ci z tym pomoże.
+85|Nie ruszę się stąd, dopóki ktoś mnie nie zastąpi albo dopóki nie wyjaśni się sprawa z tymi zaginionymi. Taki mam grafik.
+86|Dokąd teraz? Tylko po kolei, nie wszystko naraz.
+87|Do zobaczenia w porcie. Ja będę tym, który patrzy na wodę i udaje, że to praca.
+88|Chwila. Kto? Gdzie? Aha. Już.
+89|No nie. „Niespodzianka”. Znowu wszystko na mojej głowie. W Kolonii miałem od tego ludzi. Zginęli albo pili, ale miałem!
+90|I teraz mam z tym leźć przez całą wyspę, żeby oddać Magom Wody. A delegację kto rozliczy?
+91|Hmm... Nie, lepiej zrobię to sam. Ale możesz iść ze mną. Dwóch na jednym zleceniu, tak się robi w porządnej firmie.
+92|Niestety nie mogę teraz odejść. Pilnuję portu. Od trzech tygodni. Nadal tu jest.
+93|Podobno Lee wziął cię do kompanii. No to witamy. Krzesła dla ciebie nie ma, ktoś je zjadł.
+94|Straż? Już to widzę. Pierwszy krok śledztwa to obiad.
+95|Oni nigdy tego nie wyjaśnią. Powiedzą, że ludzie po prostu znikają. I że to się nawet zgadza w tabelce.
+96|Wiedziałem, że ci się uda! Wreszcie mogę się zająć swoimi sprawami. Miałem jakieś. Gdzieś zapisałem.
+97|Naprawdę? Mów! Ja patrzę na tę wodę od tygodni i wiem tylko, że jest mokra.
+98|Kruk? TEN Kruk? Braliśmy mu konwoje raz w miesiącu, a on teraz bierze ludzi? Pewien jesteś? Trzeba ich stamtąd wyciągnąć.
+99|Dobra. Jakbyś potrzebował pomocy, to...
+100|Najpierw zniknął rybak, William. Popłynął rano i już nie wrócił. Żona mówiła, że to do niego niepodobne, bo zawsze wracał za wcześnie.
+101|Myśleliśmy, że jakiś potwór rozwalił mu łódź.
+102|Ale potem zaczęli znikać następni, i to zupełnie różni. Bez planu, bez terminu. Porządny złodziej tak nie pracuje.
+103|I dlatego nie wiemy, od czego zacząć. Trzeba czekać na ślad. Czekanie mam wpisane na cały tydzień.
+104|Zwolnij trochę. To zlecenie, a nie ucieczka.
+105|Za mną. I bez podskoków, proszę.
+106|Magowie Ognia mają paladynów, a Magowie Wody mają Krąg. Paladyni mają lepsze buty.
+107|Paladyni lubią, jak ich widać. My lubimy, jak nas nie widać. Ja się do tego szkoliłem całe życie i nawet nie wiedziałem.
+108|Krąg pilnuje, żeby ludziom w Khorinis nic się nie stało. Tak, ja też. Mnie nie pytaj, jak to się stało.
+109|Ale żeby to działało, nikt nie może wiedzieć, że istniejemy. Więc nawet podziękować nie ma kto.
+110|Nikomu ani słowa! Teraz ci to mówię, a potem udajemy, że nie mówiłem.
+111|Pomoc? Proszę bardzo, dziś przyjmuję. W czym?
+112|Jasne, tylko po co tam leziesz? Tam nawet nie ma czego ukraść.
+113|Rozumiem. Samemu za groźnie, a we dwóch będzie na kogo zwalić?
+114|Dobra. Powiedz, kiedy ruszamy. Wpiszę „zebranie w terenie”.
+115|A komu nie trzeba? Ja mam tylko długi i krzesło. Chociaż... Lehmar, ten lichwiarz, ma u mnie dług wdzięczności. Raz mu czegoś nie ukradłem.
+116|Idź i weź, ile trzeba, resztę załatwię. Siedzi w porcie, blisko przejścia do dolnego miasta. Rozpoznasz go, on już będzie liczył, ile masz.
+117|To do Mattea. Zbroje ma dobre, tylko ceny takie, że w Kolonii poszlibyśmy za to siedzieć. Gdybyśmy już nie siedzieli.
+118|Da się taniej. Trzeba tylko lubić drobne kłopoty ze strażą.
+119|Przy domu Mattea jest magazynek, a towar w środku zajęła straż. Czyli najpierw ukradli oni, a my tylko poprawiamy.
+120|Idź na targ do Zurisa, weź od niego zaklęcie usypiające i połóż strażników spać. Śpiącego nie wypada ruszyć, ale obejść można.
+121|Coś dobrego tam na pewno leży. Straż byle czego nie zajmuje.
+122|Z bronią nie pomogę, przykro mi. Na targowisku byłeś? Tak normalnie, z pieniędzmi?
+123|Doskonale! To teraz oddasz mój pierścień z akwamarynem? Zapisałem, że był pożyczony.
+124|Mam nadzieję, że się przydał. Cieszę się, że jesteś jednym z nas. Składka jest w postaci braku snu.
+125|Tylko go nie zgub! Będę go potrzebował. Ludzie poznają mnie po pierścieniu, bo twarz mam zmęczoną.
+126|I pewnie chcesz teraz nowy ekwipunek? To słuchaj uważnie, bo mówię raz. Dwa razy, jak ładnie poprosisz.
+127|Niedługo w gospodzie Orlana jest tajne spotkanie. Tajne, więc nie pytaj przy wejściu, czy to tu to tajne spotkanie. Ktoś już pytał.
+128|Przyjdź jak najszybciej, dostaniesz sprzęt. I weź kubek.
+129|A, dobrze. Myślałem, że zgubiłeś. Albo sprzedałeś. Ja bym sprzedał.
+130|Dobrze, silniejszy. Teraz unosisz skrzynię i nawet nie stękasz. Bo stękanie słychać.
+131|Nie, ale słyszałem. Magowie Wody jeszcze nie wiedzą, co z tym robić. Stoją dookoła i kiwają głowami.
+132|No jasne. Jest na świecie coś, czego byś nie dotknął?
+133|Jak chcesz się tak pobawić, pogadaj z Orlanem, karczmarzem. Może otworzy ci tę swoją jaskinię...
+134|Trzyma tam kamień teleportacyjny, dla Magów Wody. Jeden mag wyszedł prosto na dwóch pijaków i od tej pory obaj nie piją.
+135|Wyjdź wschodnią bramą i trzymaj się ścieżki. Trafisz. Wszyscy tam trafiają, z powrotem trudniej.
+136|Poznałeś Vatrasa? I odesłał cię żywego, z poleceniem? Musiałeś mu zaimponować. Albo miał kolejkę.
+137|Inaczej nie podałby ci mojego nazwiska. Zwłaszcza teraz, kiedy tyle ludzi zaginęło i mam papierów po szyję.
+138|No to czego ci trzeba? Mów, zapisuję.
+139|Dobry pomysł, tylko że decydują Magowie Wody. A oni decydują jak przypływ. Dwa razy dziennie i w tę samą stronę.
+140|Pilnowałem ich latami, jak jeszcze siedzieliśmy pod Barierą. Głównie przed naszymi.
+141|Powinni być wdzięczni. Raz nawet powiedzieli „dziękuję”. Mam to zapisane, z datą.
+142|To nie jest taka gildia jak inne w Khorinis. Nie ma szyldu, nie ma składek i nie ma kto przyjmować skarg.
+143|Nikt ci nie każe robić tego, czego nie chcesz. Vatras tylko patrzy. I idziesz.
+144|Jest jeden warunek: siedzisz cicho.
+145|Działamy w ukryciu. Obcy nie wiedzą, kto jest w Kręgu. Swoi zresztą też mylą się o dwóch, trzech.
+146|Poobserwujemy cię i zdecydujemy. Zachowuj się normalnie. To znaczy nie jak zwykle, tylko normalnie.
+147|To proste. Wschodnią bramą i drogą na wschód. Nawet nasi trafili, a szli wtedy po ryżówce.
+148|Mogę cię zaprowadzić, jak chcesz. Tylko dziś, na miejscu nie czekam.
+149|Powiedzmy, że mam pewną umowę z Magami Wody. Ustną. Od pisemnych dostaję wysypki.
+150|My dla nich pracujemy, a oni pilnują, żeby nikt nas nie pytał, co robiliśmy wcześniej. A robiliśmy dużo.
+151|Hę? A skąd ty o nim wiesz? Przecież o nim się nie mówi!
+152|Trzeba było tak od razu! Trzy minuty się tu męczę i kłamię, i to za darmo!
+153|O tym nie mogę mówić. Mogę najwyżej znacząco patrzeć. O, tak.
+154|Vatras by mi łeb urwał. Miło, z błogosławieństwem, ale by urwał.
+155|To, co my wszyscy: zlecenia od Magów Wody. Od włamań odszedłem. Prawie.
+156|Część zaginionych to rybacy. Znikali razem z łodziami. Kto kradnie rybaka RAZEM z łodzią? To dwa różne fachy!
+157|Dlatego stoję i patrzę na port. Może coś zauważę. Na razie zauważyłem, że mewy też kradną, i to lepiej od moich ludzi.
+158|Ale możesz mi pomóc.
+159|Dam ci mój pierścień z akwamarynem. To znak Wodnego Kręgu.
+160|Załóż go, a swoi poznają, że pracujesz dla mnie. Gratuluję awansu, wczoraj byłeś nikim.
+161|Znajdź mi zastępcę, żebym mógł spokojnie odnieść ornament.
+162|Ktoś od nas zawsze pilnuje targu, tylko nie wiem, kto teraz. Mówiłem, żeby zrobić grafik. Nie, bo tajne.
+163|Pogadaj tam ze wszystkimi po kolei. Ten właściwy pozna pierścień. Niewłaściwy zapyta, za ile.
+164|I powiedz mu, żeby znalazł kogoś na moje miejsce.
+165|Jak dalej jesteś taki twardy, to nie zrobią ci kłopotu. Najwyżej ogłuszą na powitanie, to taki zwyczaj.
+166|Większość to dawni bandyci. Jak z nimi nie dasz rady, to dalej nie masz po co iść. Ja im kiedyś rozdawałem zlecenia, wiem, co mówię.
+167|A jak jesteś delikatny, to weź koc i poduszkę. Będziesz dużo leżał.
+168|Dzięki tobie dobre! Wypuścili Benneta, siedzi już na farmie i kuje, aż słychać w porcie.
+169|Idź do niego, na pewno chce podziękować. Kowal dziękuje ręką, więc uważaj na palce.
+170|Można tak powiedzieć. Paladyni zamknęli Benneta, naszego kowala.
+171|Zła to mało. On jeden u nas pracował!
+172|Bennet poszedł do miasta po zapasy i nie wrócił. Najgorsze, że akurat chciał zapłacić.
+173|Jak chcesz wiedzieć więcej, idź do Hodgesa, był tam z nim. Mówi wolno, ale mówi.
+174|Pospiesz się, orkowie wrócą na pewno. Oni nie znają słowa „urlop”.
+175|Straszna ta grota. Byłem w wielu cudzych miejscach po ciemku, ale tu pierwszy raz nie chcę nic wynosić.
+176|Nie ma sprawy. Szkolenie wewnętrzne, bez zaświadczenia.
+177|Przednią nogę ugnij, tylną trzymaj prosto. Równowaga! Jak na dachu, tylko że tu gospodarz ma miecz.
+178|Ruszaj biodrami, łatwiej się unika. Nie tak. Chłopaki patrzą.
+179|Góra ma się ruszać razem z dołem. U ciebie na razie prowadzą osobne życie.
+180|Pilnuj równowagi cały czas. Dachówka nie wybacza. Trzy razy sprawdzałem i raz spadłem na psa.
+181|Jak się skradasz, stawiaj całą stopę. Na palcach chodzą tylko ci, których potem łapią.
+182|Eee, no wiesz. Zakładałem, że dasz radę. Miałem to nawet w planie na dziś.
+183|Nie wiem. Pierwszy raz od lat nie mam żadnych zleceń. Chyba na razie potrzymam się ciebie, u ciebie zawsze jest jakaś robota.
+184|No i jesteśmy. Bez strat w ludziach. Mój najlepszy konwój.
+185|O, jesteś! Już myślałem, że zeżarły cię wilki, i szukałem kogoś na twoje miejsce.
+186|Resztę drogi zrobisz sam. Muszę wracać do miasta, mam tam parę spraw. Jedna z nich nazywa się piwo.
+187|Prosto drogą. Bądź twardy i nie daj sobie nic wmówić. Jak ktoś zechce ochrony, powiedz, że już masz. Pójdzie gładko.
+188|No to idziemy. Za mną. Wychodzę służbowo!
+189|No i? Klucze to ja oglądałem, zanim ty umiałeś otworzyć piwo.
+190|Możliwe, że to do kanałów. Rdza, sól i ten zapach. Znam się. Na kluczach, nie na zapachach.
+191|Ty i te twoje pytania. Usiądź jeszcze i weź pióro.
+192|Pewnie, że jest. Jak w każdym porządnym mieście. Bez gildii złodziei to nie miasto, tylko wieś z murem.
+193|Każdy paser i kieszonkowiec coś z nimi ma. Ja nie. Ja jestem na posterunku.
+194|Chyba oszalałem. TY? Tutaj? Mieliśmy cię już wpisanego w straty!
+195|PRZYPŁYNĄŁEŚ? Wpław? W tym?
+196|Niezły sposób na strażników przy bramie. Dziesięć lat w branży i na to nie wpadłem. Mokry, ale niezły.
+197|Chłopie, nie pamiętasz mnie? Nowy Obóz! Przyszedłeś, powiedziałeś, że zabijesz Gomeza, a ja się oplułem piwem!
+198|Ale było fajnie! Jeden konwój w miesiącu i wolne. A Lee pamiętasz?
+199|Dużo przeszedłeś, co? Lee dowodził najemnikami w Nowym Obozie. Ten spokojny. Dwa kroki w tył, dziękuję.
+200|Udało się! Uciekliśmy z doliny w ostatniej chwili, z Lee i paroma chłopakami. Pierwszy raz wszyscy przyszli punktualnie.
+201|Lee pamiętasz, prawda?
+202|A skąd ja mam to wiedzieć... Kanały zwykle wychodzą nad morzem. Tam, gdzie nikt nie rozkłada koca.
+203|Smoki? Nie moja działka. Ja kradnę mniejsze.
+204|O nie. Morskie powietrze, spokój i żadnych skrzydeł nad głową. Tego mi trzeba.
+205|Marzę o tym! Od dziesięciu lat zwiedzam same więzienia. A co ci chodzi po głowie?
+206|Brzmi jak robota! Wchodzę, jeśli się przydam. Kto prowadzi listę?
+207|A może nauczyć cię zręczności albo lepszej jednoręcznej? Szkolenie przed wyjazdem, taki mam zwyczaj.
+208|Zdecyduj się. Wiesz, gdzie stoję. Jak zmienisz zdanie, przyjdź, tylko bez „zabiję Gomeza”, bo już nie ma kogo.
+209|Konkretny człowiek, to lubię! Do zobaczenia. Będę pierwszy i nikt mi nie uwierzy.
+210|Jak chcesz. Ale następnym razem nie rozdawaj miejsc, których nie masz. Ja się już pożegnałem z mewami.
+211|Podobno siedzi w lochu w koszarach. Kowal za kratami! Przecież on takie kraty robi!
+212|Pomysłu na razie nie mam. Do celi mnie nie wpuszczą, a normalnie to się tam wchodziło bez pytania.
+213|Mogę tylko słuchać, co ludzie mówią. A w porcie mówią głównie o rybach i o tym, kto komu wybił ząb.
+214|Jesteś w STRAŻY?! Czekaj, muszę usiąść.
+215|Zaraz umrę ze śmiechu! Skazaniec w straży miejskiej! I co, sam siebie szukasz?
+216|I co teraz, paladyn króla?! Ten sam król cię tam wrzucił!
+217|Taki numer to tylko ty. Ja przez dziesięć lat nie okradłem nikogo tak dokładnie, jak ty ich.
+218|Ale nie będziesz mi robił problemów, że pracuję dla Lee? Pytam jako znajomy, a nie jako podejrzany.
+219|Nie rozumiem. Byłeś w klasztorze, tak w środku? I co tam jest? Poza zamkami w drzwiach.
+220|Domyślam się. Pewnie o drugiej w nocy budzą na modlitwę. U nas o drugiej się dopiero zaczynało.
+221|Gratulacje. Serio. Prawie serio.
+222|A czego ty od NICH chcesz? Dobrowolnie?
+223|I myślisz, że ci go dadzą? Tak do ręki? Do górnego miasta to ty nawet nie wejdziesz.
+224|No tak, możesz się podlizywać mieszczanom albo biegać dla straży z kanapkami. Też kariera.
+225|Stoi w porcie, za klifami. Wielki. Lee z paroma ludźmi strasznie chce się stąd wynieść, a łódka się nie nada, próbowaliśmy usiąść.
+226|Tylko że to może potrwać. Statek ma wadę: jest pełen paladynów.
+227|Zapytaj Lee, jak go spotkasz. Ma plan. On zawsze ma plan. Nosi go w głowie i nikomu nie pokazuje.
+228|Normalnie nie dałbym się tak traktować. Raz tak, raz nie. Ale jesteś nasz, więc przymknę oko. Jedno, drugim patrzę na port.
+229|To na statku. Zajmę dobre miejsce, przy wyjściu.
+230|Nie gniewaj się, ale chyba miałeś rację.
+231|Lepiej tu zostanę. Ktoś musi mieć oko na port. Przywykłem do tej wody, ona do mnie też.
+232|Już lepiej. Palce ci chodzą jak moim ludziom. Tym, którzy mieli jeszcze wszystkie.
+233|Bez obrazy, ale jakbym nawet wiedział, to bym nie powiedział. Tajemnica zawodowa.
+234|Ci ludzie są BARDZO obrażalscy, jak ktoś o nich pyta. Jeden pytał. Teraz pyta ryby.
+235|Jak chcesz mieć z nimi do czynienia, to ostrożnie. I przelicz palce przed i po.
+236|Ależ jestem! Tylko w terenie. Oddział zamiejscowy, jednoosobowy.
+237|Lee postawił mnie tu na posterunku. Nie chcemy, żeby statek odpłynął bez nas. Jakby ruszył, mam krzyczeć.
+238|Nikt nie wie na pewno. Ludzie mówią, że to przez orków. Ja mam inną teorię.
+239|Moim zdaniem ma to coś wspólnego z naszą starą kolonią. Kto raz posmakował rudy, ten wraca. Zawsze tak robiliśmy.

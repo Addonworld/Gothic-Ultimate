@@ -1,0 +1,190 @@
+1|Co tak patrzysz? Ładnie mi w tym?
+2|Myślałeś, że nie żyję? To czemu nikt nie przyniósł kwiatów?
+3|Straciłem na chwilę przytomność. Jak się obudziłem, nie było Bariery, Gomeza ani trzech osób, które były mi winne rudę. Zwłaszcza to ostatnie bolało.
+4|Grunt, że obaj stoimy. Stanie to mój zawód.
+5|A teraz mi pomożesz. Dziesięć bryłek za radę już mi wisisz, więc nie marudź.
+6|Słuchaj. Jak Bariera jeszcze świeciła, odłożyłem sobie coś na czarną godzinę.
+7|Potem czarna godzina przyszła i tak się spieszyłem, że odłożone zostało. Tak, mnie. Nie mów Miltenowi.
+8|Sam teraz nie pójdę. Pilnuję strażników, żeby mnie nie upilnowali.
+9|Wszyscy tam latali za rudą, a na złoto patrzyli jak na żółty kamień. Ja też tak patrzyłem. Tylko dłużej.
+10|Nic nie mów. Tyle lat na placu wymian i żaden z nas tego nie zauważył. Ja się wstydzę, ty możesz ze mną.
+11|Znajdź torbę i przynieś. Torbę, nie opowieść o torbie.
+12|A jak już będziesz na zamku, szepnij coś Garondowi. Ucieszy się. Albo zapłacze. U niego to podobnie wygląda.
+13|Niedaleko mojej jaskini stoją CZTERY skrzynie rudy, po ludziach Silvestra. Policzyłem dwa razy, z przyzwyczajenia.
+14|Niech je Garond bierze. Pierwszy raz w życiu oddaję cztery skrzynie i nic z tego nie mam. Chyba się starzeję.
+15|Jasne. Pierwsza lekcja była darmo jeszcze w Kolonii, i tak nie słuchałeś. Co chcesz umieć?
+16|Zręczniejszy. Jeszcze trochę i nie zrzucisz wszystkiego ze stołu, siadając.
+17|Silniejszy. Szkoda, że woli się tak nie trenuje, co? Silna wolo.
+18|No i jesteśmy. Doszliśmy, a ty tylko raz podskoczyłeś bez powodu. Dorastasz.
+19|Dalej idę sam. We dwóch wyglądamy na wycieczkę.
+20|Mam po drodze parę spraw. Nie pytaj jakich, bo wtedy zrobią się nasze.
+21|Dzięki, przyjacielu. Tego nie dopisuję do rachunku. Do zobaczenia w mieście.
+22|Nie tędy! Bariera padła, świat się wali, a ty dalej biegniesz, zanim człowiek skończy zdanie.
+23|Dobra. Tylko idź, a nie skacz.
+24|Dobra.
+25|Poczekam przed wieżą. Do środka nie idę, u Xardasa nawet krzesła się gapią.
+26|Będę przy kopalni. Przy, nie w. To ważna różnica, przerobiłem obie.
+27|Czekam przed kopalnią. Jak usłyszę wrzask, to będę czekał trochę dalej.
+28|Pokręcę się w okolicy. Stanie i udawanie, że nie stoję, dalej mi wychodzi.
+29|Nie. Wracam do jaskini. Ciasna, mokra i śmierdzi, ale czynszu nie biorą.
+30|Zajrzyj, jak już załatwisz te swoje sprawy. Zawsze masz jakieś swoje sprawy.
+31|Tylko nie do zimy. Jak się nie zjawisz, idę zarabiać bez ciebie.
+32|Rozstać się? Tutaj?! W lesie?! Ty mi kiedyś obiecałeś, że do lasu więcej nie pójdziesz!
+33|Nie ma mowy!
+34|Idziemy razem na przełęcz i koniec. Ktoś musi patrzeć, czy nie smażysz mięsa po drodze.
+35|Pamiętasz?
+36|To tu. Tu cię pierwszy raz zobaczyłem. Leżałeś w wodzie z miną, jakby to była wina wody.
+37|Człowiek był młody, Bariera świeciła, Bullit bił nowych. Piękne czasy, jak się patrzy z daleka.
+38|I coś tu jeszcze było... Miałem gotową gadkę. Długą, z pauzami. Przerwałeś w połowie i pobiegłeś w krzaki.
+39|Skoro tak mówisz... Ja bym przysiągł, że skakałeś.
+40|Eliksir leczniczy by się przydał. Masz jakiś? Pytam jak kolega, nie jak komornik.
+41|Powiedz, kiedy ruszamy. Ja stoję w gotowości. Głównie stoję.
+42|Odpoczywam. W Kolonii robiłem to samo i nazywali to Cieniem.
+43|Świetnie. Nikt mnie nie goni, nikomu nic nie wiszę. Aż się boję.
+44|Na przełęcz? Z tobą? Ostatnio jak z tobą szedłem, był tam troll, a ty zniknąłeś w błysku i nawet nie powiedziałeś cześć.
+45|Prowadź. Stamtąd przyszedłeś, to chyba trafisz z powrotem. Chyba.
+46|Tylko z daleka od zamku i od orkowej palisady. Jedni zamkną, drudzy zjedzą.
+47|Obóz paladynów też obchodzimy. To są ludzie, którzy modlą się przed tym, jak ci każą kopać.
+48|Ledwo stamtąd uciekłem. Dziesięć lat w Kolonii i ani razu nie miałem kilofa w ręku. Paladynom wystarczył tydzień. Do dziś mam odcisk.
+49|I smoków też nie zaczepiamy. Wiem, że powiesz „tylko popatrzę”. Nie patrzymy.
+50|Powiedz, kiedy idziemy. I weź coś do jedzenia, bo znowu tylko ja o tym pomyślę.
+51|Chcesz się rozejrzeć? To się rozglądaj, ja postoję na zewnątrz. Mam w tym lata praktyki.
+52|Przełęcz jest w drugą stronę. Tę przeciwną do twoich pomysłów.
+53|Nie podoba mi się ten grób. Wygląda, jakby miał jeszcze wolne miejsca.
+54|Obejdźmy to. Obchodzenie jest za darmo.
+55|To wejście do dawnego Nowego Obozu. Gorn wyrzucał tu ludzi prosto do jeziora.
+56|Dam sobie rękę uciąć, że siedzi tam smok. Lewą, bo prawą liczę pieniądze.
+57|To bagno donikąd nie prowadzi. Lester mieszkał tu parę lat i też nigdzie nie doszedł.
+58|Nie zdziwię się, jak będzie tam smok. Ujarany, od samego powietrza, ale jednak smok.
+59|Lepiej tam nie leźć. Ostatni towar stąd wywiozłem lata temu, nic już tam nie mam.
+60|Jeszcze kawałek w górę i będzie smok. Zawsze jest. Im ładniejszy widok, tym większy smok.
+61|Nie wiem, jak ty, ale ja chcę wejść do Khorinis w jednym kawałku. W kawałkach podobno też biorą myto.
+62|Chodźmy inną drogą. Taką bez niespodzianek i bez twoich skrótów.
+63|To jezioro nas nigdzie nie zaprowadzi. Chyba że umiesz pływać w zbroi. Nie, nie próbuj!
+64|Przełęcz jest po drugiej stronie. Ja wiem, że tu są kwiatki, ale nie.
+65|Stara wieża Xardasa. Wyprowadził się. Lokatorzy podobno zostali.
+66|W środku na pewno czeka coś paskudnego. U niego nawet wycieraczka mogła być demonem.
+67|Tam jest kopalnia Fajetha.
+68|Tam chcesz iść? Beze mnie! W kopalni mnie więcej nie zobaczysz, chyba że jako właściciela.
+69|Obejdźmy tę kopalnię. Szerokim łukiem. Jeszcze szerszym.
+70|W tej kopalni robiłem. Ja! Kilofem! Jak się Wrzód dowie, będzie pytał o to do końca życia.
+71|Żywego tam nikogo nie ma, tego jestem pewien. Pełzacze nie wydają pokwitowań.
+72|To jedna z nowych kopalń paladynów. Wszystko nowe, tylko pomysł ten sam: ty kopiesz, my patrzymy.
+73|Nigdy tam nie byłem i bardzo dbam o to, żeby tak zostało.
+74|Do tej kopalni nie wchodzę. Mam uczulenie na sufity.
+75|Odbiło ci? Zamek omijamy! Mnie tam szukają, a ciebie pewnie zaraz zaczną!
+76|Ty mnie w ogóle nie słuchasz! Od pierwszego dnia! Nie do zamku!
+77|Cholera, mówię po ludzku?! NIE! DO! ZAMKU! Bullit rozumiał szybciej, a Bullit nie rozumiał nic!
+78|Dalej nie. Tam jest orkowy mur, a za murem orkowie, którzy go postawili. Z nudów na pewno nie.
+79|Spróbujmy na zachodzie, tam poszukamy przejścia.
+80|Jak pójdziemy tą ścieżką, to znowu wyjdziemy na mur. Mur sam do nas nie przyjdzie, ale ty się starasz.
+81|Na przełęcz, przyjacielu! Tam, gdzie pokazuję, a nie tam, gdzie patrzysz!
+82|Jak będziesz tam długo siedział, wracam do siebie. Znam twoje „tylko na chwilę”.
+83|No, chyba że mam tu poczekać. Czekanie mam opanowane do perfekcji.
+84|Gildii złodziei już tam nie ma. A puste miejsce na rynku to grzech, przyjacielu. Trzeba by je komuś zająć.
+85|Jasne. Powiedz, jak będziesz gotowy. Tak naprawdę gotowy, a nie w biegu.
+86|Najpierw interesy, potem lekcje. Mam tu parę spraw starszych od ciebie.
+87|I co Gerbrandt? Zbladł od razu czy najpierw doczytał?
+88|No ja myślę. Dziesięć lat ćwiczyłem ten list w głowie. Najlepszy był dopisek „pozdrawiam”.
+89|Najpierw muszę się urządzić. Jak znam Gerbrandta, wszystko jest złote i na wszystkim jest baranek. Trochę potrwa, zanim to sprzedam.
+90|Pokaż! Powoli. Niech się nacieszę.
+91|To nie wszystko! Ja tę torbę liczyłem do snu, wiem, ile w niej było. Nie ufasz mi? Dawaj resztę!
+92|Jak plan wypali, dla ciebie też zostanie. Nawet sporo, co mnie samego dziwi.
+93|Ale teraz muszę mieć wszystko, co do grosza. Tu nie chodzi o chciwość. To znaczy chodzi, ale nie tylko.
+94|Pięknie. Gerbrandt może się pakować. I niech zostawi firanki.
+95|Teraz ja pogadam ze strażnikami. Oni nie wiedzą, że już się ze mną zgadzają.
+96|A ty zanieś ten list Gerbrandtowi. To kupiec z górnego miasta. Byłem jego prawą ręką, a on dał tę rękę zakuć.
+97|Pozdrów go ode mnie. Miło, z uśmiechem, to najbardziej boli. Spotkamy się przed jego domem.
+98|Wiedziałem. Ty nie umiesz odmówić, jak gdzieś leży torba.
+99|Do rzeczy, proszę bardzo. W Górniczej Dolinie leży moje złoto, dużo mojego złota, a ty mi je przyniesiesz.
+100|Ja zostaję i przygotowuję resztę. Tak, na stojąco. To się nazywa podział pracy.
+101|I słusznie. Sam bym się zabrał. Miasto się zmieniło, tu już nie ma kogo uczciwie oszukać.
+102|Mogę cię podszkolić z łuku, zamków i zręczności. Po znajomości, czyli prawie nie drożej.
+103|No i na każdym statku przyda się dobry złodziej. Lepiej swój niż cudzy.
+104|Spokojnie, nie ucieknę. Mam wreszcie własne drzwi, przed którymi mogę stać.
+105|Zawołaj. Może nawet popłynę. Za Barierą wszyscy marzyli o morzu, a potem okazało się, że jest mokre.
+106|A wiesz co? Racja. Khorinis to rynsztok, tylko z cennikiem. Płynę!
+107|Daj mi chwilę. Wezmę łuk, buty i jedzenie, bo znam was i nikt nie weźmie.
+108|Gotowy. Do zobaczenia na statku! Tylko wejdź po trapie, a nie skokiem.
+109|Naprawdę? Nie potrzebujesz mnie? Zapiszę to sobie. Jak wrócisz do miasta, masz do mnie zajrzeć. Kolacja będzie, ty zmywasz.
+110|Nie zapomnę twojej miny, jak cię Bullit położył w tej kałuży. Zawsze był szybszy ode mnie. A ja miałem taką ładną gadkę na powitanie.
+111|Takich jak ty nic nie ruszy. Próbował Bullit, próbował Śniący, próbowała kuchnia Snafa. Jeszcze się zobaczymy. Trzymaj się!
+112|Dobrze, że jesteś. Potrzebuję pomocy. Tak, ja. Możesz sobie zapamiętać tę datę.
+113|Kupiłem od wędrownego handlarza. Strażnicy nie wpuszczają nikogo, kto wygląda jak ja, więc wyglądam jak ktoś inny.
+114|A poza tym nie muszę każdemu ogłaszać, skąd wracam. „Dziesięć lat w pierdlu pod bańką” słabo działa na kupców.
+115|Też tak myślę. Strój Cienia oddałem, ale Cień został. Nie da się go zdjąć, próbowałem.
+116|A z tym miastem mam wielkie plany. Ono jeszcze o tym nie wie.
+117|Patrzę na strażników. Węszą. Jeden już trzeci raz obwąchał ten sam płot.
+118|Trudno będzie tędy przejść. Fachowo mówiąc: jest ich dwóch, a ja mam jedną twarz.
+119|Dużo się tu zmieniło, odkąd mnie stąd wywieźli. Muszę najpierw stanąć na nogi. Najlepiej na czyichś.
+120|Muszę wejść do górnego miasta.
+121|Obywatelem nie jestem, a na łapówkę mi brakuje. Rozumiesz, do czego zmierzam? Zmierzam do CIEBIE.
+122|Pożyczyć? Ja od ciebie? Aż tak źle nie jest! Pieniądze mam, i to całkiem ładne. Tylko leżą trochę daleko.
+123|Ktoś musi po nie skoczyć. A ty tak lubisz skakać. Rozumiemy się?
+124|Ej, myślałem, że jesteśmy kumplami! Kto cię wyciągnął z tej kałuży, jak cię wrzucili do Kolonii? JA! No, prawie ja. Bullit był pierwszy.
+125|Przesadzam? A kto ci powiedział, który obóz jest który? I kto słuchał tylko do połowy?
+126|Magnaci zjedliby cię na śniadanie! Skończyłbyś w kopalni, z kilofem, u Iana na liście, między piwem a ziemniakami!
+127|A czy ja cię kiedyś prosiłem o zapłatę? Dobrze, prosiłem. Ale nigdy nie nalegałem. Jesteśmy przyjaciółmi, to nic niewarte?
+128|I to jest odpowiedź! Tyle mi wystarczy. Na razie.
+129|Krótko, bo wiem, że zaraz pobiegniesz: idziesz do Górniczej Doliny i przynosisz moje złoto.
+130|A co, tylko ja tam oszczędzałem? No dobrze, chyba tylko ja. Reszta przepiła.
+131|Trochę tu, trochę tam, zawsze sztuka na bok. Na wypadek gdyby ta bańka kiedyś pękła. Dwunastu magów nie wierzyło, ja odkładałem.
+132|Na placu wymian, nad opuszczoną kopalnią. Skórzana torba.
+133|Tylko weź tę właściwą, bo będziesz szedł dwa razy. Ty masz pecha do toreb.
+134|Po tym, że jest pełna złota. Wypchana! Jak podniesiesz i nic ci nie strzyknie w krzyżu, to nie ta.
+135|Mam rachunek z jednym kupcem z górnego miasta. Dziesięć lat, z odsetkami. Od niego zaczynam.
+136|A potem zaczynam karierę! Już nie jako prawa ręka. Tym razem jako cała reszta.
+137|No tak, strój. Do miasta mnie w starym nie chcieli wpuścić.
+138|To kupiłem ten, od wędrownego handlarza. Drapie, ale nikt nie pyta. No, a teraz? Diego! Ten od stania!
+139|Uczyłem cię wszystkiego, co potrzebne, żeby za Barierą dożyć do kolacji.
+140|Tego chyba nie zapomniałeś? Ja przez ciebie po nocach nie spałem! „Diego, a po co Gomezowi strażnik mostu?”
+141|Jasna cholera! Ty naprawdę nic nie pamiętasz? Czyli o moich trzydziestu bryłkach też nie. Pięknie.
+142|Całej historii teraz nie opowiem, i tak byś przerwał w połowie. Byliśmy kumplami i parę razy uratowałem ci życie. Tyle wersja skrócona.
+143|A teraz potrzebuję pomocy. To już nowy rozdział.
+144|Kiepsko. Człowiek wychodzi na wolność, a tu brudniej niż w Starym Obozie i drożej niż u Fiska.
+145|Szkoda, że nie widziałeś go parę lat temu. Złodzieje mieli klasę, kupcy mieli co stracić. Spodobałoby ci się.
+146|Tak, nie, tak. U Gomeza decyzje zapadały szybciej, a on przy tym jadł. Jasne, że idę. Tylko już się nie rozmyślaj!
+147|Chwila, zaraz będę. Zamykam dom. Wiesz, jak to dziwnie mieć co zamykać?
+148|Dobra, idziemy. Ty przodem, ja z tyłu liczę straty.
+149|Za długo żył w luksusie. Zmiękł. Wystarczyło jedno „pozdrawiam”.
+150|On tu jadł na srebrze, a ja u Snafa gulasz z chrząszczy. Dziesięć lat! I jeszcze chwaliłem, żeby dał dolewkę!
+151|Gdzie uciekł, nie wiem. Ale w Khorinis więcej nogi nie postawi. Mam teraz jego adres, bo to mój adres.
+152|Jak koniecznie chcesz go szukać, popytaj na przystani. Szukaj kogoś, kto płacze i ma dobre buty.
+153|Mój! Od piwnicy po dach! Z łyżeczkami! Policzyłem łyżeczki!
+154|Tyle lat spałem w chacie, przez którą wiało z trzech stron. Dziś kładę się na miękkim i nie wstaję, choćby Bariera wróciła.
+155|A rano mięso. Prawdziwe, takie, które przed śmiercią miało cztery nogi. I wino, za które ktoś kiedyś zapłacił.
+156|Jeszcze jak! Miałem na to dziesięć lat i żadnych rozrywek poza Wrzodem.
+157|A ty myślisz, że Gerbrandt dorobił się uczciwą pracą? Widziałeś kiedyś kogoś, kto się tak dorobił? Ja widziałem. Był biedny.
+158|Sam rączek nie brudził. Od brudu miał pomocnika.
+159|Czyli mnie. Wiedziałem o każdym jego przekręcie, bo połowę sam wymyśliłem. W końcu uznał, że wiem za dużo, i wysłał mnie za Barierę.
+160|Nie pytałeś. Ty nigdy nie pytasz, ty biegniesz.
+161|O! Jednak coś z moich lekcji zostało. Aż się wzruszyłem. Już mi przeszło.
+162|Masz rację, bez ciebie nic by z tego nie było. Proszę, twoja część. Już po potrąceniach.
+163|Mogę popracować nad twoją zręcznością. Jest nad czym.
+164|O, już lepiej. Prawie nie słychać, jak idziesz. Prawie.
+165|A jak mu powiesz, to da ci dowód, którego szukasz? Uczciwy handel. Podejrzane.
+166|Tysiąc za Gorna? Oni go ważyli? Mam przy sobie trzysta, bierz. I powiedz mu, że to pożyczka, bo inaczej zacznie mnie ściskać.
+167|No proszę. A ja już opowiadałem ludziom, że nie żyjesz. Ładnie opowiadałem.
+168|Smoki? Znowu się w coś wpakowałeś. Dla kogo tym razem biegasz?
+169|Dla paladynów?! To posłuchaj. Uciekłem stąd i poszedłem prosto do Khorinis, jak porządny człowiek. Pierwszy błąd.
+170|Chciałem ich ostrzec przed smokami. Za darmo! Sam nie wiem, co mi odbiło.
+171|Ten nadęty Lothar nawet nie słuchał, a o Hagenie to w ogóle nie było mowy. Pierwszy raz mówiłem prawdę i pierwszy raz mi nie uwierzyli.
+172|Zapisali mnie za to na wyprawę. Tutaj! Z powrotem! Więc nie opowiadaj mi, jacy to z nich wybawcy.
+173|Powstrzymać smoki? Ty się słyszysz? Tu się nie powstrzymuje, tu się wieje, i to po zawietrznej!
+174|No tak, zapomniałem, z kim rozmawiam. Idź do kapitana Garonda na zamku.
+175|Jak ktoś ma dowód na smoki, to chłopcy z zamku. Im to codziennie siada na dachu.
+176|Dobra, pomogę, ile się da. Ale karku nie nadstawiam. Mam jeden i jest przyzwyczajony do głowy.
+177|Kopałem u Silvestra. Tak, możesz się śmiać, wszyscy się śmieją. Po paru dniach Silvestro zrobił się nerwowy i zaczął rozmawiać ze ścianą.
+178|Kazał wynieść urobek w bezpieczne miejsce. Wtedy pomyślałem o najbezpieczniejszym, jakie znam. O sobie.
+179|Od dawna planowałem zniknąć, więc krzyknąłem „ja poniosę!”. Pierwszy raz w życiu zgłosiłem się do dźwigania.
+180|I dobrze, bo zaraz potem na górników spadło stado pełzaczy. Nikt nie wyszedł. Z tego żartów nie robię.
+181|Od upadku Bariery wszystko się tu zmieniło. Rządzą orkowie. Gomez przynajmniej mył ręce przed jedzeniem.
+182|A ludzie to dla smoków przekąska. Taka z opakowaniem.
+183|Rada za darmo: jak coś jest od ciebie większe, to nie podchodź. Jak ma skrzydła, to nie podchodź szybciej.
+184|Polegli jak bohaterowie, ze stadem zębaczy. Krzyczeli przy tym o Innosie. Zębacze nie były wierzące.
+185|Dolina ma swoje zasady. Tłumaczyłem im. Oni też słuchali tylko do połowy.
+186|Na dnie tej jaskini stoją CZTERY skrzynie rudy, po ludziach Silvestra. Siedzę na majątku i nie mam komu go sprzedać. Dramat.
+187|Jak Garond chce, niech sobie weźmie. Mnie tu już nie będzie, pokwitowania nie trzeba.
+188|A ty jak przelazłeś przez przełęcz? Tam przecież ork stoi na orku.
+189|Przez starą kopalnię? Dobrze wiedzieć. To niedługo ruszam do Khorinis. Czeka tam jeden pan i dziesięć lat zaległych odsetek.
+190|Coś się znajdzie. Zawsze się coś znajduje, jak się wie, w czyich kieszeniach.

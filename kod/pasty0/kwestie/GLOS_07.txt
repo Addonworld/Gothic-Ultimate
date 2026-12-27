@@ -1,0 +1,7 @@
+# Khorinis w rozdziale 0, glos 07
+DIA_Mil_310_Stadtwache_Paladine_EvilArmy_07_01	W Górniczej Dolinie? Przecież ona jest pod Barierą! Kto by tam wlazł liczyć armię? I czym byś wyszedł?
+DIA_Mil_310_Stadtwache_Paladine_YesDragons_07_01	Kłamco! Na dolinie stoi Bariera. Tam się wchodzi raz i nikt nie prosi o bilet powrotny!
+DIA_Mil_310_Stadtwache_Paladine_APaladin_07_01	Hm, możliwe. Dwóch stoi przy przełęczy i pilnuje, żeby Bariera nie uciekła.
+DIA_SLD_7_PEOPLE_07_01	Szefa nie ma. Jest za to ośmiu zastępców i żaden nie wie czyich.
+DIA_SLD_7_PEOPLE_07_02	Jest Sylvio ze swoją bandą. Zjawił się pierwszy i do dziś uważa, że to osiągnięcie.
+DIA_SLD_7_PEOPLE_07_03	Mało ich, ale hałasu robią za stu. Raz zgłosili się nawet, że to oni napadli konwój na cieniostworach. Za Barierą. Nie wychodząc stąd.

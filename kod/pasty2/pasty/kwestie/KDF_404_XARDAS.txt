@@ -1,0 +1,135 @@
+# Xardas (KDF_404_XARDAS)
+DIA_Addon_Xardas_Add_14_07	Jak tylko z nim porozmawiasz, poszukaj artefaktu Beliara. Tak, następne zadanie. Miałeś nadzieję, że to koniec?
+DIA_Addon_Xardas_Add_14_08	To taki odpowiednik Oka Innosa, tylko z gorszym charakterem. Słudzy zła nie mogą go dostać do rąk. Mój stażysta zresztą też nie.
+DIA_Addon_Xardas_AddonIntro_Add_14_00	Gniew Beliara urósł, odkąd padła Bariera, a Śniący został pokonany. Przez ciebie. Mówię to z uznaniem i z pretensją.
+DIA_Addon_Xardas_AddonIntro_Add_14_01	Zapisano, że do tego świata zostanie wezwany potężny artefakt.
+DIA_Addon_Xardas_AddonIntro_Add_14_02	„Gdy Bóg Ciemności wysyła swe sługi z misją”... Dalej jest plama po winie. Ale sens jest jasny.
+DIA_Addon_Xardas_AddonIntro_Add_14_03	I dokładnie tak się stało. Zapowiadałem to od lat. Nikt nie prowadził notatek.
+DIA_Addon_Xardas_AddonIntro_Add_14_04	Ta misja już trwa.
+DIA_Addon_Xardas_AddonIntro_Add_14_05	Słudzy Beliara bezczeszczą stare świątynie i szukają swojego celu.
+DIA_Addon_Xardas_AddonIntro_Add_14_06	Słudzy Beliara bezczeszczą stare świątynie. Powtarzam, bo za pierwszym razem patrzyłeś w okno.
+DIA_Addon_Xardas_AddonIntro_Add_14_07	Budzą się strażnicy tych świątyń... a od ich gniewu zatrzęsie się ziemia! Mnie już spadły dwie butelki.
+DIA_Addon_Xardas_AddonIntro_Add_14_08	Czują to wszyscy potężni magowie na wyspie. Ja poczułem pierwszy. Zaznacz to gdzieś.
+DIA_Addon_Xardas_AddonIntro_Add_14_09	Niektórzy z nich są gotowi stawić temu czoła. Nieprzygotowani, ale gotowi.
+DIA_Addon_Xardas_AddonIntro_Add_14_10	Musisz się z nimi sprzymierzyć! Tylko tak powstrzymamy Beliara. Ja w tym czasie będę myślał. Ktoś musi.
+DIA_Addon_Xardas_AddonSuccess_14_01	To ciekawe... Miałem na ten temat teorię. Bezbłędną. Tylko położoną z drugiej strony wyspy.
+DIA_Addon_Xardas_AddonSuccess_14_02	Zgłoś się do mnie, jak znajdziesz coś, co się naprawdę przyda. Kamyków nie przynoś. Mam już cały parapet twoich kamyków.
+DIA_Addon_Xardas_AddonSuccess_14_03	Może tam ukryto artefakt Beliara? Znajdź go!
+DIA_Addon_Xardas_AddonSuccess_14_04	I co znalazłeś? Streść. Trzy zdania, bez przygód.
+DIA_Addon_Xardas_AddonSuccess_14_06	Szpon Beliara? Gdzie on jest? Masz go przy sobie? Stażysta, odłóż to! Nie ciebie pytam!
+DIA_Addon_Xardas_AddonSuccess_14_08	To bardzo ciekawe... Tylko nie opieraj go o regał.
+DIA_Addon_Xardas_AddonSuccess_14_09	Ta broń bardzo nam się może przydać. Jest też niezwykle niebezpieczna. Większość przydatnych rzeczy tak ma, pomyśl o schodach.
+DIA_Addon_Xardas_AddonSuccess_14_10	Uważaj na nią i pod żadnym pozorem jej nie zgub! Znam cię, ty w plecaku nosisz cudze widelce.
+DIA_Addon_Xardas_AddonSuccess_14_13	ODDAŁEŚ?! Saturasowi?! Do MORZA?! Człowieku, on by utopił i słońce, gdyby mu przeszkadzało w równowadze!
+DIA_Addon_Xardas_AddonSuccess_14_14	Ta broń mogła nam oddać ogromne usługi! Miałem już na nią haczyk na ścianie!
+DIA_Addon_Xardas_AddonSuccess_14_16	Niezbadane są wyroki bogów... a twoje to już w ogóle.
+DIA_Addon_Xardas_AddonSuccess_14_18	Nie zawracaj mi głowy szczegółami. Przyjdź, jak będziesz miał coś przydatnego. Albo butelkę.
+DIA_Addon_Xardas_Hello_14_00	Aha! Jesteś. A ja już skreśliłem cię z listy. Atrament jeszcze mokry.
+DIA_Addon_Xardas_Hello_14_02	Hmm... Bo dokładnie tak było. Leżałeś pod świątynią. Żyjesz tylko dzięki temu magicznemu pancerzowi. No i dzięki mnie, ale ja się nie chwalę. Zwykle.
+DIA_Addon_Xardas_Hello_14_03	Bałem się, że nie wyciągnę cię z tych ruin. Teleportacja pod gruzem to sztuka. Za pierwszym razem przyszła sama ręka. Na szczęście nie twoja.
+DIA_Addon_Xardas_Hello_14_04	Ale dość o tym.
+DIA_Addon_Xardas_Hello_14_05	Mamy nowe niebezpieczeństwo. Koniec świata się jednak nie odwołał, tylko spóźnił. MIAŁEM RACJĘ. Musimy się tym zająć.
+DIA_Addon_Xardas_Hello_Dragons_14_06	To nie wszystko. Słyszałem niedawno o jeszcze jednym zagrożeniu. Lista się wydłuża, a zapasy bimbru nie.
+DIA_Addon_Xardas_StonePlate_14_03	Myślałem, że to magiczny artefakt. Moja teoria była bezbłędna. Tylko tablica okazała się zwykłym kamieniem.
+DIA_Addon_Xardas_StonePlate_14_04	Nie odczytałem całości. Chyba opowiada o jakiejś bardzo starej cywilizacji. Stażysta mówi, że o kaczkach. Trzymał ją do góry nogami.
+DIA_Addon_Xardas_StonePlate_14_05	Weź sobie, jeśli chcesz. Mnie się nie przyda, a drzwi już mam czym podeprzeć.
+DIA_Xardas_ABOUTLESTER_14_01	Tak, wypytałem go o wszystko. Dowiedziałem się dużo, choć w dziwnej kolejności. Teraz jest zupełnie wykończony. Ja też.
+DIA_Xardas_ABOUTLESTER_14_02	To cud, że przeżył tę ucieczkę. Kazałem mu odpocząć. Pierwszy człowiek, który wykonał moje polecenie bez dyskusji.
+DIA_Xardas_ABOUTLESTER_14_04	Niestety nic dobrego. Widział smoka. I spotkał ludzi w czarnych kapturach. Najpierw pytałem, co palił. Potem przestałem pytać.
+DIA_Xardas_ABOUTLESTER_14_06	Jeśli ci ludzie naprawdę istnieją, to mamy poważny kłopot.
+DIA_Xardas_ABOUTLESTER_14_07	Niepokoi mnie to. Weź mój pierścień, ochroni cię przed magią. Pożyczam. Nie patrz tak na niego. POŻYCZAM.
+DIA_Xardas_ARTEFAKT_14_01	To magiczny amulet. Legenda mówi, że sam Innos przelał w niego część swojej mocy.
+DIA_Xardas_ARTEFAKT_14_02	Dzięki niemu wróci ci trochę dawnych sił i będziesz mógł stanąć przed smokiem. Stać, a nie tylko uciekać.
+DIA_Xardas_ARTEFAKT_14_03	Oko ma też inne, tajemnicze właściwości. Opowiem, jak już je zdobędziesz. Inaczej zaśniesz mi w połowie, jak zwykle.
+DIA_Xardas_AWAY_14_01	Możemy uciec, ale smoki i tak nas znajdą. Mają skrzydła. A ja mam wieżę i tyle książek, że nie będę się znowu przeprowadzał.
+DIA_Xardas_AWAY_14_02	Ale z pomocą tutejszych żołnierzy i magów możemy je zatrzymać, zanim urosną w siłę.
+DIA_Xardas_AWAY_14_03	Lepszej okazji chyba nie będzie. Gorsze owszem, mam je spisane.
+DIA_Xardas_Add_14_01	Mówiłem ci już: niedaleko miasta Khorinis. Notuj czasem.
+DIA_Xardas_Add_14_02	Postawiłem tu na nowo swoją wieżę.
+DIA_Xardas_Add_14_04	Demony, które wezwałem do budowy, uwinęły się bardzo szybko. Nie pytają o piwo i nie robią przerw. Tylko kuchnię postawiły na suficie.
+DIA_Xardas_Add_14_06	Oko Innosa jest naprawione, więc czas, żebyś stanął przed smokami.
+DIA_Xardas_Add_14_07	Wszystkie służą Beliarowi, bogu ciemności.
+DIA_Xardas_Add_14_08	Ale ktoś w TYM świecie wydaje im rozkazy. Tyle na razie ustaliłem. Reszta teorii schnie.
+DIA_Xardas_Add_14_09	Dowiedz się, skąd biorą siłę.
+DIA_Xardas_Add_14_10	A potem wracaj prosto do mnie. Schody znasz.
+DIA_Xardas_BACKFROMOW_14_01	Najwyższy czas. Herbata zdążyła wystygnąć, zamarznąć i odejść. Co tam widziałeś?
+DIA_Xardas_BEREIT_14_01	To szkoda czasu na gadanie. Ruszam od razu do Słonecznego Kręgu. Ty załatw swoje i spotkamy się na miejscu. Wezmę butelkę. Do rytuału, oczywiście.
+DIA_Xardas_BINGESPANNT_14_01	Pewności nie ma. Wszystko zależy od tego, co Vatras zaplanował. A on planuje, modląc się. Ja planuję, myśląc. Zobaczymy, kto miał rację. Ja.
+DIA_Xardas_DMTSINDDA_14_02	Przeciwnik wie już, kim jesteś i że chcesz zdobyć Oko Innosa. Dyskrecja nigdy nie była twoją mocną stroną.
+DIA_Xardas_DMTSINDDA_14_03	Zrozumiał, że jesteś groźny, i przestał się chować. Teraz atakuje otwarcie.
+DIA_Xardas_DMTSINDDA_14_04	Zabawa w chowanego się skończyła. Wczoraj nikt nie wiedział, skąd padnie cios. Dziś wiedzą wszyscy, a ja mam wreszcie z kim o tym nie rozmawiać.
+DIA_Xardas_DMTSINDDA_Beweis_14_01	Jaki dowód?
+DIA_Xardas_DMTSINDDA_Beweis_14_03	To powinno Hagenowi wystarczyć. Dobra robota. Nie rozpowiadaj, że to powiedziałem.
+DIA_Xardas_DMTSINDDA_DMT_14_01	Wróg ma wiele twarzy. Poszukiwacze to jedna z nich, tylko że pod kapturem. Przygotowują teren dla kogoś gorszego.
+DIA_Xardas_DMTSINDDA_DMT_14_02	Zajęli już miejsca, które się liczą. Czekają na dobry moment, żeby zacisnąć pętlę.
+DIA_Xardas_DMTSINDDA_DMT_14_03	Trzymaj się od nich z daleka. To potężne istoty i zrobią wszystko, żeby cię zatrzymać. Tak, wiem, że podejdziesz. Mówię dla porządku.
+DIA_Xardas_DMTSINDDA_DMT_WhatToDo_14_01	Zanieś Hagenowi list od Garonda. Z takim dowodem dopuszczą cię do Oka Innosa.
+DIA_Xardas_DMTSINDDA_DMT_WhatToDo_14_02	Potem idź do Pyrokara. To on ma ci dać Oko.
+DIA_Xardas_DMTSINDDA_DMT_WhatToDo_14_03	Musisz zabrać je w bezpieczne miejsce. Bezpieczne, czyli nie do kieszeni z serem.
+DIA_Xardas_DMTSINDDA_DMT_WhatToDo_14_04	Idź już, zanim będzie za późno. Wróg też chce tego amuletu, a on nie zatrzymuje się po drodze przy każdej skrzyni.
+DIA_Xardas_EQUIPMENT_14_01	Broń i pancerz kupisz w Khorinis. „Kupisz”. To takie coś z pieniędzmi.
+DIA_Xardas_EQUIPMENT_14_02	Ale w dolinie rosną zioła, które leczą rany. Ten mój ogródek to też niby zioła, tylko że stażysta podlewał go bimbrem.
+DIA_Xardas_EQUIPMENT_14_03	Zajrzyj też nad jezioro przed moją wieżą. Jest tam ukryte przejście do doliny. Ukryte, bo ja je ukryłem. Dobrze ukryte. Prawie sam go nie znalazłem.
+DIA_Xardas_FirstEXIT_14_01	Świetnie! I jeszcze jedno: nikomu nie mów, że ze mną rozmawiałeś. A już na pewno nie magom.
+DIA_Xardas_FirstEXIT_14_02	Odkąd poszedłem własną drogą, Krąg Ognia uważa mnie za zmarłego. Niech tak zostanie. Zmarłych nikt nie zaprasza na zebrania.
+DIA_Xardas_FirstPal_14_01	I co, rozmawiałeś z dowódcą paladynów?
+DIA_Xardas_FirstPal_14_03	Głupcy! Świat się kończy, a oni pytają o obywatelstwo! Musi być jakiś sposób.
+DIA_Xardas_FirstPal_14_04	W ostateczności wstąp do klasztoru i zostań magiem.
+DIA_Xardas_FirstPal_14_05	Moralnie to trochę wątpliwe, ale skuteczne. Tak bym zatytułował swoje wspomnienia.
+DIA_Xardas_FirstPal_14_06	Maga dowódca paladynów musiałby przyjąć. Trzeba tylko ładnie układać fałdy na szacie. Corristo zrobił na tym całą karierę.
+DIA_Xardas_Hello_14_04	...wygnany z naszego świata. Tak, przegoniłeś go, oklaski. Ale nadchodzącej wojny już nie zatrzymamy.
+DIA_Xardas_Hello_14_07	Kiedy odchodził, krzyknął ostatni raz. I tym krzykiem wezwał całą armię zła. Niektórzy naprawdę nie umieją przegrywać.
+DIA_Xardas_Hello_14_08	To był rozkaz dla wszystkich istot ciemności. Potężne słowo, któremu nie mogły odmówić.
+DIA_Xardas_Hello_14_09	„PRZYBYWAJCIE”. Tylko tyle. I przybyły wszystkie. Nawet smoki. Ja od lat proszę o jednego trzeźwego ucznia i nic.
+DIA_Xardas_Hello_14_11	Tak, nawet te stare, potężne bestie. Czuję je także tutaj. Jak przeciąg, tylko że z zębami.
+DIA_Xardas_Hello_14_12	Zebrały wokół siebie całą armię mniejszych potworów.
+DIA_Xardas_Hello_14_14	Całkiem blisko, w Górniczej Dolinie, koło Khorinis. Szykuje się do ostatecznego ataku. Tak, tam, skąd cię dopiero wykopałem.
+DIA_Xardas_Hello_14_15	Mamy mało czasu. A ja dopiero co rozpakowałem książki.
+DIA_Xardas_INNOSEYEBROKEN_14_01	Zniszczone?! Jak to zniszczone?! To artefakt boga, a nie słoik!
+DIA_Xardas_INNOSEYEBROKEN_14_03	To była nasza jedyna szansa na smoki! Wszystko stracone. Stażysta, przynieś dużą butelkę. Nie, tę większą.
+DIA_Xardas_INNOSEYEBROKEN_wasnun_14_01	To straszny cios. Szybko się z niego nie podniesiemy. Muszę to przemyśleć w spokoju. Ty idź i nic już nie dotykaj.
+DIA_Xardas_INNOSEYEBROKEN_wasnun_14_02	A w międzyczasie pójdź do miasta, do Maga Wody o imieniu Vatras. Może on będzie wiedział, co dalej. Wątpię, ale bywałem zaskakiwany. Raz.
+DIA_Xardas_KdfSecret_14_01	Byłem kiedyś w tym Kręgu bardzo wysoko. I już wtedy mówiłem, że kluczem do Bariery jest magia demonów.
+DIA_Xardas_KdfSecret_14_02	Oczywiście nikt mi nie uwierzył. Największy umysł epoki, a oni pytali, czy podać zupę.
+DIA_Xardas_KdfSecret_14_03	Więc odszedłem i zająłem się badaniem mrocznych sztuk. Cisza, spokój i nikt nie śpiewa o świcie.
+DIA_Xardas_KdfSecret_14_04	Tego „Bogobojni”, „Dobrzy” i „Cnotliwi” Magowie Ognia nigdy mi nie wybaczą. Tego i świeczników.
+DIA_Xardas_KdfSecret_14_05	Pewnie wiedzą, że żyję, ale nie wiedzą gdzie. I niech tak zostanie. Wieżę widać z daleka, tylko że nikomu nie chce się zapytać.
+DIA_Xardas_Khorinis_14_01	Idź w dół ścieżką od moich drzwi. Miasto jest duże, z murem. Nawet ty je zauważysz.
+DIA_Xardas_Khorinis_14_02	Tylko uważaj, po drodze jest niebezpiecznie, a ty ledwo wyszedłeś spod kamieni. Trzy tygodnie pod gruzem i dalej w formie. Nie rozumiem tego i trochę mnie to złości.
+DIA_Xardas_PALADIN_14_01	Bo jest ci przeznaczone.
+DIA_Xardas_PALADIN_14_03	Mam na to parę dowodów. Najlepszy jest taki, że pokonałeś Śniącego. Gdyby bogowie cię nie lubili, nie żyłbyś już dawno. Mnie zresztą też nie pytali o zdanie.
+DIA_Xardas_PALADIN_14_05	Oko samo wybiera, kto je nosi. Jak je założysz i nie wybuchniesz, paladyni będą musieli ci uwierzyć.
+DIA_Xardas_PERM4_14_01	Poszukiwacze dalej się tu kręcą. Nie odpuszczą, póki nie przeciągną cię na swoją stronę. Jeden dziś pukał. Stażysta mu otworzył. Rozmawiali o książkach.
+DIA_Xardas_PERM4_14_02	Zabij smoki w Górniczej Dolinie i dowiedz się, kto za tym stoi. Inaczej będą jeszcze silniejsze, a ja jeszcze bardziej przekonany, że miałem rację.
+DIA_Xardas_PYROWILLNICHT_14_02	Doprawdy? Pyrokar, tak? To ciekawe. On przy mnie nosił kałamarze.
+DIA_Xardas_PYROWILLNICHT_14_03	Ten stary cap zaczyna mnie irytować. Ale mam coś, co go przekona.
+DIA_Xardas_PYROWILLNICHT_14_04	Odchodząc z zakonu, wziąłem kilka drobiazgów. Na pamiątkę. Dwie skrzynie pamiątek.
+DIA_Xardas_PYROWILLNICHT_14_06	Nie chcę, żeby paladyni z magami przewrócili mi wieżę i to znaleźli.
+DIA_Xardas_PYROWILLNICHT_14_07	Więc schowałem je w bezpiecznym miejscu, gdzie magom nie przyjdzie do głowy szukać. Tam, gdzie trzeba by pobrudzić buty.
+DIA_Xardas_PYROWILLNICHT_14_09	Część leży w zamkniętej skrzyni na farmie Sekoba.
+DIA_Xardas_PYROWILLNICHT_14_11	Skądże. Ale jest przekupny, a przekupiony o nic nie pyta. Rzadka zaleta. Poza tym skrzynia jest zamknięta. Masz klucz.
+DIA_Xardas_PYROWILLNICHT_14_12	Jest tam pewna stara księga. Pyrokar ją zobaczy i będzie wiedział, że to ode mnie. Na marginesach są moje uwagi o nim.
+DIA_Xardas_PYROWILLNICHT_14_13	Mnie się już nie przyda, znam ją na pamięć i nie zgadzam się z autorem. Tobie na coś posłuży.
+DIA_Xardas_RITUALREQUEST_14_01	To dobrze. Co ci powiedział?
+DIA_Xardas_RITUALREQUEST_14_03	Stary wyga! Chyba wiem, co kombinuje. I przyszedłeś mnie zaprosić? MNIE? Przez dwadzieścia lat nikt mnie nigdzie nie zaprosił.
+DIA_Xardas_RITUALREQUEST_14_05	Od razu. Ty masz jeszcze swoje zadania. Potem się zobaczymy.
+DIA_Xardas_RITUALREQUEST_14_06	Pomogę przy rytuale, ale dopiero wtedy, gdy będę pewien, że dasz radę smokom. Nie będę się przebierał na darmo.
+DIA_Xardas_TODO_14_01	Tym razem sami nie damy rady. Tak, powiedziałem to na głos. Na smoki może pomóc tylko moc Innosa.
+DIA_Xardas_TODO_14_02	W mieście Khorinis stoi oddział paladynów.
+DIA_Xardas_TODO_14_03	Mają pewien potężny artefakt, a z nim możemy pokonać te gady. Oni oczywiście używają go do ozdoby.
+DIA_Xardas_TODO_14_04	Nazywa się „Oko Innosa”. Musisz je zdobyć. Koniecznie.
+DIA_Xardas_TODO_14_05	Ostrzeż paladynów przed smokami i przekonaj ich dowódcę, żeby pomógł. Mów powoli. Używaj rąk.
+DIA_Xardas_WARUMNICHTJETZT_14_02	Nie mów do mnie takim tonem! Gdyby nie JA, leżałbyś dalej pod świątynią Śniącego i robił za fundament!
+DIA_Xardas_WARUMNICHTJETZT_grund_14_01	Odkąd odszedłem od Magów Ognia, trzymam się od nich jak najdalej.
+DIA_Xardas_WARUMNICHTJETZT_grund_14_02	I nie zamierzam tego zmieniać, dopóki nie muszę. Oni ciągle śpiewają.
+DIA_Xardas_WARUMNICHTJETZT_grund_14_03	Jeśli mam znowu stanąć przed dawnymi kolegami, chcę wiedzieć, że nie na darmo. Musisz być gotów na smoki! Inaczej będą mi to wypominać do końca świata, a on, przypominam, jest blisko.
+DIA_Xardas_WARUMNICHTJETZT_grund_14_04	W tym, co masz na sobie, daleko nie zajdziesz. Wróć, jak będziesz silniejszy. I przebrany.
+DIA_Xardas_WARUMNICHTJETZT_wastun_14_01	Na smoka sama siła nie wystarczy. A na schodach się zasapałeś, słyszałem.
+DIA_Xardas_WARUMNICHTJETZT_wastun_14_02	Wróć, jak się przygotujesz. Wtedy pójdę do Vatrasa.
+DIA_Xardas_WASNUN_14_01	Zakładaj je zawsze, kiedy walczysz ze smokiem. PRZED walką. Mówię, bo znam twoje podejście do instrukcji.
+DIA_Xardas_WASNUN_14_02	Nie trać czasu. Idź do Górniczej Doliny i załatw smoki. Każde następne zadanie miało być ostatnie, a ty ciągle wracasz. Zaczynam się przyzwyczajać.
+DIA_Xardas_WASNUN_14_03	Idź do Pyrokara, niech ci wytłumaczy, jak się używa Oka. Ja też bym mógł, ale on się tak ładnie denerwuje, kiedy musi.
+DIA_Xardas_WEAPON_14_01	Dam ci tylko to, co znajdziesz w wieży.
+DIA_Xardas_WEAPON_14_02	Rozejrzyj się i weź, co się przyda. Tylko nie szkielet. Szkielet pracuje.
+DIA_Xardas_Weiter_14_01	Trzymamy się planu. Innego na razie nie mam, a ten jest mój, więc dobry.
+DIA_Xardas_Weiter_14_02	Ty zdobądź Oko Innosa, a ja poszukam odpowiedzi na swoje pytania. Połowa jest na dnie tej butelki.

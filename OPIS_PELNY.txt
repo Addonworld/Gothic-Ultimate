@@ -1,0 +1,132 @@
+GOTHIC ULTIMATE
+Gothic i Gothic II: Noc Kruka jako jedna wielka przygoda
+========================================================
+
+  Wrzucaja cie za Bariere z jednym listem w kieszeni. Tylko ze tym razem
+  historia nie konczy sie na Sniacym, a Khorinis nie zaczyna sie od zera.
+  Wszystko, co zrobisz w Kolonii, idzie za toba dalej: bron, zbroja, umiejetnosci,
+  dawne przyjaznie i stare grzechy.
+
+  Gothic Ultimate laczy obie gry w jedna, dopisuje im wspolna historie i daje
+  postaciom wlasne zdanie. Mozna w nia grac samemu, ale najlepiej smakuje
+  ze znajomymi.
+
+
+NA CZYM POLEGA GRA
+
+  Razem przez Kolonie
+    Zbierz ekipe, nawet osiem osob, i ruszajcie od placu wymian. Kazdy tworzy
+    wlasnego skazanca, wybiera swoj oboz i pisze swoja historie, a w drodze
+    trzymacie sie razem: wspolnie polujecie, bronicie sie nawzajem i dzielicie
+    droge przez kopalnie, lasy i ruiny. Potwory macie wspolne, a doswiadczenie
+    i lup dostaje kazdy, kto dolozyl reke do zwyciestwa. Zadania, rozmowy
+    i zapisy kazdy ma swoje, wiec nikt nikomu nie zepsuje fabuly.
+
+  Dwa swiaty, miedzy ktorymi mozna chodzic
+    Kolonia i Khorinis to jeden swiat przedzielony gorami. Mozesz przejsc
+    Kolonie do konca i po walce ze Sniacym trafic prosto do wiezy Xardasa. Mozesz
+    tez wymknac sie wczesniej: w kamiennej fortecy, w jednej ze skrzyn, lezy
+    runa, ktora prowadzi na przelecz, a dalej tunel do Khorinis.
+    Dopoki stoi Bariera, wracasz ta sama jaskinia, kiedy chcesz i ile razy chcesz.
+    Kolonia czeka taka, jaka zostala, a ty wracasz z tym, co zdobyles i czego
+    sie nauczyles. Naucz sie kuc w Khorinis i wykuj ostrze w Starym Obozie.
+    Jest tez druga droga: brama za armia orkow. Ta zawsze prowadzi do
+    zniszczonej Gorniczej Doliny z drugiej czesci.
+
+  Jedna, spojna historia
+    Wydarzenia obu czesci do siebie pasuja, w ktorakolwiek strone pojdziesz.
+      - Dopoki stoi Bariera, w Khorinis nie spotkasz nikogo z Kolonii. Diego,
+        Lee, Gorn czy Milten wciaz siedza za nia, wiec szukaj ich tam.
+      - Mieszkancy Khorinis zyja wtedy swoimi sprawami, a o Barierze mowia
+        jak o czyms, co stoi za gorami i ma sie dobrze.
+      - Gdy Sniacy padnie, padnie i Bariera. Skazancy pojawiaja sie w Khorinis,
+        zmieniaja sie rozmowy i rusza historia drugiej czesci.
+      - Czyny z Kolonii ida za toba. Dawni towarzysze pamietaja, w ktorym byles
+        obozie, a ktos, kogo tam zabiles, bedzie mial ci cos do wyjasnienia.
+      - O smokach, zaginionych i innych wielkich sprawach postacie mowia dopiero
+        wtedy, gdy moga juz o nich wiedziec.
+
+
+NAJCIEKAWSZE ZMIANY
+
+  Jeden bohater od placu wymian do konca Nocy Kruka
+    Uriziel, pancerz z magicznej rudy, a nawet zwykly kilof zabierasz ze soba
+    i dzialaja po obu stronach gor.
+
+  Nowa historia
+    Masz za duzo rudy? Garond chetnie ja odkupi, a gdy przyniesiesz jej dosc,
+    zobaczy szanse na zwyciestwo. Za palisada czeka setka orkow. Swoje nowe
+    watki i zadania dostaly tez mniej wazne postacie.
+
+  Uniwersum past
+    Postacie obu czesci moga mowic w stylu past, nowymi tekstami i glosami.
+    Wolisz klasyke? Oryginalne dialogi wlaczysz w launcherze.
+
+  Rozmowy bez listy opcji
+    Podejdz do postaci i powiedz jej, co chcesz, do mikrofonu albo z klawiatury.
+    Namow ja na wspolna wyprawe, potarguj sie, podpusc plotka, wynajmij do
+    pobicia wroga. Kazdy ma swoj charakter i pamieta, jak go potraktowales.
+    Postacie same tez komentuja twoje wyczyny. To dodatek: dziala na lokalnej AI,
+    bez oplat, i mozna go wylaczyc.
+
+  Bariera, ktora zyje
+    Nad Kolonia faluje magiczna kopula, po ktorej przebiegaja wyladowania.
+    Nie podchodz do niej za blisko. A gdy Sniacy padnie, spojrz w niebo.
+
+  Wlasna alchemia
+    Wrzuc do kociolka do pieciu skladnikow i sprawdz, co wyjdzie. Udane
+    mikstury trafiaja do ksiegi receptur.
+
+  Sojusze, handel i pojedynki w grze sieciowej
+    Zawrzyj sojusz: za wspolne potwory obaj dostajecie pelne doswiadczenie
+    i nie mozecie sie zranic. Handluj twarza w twarz: kazdy wyklada rzeczy,
+    a wymiana rusza dopiero, gdy obie strony sie zgodza.
+    Kazdy tworzy swoja postac, od twarzy po sylwetke.
+    Czary, przemiany w zwierzeta i przywolane stwory widza wszyscy. Mozna tez
+    stoczyc pojedynek. Przegrany nie ginie, traci losowo okolo jednej
+    dziesiatej rzeczy, a zbroja i przedmioty z zadan zostaja u niego.
+
+  Zycie obozowe
+    Pod F6 wybierzesz chod i pozy: usiadz przy ognisku, zatancz albo zagraj
+    na lutni.
+
+  Nowa grafika
+    DirectX 12, sledzenie promieni na mocniejszych kartach i ustawienia pod F1,
+    ktore widac od razu.
+
+
+JAK ZACZAC
+  1. Przygotuj wlasne kopie Gothic i Gothic II: Noc Kruka, Windows 10 lub 11,
+     karte graficzna z DirectX 12 i ok. 6 GB miejsca (z rozmowami AI ok. 16 GB).
+  2. Uruchom "Instaluj Gothic Ultimate.exe" i wskaz foldery obu gier.
+     Oryginalne gry zostaja bez zmian.
+  3. Uruchom "Gothic Ultimate Launcher.exe", wybierz dialogi i zacznij nowa gre.
+
+  Do rozmow z AI trzymaj obok instalatora plik "Gothic Ultimate - model AI"
+  albo pobierz model przyciskiem w instalatorze lub launcherze. Potem AI dziala
+  bez internetu.
+
+KLAWISZE DODANE W MODZIE
+  F1  Ustawienia grafiki. Zmiany widac od razu.
+  F6  Menu postaci: chod, pozy, tance i gra na lutni. W grze sieciowej takze
+      wyglad, a gdy stoisz obok innego gracza, handel i sojusz.
+  T   Napisz do postaci, przed ktora stoisz (rozmowa z AI).
+  V   Mow do postaci: przytrzymaj, powiedz swoje i pusc.
+  F5  Szybki zapis.
+  F9  Szybkie wczytanie.
+
+  Menu obslugujesz strzalkami, Enterem i Esc. Przy handlu strzalki w bok
+  zmieniaja liczbe sztuk o 1, a Q i E o 10.
+  Krotka sciaga jest tez na dole ekranu gry. Ukryjesz ja w menu F1.
+  Pozostale klawisze sa takie jak w Gothicu.
+
+GRA PRZEZ SIEC
+  Jedna osoba wybiera w launcherze "Hostuje gre" i wysyla adres przyciskiem
+  "Kopiuj". Reszta wybiera "Dolaczam" i go wkleja. Przez internet najprosciej
+  uzyc darmowego Radmin VPN. Wszyscy musza miec te sama wersje moda. Zapisy
+  sieciowe sa osobne, a fabule i zadania kazdy ma swoje.
+
+GDY COS NIE DZIALA
+  Zajrzyj do log.txt, po awarii do crash.log, a przy rozmowach do ai\most.log.
+
+  Silnik: OpenGothic (MIT) z wlasnymi zmianami. Licencje sa w folderze licencje.

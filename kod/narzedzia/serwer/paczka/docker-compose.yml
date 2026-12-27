@@ -1,0 +1,13 @@
+services:
+  gothic:
+    build: .
+    restart: unless-stopped
+    stdin_open: true
+    ports:
+      - "47512:47512/tcp"
+    environment:
+      SERWER_HASLO: ""        # wpisz haslo do gry
+      SERWER_GRACZE: "30"
+      SERWER_ODRODZENIE: "3"  # godziny do powrotu stworow
+    volumes:
+      - ./dane:/dane

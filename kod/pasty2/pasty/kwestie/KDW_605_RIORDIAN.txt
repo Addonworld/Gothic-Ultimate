@@ -1,0 +1,81 @@
+# Riordian (KDW_605_RIORDIAN)
+DIA_Addon_Riordian_ADW_PreTeach_10_01	Mogę cię podszkolić w alchemii. To cicha sztuka. Czasem tylko trochę bulgocze.
+DIA_Addon_Riordian_ADW_PreTeach_10_02	Mogę ci też pokazać, jak nauczyć twojego ognika szukania różnych rzeczy.
+DIA_Addon_Riordian_ADW_TeachAlchemy_10_01	Mikstury robi się na stole alchemicznym. Stoi na piętrze, w naszym domu. Na parterze stał, dopóki Cronos o niego nie zahaczył. Mówi, że to nie on.
+DIA_Addon_Riordian_ADW_TeachAlchemy_10_02	Potrzebujesz pustej butelki, składników i wiedzy. O butelki w Nowym Obozie było najłatwiej.
+DIA_Addon_Riordian_ADW_TeachAlchemy_10_03	Wiedzę możesz wziąć ode mnie. Reszty musisz poszukać sam.
+DIA_Addon_Riordian_ADW_TeachAlchemy_10_04	Co chcesz przyrządzić? Na kaca i na poklepanie przez Gorna mam gotowe.
+DIA_Addon_Riordian_ADW_TeachAlchemy_10_05	Nic nowego już cię nie nauczę. Dobrze mi się ciebie uczyło.
+DIA_Addon_Riordian_Alter_10_01	Dokładnie nie powiem. Kilkaset lat na pewno. Wiek poznaję po ciszy.
+DIA_Addon_Riordian_Atlantis_10_01	Tak. Do niedawna myśleliśmy, że znamy całą wyspę.
+DIA_Addon_Riordian_Atlantis_10_02	Byliśmy pewni, że cały północny wschód to jedna wielka góra. Nikt nie sprawdził. Każdy myślał, że sprawdził ktoś inny.
+DIA_Addon_Riordian_Atlantis_10_03	Myliliśmy się.
+DIA_Addon_Riordian_Atlantis_10_04	Za górami jest dolina. Stało tam miasto bardzo starej cywilizacji.
+DIA_Addon_Riordian_Atlantis_10_05	Chciałbym zobaczyć ich domy. Ale pewnie dawno rozpadły się w pył. Ludzie zwykle dbają o to szybciej niż czas.
+DIA_Addon_Riordian_FoundAllHouses_10_01	Wszystkie stały tam, gdzie mówiłem?
+DIA_Addon_Riordian_FoundAllHouses_10_03	Bardzo dobrze. Czyli te noce nad zapiskami nie poszły na marne.
+DIA_Addon_Riordian_FoundAllHouses_10_04	Dziękuję.
+DIA_Addon_Riordian_FoundHouse_10_01	Tak?
+DIA_Addon_Riordian_FoundHouse_10_03	Myślisz, że umieją czytać ten stary język? Nasz Saturas nie umie i strasznie by się obraził.
+DIA_Addon_Riordian_FoundHouse_10_05	Upewnij się lepiej, że nie narobią kłopotu.
+DIA_Addon_Riordian_FoundHouse_10_07	Ciągle stoi?
+DIA_Addon_Riordian_FoundHouse_10_09	Smutno patrzeć, jak giną świadkowie przeszłości. Szczególnie w domu, w którym kiedyś leczono.
+DIA_Addon_Riordian_FoundHouse_10_11	Mądry wybór. Kruk zawsze umiał sobie wybrać miejsce. Gorzej z towarzystwem.
+DIA_Addon_Riordian_FoundHouse_10_12	Podobno to najbezpieczniejsza forteca w całej okolicy.
+DIA_Addon_Riordian_FoundHouse_10_14	Dziwne, że te stworzenia są akurat tutaj, prawda? Myślałem, że zostawiliśmy je w kopalniach.
+DIA_Addon_Riordian_FoundHouse_10_16	O, Adanosie. Dzieją się tu dziwne rzeczy.
+DIA_Addon_Riordian_FoundHouse_10_19	To bardzo niedobrze. Strażnicy umarłych padli ofiarą tego, co sami umieli.
+DIA_Addon_Riordian_FoundHouse_10_20	Za blisko stali świata umarłych. Znałem kogoś, kto też stał za blisko złych ludzi. Mam nadzieję, że uwolnisz ich od tej męki.
+DIA_Addon_Riordian_Gegend_10_01	Co chcesz wiedzieć?
+DIA_Addon_Riordian_Gegend_Piraten_10_01	Kręcą się na zachodzie.
+DIA_Addon_Riordian_Gegend_Piraten_10_02	Chyba na coś polowali. Śpiewali przy tym, więc nic nie upolowali.
+DIA_Addon_Riordian_Gegend_bandits_10_01	Mają na wschodzie coś w rodzaju fortecy i pełno posterunków.
+DIA_Addon_Riordian_Gegend_bandits_10_02	Żeby tam dojść, trzeba przejść wielkie bagno. Weź coś na komary. I coś na bandytów.
+DIA_Addon_Riordian_Gegend_map_10_01	Tak, narysował ją Cronos. Na pewno ci da. Jeśli zapyta o hasło, powiedz cokolwiek.
+DIA_Addon_Riordian_Gegend_nord_10_01	Jeśli wierzyć zapiskom budowniczych, jest tam duża dolina, a wokół niej wysokie skały.
+DIA_Addon_Riordian_Gegend_nord_10_02	Sucho tam i pusto. Weź wodę. Mówię to jako uzdrowiciel i jako Mag Wody.
+DIA_Addon_Riordian_Gegend_ost_10_01	Wielkie bagno. Bardzo tam niebezpiecznie.
+DIA_Addon_Riordian_Gegend_ost_10_02	Są tam bandyci, a do tego wyjątkowo groźne zwierzęta. Jednych i drugich leczyć nie zamierzam.
+DIA_Addon_Riordian_Gegend_ost_10_03	Uważaj na siebie. Wolę szyć szaty niż ludzi.
+DIA_Addon_Riordian_Gegend_sued_10_01	Na południu są prawie same skały.
+DIA_Addon_Riordian_Gegend_sued_10_02	Kręte ścieżki, wodospady, kamienne ruiny. Ładnie tam. Patrz pod nogi, a nie na widoki.
+DIA_Addon_Riordian_Gegend_west_10_01	Nie, ale na pewno jest tam wybrzeże.
+DIA_Addon_Riordian_Gegend_west_10_02	Podejrzewam, że tam piraci mają obóz.
+DIA_Addon_Riordian_Gegend_west_10_03	Niedaleko stąd, na wschodzie, znaleźliśmy ciało rybaka.
+DIA_Addon_Riordian_Gegend_west_10_04	Powinieneś je obejrzeć. Zamknąłem mu oczy. Więcej nie dało się zrobić.
+DIA_Addon_Riordian_Hallo_10_01	Badam, jak żył ten stary lud.
+DIA_Addon_Riordian_Hallo_10_02	Z napisów wiemy, że mieszkali tu bardzo dawno temu.
+DIA_Addon_Riordian_Hallo_10_03	Nie wiem dokładnie, KIEDY to zbudowali. Ale umieli więcej od nas. My zbudowaliśmy jedną Barierę i to od złej strony.
+DIA_Addon_Riordian_Hallo_10_04	Za górami postawili miasto. I świątynię Adanosa.
+DIA_Addon_Riordian_HelloADW_10_01	Ani trochę. Nie myślałem, że to miasto będzie takie wielkie.
+DIA_Addon_Riordian_HelloADW_10_02	Większość domów leży pod ziemią i kamieniami, ale wszędzie widać ruiny, które przetrwały.
+DIA_Addon_Riordian_HelloADW_10_03	Mieszkały tu tysiące ludzi. Każdy miał jakieś imię.
+DIA_Addon_Riordian_HousesOfRulers_10_01	Długo szukałem tych domów w zapiskach budowniczych. Jeden z nich pisał jak kura pazurem. Pewnie lekarz.
+DIA_Addon_Riordian_HousesOfRulers_10_02	Ale teraz mogę ci je dokładnie opisać.
+DIA_Addon_Riordian_OrksWeg_10_01	Skąd ta pewność?
+DIA_Addon_Riordian_OrksWeg_10_04	Oby to była prawda.
+DIA_Addon_Riordian_OrksWeg_10_05	Takich kłopotów naprawdę teraz nie potrzebujemy. Kończą mi się bandaże.
+DIA_Addon_Riordian_Perm_10_01	Wiem już, że ta stara cywilizacja czciła Adanosa!
+DIA_Addon_Riordian_Perm_10_02	Raczej nie. Zajrzyj później.
+DIA_Addon_Riordian_SaturasWantYou_10_01	Czyżby ruszył naprzód ze swoimi badaniami? To już do niego idę. Jeśli był czerwony, to powiedz, wezmę zioła.
+DIA_Addon_Riordian_SaturasWantYou_10_02	Jeśli chcesz wiedzieć więcej o tym miejscu, porozmawiaj z Nefariusem.
+DIA_Addon_Riordian_SaturasWantYou_10_03	Jest w głębi krypt.
+DIA_Addon_Riordian_Teach1_10_00	Twój ognik znajdzie już wszystko, co pożyteczne. Więcej go nie nauczę. Jest lepszym uczniem niż większość ludzi.
+DIA_Addon_Riordian_Teach2_10_00	Czego ma szukać twój ognik?
+DIA_Addon_Riordian_TeachPre_10_01	Ach! To rzadka rzecz. Dzięki temu możesz wyszkolić ognika.
+DIA_Addon_Riordian_TeachPre_10_03	Oczywiście. Długo zajmowałem się tą magią. Ognik nie pije, nie bije się i wraca, kiedy się go zawoła.
+DIA_Addon_Riordian_Teach_WISPSKILL_X_10_00	Teraz twój ognik znajdzie więcej rzeczy, które ci się przydadzą.
+DIA_Addon_Riordian_WhatToFind_10_01	Na wschodzie, przy wielkim bagnie, jest ogromna forteca.
+DIA_Addon_Riordian_WhatToFind_10_02	O ile wiemy, siedzą tam teraz bandyci.
+DIA_Addon_Riordian_WhatToFind_10_03	Na twoim miejscu bym tam nie szedł. Mają pełno posterunków i strażników. Paru z nich pamiętam ze Starego Obozu. Nie wydoroślali.
+DIA_Addon_Riordian_WhatToFind_10_04	Omijaj bagno, póki nie nabierzesz wprawy albo nie znajdziesz sposobu na bandytów.
+DIA_Addon_Riordian_WhatToFind_10_05	Na zachodzie widzieliśmy paru piratów.
+DIA_Addon_Riordian_WhatToFind_10_06	Nie jestem pewien, ale chyba nas zauważyli. Jeden pomachał.
+DIA_Addon_Riordian_WhatToFind_10_07	Nie wygląda na to, żebyśmy im przeszkadzali.
+DIA_Addon_Riordian_WhereAreHouses_10_00	Dom uczonych to wielka biblioteka. Musi być daleko na północy.
+DIA_Addon_Riordian_WhereAreHouses_10_01	Dom wojowników to forteca wśród skał. Jest na wschodzie.
+DIA_Addon_Riordian_WhereAreHouses_10_02	Domy kapłanów i strażników umarłych stały blisko siebie. Szukaj ich na południowym zachodzie.
+DIA_Addon_Riordian_WhereAreHouses_10_03	Uzdrowiciele leczyli na południowym wschodzie. Dziś to bagno. Do nich poszedłbym najchętniej.
+DIA_Addon_Riordian_WhereAreHouses_10_04	Jeśli jeszcze stoją, poznasz je po budowie.
+DIA_Addon_Riordian_WhereAreHouses_10_05	Są na podwyższeniu. Do wejścia prowadzą strome schody, a dookoła są wysokie kolumny.
+DIA_Addon_Riordian_WhereAreHouses_10_06	Mam nadzieję, że to ci pomoże.

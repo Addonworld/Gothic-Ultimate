@@ -1,0 +1,5 @@
+# Khorinis w rozdziale 0, glos 10
+DIA_Bengar_PALADINE_10_03	Jedyni paladyni, jakich znam, to ci dwaj przy przełęczy. Stoją i pilnują Bariery. Jakby ją ktoś chciał ukraść.
+DIA_Bengar_PASS_10_01	Ano, przełęcz do Górniczej Doliny, koło wodospadów za pastwiskami. Tylko po co? Tam jest Bariera. Wejdziesz i zostaniesz, dadzą ci kilof.
+DIA_Bengar_PASS_10_02	Malaka zapytaj, chodził tam. Wrócił i powiedział, że buczy. Trzy dni o tym opowiadał, to jego największa przygoda.
+DIA_Bengar_ALLEIN_10_04	Codziennie coś stamtąd włazi mi na płaskowyż. Bariera ludzi zatrzymuje, a kretoszczura już nie! Kto to projektował?

@@ -1,0 +1,47 @@
+GOTHIC ULTIMATE - SERWER GRY WIELOOSOBOWEJ
+==========================================
+Maly program, ktory dziala bez Gothica i bez karty graficznej. Laczy do 30 osob
+i pilnuje wspolnych stworow: kto je zabil i kiedy wracaja. Fabule, zadania i zapisy
+kazdy gracz ma u siebie.
+
+CZEGO POTRZEBA
+  Port TCP (domyslnie 47512), okolo 100 MB pamieci i lacze z wysylaniem 10 Mbit/s,
+  a gdy wszyscy stoja w jednym miejscu, okolo 25 Mbit/s. Procesor prawie bez znaczenia.
+
+KTORY FOLDER WYBRAC
+  Windows   serwer z Windows albo wlasny komputer: uruchom GothicSerwer.exe
+  Linux     VPS albo hosting gier z .NET 10: wgraj caly folder, potem
+              sudo apt install dotnet-runtime-10.0     (raz)
+              sh start.sh
+  Docker    VPS z Dockerem: wgraj folder, wpisz haslo w docker-compose.yml, potem
+              docker compose up -d --build
+
+HOSTING Z PANELEM (np. Pterodactyl)
+  Wybierz serwer typu .NET / C# w wersji 10, wgraj pliki z folderu Linux i ustaw
+  polecenie startu:  dotnet GothicSerwer.dll
+  Port bierze sam ze zmiennej SERVER_PORT. Zatrzymanie: polecenie stop.
+  Zwykly hosting stron WWW nie wystarczy, bo nie pozwala uruchamiac programow.
+
+USTAWIENIA: plik serwer.txt
+  port, haslo, gracze (1-64), odrodzenieGodziny. Po zmianie uruchom serwer ponownie.
+  Ustaw haslo. Bez niego wejdzie kazdy, kto zna adres.
+  Polaczenie nie jest szyfrowane, wiec nie uzywaj hasla z innych miejsc.
+  Na VPS otworz port w zaporze, np.  sudo ufw allow 47512/tcp
+
+JAK WCHODZA GRACZE
+  Launcher -> "Dolaczam do gry" -> adres serwera z portem, np. 203.0.113.5:47512,
+  i haslo. Wszyscy musza miec te sama wersje gry co serwer.
+
+POLECENIA W OKNIE SERWERA
+  gracze      lista graczy z numerami
+  wyrzuc NR   rozlacza gracza
+  ban NR      blokuje jego adres IP (plik bany.txt)
+  stop        zapisuje i zamyka
+
+PLIKI SERWERA
+  multi_swiat.txt   martwe i zywe stwory. Usuniecie = wszystkie stwory od nowa.
+  multi_lupy.txt    co kto komu zabral i czym sie wymienil. Nie usuwaj.
+
+WARTO WIEDZIEC
+  Serwer ufa grom graczy, wiec nie chroni przed oszustami. Podawaj adres i haslo
+  tylko znajomym.

@@ -1,0 +1,266 @@
+1|Co? Niemożliwe! Nefarius też się do ciebie zwrócił? Dobrowolnie?!
+2|A wiesz chociaż, gdzie szukać?
+3|Pokaż! Powoli. I niczego nie wysysaj.
+4|Hmmm. Wielki las to niebezpieczne miejsce. Nie idź tam sam. Martwię się. O ornament.
+5|Znajdź w Khorinis kogoś, kto z tobą pójdzie. Najlepiej kogoś, kto cię jeszcze nie zna.
+6|Nie chcę, żeby zjadły cię potwory. Razem z ornamentem. Zwłaszcza tego drugiego bym nie przebolał.
+7|Oddaję ci mapę. Widzisz? Tak się robi: bierze się, a potem ODDAJE.
+8|Dzięki Adanosowi, jesteś! Myśleliśmy, że przepadłeś. Cronos zdążył już powiedzieć parę ciepłych słów. Odwołuję je.
+9|Ty wszedłeś w portal, a my za tobą. I byliśmy na miejscu od razu.
+10|Siedzimy tu już od kilku dni.
+11|Kiedy zniknąłeś, Nefarius próbował obliczyć, co się stało. Wyszło mu, że jesteś kałużą. Policzył jeszcze raz. Większą kałużą.
+12|No dobrze. Jesteś, suchy i w całości. Możesz zaczynać pracę.
+13|Kruk pisał w liście o świątyni. Chce wejść do środka.
+14|Jesteśmy pewni, że chodzi o świątynię Adanosa. Kruk chce ją zbezcześcić. Za Gomeza bezcześcił tylko cudze kolacje.
+15|Te trzęsienia ziemi to skutek bezbożnych czarów. Ktoś próbuje przełamać potężne zaklęcie. Głupio i na siłę. Wiem, jak to wygląda, mieliśmy kopiec.
+16|Bramy świątyni zamyka magia i to ona ożywia kamiennych strażników.
+17|Świątynia się broni. Musimy powstrzymać Kruka, zanim dotrze do sanktuarium.
+18|Może to nie on. Może ma jakiegoś maga renegata. Zawsze znajdzie się mag, który nie spyta, po co.
+19|Tak czy inaczej, MUSIMY temu zapobiec. Tym razem bez wysadzania.
+20|I jeszcze jedno. Kruk ma ze sobą wielu bandytów.
+21|Kiedy cię nie było, przyjęliśmy do Wodnego Kręgu kolejnego człowieka.
+22|Wysłaliśmy go na bagna. Nie wrócił. To był dobry chłopak. Za szybko się zgłosił.
+23|Myślimy, że bandyci atakują każdego, kto nie wygląda tak jak oni.
+24|Zdobądź ich zbroję.
+25|Podejdziesz wtedy pod sam obóz i nikt cię nie zaczepi. Z twarzy i tak pasujesz.
+26|Wczoraj w ruinach na wschodzie znaleźliśmy ciało rybaka.
+27|Chyba był z Khorinis. Obejrzyj je. Z szacunkiem i bez sprawdzania kieszeni.
+28|Doszliśmy do wielu wniosków. Do części z nich nawet zgodnie.
+29|Ziemia trzęsie się coraz mocniej. Jesteśmy blisko środka. Cronos twierdzi, że to nie on.
+30|Ci, którzy to zbudowali, mieli tu całe miasto. Odkryliśmy je. Było pod liśćmi.
+31|Coś jednak zniszczyło ich cywilizację.
+32|Możemy się tylko domyślać co. W mojej młodości winni zwykle byli Magowie Ognia.
+33|Zostaniemy i będziemy badać tę cywilizację.
+34|Ich stare zwoje pełne są tajemnic. Jeśli chcemy wiedzieć, co się tu stało, musimy je odczytać. Wszystkie. Bez kawałków zawiniętych w ser.
+35|A teraz musisz coś dla nas zrobić...
+36|Znajdź Kruka i nie pozwól mu zbezcześcić świątyni Adanosa.
+37|Jeśli nie da się inaczej... to TAK! W imię Adanosa! Mówię to bardzo spokojnie.
+38|Zbieraj wszystkie zapiski i relikty budowniczych, jakie znajdziesz, i przynoś nam. NAM. Nie do kuźni, nie do kupca i nie do miecza.
+39|Musimy wiedzieć, kim byli i co ich spotkało.
+40|Kiedy zrozumiemy, czego chce Kruk, będziemy mogli mu przeszkodzić.
+41|I znajdź sposób, żeby uwolnić niewolników.
+42|To nie jest łatwe zadanie. To twoja szansa, żebym znowu ci zaufał. Ostatnim razem kosztowało mnie to dziesięć lat zbierania rudy.
+43|Tak, jesteś gotów na dalszą naukę. Odsuńcie wszystko, co świeci.
+44|Wstąp do drugiego kręgu magii. Niech Adanos da ci mądrość. Resztę już sam sobie weźmiesz, jak zwykle.
+45|Tak, już czas. Wstąp do trzeciego kręgu magii.
+46|Możesz teraz rzucać nowe, silne zaklęcia. Używaj ich rozsądnie. Wiem, do kogo mówię, ale powiedzieć muszę.
+47|Już czas. Jesteś gotów wstąpić do czwartego kręgu magii.
+48|Twoje słowa i gesty mają teraz wielką moc. Nie drap się bez zastanowienia.
+49|Masz przywilej wstąpienia do piątego kręgu magii.
+50|Zaklęcia, których się teraz nauczysz, niszczą wszystko dookoła. Czyli nic się dla ciebie nie zmieni.
+51|Pamiętaj, jaką masz moc, i nie zachwycaj się sobą. Corristo się zachwycał. Potem oglądaliśmy Barierę od środka.
+52|To już nie moje zadanie.
+53|Szósty i ostatni krąg poznasz w klasztorze, Magu Ognia. Pozdrów tam Pyrokara. Chłodno.
+54|Za wcześnie. Wróć później.
+55|Niech Adanos ma cię w opiece. A nas przed tobą.
+56|Jesteś Magiem Ognia. Co na to powie Pyrokar? Żebyśmy znowu nie musieli tego załatwiać pięściami. To znaczy... modlitwą.
+57|Widzę, że mówisz poważnie. Zrobię to. Corristo przewróciłby się w grobie. Tym chętniej.
+58|Ale jeśli użyjesz tej wiedzy do złego, możesz na mnie więcej nie liczyć.
+59|Nie zawiedź mnie. Drugi raz. No dobrze, trzeci.
+60|Świątynia w tym mieście była kiedyś wielka i jasna.
+61|Wszyscy ją podziwiali i modlili się w niej do naszego boga, Adanosa.
+62|A potem Rademes, syn dowódcy Quarhodrona, zbezcześcił świątynię. Zawsze jest jeden taki, który musi dotknąć.
+63|Budowniczowie po kolei schodzili na złą drogę.
+64|Adanos im nie wybaczył. Zesłał na ten kraj karę. Mnie po kopcu też kusiło.
+65|Dlatego musimy zatrzymać Kruka. On chce wejść do tej świątyni, a czym to się kończy, już wiemy.
+66|Jak chcesz, synu. Oddaj mi tę broń. Zaskakujesz mnie. Dobrowolnie coś ODDAJESZ.
+67|Zatopię ją głęboko w morzu i nikogo już nie skrzywdzi.
+68|Pilnować jej będzie mądrość Adanosa. A nie Cronos.
+69|Szpon Beliara to broń inna niż wszystkie.
+70|Ma własną duszę i własną wolę. Czyli już więcej niż niejeden strażnik Gomeza.
+71|Ty ją zdobyłeś i ty jesteś jej panem.
+72|Jest teraz częścią ciebie i dopasuje się do tego, co umiesz.
+73|Ale sama z siebie tego nie zrobi.
+74|Tylko BELIAR może kazać jej ci służyć.
+75|Przekonać go można tylko modlitwą. Nie spodziewałem się, że kiedyś komuś to doradzę.
+76|Ale uważaj. Beliar jest podły.
+77|Jeśli go rozgniewasz, poczujesz to na własnej skórze. Widziałeś mnie po kopcu? On jest gorszy.
+78|Jeśli mi ją oddasz, dopilnuję, żeby nikt już jej nie użył. Na zawsze. Mam z tobą praktykę w żegnaniu się z cennymi rzeczami.
+79|Dobrze to przemyśl. Wiem, że to dla ciebie nowość.
+80|To zależy od ciebie. Zdobyłeś ją i jesteś jej panem.
+81|Ale mogę ci doradzić.
+82|Albo oddasz ją MNIE, a ja dopilnuję, żeby nie zrobiła więcej szkód...
+83|...albo przejmiesz jej moc i będziesz nią walczył. Rozładowywanie cudzych rzeczy masz opanowane.
+84|To zagadka, nad którą pracuję.
+85|Gdzieś za górami coś rozerwało porządek magii. Tym razem to NIE TY. Sprawdziłem dwa razy.
+86|Wygląda na to, że ktoś ze wszystkich sił łamie potężne zaklęcie.
+87|Boję się, że wkrótce zatrzęsie się cała wyspa.
+88|Pisma mówią, że Adanos zstąpił z nieba, żeby ukarać niewiernych i posłać ich do królestwa umarłych.
+89|W świętym gniewie kazał morzu zmyć budowniczych razem z miastem. Dlatego radzę nie drażnić nikogo, kto zajmuje się wodą.
+90|Bagno na wschodzie to to, co po tym zostało.
+91|Bardzo dobrze. Oby szczęśliwie wrócili do domu. Widzisz? Potrafisz też coś naprawić.
+92|I co powiedział?
+93|To w czym kłopot?
+94|Hm... Wiemy, że uczeni z tego miasta mieli na północy bibliotekę.
+95|Spisywali tam dokładnie wszystko, co się działo. Nawet rzeczy, o których my wolelibyśmy milczeć. Na przykład kamienie do Bariery.
+96|Może tam znajdziesz odpowiedzi na pytania Quarhodrona.
+97|Oszalałeś? Wynoś się stąd.
+98|Te krypty to nie miejsce dla niedzielnych poszukiwaczy przygód.
+99|Zaraz... Ja cię znam. Oczywiście, że znam. TY! TY SUKINSYNU!
+100|Nie myśl, że zapomnieliśmy, jak nas urządziłeś w Nowym Obozie. Mieliśmy plan. MIELIŚMY. I kopiec. MIELIŚMY.
+101|No nie! Kto ci dał prawo nas oceniać? Skąd wiemy, że by zadziałało? Bo jestem MAGIEM WODY!
+102|Gdybym nie miłował pokoju, ściągnąłbym ci na głowę gniew Adanosa. Miłuję. Ledwo.
+103|Co ty mówisz? Śniącego? Pokonałeś? MOIM kopcem?!
+104|Naprawdę? I myślisz, że „przepraszam” wystarczy? Dziesięć lat! Bryłka po bryłce!
+105|Wiesz ty, co zrobiłeś?
+106|Tak rozregulowałeś porządek magii, że usłyszą to aż w Khorinis. Mnie też usłyszeli. Bez magii.
+107|Ciesz się, że Bariery już nie ma, bo wrzuciłbym cię do środka osobiście.
+108|MILCZ!
+109|Czego ty chcesz, na Adanosa? Nie mamy już nic, co świeci!
+110|Oby jego dusza trafiła do królestwa Adanosa. Wysłałem go tam sam. Będę o tym pamiętał.
+111|Uważaj na siebie, synu. Nie chcę opłakiwać następnego.
+112|Lepiej mi go oddaj, zanim wpadnie w niepowołane ręce. Twoje jeszcze sprawdzam.
+113|Z Laresem? Naprawdę? To gdzie on jest?
+114|Co? Przysłał cię SAMEGO? Do mnie? CIEBIE? On to zrobił specjalnie.
+115|Dobrze! Jesteś nowy w naszym bractwie, zasługujesz na ten zaszczyt. Nie wierzę, że to powiedziałem.
+116|Ale czekam jeszcze na wieści od Vatrasa. Ruszamy, jak tylko przyjdą.
+117|Hmm. I oczywiście nie wytrzymałeś i ją otworzyłeś?
+118|Dla twojego dobra, obym nie żałował, że ci zaufałem. Mam z tym już pewne doświadczenie. Bryłkowe.
+119|Bardzo ciekawe. Vatras pisze o tobie dobrze. Zostawiłem go w mieście samego na zbyt długo.
+120|Weź pierścień. Spotkamy się przy portalu. Czekam tam na ciebie.
+121|Jeśli Nefarius ma rację, portal otworzy się, gdy włożysz tam pierścień. Jeśli nie ma, zdążymy się schylić.
+122|Dopóki Vatras nie da mi znaku, że można ci ufać, pierścień zostaje u mnie. W zaciśniętej ręce.
+123|Skąd to masz? Tylko nie mów, że od Laresa.
+124|Pewnie, że tak. Tylko martwi mnie, że w ogóle go trzymasz. On jeszcze działa?
+125|I co ja z tego miałem? Pusty kopiec! Nie myśl, że ci ufam.
+126|Jak to?
+127|Magii? Ciebie? Żebyś dokończył to, co zacząłeś?!
+128|Nie. Nie mam czasu na takie zabawy. Ani drugiego kopca.
+129|Zostajemy. Doprowadzimy świątynię do dawnej świetności.
+130|Te mury za długo stały w ruinie. Cronos już zamiata. Powiedziałem mu, że to starożytny rytuał.
+131|A ty, mój synu...
+132|Cieszę się, że się co do ciebie myliłem. Mówię to raz i bez świadków. Jesteś Strażnikiem Równowagi, nie ma wątpliwości.
+133|Bez twojej siły i odwagi wyspa by przepadła. Dziękujemy ci. Nawet kopiec ci wybaczam. Prawie cały.
+134|Zajmij się teraz tym, co ci zostało, i przywróć światu równowagę i pokój.
+135|Idź, Strażniku, i wypełnij swoje przeznaczenie. Będziemy się za ciebie modlić. Cronos pierwszy, bo nie wie, że wylosował.
+136|Na zachodzie mają obóz piraci.
+137|O ile wiem, handlują z bandytami.
+138|Nie sądzę, żeby cię zaatakowali. Swój pozna swego.
+139|Może ktoś od nich ci pomoże...
+140|Nazywał się Lance.
+141|Daleko chyba nie zaszedł.
+142|Dobrze. Powodzenia. Tylko się spiesz. Tak jak wtedy, kiedy wychodziłeś spod kopca.
+143|Kruk nie może dostać tego, czego chce.
+144|To do niego podobne. Ludzie Gomeza zawsze woleli, żeby kopał ktoś inny. Uwolnij więźniów.
+145|W tym grobie może być klucz do świątyni. Rozejrzyj się tam.
+146|To niedobrze. Musisz się spieszyć i usunąć Kruka.
+147|I co z nim?
+148|Co?! To TRAGEDIA! Czemu za nim nie poszedłeś?! Zwykle wchodzisz wszędzie, gdzie nie wolno!
+149|Masz jakieś wieści?
+150|Dam ci radę: nie lekceważ Kruka. Rozumiesz? Ja lekceważyłem ciebie i popatrz.
+151|Ziemia się uspokoiła, a ty żyjesz. Obie rzeczy mnie dziwią.
+152|Udało ci się?
+153|Więc już po wszystkim. Dzięki Adanosowi! I... no dobrze. Tobie też.
+154|Dobrze zrobiłeś, mój synu. Mamy u ciebie dług. Tylko nie wpadnij na pomysł, żeby odebrać go w rudzie.
+155|Odebrałeś sługom zła potężną broń i przywróciłeś równowagę w tej części świata.
+156|Kiedy przestało się trząść, ustaliliśmy, co dalej. Bez kłótni. No, prawie. Nefarius obraził się tylko raz.
+157|Weź Szpon Beliara. Ta broń jest przeznaczona dla ciebie.
+158|W twoich rękach może się stać naszym silnym sojusznikiem.
+159|Używaj jej mądrze, synu. Niech Adanos ci pomoże. Będzie miał co robić.
+160|My zostajemy tutaj i zadbamy, żeby świątynia odzyskała dawny blask.
+161|Tylko Myxir wyruszył do Khorinis, żeby wspomóc Vatrasa.
+162|Vatras za długo był tam sam. Wstyd mi było nawet do niego napisać. Teraz niech Myxir się tłumaczy.
+163|Wiemy o tym niewiele. Miejmy nadzieję, że zrozumiesz, do czego służą, kiedy już wejdziesz do świątyni.
+164|Naprawdę mi przykro, że nie umiem pomóc bardziej. Teraz wszystko zależy od ciebie. Sam nie wierzę, że to mówię i jestem spokojny.
+165|Bierz relikty i natychmiast idź do świątyni.
+166|Niech Adanos się nad nami zmiłuje.
+167|Może nie jest jeszcze za późno.
+168|Zapiski, które znaleźliśmy w ruinach, mają dziury. Częściowo od myszy.
+169|Ale piszą w nich o pięciu władcach miasta.
+170|Każdy miał jedną tabliczkę, znak swojej władzy.
+171|Te tabliczki powinny mi odpowiedzieć na parę pytań. Kamień przynajmniej nie kłamie. Chyba że to kamień ogniskujący... Nieważne.
+172|Widzę na tobie zbroję naszego bractwa.
+173|Widzę na palcu nasz tajny znak. Pierścień z akwamarynem.
+174|I widzę po oczach, że mówisz prawdę. Aż musiałem sprawdzić, czy to na pewno ty.
+175|Dobrze. Pozwalam ci do nas dołączyć. Cronos, zapisz to, zanim zmienię zdanie.
+176|Pamiętaj, że to wielka odpowiedzialność.
+177|I mam nadzieję, że będziesz jej godny. Nadziei miałem kiedyś cały kopiec.
+178|A skąd ja mam wiedzieć, że jesteś jednym z nas?
+179|Ten pierścień z akwamarynem należy do Laresa. Poznaję go, ma ślady od otwierania piwa.
+180|Chcesz mnie oszukać? Niczego innego się po tobie nie spodziewałem. Co za ulga.
+181|Dobrze, że jesteś. Mamy coś nowego. Cronos też już wie, więc wiedzą wszyscy.
+182|Zaginione miasto nazywało się Jarkendar. Rządziło nim razem 5 władców. Pięciu. My mieliśmy jedną Barierę we dwunastu i zobacz, jak wyszło.
+183|Każdy władca miał własny dom i tam trzymał swoje skarby.
+184|Kiedy będziesz szukał reliktów tej cywilizacji, szukaj też tych domów.
+185|Jeśli ich nie znajdziesz, to pewnie zniszczyła je zagłada miasta. Pamiętaj: zagłada, nie ty. Będę liczył kamienie.
+186|Ale jeśli stoją, są dla naszych badań bezcenne.
+187|Riordian badał, jak stały budynki w Jarkendarze.
+188|On ci powie, gdzie są te domy.
+189|Duch przemówił?
+190|Wiesz, jak wejść do świątyni?
+191|Na Adanosa! Jak mogliśmy być tacy ślepi?
+192|Przecież to było w dokumentach... Trzymałem na nich kubek.
+193|Tym mieczem może być tylko Szpon Beliara.
+194|Musimy jak najszybciej przejść komnaty i zdobyć tę broń.
+195|Wiem, że brama ma tylko utrudnić wejście. Taka krata przy kopcu, tylko z lepszą obsługą.
+196|W środku są trzy komnaty, które mają zatrzymać każdego intruza.
+197|Kluczem do nich są kolorowe relikty budowniczych.
+198|Jeśli zdobędziemy wszystkie i rozwiążemy zagadki, wejdziemy do sanktuarium.
+199|Nie wiem, czy Kruk rozgryzł tajemnice świątyni. Jeśli tak, mamy duży kłopot. My. Znowu.
+200|To samo zło. Beliar zrobił ten miecz własnymi rękami.
+201|Kto nim włada, ma w ręku zniszczenie.
+202|Im silniejszy właściciel, tym silniejszy Szpon.
+203|Oprze mu się tylko ktoś wielkiego ducha i mocnej wiary. Szukałem w pamięci kogoś takiego. Wyszło mi, że zostajesz ty. Biada nam.
+204|Teraz jasne, czemu budowniczowie odcięli tę dolinę od świata.
+205|Przynieśli to do swojego miasta i dali się mu uwieść.
+206|A potem ci pyszni głupcy pozabijali się nawzajem z chciwości. Dziesięć lat Kolonii, tylko szybciej.
+207|Na tym się nie skończyło. Gniew Adanosa przetoczył się po kraju i wszystko zabrało morze.
+208|Twórcy portalu dobrze zrobili, chowając to przed resztą świata. My zrobiliśmy odwrotnie: schowaliśmy się razem z tym.
+209|Tragiczny koniec takiej wspaniałej kultury.
+210|Rozumiesz teraz, jakie to ważne?
+211|Kruk to silny wojownik i oślepiła go żądza władzy.
+212|W jego ręku Szpon przyniesie tylko zniszczenie.
+213|Nie wolno mu go dostać. Inaczej będzie po nas.
+214|Takie tabliczki już mamy. Te na nic nam się nie przydadzą. Cronos, nie waż się podstawiać na nich garnków.
+215|Musi tam być coś więcej.
+216|Wygląda dobrze. Skąd to masz?
+217|To znak Quarhodrona, wielkiego wojownika i dowódcy.
+218|Jego syn, Rademes, doprowadził do zagłady całego miasta. Dzieci. Dlatego wybrałem magię.
+219|Phi! Założę się, że bandyci nie mają pojęcia, co mają w rękach. Tak jak pewien człowiek z moim kopcem.
+220|Ach! Tablica strażników umarłych. Tą przywołuje się duchy zmarłych. Nie czytaj na głos! Ani po cichu!
+221|Budowniczowie byli bardzo związani ze swoimi przodkami. My też, ale nasi przynajmniej leżą.
+222|Tu jest napisane, że w tym domu mieszkali kapłani miasta.
+223|Najwyższy kapłan nazywał się KHARDIMON. Tyle o nim wiemy. O mnie za tysiąc lat napiszą, że miał kopiec.
+224|To na pewno był dom uzdrowicieli.
+225|Mało o nich wiemy. Chyba zniknęli pierwsi. Mądrzy ludzie.
+226|To była biblioteka tego starego ludu.
+227|To pewnie tablica uczonych. Widzę ślad po kubku. Zawsze miałem o nich dobre zdanie.
+228|Bardzo dobrze. Coraz lepiej widzimy to miasto, ale jeszcze nie wszystko.
+229|W tej okolicy musi być ukrytych pięć takich kamiennych tablic.
+230|Znajdź je i przynieś do mnie.
+231|Weź to złoto, zasłużyłeś. Złoto. Rudy przy tobie nie wyjmuję.
+232|Mamy już wszystkie potrzebne relikty.
+233|Oddałeś nam wielką przysługę. Dziękujemy. Widzisz, jak ładnie wychodzi ci przynoszenie? Zostań przy tym.
+234|Teraz nasze badania mogą zrobić decydujący krok.
+235|Dobrze. Tylko się spiesz. Czas ucieka.
+236|Większość pism, które znaleźliśmy, napisał przywódca Kasty Uczonych.
+237|Dziwne tylko, że żadnego nie podpisał. Też bym nie podpisał, gdybym wiedział, jak to się skończy.
+238|Muszę pomyśleć... Nikt nie oddycha.
+239|Ciekawe, jak Kruk wszedł do świątyni...
+240|Co robił, zanim przeszedł przez portal?
+241|A jeszcze wcześniej?
+242|Właśnie!
+243|Rytuał...
+244|Tak! O to chodzi!
+245|Obawiam się, że Kruk zdobył moc strażników umarłych.
+246|O świątyni opowiedział mu duch!
+247|Idź do Myxira i powiedz mu o tym. Biegiem. To umiesz.
+248|Wyssałeś całą magię z NASZEJ RUDY i zniknąłeś! Bez słowa! Nawet Milten powiedział „przepraszam”! Zza drzwi!
+249|Dlaczego? No? Dlaczego?!
+250|To klucz do portalu.
+251|I nic więcej ci nie powiem. Ostatnio jak ci coś pokazałem, przestało świecić.
+252|Nie wierzę, żebyś oderwał od pracy kogokolwiek z magów, więc możesz przekazać jednemu z nich wiadomość ode mnie.
+253|Powiedz Riordianowi, że chcę z nim mówić.
+254|Jest w głębi krypty. Po drodze niczego nie dotykaj. NICZEGO.
+255|CO? Skąd o tym wiesz?! Kto...? LARES! Zabiję go! Spokojnie i w zgodzie z równowagą.
+256|Złamał nasze zasady. O Wodnym Kręgu się nie mówi. To jest JEDYNA zasada!
+257|Brak mi słów. Mogę ci ufać tylko wtedy, kiedy na ciebie patrzę. I kiedy masz puste ręce.
+258|Vatras? Świetnie! Ze wszystkich Magów Wody trafiłeś na jedynego, który cię NIE znał!
+259|Słuchaj uważnie, bo mówię cicho: żadnych głupot.
+260|Marnujesz mój czas. Idź sobie.
+261|Tobą zajmę się później. Mam to zapisane od dawna.
+262|Wyjdź stąd szybko, zanim coś ci się stanie. Coś zaczyna mi drgać w powiece.
+263|W tych salach są stare tajemnice. Niesamowite. I jeszcze NIEROZŁADOWANE.
+264|Te napisy i freski zostawiła bardzo stara cywilizacja.
+265|Wszystko w języku, którego nikt nie zna. Cronos mówi, że to przepis na zupę. Nie słuchamy Cronosa.
+266|Próbujemy ten język zrozumieć.

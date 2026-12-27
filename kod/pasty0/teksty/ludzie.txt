@@ -1,0 +1,53 @@
+# Khorinis w rozdziale 0: Bariera stoi, Śniący żyje, nikogo z Kolonii tu nie ma. Kwestie tylko w wersji z past.
+Maleth_Hallo_08_01|Widziałem, jak wyszedłeś spomiędzy gór. Tam nic nie ma. Tam jest tylko Bariera i dużo brzęczenia.
+Maleth_Hallo_08_03|Wzięlibyśmy cię za zbiega z Kolonii! Śmieszne, co? Stamtąd się nie wychodzi. No, śmiej się, bo się denerwuję.
+Vino_HALLO_05_01|Jak zwykle: roboty więcej, pieniędzy mniej. Kiedyś chociaż do Kolonii szło wino wozami. Teraz ktoś tam przerzucił się na ryż.
+Canthar_Hallo_09_04|Może nawet z Kolonii, zza Bariery. Tylko że stamtąd nikt nie wychodzi, więc kłamiesz lepiej ode mnie. Szanuję.
+Canthar_Again_09_05|Kupcy szepczą, że jesteś skazańcem zza Bariery. Skąd wiedzą? No przecież ja im szepnąłem.
+Hakon_Sperre_12_00|Precz, skazańcu! Canthar wszystko mi powiedział! Podobno za Barierą nosisz cały dobytek w kieszeniach, razem z łóżkiem!
+Jora_Sperre_08_00|Ty jesteś z Kolonii! Nic ci nie sprzedam! Tam się podobno płaci kamieniami i nikt nie umie ich policzyć!
+Zuris_Sperre_14_00|Skazaniec z Kolonii! Wynocha! Ostatni łysy z waszego bagna chciał mi zapłacić zielem i uśmiechem!
+Mil_310_Stadtwache_Paladine_EvilArmy_07_01|W Górniczej Dolinie? Przecież ona jest pod Barierą! Kto by tam wlazł liczyć armię? I czym byś wyszedł?
+Mil_310_Stadtwache_Paladine_YesDragons_07_01|Kłamco! Na dolinie stoi Bariera. Tam się wchodzi raz i nikt nie prosi o bilet powrotny!
+Mil_310_Stadtwache_Paladine_APaladin_07_01|Hm, możliwe. Dwóch stoi przy przełęczy i pilnuje, żeby Bariera nie uciekła.
+Lothar_FirstEXIT_01_05|Porządku pilnują tu królewscy paladyni! Przypłynęli po rudę, ale skoro Bariera stoi, to pilnują czegokolwiek.
+Andre_Add_08_06|Większość bandytów to zbiry, których nie zdążyliśmy zesłać za Barierę. Kolejka jest na dwa miesiące.
+PAL_298_Pass_09_01|Za bramą jest przełęcz, a za przełęczą Bariera. Świeci, buczy i nie wypuszcza. Dla niej nie trzeba by tu nikogo stawiać, a jednak stoję.
+VLK_1_LOCATION_01_02|Ale tanio nie jest. Drożej jest tylko za Barierą, tam podobno i za spacer się płaci dziesięć bryłek.
+VLK_1_STANDARD_01_01|Bariera stoi, a rudy coraz mniej. Podobno wysłali po nią czterdziestu strażników i wszyscy utknęli przy liczeniu.
+VLK_1_STANDARD_01_02|Onar nie śle nam zboża. A za Barierą, mówią, mają zupę z ryżu i chrząszcza w potrawce. Kto tu jest skazany, ja się pytam?
+VLK_1_STANDARD_01_03|Chodzi po mieście czarny mag. Spytałem o drogę do piekarza. Syknął, ale wskazał dobrze.
+VLK_17_STANDARD_17_03|Już wiem, chodzi o rudę! Stoją pod Barierą i czekają, aż sama wyjdzie. Statkiem przypłynęli, żeby postać!
+VLK_6_STANDARD_06_01|Bandytów jak mrówek, a to tylko ci, których nie zmieścili za Barierą! Strach pomyśleć, że tamci w środku mają już własne obozy i karczmę, która pływa.
+VLK_8_LOCATION_08_02|Na pokład cię nie wpuszczą. Pilnują go jak Gomez swoich portek, jeśli wierzyć strażnikom z konwoju.
+VLK_8_STANDARD_08_03|Mówią, że chcą tylko rudy na wojnę. A ruda siedzi za Barierą i ani myśli wychodzić.
+MIL_6_LOCATION_06_04|Nie bój się, to dobry człowiek. Przeważnie kończy się grzywną. Najgorszych wysyła za Barierę, ale tam ponoć nieźle karmią.
+MIL_6_STANDARD_06_01|Coraz więcej szumowin w mieście. Za Barierę ich nie nadążamy wrzucać, a tam na dole podobno jeden taki każdego wita pięścią i też już nie nadąża.
+BAU_1_PEOPLE_01_03|Najgorszy jest Sylvio. A porządnego dowódcy nie mają. Podobno jeden generał by się nadał, ale siedzi za Barierą i pilnuje ryżu.
+SLD_6_PEOPLE_06_01|Farma jest Onara. A dowódcy na razie nie mamy, tylko krzesło dla niego. Kto się na nim pierwszy położy, ten rządzi.
+SLD_6_PEOPLE_06_02|Czekamy na generała. Mówią, że najlepszy siedzi za Barierą, bo Król się na niego obraził, i dowodzi tam karczmą.
+SLD_6_PEOPLE_06_03|Jak wpadniesz w tarapaty, nikt ci nie pomoże. Ale popatrzymy wszyscy, tego możesz być pewien.
+SLD_7_PEOPLE_07_01|Szefa nie ma. Jest za to ośmiu zastępców i żaden nie wie czyich.
+SLD_7_PEOPLE_07_02|Jest Sylvio ze swoją bandą. Zjawił się pierwszy i do dziś uważa, że to osiągnięcie.
+SLD_7_PEOPLE_07_03|Mało ich, ale hałasu robią za stu. Raz zgłosili się nawet, że to oni napadli konwój na cieniostworach. Za Barierą. Nie wychodząc stąd.
+Bengar_PALADINE_10_03|Jedyni paladyni, jakich znam, to ci dwaj przy przełęczy. Stoją i pilnują Bariery. Jakby ją ktoś chciał ukraść.
+Bengar_PASS_10_01|Ano, przełęcz do Górniczej Doliny, koło wodospadów za pastwiskami. Tylko po co? Tam jest Bariera. Wejdziesz i zostaniesz, dadzą ci kilof.
+Bengar_PASS_10_02|Malaka zapytaj, chodził tam. Wrócił i powiedział, że buczy. Trzy dni o tym opowiadał, to jego największa przygoda.
+Bengar_ALLEIN_10_04|Codziennie coś stamtąd włazi mi na płaskowyż. Bariera ludzi zatrzymuje, a kretoszczura już nie! Kto to projektował?
+Gaan_HALLO_03_01|Ładnie, prawda? Po tamtej stronie przełęczy podobno też było ładnie. Łąka, kwiatki. A potem ktoś poczęstował wszystkich żelkami.
+Addon_Gaan_AufgabeBeimRing_03_02|Bariera stoi, brama zamknięta, dwóch paladynów. Ruch jest taki, że zacząłem zapisywać motyle.
+Gaan_JAGD_03_04|Jest coraz gorzej. Przyłażą tu całe tuziny. Podobno za Barierą ktoś biega i wybija wszystko przy drogach, to się wynoszą do nas.
+Malak_WASMACHSTDU_08_02|Ale przy przełęczy trzeba uważać. Jedna owca podeszła za blisko Bariery. Do dziś ma loki.
+Malak_PASS_08_01|Prowadzi do Górniczej Doliny, tej pod Barierą. Mieli zamknąć kopalnię, a zamknęli całą dolinę razem z magami. Do dziś się kłócą, kto mierzył.
+Malak_PASS_08_02|Raz w miesiącu idzie tamtędy karawana dla Kolonii. Wino, ser, czasem skazaniec. W drugą stronę jedzie ruda i skargi na ser.
+Malak_WARSTDUSCHONDA_08_02|Wygląda to tak, jakby pilnowali, żeby nic nie wyszło. A przecież od tego jest Bariera! Dostała pomocników.
+Malak_WARSTDUSCHONDA_08_03|Dolina to jedno wielkie więzienie. Kto tam wszedł, ten nie wraca. Za to podobno mieszka na drzewie i jest łysy.
+Malak_PALADINE_08_02|Poszedł tam niedawno cały oddział paladynów. Doszli do Bariery, zapukali i rozbili obóz. Czekają, aż ktoś otworzy.
+Malak_FLEEFROMPASS_08_01|Uciekłem od Bengara. Od strony przełęczy lezą takie rzeczy, że owce same stanęły w parach i wyszły.
+Randolph_Geschichte_06_01|Jestem z południowych wysp. Przypłynąłem, bo szukali ludzi do kopania rudy. W ogłoszeniu nie napisali, że na zawsze.
+Randolph_Geschichte_06_02|Na miejscu patrzę: Bariera! Pytam strażnika, jak się stamtąd wychodzi. Śmiał się tak długo, że zdążyłem odejść. Zostałem w porcie.
+Harad_Hallo_12_00|Czego? Kuję miecze dla paladynów. Oni czekają na rudę zza Bariery, a ja czekam na zapłatę. Zobaczymy, co wyjdzie pierwsze.
+NOV_3_STANDARD_03_03|Niedługo któryś z nas zostanie magiem. Podobno za Barierą magowie spadają z wież, to i miejsca się zwalniają.
+Vatras_GREET_05_02|Jestem Vatras, sługa Adanosa i strażnik równowagi. Moi bracia siedzą za Barierą i pilnują kopca. Twierdzą, że równo ułożony.
+Addon_Vatras_TellMe_Konkret_05_01|Bariera stoi, a i tak przybywa zagrożeń. Boję się myśleć, co będzie, kiedy moi bracia wreszcie ten swój kopiec podpalą.
+OUT_1_STANDARD_01_00|Bariera stoi, a bandytów i tak pełno! To po co ją stawiali? Ładnie świeci, ale owcy mi nie przypilnuje.

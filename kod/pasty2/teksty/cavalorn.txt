@@ -1,0 +1,91 @@
+1|Tak. Ogłuszyli mnie i zostawili goblinom na kolację. Gobliny popatrzyły i też nie chciały.
+2|To były strasznie ważne rzeczy. List i cała moja gotówka. Muszę to odzyskać.
+3|Ale sam tam nie pójdę. Tchórze, tylko że w kilku... W Kolonii przynajmniej było wiadomo, komu się płaci.
+4|Te świnie prawie nic mi nie zostawiły.
+5|Mogę ci dać nóż na wilki. Wystarczy? Mało używany. Nie komentuj.
+6|Mam jeszcze dwie mikstury leczące. Chcesz?
+7|Przespałeś cały ostatni tydzień?
+8|Mówię o tych szczurach z Kolonii. Rozleźli się po okolicy, łupią i mordują. A ja siedziałem za dwa chleby i kawał szynki.
+9|Cieszę się, że mnie nie zabili. Zagapiłem się i dostałem w głowę. Podkradli się. Do MNIE. Uczyłem pół Kolonii skradania.
+10|I teraz nie wiem, jak odzyskać swoje rzeczy.
+11|Czyli jeszcze stoi! A dach?
+12|I znalazłeś?
+13|Spryciula z ciebie, wiesz? Człowieka na sekundę zostawić z własną chatą.
+14|Masz ją przy sobie? Dam ci za nią 100 sztuk złota.
+15|Świetnie.
+16|Może być. Ruda to ruda.
+17|To mi ją przynieś! Inaczej sam będę musiał leźć po nią do tej przeklętej Górniczej Doliny.
+18|Kto mógł wiedzieć, że w Khorinis ruda jest tyle warta.
+19|W Kolonii za głupią bryłkę nie dostałbyś nawet miejsca do spania. A Bloodwyn i tak chciał dziesięć.
+20|W porcie za taką samą bryłkę można dostać w łeb. Świat jest większy, a ludzie ci sami.
+21|No i po sprawie. Ech. Trzeba było zostawić mnie w spokoju. Prosiłem tylko o ciszę.
+22|Wiedziałem, że można na ciebie liczyć. Dziękuję. Uczyłem cię w końcu.
+23|Zgoda. Masz.
+24|Prawdziwy z ciebie przyjaciel. Dziękuję.
+25|Było, minęło. Nie ma już Starego Obozu ani Nowego. Nie ma kto się obrażać.
+26|Kolonii też nie ma i każdy odpowiada za siebie.
+27|Większości z nas, dawnych skazańców, nikt nie ułaskawił.
+28|Mnie Magowie Wody załatwili ułaskawienie, więc chodzę, gdzie chcę. Za szynkę. Oficjalnie, z pieczęcią.
+29|Widzisz? Mówiłem, że mają go paladyni.
+30|Do diabła. Nie wiem, gdzie się chowają. Ubijesz jednego i zaraz są następni.
+31|Zaraz. Ja cię znam. To ty w Górniczej Dolinie ciągle brałeś ode mnie strzały! I skradałeś się jak wóz Fiska!
+32|Naprawdę? Hmm. Szkoda, że nie mogę iść z tobą, ale mam tu parę spraw.
+33|Jak tam dojdziesz, sprawdź, czy moja chata jeszcze stoi, dobrze? Chciałbym kiedyś wrócić. Tam było cicho.
+34|O, pamiętasz mnie. No tak, razem przeszliśmy tę przeklętą Kolonię.
+35|Dokąd idziesz?
+36|O, też do miasta.
+37|Straż mogłaby ci robić kłopoty. Pełno tu bandytów i nie każdego teraz wpuszczają. A ty, bez obrazy, wyglądasz.
+38|Parę dni temu przechodził tędy jeden ze starych Psioników z Górniczej Doliny. Mówił, że wchodzi do Khorinis i wychodzi, kiedy chce. Uśmiechał się przy tym do drzewa.
+39|Poszedł do doliny pod tą dużą wieżą. Gdzieś koło wodospadu musi być przejście.
+40|Może z nim pogadaj.
+41|Nie chcesz mówić, to nie. Lubię ludzi, którzy nie gadają.
+42|Daj spokój! Uczyłem cię łucznictwa i skradania w mojej chatce koło Starego Obozu! Dach przeciekał, stałeś w kałuży. Przypominasz sobie?
+43|Możesz. Wyglądasz, jakby cię trzy tygodnie suszyli pod kamieniem, ale miecz trzymasz za właściwy koniec.
+44|No cóż. Chyba muszę się zgodzić. Nie mam dużo czasu.
+45|Dobra, słuchaj. Tą ścieżką w dół jest jedna z tych brudnych dziur, w których siedzą bandyci.
+46|To oni ukradli mi rzeczy.
+47|Powiedz, jak będziesz gotów. Pójdziemy po te szczury!
+48|Cieni? Odkąd padła Bariera, Cieni już nie ma. Zostały zwykłe cienie i przynajmniej nic nie chcą.
+49|Kiedy można było wyjść z Górniczej Doliny, nikt nie miał po co zostawać. Ja miałem chatę, ale dach w końcu wygrał.
+50|Teraz pracuję dla Magów Wody. Należę do Wodnego Kręgu.
+51|Mają wielki plan. Chodzi o taką część wyspy, której nikt jeszcze nie zbadał.
+52|Więcej ci nie powiem. Porozmawiaj z Vatrasem w Khorinis.
+53|Dobra. Tylko mnie osłaniaj, jasne? Ja mam łuk, ty masz... zapał.
+54|A teraz będą mieli paskudną niespodziankę.
+55|Witaj w Kręgu, przyjacielu. Nauczyłem go wszystkiego, co umie. No, prawie. Hałasuje sam z siebie.
+56|Aż tak widać? Tak, Magowie Wody kazali mi szukać zaginionych ornamentów. Wreszcie coś, co nie ucieka.
+57|To należysz do Wodnego Kręgu?
+58|To dobrze. Czyli nie muszę tego robić sam.
+59|Znam miejsce, w którym coś powinno być.
+60|Ten kamienny krąg może być jedną z budowli, które opisał Nefarius.
+61|Trzeba tylko znaleźć mechanizm.
+62|Nie wolno mi o tym mówić. I tak już powiedziałem za dużo.
+63|Mogę cię tylko wysłać do Vatrasa. On zastępuje w Khorinis pozostałych Magów Wody.
+64|Najlepiej pogadaj z nim i powiedz, że jesteś ode mnie.
+65|Może przyjmie cię do Kręgu. Bardzo potrzebujemy dobrych ludzi... Cichych też, ale nie bądźmy wybredni.
+66|Pewnie. Co chcesz wiedzieć?
+67|Od razu lepiej. Dużo już umiesz, ale zawsze jest co poprawić. Dach też poprawiałem w kółko.
+68|Miękko na stopach, wtedy podejdziesz blisko i nikt cię nie usłyszy. Mówiłem ci to już w Kolonii. Tupałeś i wtedy.
+69|Czyli wieśniacy Lobarta mówili prawdę.
+70|Twierdzili, że ktoś już kręcił się przy tych kamieniach.
+71|I nagle nie wiadomo skąd wyszedł kamienny strażnik i na nich ruszył.
+72|Farmerzy wezwali straż, straż wezwała paladynów, a paladyni przyszli i rozbili potwora.
+73|Przeszukałem już wszystko dookoła. Jeśli był tu ornament, to mają go teraz paladyni.
+74|Dobrze.
+75|Nie mam na to czasu. Musisz iść ty. Zresztą mnie w górnym mieście pytają, czyja to szynka.
+76|Idę do miasta. Spotkamy się u Vatrasa.
+77|Przynajmniej mogę zrobić, co do mnie należy. I tak straciłem już dużo czasu.
+78|Ech. Muszę iść do miasta, a potem...
+79|Tylko nie wiem, jak ze wszystkim zdążyć.
+80|Hmm. Czemu nie. Możesz zanieść do miasta list.
+81|A ja w tym czasie pozbieram sobie sprzęt.
+82|List ma pewnie w kieszeni jeden z tych bandytów.
+83|Zanieś go do miasta i daj Vatrasowi, Magowi Wody. Znajdziesz go w świątyni Adanosa. Całymi dniami tam naucza. Długo. Weź coś do siedzenia.
+84|Powiedz mu, że nie zdążyłem na czas.
+85|A jak zapyta, gdzie jestem, to powiedz, że już idę na miejsce spotkania, dobrze?
+86|Aha, i jeszcze jedno: kup od jakiegoś wieśniaka porządne ubranie.
+87|Inaczej wezmą cię za bandytę. Masz tu parę monet.
+88|Utknąłem. Gdyby nie ci przeklęci bandyci, już dawno by mnie tu nie było. I byłoby cicho.
+89|Pewnie. Przecież wiesz. Oj chłopie, nieźle cię przeczołgali.
+90|Nic nie pamiętasz, co? A tyle strzał na ciebie poszło.
+91|Mam nadzieję, że niedługo ją zobaczę. Przykryj coś, gdyby padało.

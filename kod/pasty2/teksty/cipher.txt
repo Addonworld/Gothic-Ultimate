@@ -1,0 +1,61 @@
+1|No to chodźmy!
+2|Powiedz tylko kiedy!
+3|Do ataku! Za firmę!
+4|Już go słyszę. Musimy uważać!
+5|No dalej, zobaczmy, czy da się go podejść.
+6|Siedzę tu już jakiś czas i czekam na dobry moment.
+7|Gdzieś tu jest smok. Odkąd się pojawił, zrobiło się tu ohydne bagno. A nawet ziela nie rośnie. Bagno bez ziela! Marnotrawstwo.
+8|Dobrze pamiętam, jak chodziło się tędy suchą nogą...
+9|Teraz sam bym tu nie wszedł.
+10|No, jest jeszcze Rod. Ale Rod uciekłby przed jednym chrząszczem. Z wizytą u chrząszcza byśmy go nie wysłali.
+11|A ty? Na spacer tu nie przyszedłeś, co? To chodźmy tam razem.
+12|Jak wolisz. Czyli pomyliłem się co do ciebie!
+13|To dobrze. Wreszcie się stąd ruszę. Ten smród jest nie do wytrzymania, a paliłem już wszystko. Powiedz tylko kiedy!
+14|Cholera, nie żyje?
+15|O rany, ale w dechę, koleś!
+16|Bagno zaczyna się za następnym zakrętem. Najlepiej iść prosto.
+17|Albo zajrzyj w tamten korytarz, żeby żadna bestia nie zaszła nas od tyłu. Co wolisz?
+18|Nie mam pojęcia. Serio, nie myślałem o tym. Myślałem, że nie dożyjemy. W każdym razie ty możesz wrócić do Khorinis jako bohater.
+19|Założę się, że da się na tym zarobić. Smok w porcjach. Pomyśl o tym.
+20|Kto? Bodo, tak?
+21|A to bydlak! Gdzie on jest?
+22|GDZIE ON JEST!?!
+23|SKASUJĘ GNOJKA!
+24|Taak, przyjemne to było. Lepsze niż skręt. No, prawie.
+25|Ten mały żebrak nie ma czego szukać w mojej skrzyni! Od okradania jesteśmy MY!
+26|Kiedyś przyłapię go, jak pali moje ziele.
+27|Wtedy znajdę spokojne miejsce i dam mu taką lekcję, że zapamięta.
+28|Jak spiorę go tutaj, na środku podwórka, to zobaczą wieśniacy i nie wypłacę się z grzywien.
+29|To proste. Chłopów nie wolno ruszać, bo Lee każe nam za to słono płacić. Onar tak to wymyślił. W Kolonii nie było grzywien. W Kolonii było pięknie.
+30|Im więcej świadków, tym większy smród. A im większy smród, tym drożej.
+31|Więc zrobię to po cichu...
+32|Święte słowa. Śmierdzi tu jak w rzeźni. Wszędzie martwe zwierzęta i zgniłe drzewa. Silas miał w karczmie podobnie, ale nalewał.
+33|Hej, czy ja cię skądś nie znam?
+34|W Kolonii handlowałem bagiennym zielem, pamiętasz? Tylko poważne ilości!
+35|Moja paczka! Przyniosłeś moją paczkę! Świat znowu ma sens.
+36|Na pewno na ciebie zagłosuję...
+37|Ach! Mój człowiek!
+38|Masz mój głos.
+39|To wszystko? Tyle to ja wypalam przed śniadaniem!
+40|Musi być co najmniej 10 skrętów. Mówiłem: poważne ilości.
+41|Tak czy inaczej, mój głos już masz.
+42|A niech mnie! Skąd to masz?
+43|Zresztą nieważne. Porządny z ciebie gość.
+44|Masz, to twoja nagroda. Miłych snów!
+45|Najpierw daj mi sobie skręcić...
+46|Jasne. Częstuj się. Za pieniądze.
+47|Ziela akurat nie mam. Dalej boli. Chcesz coś innego?
+48|Ech, nie pytaj.
+49|Przytaszczyłem z Kolonii wielką paczkę bagiennego ziela. Bariera spada, ludzie łapią złoto, miecze, dzieci. Ja złapałem paczkę.
+50|Wielu najemników lubi sobie czasem zapalić, więc odłożyłem mały majątek.
+51|I jakiś gnojek ukradł mi ze skrzyni wszystko! MNIE! Okradł ZŁODZIEJA!
+52|Jestem prawie pewien, że to Bodo. Śpi ze mną w pokoju i ciągle szczerzy się jak idiota... Z niczego tak się nie da.
+53|Do ludzi LEE?! Jak tak dalej pójdzie, to niedługo nie będą jego.
+54|Lee zawsze był spokojny. W Kolonii też.
+55|Ale teraz to przesada. Chce tu siedzieć i czekać, aż paladyni zdechną z głodu.
+56|Sylvio mówi, żeby oskubać parę małych farm za miastem.
+57|Moim zdaniem to dobra odmiana. Znowu trochę piachu w tryby. Tylko czyjeś inne.
+58|Na razie większość z nas zbija bąki. I co, dalej chcesz do nas?
+59|A wiesz, że nad każdym nowym głosujemy?
+60|No bo widzisz, dawno nie miałem co palić. Przynieś mi trochę bagiennego ziela i mój głos jest twój. Demokracja.
+61|Gdzieś na pewno można go trochę nazbierać.

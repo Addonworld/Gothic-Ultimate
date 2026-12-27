@@ -1,0 +1,143 @@
+1|Wszystkie?! Naprawdę wszystkie? To mamy nadzieję! Zapiszę sobie, bo dawno nie mieliśmy. Teraz trzeba już tylko uderzyć w samo serce Zła.
+2|Jeśli i to ci się uda, wygraliśmy. My, czyli ty. Ja zabezpieczałem tyły.
+3|No a kto? Ja mam drzwi.
+4|Nie ma czasu do stracenia. Leć. Ja dopilnuję, żeby nikt tędy nie poleciał za tobą.
+5|Gorn? Dobrze zniósł więzienie. Więzienie jego gorzej.
+6|Musiałem trochę okłamać Garonda. Powiedziałem, że Gorn jest niegroźny. W tym momencie coś w lochu pękło, ale Garond już podpisał.
+7|Tylko niech to zostanie między nami. Mag nie kłamie. Mag przedstawia wydarzenia w innej kolejności.
+8|W każdym razie poszedł do Lee, sprawdzić, co słychać na farmie. Słychać teraz jego.
+9|Jak go znam, odrabia dni postu. Spiżarnia najemników pewnie już ogłosiła odwrót.
+10|Gorn został. Nie udało się. Nie chcę o tym mówić przy drzwiach.
+11|Diego mruczał coś o wyrównaniu rachunków. Nie dopytywałem, bo sam mu jestem winien za dwa wina.
+12|Pewnie wrócił do miasta. Znasz go: gdzie są pieniądze, tam i on, a po chwili już tylko on.
+13|Diego nie miał szczęścia. Bariera padła, a jego zatrzymała na zawsze. To on wziął mnie w lochu pod opiekę, wiesz?
+14|W porządku. Oto klucz. Wreszcie ktoś, kogo wolno mi wpuścić! Czekaj, poprawię rękawy. Proszę wejść.
+15|Nie mogę cię wpuścić! Znam cię, lubię cię, ale stoję tu właśnie po to, żeby nie wpuszczać. Rada by mnie zjadła.
+16|Bez zgody przełożonych nie wejdziesz. Przepraszam. Ćwiczyłem to zdanie na wielu ludziach, na tobie najtrudniej.
+17|Przykro mi. Pyrokar urwałby mi głowę. Corristo tylko krzyczał, tu są bardziej nowocześni.
+18|Pokaż. Zaadresowany do właściwej osoby? Raz przyjąłem list do niewłaściwej i zjechałem po schodach.
+19|No dobrze. To klucz, a to klasztor. Pyrokar siedzi w świątyni. Jakby pytał, kto cię wpuścił, to długo się opierałem.
+20|Nie wierzę... Ty? Paladynem? Oni wiedzą, co ty robiłeś z cudzymi skrzyniami?
+21|Ho, ho! Z tobą po naszej stronie armia Beliara może sama zacząć się cofać. Doradzę im, jak to robić z godnością.
+22|Kto położył Śniącego, temu garstka orków niestraszna. Mnie straszna, ale ja jestem ostrożny.
+23|Wiem, wiem. Ale i tak dobrze, że jesteś po naszej stronie. Po drugiej stawałbym jeszcze dalej.
+24|Co robisz w klasztorze? Nie mów, zgadnę. Nauki u Magów Ognia? Drzwi masz szukać? Drzwi są zajęte.
+25|Wiedziałem! Idź do Marduka, on zajmuje się paladynami. Stoi przed kaplicą. Dobry człowiek, umie stać.
+26|Czyli plotki nie kłamały.
+27|Że poszedłeś do łowców smoków. Mówił o tym każdy, kto tu wchodził. A ja ich wszystkich wpuszczam, więc wiem.
+28|Wolałbym cię widzieć w szacie albo w zbroi paladyna. Ale przynajmniej bijesz tych, co trzeba.
+29|Oczywiście, że się cieszę! Tak wyglądam, kiedy się cieszę. Orkowie na twój widok też się ucieszą, tylko krócej.
+30|Wiem, ale orkowie dalej są groźni. Raz przede mną pobiegli. To znaczy ja przed nimi. Kierunek ten sam.
+31|Ty pokonałeś Śniącego. Ja w tym czasie pilnowałem, żeby nikt obcy nie wszedł. Każdy miał swoją część.
+32|Gdybym wiedział, gdzie jest Pedro, myślisz, że bym tu stał? No dobrze, stałbym. Ale z miną.
+33|Zapłaci za to świętokradztwo! Przeszedł przez MOJE drzwi! Powiedział „dobranoc”, a ja mu odpowiedziałem! Oby Oko dało się odzyskać!
+34|Znajdź go i odzyskaj święte Oko Innosa! Sam bym pobiegł, ale jak odejdę, to ukradną nam jeszcze drzwi.
+35|Nie wiem, kim są te zakapturzone postacie. Ale kto w upał chodzi w kapturze, ten coś ukrywa. Albo łysinę, jak Bractwo.
+36|Nie wchodź im w drogę. Ja mam do nich tak złe przeczucia, że aż przestałem mieć inne.
+37|To ja powinienem pytać. Tu się wszyscy martwią, każdy w swoim kącie. Mój jest przy drzwiach, więc martwię się w przeciągu.
+38|Rada próbuje odgadnąć, co zrobi wróg. Siedzą nad tym od rana. Zgadli na razie, że nic dobrego.
+39|Coraz częściej słychać o orkach, i to poza Doliną. Ja już kiedyś słyszałem orków. Miałem wtedy bardzo dobry czas do Khorinis.
+40|Nie podoba mi się to. Boję się, że zostało mało czasu. A na bramie zawsze się wydawało, że jest go za dużo.
+41|Jakiś wieśniak widział koło zagrody łuskowate stwory. Pytał, czy to nasi. Powiedziałem, że nie prowadzimy takich.
+42|Nie wiem już, co myśleć. Wróg szykuje kolejne uderzenie, to pewne. Sprawdziłem zasuwę. Dwa razy.
+43|Znowu mówią o opętanych. To rośnie szybciej, niż ktokolwiek tu przewidział. Po zamku nauczyłem się nie czekać, aż ktoś przewidzi.
+44|Jest źle. Cała nadzieja w Innosie. I w zasuwie.
+45|To ruszajmy! Naprawdę, tym razem mówię „ruszajmy” i mam na myśli do przodu! Druga taka szansa się nie trafi.
+46|A Diego? Zapytaj go, na pewno popłynie. Powie, że nie, a potem zapyta, ile miejsc ma ładownia.
+47|A Gorn? Podobno wrócił z Doliny. Porozmawiaj z nim, tylko stań tak, żeby nie dosięgnął pleców.
+48|I nie zapomnij o Lesterze! Gdybyś go nie wyciągnął z tamtej kotliny, siedziałby tam do dziś i mówił, że bez różnicy.
+49|Ja też się przydam. Pomogę ci z magiczną mocą i z runami. I każdy statek ma jakieś drzwi. Kiedy ruszamy?
+50|Rozumiem. Zawsze możesz na mnie liczyć. Wiesz, gdzie stoję. Wszyscy wiedzą, gdzie stoję.
+51|Powodzenia! Niech Innos ma was w opiece. A ja będę miał na oku wejście.
+52|Na mnie możesz liczyć zawsze. Będę tutaj. Dokładnie tutaj, w tym miejscu, widać nawet wydeptane.
+53|W porządku. Będę przed czasem. Kto stał na tylu wartach, ten się nie spóźnia, najwyżej przysypia.
+54|Trudno. Sam wiesz, kto ci potrzebny. Gdybyś zmienił zdanie, to klasztor, brama, po lewej. Ja.
+55|Masz więcej mocy niż ja i pół Rady. Niczego cię już nie nauczę. Cieszę się. Naprawdę. Tak wygląda, jak się cieszę.
+56|Głupie pytanie! Przemknąłem przez przełęcz i prosto do klasztoru. W tym kierunku zawsze byłem szybki.
+57|Koło paru bestii trudno było przejść. Ale mam na nie sposób: bać się wcześniej niż one zaczną. Poszło łatwiej, niż myślałem.
+58|Podobno długo siedziałeś w klasztornych podziemiach. Mnie wpuszczają tylko pod drzwi. I co tam jest? Powiedz, że nie następne drzwi.
+59|Potrzebujesz MNIE? Nie do pilnowania? To zaszczyt. Chodźmy, zanim ktoś mi każe tu zostać.
+60|To widzimy się na przystani. Zostawiam bramę. Pierwszy raz w życiu ją zostawiam. Nie oglądam się.
+61|Nie masz drugiego kręgu magii. Nic ci nie pokażę. U Corrista za samo pytanie byłyby trzy schody w dół.
+62|Porozmawiaj z Jorgenem, był żeglarzem. Jest w klasztorze i zamiata. Morze miało fale, a on ma nowicjuszy.
+63|Jak on nie pomoże, pytaj w mieście albo na farmach. Jacyś żeglarze muszą być. To jednak wyspa.
+64|Ja bym zapytał Lee albo ludzi na przystani w Khorinis. Tam jest woda, to i kapitan się może trafić.
+65|Paladyni przyjechali po magiczną rudę. Jak najwięcej, jak najszybciej. Skądś to znam, tylko tamci mieli gorsze zbroje.
+66|A że z góry są smoki, a dookoła orkowie, to idzie im średnio. Mówię „średnio”, żeby nie siać paniki.
+67|Nie, na Innosa. Coś tu jest. Coś mrocznego i bardzo złego. Włosy mi stają, a to nie jest ten zwykły strach. Zwykły znam.
+68|Za Śniącego zapłaciliśmy dużo. Kopacze zawsze mówili, że Bariera była źle wymyślona. Dziś bym ją chętnie postawił z powrotem.
+69|Jak to przeżyjemy, będziemy mogli mówić o szczęściu. Ja już raz przeżyłem ten zamek. Stałem na dworze.
+70|Wyposażenie? Mam drzwi, wartę i zapas tłumaczeń. Mogę ci dać kamień runiczny, jeśli chcesz.
+71|Ile rudy? Ani bryłki! Od górników nie ma wieści. Piszemy do nich, a goniec też nie wraca. Oszczędny system.
+72|Nie zdziwiłbym się, gdyby już nie żyli. A do tego smoki i horda orków. Zgłaszałem to Garondowi. Powiedział „wiem” i zamknął okno.
+73|Cała ta wyprawa to jedna wielka porażka! Strategicznie nazywamy to „utrzymywaniem pozycji”.
+74|Dobra robota! Podłoga aż się zatrzęsła, więc wiedziałem, że idzie. Zastanówmy się, co dalej.
+75|To nie takie proste! Gorn jest skazańcem. Stawiał opór. On twierdzi, że tylko się witał.
+76|Jak dobrze pójdzie, Garond wyznaczy grzywnę, my zapłacimy i Gorn wyjdzie. Mam nadzieję, że drzwiami.
+77|Daj znać, jak się czegoś dowiesz. Ja tu będę. Zamek w oblężeniu, a mnie i tak nikt nie zmienia.
+78|Kogo ja widzę! Bohater zza Bariery! Wchodź, proszę! To znaczy, już jesteś w środku. Znowu mi ktoś przeszedł.
+79|Dużo zapomniałeś... Zazdroszczę. To zostawmy, co było, i zajmijmy się tym, co jest.
+80|Chociaż to, co jest, też najchętniej bym zapomniał.
+81|Gorn i Diego daleko nie uszli. Paladyni złapali ich w Dolinie. Diego negocjował, Gorn też, tylko pięściami.
+82|Uciekł jedynie Lester. Nie wiem, gdzie jest. On pewnie też nie wie.
+83|U Xardasa? No, chociaż jedna dobra wiadomość. Mam nadzieję, że niczego tam nie podpalił.
+84|A ja dla ciebie dobrych nie mam. Szukałem jednej od rana, żeby było od czego zacząć.
+85|Przeszedłeś przez piekło, co? Ja tylko obok, a do dziś mi się śni.
+86|A Gorna, Diega i Lestera pamiętasz? Kotlina, ryżówka, moje wino? Śmialiście się ze mnie.
+87|Znowu. Po upadku Bariery wróciłem do klasztoru Magów Ognia. Postawili mnie na bramie. Poczułem się jak w domu.
+88|Potem paladyni szykowali się do Doliny i ktoś powiedział: „Milten zna teren”. Znałem głównie drogę ucieczki, ale nie zdążyłem dopowiedzieć.
+89|I Rada wysłała mnie jako magiczne wsparcie całej wyprawy. Cały dwór. Jeden mag. Jedna lodowa lanca.
+90|Nauczę cię paru zaklęć z drugiego kręgu albo powiększę ci trochę moc. Lodową lancę umiem najlepiej, zaczynałem od lodu do starki.
+91|Jak chcesz zwiększyć moc, to pomogę. Usiądź, oddychaj, a jak coś zaiskrzy, to uciekamy. Strategicznie.
+92|Ty masz już mocy więcej niż ja. Powinieneś mnie uczyć. Nie, nie teraz. Pilnuję.
+93|Więcej złota... Diego by wiedział. Zna każdą monetę w okolicy z imienia. Tylko że go nie ma.
+94|A może Gorn coś odłożył? Wiem, jak to brzmi. Ale raz odłożył kość na później, więc umie.
+95|Czekaj, napiszę do niego list. Dużymi literami. Przemyć mu go jakoś do lochu, byle nie w jedzeniu, bo zje.
+96|Miałem badać czystość rudy. Rudy nie ma, więc jest bardzo czysta.
+97|Na razie bawię się w alchemika. Wybuchło tylko raz. Garond myślał, że to smok, i przez chwilę było prawie normalnie.
+98|Wracam do klasztoru. Trochę jeszcze poczekam, ale skoro Gorn jest wolny, to pójdę z nim. On przodem.
+99|Pyrokar musi wiedzieć, co się tu dzieje. Napisałem mu trzy wersje. Prawdziwą zostawiłem na koniec.
+100|Oby tylko Lord Hagen zrozumiał, jak jest źle. Jeden mur już przy mnie padł. Nie chcę patrzeć, jak orkowie przechodzą przełęcz.
+101|Tysiąc! Niezła sumka. Mogę dorzucić dwieście pięćdziesiąt. Zbierałem na własny pokój bez drzwi.
+102|Bez drugiego kręgu magii nic z tego. Zasady to zasady. Raz jedną złamałem i Corristo złamał o mnie laskę.
+103|Przy DAWNEJ południowej bramie. Smok zrobił z niej podjazd. Stało tam dwóch strażników. Też już dawnych.
+104|To blisko orkowego tarana. Brama była na prawo od niego. Patrząc od nas. Od orków nie patrz.
+105|Łatwo nie będzie. Uważaj na siebie i się pospiesz! Ja ci będę machał z muru. Nisko, żeby nikt nie zobaczył.
+106|Gorn siedzi w lochu. Stawiał opór paladynom. Było ich sześciu, więc się rozluźnił i przegrał.
+107|A Diega wzięli do kopania. Diega! Porozmawiaj z paladynem Parcivalem, on dobierał ludzi. Widać, że nie znał Diega.
+108|Właściwie powinien to zrobić któryś z nauczycieli zakonu. Z papierem, świecami i chórem...
+109|...ale tu jest smok na dachu, więc zrobimy wyjątek.
+110|Nie wiem, czy pamiętam całą formułkę. Mnie Corristo mówił ją z góry schodów, a ja byłem już na dole.
+111|„Oto wkraczasz w drugi krąg magii. Eee... Magia wskaże ci drogę, a twoje czyny...” Coś o prowadzeniu. I nie dotykać świeczników.
+112|Rozumiesz, o co chodzi. Gratuluję. Jak ktoś spyta, to był też chór.
+113|Od takich rzeczy jest Pyrokar. Ja nawet nie otwieram książek, które oddychają.
+114|Przykro mi, za mało wiem. A to, co wiem, każe mi odsunąć się o krok. Już się odsunąłem.
+115|Niewiele. Podobno jakiś alchemik zrobił z nich potężną miksturę. Podobno przeżył.
+116|Przepisu nie znam. Znam przepis na lód. Bierzesz wodę i się boisz.
+117|Święta prawda. Tylko ognisko większe. Ciekawe, czy i tym razem ci się uda.
+118|Wyjść cało, kiedy dookoła wszystko się wali. Ja mam na to metodę, ale ty nigdy nie lubiłeś cofać się pierwszy.
+119|PEDRO?! Tutaj?! Przeszedł mi przez bramę i dopłynął aż tu? Niech go szlag. Powiedział mi „dobranoc”!
+120|Nie myślałem, że taka z niego twarda sztuka. W klasztorze bał się zamiatać w piwnicy.
+121|Nie żyje? No to pokój jego duszy. Tęsknić nie będę. Ale chciałem mu powiedzieć jedno zdanie. Przygotowałem.
+122|Mam z nim rachunki. Przez niego tydzień stałem na bramie z tabliczką „pytaj, kto wchodzi”.
+123|Radę? Ode mnie? To miłe, zwykle proszą, żebym się odsunął. Jest jedna rzecz, która nie daje mi spać.
+124|Masz przy sobie Oko Innosa?
+125|Przepraszam, głupie pytanie. Trochę się denerwuję. Od wczoraj. No dobrze, od urodzenia.
+126|Jak można być tak... Nie masz?! A co zrobisz, jak spotkasz smoka? Przedstawisz się?!
+127|Ty się nic nie zmieniłeś! Mamy tu pracownię alchemiczną, amulet można naładować na miejscu! NA MIEJSCU!
+128|Wiesz co, teraz rozumiem Corrista. Brzmię jak on. Obyśmy za twoją głowę nie zapłacili wszyscy swoimi.
+129|Coś jeszcze mam. Część się nawet nie pieni.
+130|Zrobię, co mogę. Krótko to potrwa, ale zrobię.
+131|Pomogę, ale jest warunek: orkowie zostają tam, gdzie są. Ja też. Między nami powinno być dużo miejsca.
+132|W porządku. Czego ci trzeba?
+133|Niech Innos wskazuje ci drogę. Tę do przodu, tę drugą znam ja.
+134|Niech światło Innosa rozświetla ci drogę. Uwaga na próg.
+135|To nie moja specjalność, ale damy radę. Ostatnio przy runach straciłem tylko brwi.
+136|Jeszcze nie jesteś gotów. Zdobądź wyższe kręgi, wtedy ci pomogę. Ja też się wtedy może czegoś dowiem.
+137|Powiedz mi, jak ty to robisz? Ja się pół drogi trzymałem relingu.
+138|Czy my kiedyś odpoczniemy? Innos świadkiem, że zasłużyliśmy. Ja bym usiadł. Nie stanął. Usiadł.
+139|Myślałem o własnej akademii. Uczyłbym wiary i jednego porządnego zaklęcia. I na bramie nikt by nie stał. Ale kto wie, co będzie.
+140|Nigdy nie żałowałem, że zostałem Magiem Ognia. Nawet tamtego dnia w zamku. Ktoś musi o nich pamiętać. A ty żałujesz?
+141|Jak zwykle wylewny. Uratowałeś ŚWIAT! Gorn za mniejsze rzeczy tańczył na stole! Dwóch stołach!
+142|Ech, marudo. Idź się wyspać. Tym razem ja popilnuję, i pierwszy raz sam się zgłaszam.
+143|Powiedz kapitanowi, że ma podnosić kotwicę. To odwrót, ale zwycięski. Takiego jeszcze nie miałem w kolekcji.

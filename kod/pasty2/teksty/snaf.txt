@@ -1,0 +1,53 @@
+1|Hmmm... Zamieszam i powiem.
+2|Kiepsko to widzę. Niektórzy zauważyli, że kręcisz się przy Senyanie.
+3|Musisz się od niego odciąć. Inaczej nie znajdziesz tego, kto zlecił zabójstwo.
+4|Musisz załatwić jednego z ludzi Estebana. Wtedy ten, którego szukasz, uwierzy, że jesteś z nim.
+5|Ale tak łatwo się nie pokaże. Musisz jeszcze czegoś dosypać.
+6|Finn po rozmowie z tobą chodzi cały podminowany. Potrawki nie dojadł!
+7|A każdy wie, że trzyma z Estebanem.
+8|Czyli powiedziałeś mu coś, czego nie chciał usłyszeć.
+9|Ten, którego szukasz, bardzo się ucieszy...
+10|Ale Finn może pobiec do Estebana. Sam zresztą o tym wiesz.
+11|Podobno powiedziałeś Finnowi, że chętnie popracujesz dla Estebana.
+12|Nie wiem, co ty gotujesz, ale ten, którego szukasz, będzie teraz bardzo ostrożny.
+13|No, może wyjść wszystko. Jak z nowym przepisem.
+14|Hej, nie powiedziałem ci nic, czego byś już nie wiedział, jasne?
+15|No właśnie.
+16|Chodzi ci o ten zamach na Estebana?
+17|Wiesz, jak jest. Oberżysta widzi wszystko i nie staje po niczyjej stronie. Raz gotowałem dla jednego takiego, co miał strony. Gomez się nazywał.
+18|Na boga! To przecież to samo! Zapomnij o tym i jedz.
+19|TEGO nie powiedziałem.
+20|Pomyślałbym, co już wiem o tym, kto zlecił zabójstwo.
+21|Po pierwsze: to pewnie jeden z bandytów, więc jest tutaj, w obozie. I je U MNIE.
+22|Po drugie: skoro jest w obozie, to cię obserwuje.
+23|Po trzecie: jeśli uzna, że trzymasz z Estebanem, to nigdy się nie pokaże.
+24|I teraz pytanie: jak chcesz go znaleźć?
+25|Doskonale! Zaraz to skończę. Nie mieszaj. NIE MIESZAJ. Ja mieszam.
+26|Teraz spróbuj trochę. Doda ci sił. To nie pali, to się wita z podniebieniem.
+27|Zaczekaj. Jak będziesz potrzebował pomocy, wszystkiego dowiesz się u mnie za darmo. Dokładka też gratis.
+28|Pracuję nad nowym przepisem. Ognisty gulasz w mocnym sosie. Po tylu latach potrawki z chrząszcza artysta musi iść dalej!
+29|Kruche, delikatne pieczone mięso z ognistym korzeniem. Chciałem piekielniki, ale tu nie rosną. Płakałem trzy dni.
+30|Spokojnie, składniki już mam. Chrząszczy nie ma. Prawie.
+31|Sos z bardzo mocnego bimbru. Przepis mam od niejakiego Lou.
+32|Zdobądź składniki i przyrządź bimber w laboratorium, a ja zrobię sos. Co ty na to? Raz już kogoś wysłałem po składniki... Nieważne. Nie on pierwszy. To jak?
+33|Dobra, nieważne. Kto całe życie jadł kretoszczury, ten nie zrozumie.
+34|Świetnie! Masz tu przepis. Nie pobrudź.
+35|Wygląda na to, że znalazłeś, kogo szukałeś.
+36|Idź na górę. Ktoś tam na ciebie czeka. Zaniosłem mu miskę, nie tknął. Nerwy.
+37|Pijesz czy gadasz? Mów, czego chcesz. Zaraz... mizerny jak dawniej. Dalej nie żujesz z szacunkiem, co?
+38|Kto o nim mówi, ten szybko przestaje jeść. I oddychać...
+39|Za mało pieniędzy, mały!
+40|No cóż. Paru ludzi świętuje śmierć Estebana... Stypa z dokładką. Najlepszy utarg od lat.
+41|O kogo konkretnie ci chodzi?
+42|Każda informacja kosztuje. Jedzenie jest za darmo, ale nikt nie pyta o jedzenie.
+43|10 sztuk złota. Miska gratis.
+44|Świeczki na grobie to by mu raczej nie zapalił. Rozumiesz, o czym mówię?
+45|Dobry kopacz. Ma nosa do złota. Do potrawki już nie.
+46|Esteban go za to ceni. Wygląda na to, że dobrze się dogadują.
+47|Fisk to Fisk. Płaci Estebanowi haracz i oddaje mu część tego, co dostaje od piratów. Swoje łyżki przelicza po każdym obiedzie. Nie wiem czemu.
+48|Ale wydaje mi się, że Esteban mało go obchodzi.
+49|Ha. Huno. Właściwie nic o nim nie wiem.
+50|To akurat za darmo.
+51|O ile mi wiadomo, Lennar NIE myśli. Ale zjada wszystko. Cenię go.
+52|Za Estebanem chyba nie przepada. Pracuje dla Huna, więc do kopalni już nie schodzi.
+53|Senyan to człowiek Estebana. Pracuje dla niego już od jakiegoś czasu.

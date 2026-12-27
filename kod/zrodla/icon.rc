@@ -1,0 +1,4 @@
+#include <windows.h>
+
+// Tempest loads the application icon from the executable.
+IDI_APPLICATION ICON DISCARDABLE "icon.ico"

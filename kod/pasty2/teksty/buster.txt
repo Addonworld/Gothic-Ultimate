@@ -1,0 +1,82 @@
+1|Nie wiesz? Oj chłopie, liczyłem na więcej. Skakać cię nauczyłem, a noża nie umiesz trzymać.
+2|Jak przyjdziesz na farmę, będzie chciał od ciebie złota. Robi tak ze wszystkimi nowymi. Szkodnik wśród Szkodników.
+3|Na twoim miejscu bym zapłacił. Ja zapłaciłem i potem na mnie głosował.
+4|Przysługa za przysługę, tak powiedział. Straciłem całe złoto, całe trzy monety. W sumie wyszedłem na swoje.
+5|Widziałem kiedyś, jak pobił gościa, który NIE zapłacił. Gość skakał bardzo ładnie. Ale za nisko.
+6|No właśnie, wskazówka. Jest dla ciebie coś warta?
+7|Dzięki. Czyli wieczorem jednak coś łyknę. Nie zapomnę ci tego. Do rana.
+8|Tak myślałem.
+9|Mój kupiec wyjechał z miasta.
+10|Nie żyje. Wyjechał na dobre. Zatrzymaj sobie te rogi, nie wiem, co z nimi teraz robić. Możesz powiesić na nich pranie.
+11|Świetnie. Dawaj. I przynieś więcej. Kto wie, jak długo ten kupiec będzie to brał.
+12|Masz, twoja część.
+13|Mam nadzieję. Ja się stąd nie ruszam. Rozgrzewam się.
+14|To słuchaj. Zabijasz cieniostwora i łapiesz go prawą ręką za róg. Mocno, ile masz siły. Najpierw zabijasz. Kolejność jest ważna.
+15|Potem wbijasz mu nóż w czoło i nacinasz skórę dookoła rogu.
+16|Potem podważasz nożem, wyrywasz róg z czaszki i masz.
+17|A potem przynosisz go do mnie. To najłatwiejsza część, nawet skakać nie trzeba.
+18|Ha! Chyba nie myślisz, że pójdzie ci łatwo? Dobra, chodź! Tylko się rozciągnę.
+19|Chcesz jeszcze raz? No to chodź, gówniarzu! Pierwszą rundę traktowałem jako rozgrzewkę!
+20|Tylko nie uciekaj znowu! Skakać też nie wolno!
+21|Czego chcesz, mięczaku?
+22|Kogo my tu mamy? Czy ja cię skądś nie znam? Przeskocz przez coś, to sobie przypomnę.
+23|No, no... Hmmm. Nie wyglądasz groźnie.
+24|Lee znają wszyscy. To nic nie znaczy, koleś. Teraz rozmawiasz ze MNĄ!
+25|Dokąd idziesz?
+26|Ruszaj się, mięczaku! Kolana wyżej!
+27|Taa, koleś. Po paru latach poznaje się to na oko. Po łydkach.
+28|My tu często bijemy się z orkami. Albo ze strażą z miasta. Uparte dranie. I nie umieją skakać przez płoty.
+29|Taka branża, mały! Sami robimy broń i pancerze! To znaczy, robi Bennet. Ja patrzę.
+30|Codziennie patrzymy śmierci w oczy. Dziś akurat patrzyłem na owce, ale to dlatego, że mam wolne. Taki wsiok jak ty tego nie zrozumie.
+31|No ja myślę. Uspokój się trochę! I zejdź mi z oczu.
+32|Oho, jednoosobowe powstanie chłopskie?
+33|To pokaż, co umiesz.
+34|Tak się do mnie nie mówi, robaku! Chyba czas policzyć ci kości.
+35|Zaraz, zaraz! Robisz sobie ze mnie jaja?
+36|Ty robaku! Sam się o to prosisz, co?
+37|To chodź i pokaż, bohaterze.
+38|Ha! Pewnie rozdeptałeś parę chrząszczy na polu i przegoniłeś dwa szczury.
+39|My tu mamy orków! I jeszcze te szumowiny ze straży miejskiej. Orkowie przynajmniej nie chcą podatku.
+40|Mówisz, jakbyś coś o tym wiedział. Wydaje ci się, że taki z ciebie siłacz, co?
+41|To może ktoś ci w końcu da lekcję! Ja daję lekcje. Zwykle skakania.
+42|Ojej! Trafiłem na niewłaściwego, co? Już się trzęsę. To znaczy rozgrzewam.
+43|No to chodź, pokaż, co umiesz.
+44|To podejdź bliżej, koleś!
+45|Jestem Buster, najemnik Lee! Dawniej pierwszy skoczek Nowego Obozu. Drugiego nie było, spadł.
+46|I LEPIEJ bądź grzeczniejszy, bo dostaniesz!
+47|Dobra, czego tu szukasz?
+48|Dobra, hej, już wiem, skąd cię znam! Też byłeś w Kolonii. Uczyłem cię skakać! Potem skakałeś nawet na pogrzebach!
+49|Nie widziałem cię, kiedy to wszystko się zaczęło. Wcześniej też nie. Pewnie znowu wskoczyłeś gdzieś, skąd nie da się zejść.
+50|Sporo cię ominęło, odkąd siedzieliśmy razem w Kolonii.
+51|O okolicy dużo ci nie powiem. Zapytaj wieśniaków, oni tu mieszkają. Ja tu tylko stoję.
+52|A u nas, najemników, zasada jest prosta: kto umie ustać w walce, ten jest z nami. Kto umie przeskoczyć, ten idzie po piwo.
+53|Coś mi mówi, że się nadajesz.
+54|Tylko nie myśl sobie, że to nie był fart. Miałeś szczęście. I zeskok miałeś dobry.
+55|Na farmie jest mnóstwo ludzi lepszych ode mnie...
+56|Na przykład Sentenza. Pilnuje wejścia na farmę. Z nim nie zaczynaj.
+57|Ale po co ja to mówię TOBIE, mięczaku!
+58|Chłopaki mogą wrócić z workami złota, jeśli wcześniej nie wykitują. Smok lata. Ja tylko skaczę. Nierówna walka.
+59|Ja tam wolę trzymać się Lee.
+60|Hej ty, koleś!
+61|Od paru dni myślę, jak by tu szybko zarobić w tej dziurze. Myślałem na stojąco, więc trochę trwało.
+62|I chyba wymyśliłem, jak się szybko wzbogacić.
+63|Jest w mieście kupiec, który za pewną rzecz zapłaci kupę forsy.
+64|Sam nie mogę. Muszę tu stać i pilnować tych głupich owiec.
+65|No o nich właśnie mówię.
+66|Ten kupiec mówi, że umie dobrze sprzedać rogi cieniostworów.
+67|Ktoś musi pójść do lasu i na nie zapolować. I tu wchodzisz ty. Ja będę cię dopingował. Stąd.
+68|Kupa forsy, mówię ci. Starczy dla nas obu.
+69|A że oddałeś mi wtedy całe złoto, dam ci lepszą cenę.
+70|Nie powiem, chłopie. Musiałbym być głupi, żeby zdradzić ci źródło. Chcesz przeskoczyć mnie w interesach?
+71|Robisz to ze MNĄ albo wcale. Jasne?
+72|Może pokażę ci jedną czy dwie sztuczki...
+73|Nie jesteś taki tępy, na jakiego wyglądasz. Dobra, powiem ci, co wiem. Może wtedy będziesz miał ze mną jakieś szanse... Skoki masz już opłacone.
+74|Kto umie tak przywalić jak ty, nie będzie miał tu kłopotów.
+75|Najlepszy w walce może nie jesteś, ale tchórzem nikt cię nie nazwie.
+76|Mój głos dużo nie znaczy, bo jestem tu od niedawna, ale jak Lee zapyta, zagłosuję na ciebie. Podniosę rękę wysoko. Umiem wysoko.
+77|Ty? Nie pamiętam, żeby do najemników przyjęli kiedyś tchórza...
+78|Uciec z pojedynku! Tak daleko tu nie zajdziesz! Chociaż biegłeś ładnie.
+79|Kiedy padła Bariera, Lee wyprowadził nas z Kolonii. Powiedział, że jak będziemy trzymać się razem, nic się nam nie stanie. I miał rację.
+80|Niedługo potem znaleźliśmy to miłe miejsce. Właściciel ziemi płaci nam za to, że lejemy straż miejską.
+81|Większość z nas lałaby ich i za darmo, ale nikt mu tego nie mówi.
+82|Onar wszystkich nas karmi, a my spokojnie czekamy na okazję, żeby się wynieść z tej przeklętej wyspy. Dalej niż do Khorinis nie doskoczę. Mierzyłem.

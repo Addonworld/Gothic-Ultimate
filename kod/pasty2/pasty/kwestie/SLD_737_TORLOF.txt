@@ -1,0 +1,125 @@
+# Torlof (SLD_737_TORLOF)
+B_Torlof_BengarMilizKlatschen_01_00	Farmer Bengar marudzi, że straż miejska ciągle go nachodzi.
+B_Torlof_BengarMilizKlatschen_01_01	Utrudniają mu życie, jak mogą. Pewnie chcą, żeby zerwał z Onarem.
+B_Torlof_BengarMilizKlatschen_01_02	Pójdziesz na jego farmę i wbijesz tym strażnikom do głowy, że nie mają tam czego szukać. Najpierw ich policz. Ja kiedyś nie policzyłem i trafiłem do Kolonii. Jakieś pytania?
+B_Torlof_BengarMilizKlatschen_01_04	Na południowym zachodzie doliny są wielkie schody na płaskowyż. Na górze jest farma Bengara.
+B_Torlof_BengarMilizKlatschen_01_05	Jak się zgubisz, wieśniacy na polach pokażą ci kurs.
+B_Torlof_HolPachtvonSekob_01_00	Dobrze. Słuchaj: farmer Sekob od paru tygodni nie płaci Onarowi czynszu.
+B_Torlof_HolPachtvonSekob_01_01	Onar chce, żebyśmy wydusili z niego 50 sztuk złota. Jakieś pytania?
+B_Torlof_HolPachtvonSekob_01_03	W północnej części doliny. Płyniesz stąd do dużych rozstajów i tam skręcasz na prawą burtę. Idziesz. Idziesz stąd.
+B_Torlof_HolPachtvonSekob_01_04	Jak się zgubisz, wieśniacy na polach pokażą ci kurs.
+B_Torlof_TheOtherMissionDay_01_00	Cholernie długo to trwało. Onar nie będzie zachwycony. Mówił o tobie „ta barka”.
+B_Torlof_TheOtherMissionDay_01_01	Dobra robota! Jak będzie coś nowego, dam ci znać!
+DIA_Addon_Torlof_RUF_01_00	Chociaż Cord trochę ci w tym pomógł. Wiem, wiem. Na statku też wszystko wiedziałem ostatni, ale wiedziałem.
+DIA_Torlof_Add_01_00	A co będzie z paladynami w Górniczej Dolinie, to on ma głęboko... pod pokładem.
+DIA_Torlof_Add_01_01	Gdzieś ty był?
+DIA_Torlof_Add_01_03	Czyżby? Czyli w tych opowieściach jest trochę prawdy. A ja się śmiałem. Marynarz, i się śmiał.
+DIA_Torlof_Add_01_04	Lee na pewno to zainteresuje.
+DIA_Torlof_Aufgaben_01_01	Onar wynajął nas do dwóch rzeczy: mamy trzymać straż miejską z daleka i pilnować porządku na farmach.
+DIA_Torlof_Aufgaben_01_02	To znaczy, że zbieramy też czynsz, jak któryś z mniejszych farmerów nie chce płacić.
+DIA_Torlof_Aufgaben_01_03	No to co wybierasz?
+DIA_Torlof_BEMYCAPTAIN_01_01	No, nareszcie ktoś zapytał! Tak, do diaska, jestem żeglarzem! Dziesięć lat pilnowałem kopca i nikt nie zapytał! A co?
+DIA_Torlof_BEMYCAPTAIN_01_03	Na wyspę? Chłopcze, ty nie masz nawet statku, a co dopiero załogi.
+DIA_Torlof_BEMYCAPTAIN_01_04	Nie, nie, nie. Jeśli mam być twoim kapitanem i cię uczyć, to najpierw pokaż, że wiesz, na czym to polega. Ostatni rejs zacząłem bez planu i skończył się pod Barierą.
+DIA_Torlof_BEMYCAPTAIN_01_05	Zresztą mam teraz inny kłopot. Myśleliśmy, że paladyni wyjdą z miasta, a oni siedzą.
+DIA_Torlof_BEMYCAPTAIN_01_06	Trzeba czegoś naprawdę dużego, żeby ich stamtąd wyciągnąć.
+DIA_Torlof_BEMYCAPTAIN_01_07	Idź do zamku w Górniczej Dolinie, ukradnij strażnikowi klucz do głównej bramy i ją otwórz. Resztę zrobią orkowie. Tym razem policzyłem. Orków jest więcej.
+DIA_Torlof_BEMYCAPTAIN2_01_03	Świetna wiadomość! Teraz już nic mnie nie zatrzyma. Wyrywam się z tego przeklętego miejsca!
+DIA_Torlof_BEMYCAPTAIN3_01_01	A, racja. Chciałeś, żebym z tobą popłynął. Słuchaj, zrobimy tak:
+DIA_Torlof_BEMYCAPTAIN3_01_02	Dajesz mi 2500 sztuk złota, a ja prowadzę twój okręt.
+DIA_Torlof_BEMYCAPTAIN3_01_03	I za te same pieniądze nauczę cię wszystkiego, co wiem o sile i zręczności. Bunt gratis. Znaczy się, bez buntu.
+DIA_Torlof_BEMYCAPTAIN3_ok_01_01	Świetnie. To mów, co mam robić.
+DIA_Torlof_BEMYCAPTAIN3_ok_01_02	Parę monet i już mam być kapitanem? Przynieś całość, wtedy pogadamy.
+DIA_Torlof_BEMYCAPTAIN3_zuViel_01_01	Fachowiec kosztuje. A wyboru i tak nie masz, nikt inny tutaj nie umie dowodzić okrętem. Ja też głównie patrzyłem, ale z bliska.
+DIA_Torlof_BEMYCAPTAIN3_zuViel_01_02	Więc płać i nie marudź.
+DIA_Torlof_BEMYCAPTAIN4_01_01	Dobrze. Daj mi statek i porządną załogę, a popłynę z tobą choćby na koniec świata. Załoga ma być po MOJEJ stronie. To ważne.
+DIA_Torlof_BEMYCAPTAIN4_01_02	A mapę morską masz? Bez mapy daleko nie dopłyniemy.
+DIA_Torlof_BEMYCAPTAIN4_01_04	Ciekawe, jak ty to zrobisz.
+DIA_Torlof_BengarSuccess_01_01	A na pewno nie wrócą tam jutro?
+DIA_Torlof_BengarSuccess_01_03	Dobra robota!
+DIA_Torlof_BengarSuccess_01_04	Zaliczone. Kto dał radę straży, ten ma u nas szacunek.
+DIA_Torlof_DEMENTOREN_01_01	Widziałeś tych w czarnych kapturach, co się tu kręcą? Coś jest z nimi nie tak, mówię ci.
+DIA_Torlof_DEMENTOREN_01_02	Na morzu widziałem różne dziwne rzeczy. Raz ryba spojrzała na mnie jak kapitan. Ale tych w kapturach naprawdę się boję.
+DIA_Torlof_DEMENTOREN_01_03	Poszli w stronę obozu bandytów, pod góry, na południowym końcu doliny.
+DIA_Torlof_DEMENTOREN_01_04	Może przejdziesz się tam i zrobisz z nimi porządek?
+DIA_Torlof_DI_Hallo_01_01	Na razie tak... Ale to się może szybko zmienić. Uważaj na siebie.
+DIA_Torlof_DI_Hallo_01_02	Jeśli ci przeklęci orkowie nie podejdą, będzie dobrze. Statku pilnuję. Statek, w odróżnieniu od kopca, przynajmniej wie, do czego służy.
+DIA_Torlof_DI_UndeadDragonDead_01_01	Wcale się nie dziwię. To jak, odbijamy?
+DIA_Torlof_DI_UndeadDragonDead_moment_01_01	To się pospiesz! Kotwica już mnie świerzbi.
+DIA_Torlof_DeineStimme_01_01	Pokaż, że poradzisz sobie jako najemnik, to tak.
+DIA_Torlof_DmtSuccess_01_01	Załatwiłeś ich? Gratuluję.
+DIA_Torlof_DmtSuccess_01_02	Coś mi w nich śmierdziało, i nie rybą. Założę się, że mielibyśmy z nimi niezłe kłopoty.
+DIA_Torlof_Duellregeln_01_01	Bardzo proste. Każdy musi zdążyć wyciągnąć broń, zanim padnie pierwszy cios.
+DIA_Torlof_Duellregeln_01_02	Nie możesz tak po prostu komuś przyłożyć bez ostrzeżenia.
+DIA_Torlof_Duellregeln_01_03	Najpierw trzeba kogoś wyzwać. Wystarczy porządna obelga. U nas na okręcie najlepiej działało „szczur lądowy”, tylko że tu wszyscy są lądowi.
+DIA_Torlof_Duellregeln_01_04	Kto patrzy, ten się nie wtrąca. Chyba że ktoś z walczących zginie.
+DIA_Torlof_Hallo_01_00	Ej, czego ode mnie chcesz?
+DIA_Torlof_LOSFAHREN_01_01	Dobra. Dawaj mapę i odpływamy.
+DIA_Torlof_LOSFAHREN_01_02	Wszyscy na pokład! Dziesięć lat czekałem, żeby to krzyknąć!
+DIA_Torlof_LOSFAHREN_01_03	Na pewno masz wszystko? W połowie drogi nie zawracam!
+DIA_Torlof_LOSFAHREN_01_04	Jeśli jesteś pewien, to walnij się na koję w kajucie kapitana. Kapitan śpi dziś przy sterze. Trochę to potrwa.
+DIA_Torlof_LOSFAHREN_01_05	Nie ma statku, nie ma załogi, nie ma mapy, nie ma płynięcia!
+DIA_Torlof_LOSFAHREN_01_06	Potrzebuję co najmniej pięciu ludzi, którzy przydadzą się na morzu. I nie będą głosować.
+DIA_Torlof_PERM5_NOTCAPTAIN_01_01	Chyba śnisz! Nie ma mowy! Zapłaciłeś z góry, a potem zmieniłeś zdanie. Twój kłopot. To się nazywa bunt pasażera.
+DIA_Torlof_Probe_01_01	Przysłał cię Lee?
+DIA_Torlof_Probe_01_03	Aj... Dobra, niech będzie. Zanim cię przyjmiemy, musisz zrobić dwie rzeczy.
+DIA_Torlof_Probe_01_04	Po pierwsze: musisz pokazać, że nadajesz się na najemnika. Do tego dostaniesz ode mnie próbę.
+DIA_Torlof_Probe_01_05	Po drugie: chłopaki muszą cię szanować.
+DIA_Torlof_Probe_01_07	To po cholerę zawracasz mi głowę?
+DIA_Torlof_RUF_01_01	Pomyślmy...
+DIA_Torlof_RUF_01_02	Wilk nic do ciebie nie ma. Pamięta kopalnię.
+DIA_Torlof_RUF_01_03	Jarvis uważa, że się nadajesz.
+DIA_Torlof_RUF_01_04	Jarvis dalej nie wie, czy się nadajesz.
+DIA_Torlof_RUF_01_05	Nie chce tu więcej idiotów takich jak Sylvio. Szczerze mówiąc, ja też nie.
+DIA_Torlof_RUF_01_06	Cord uważa, że możesz do nas przyjść.
+DIA_Torlof_RUF_01_07	Cord uważa, że najpierw musisz się podszkolić w walce. Mówił coś o trzymaniu miecza za niewłaściwy koniec.
+DIA_Torlof_RUF_01_08	Cipher mówi, że musimy cię wziąć koniecznie. Bardzo cię chwali. Był przy tym jakiś taki rozmarzony.
+DIA_Torlof_RUF_01_09	Cipher mówi, że jesteś mu winien przysługę i że będziesz wiedział, o co chodzi. Ja nie chcę wiedzieć.
+DIA_Torlof_RUF_01_10	Rod chce tylko swojego miecza z powrotem.
+DIA_Torlof_RUF_01_11	Roda chyba przekonałeś, że masz dość siły.
+DIA_Torlof_RUF_01_12	Rod uważa cię za mięczaka.
+DIA_Torlof_RUF_01_13	Sentenza zagłosuje na ciebie. Mówi, że równy z ciebie gość. Ciekawe, ile to kosztowało.
+DIA_Torlof_RUF_01_14	Sentenza na ciebie nie zagłosuje. Podobno wisisz mu 50 sztuk złota.
+DIA_Torlof_RUF_01_15	Raoul jest przeciw. Chyba po prostu cię nie lubi.
+DIA_Torlof_RUF_01_16	O Sylviu i Bullku nawet nie mówię. Te dwa kretyny nie poprą nikogo.
+DIA_Torlof_RUF_01_17	Buster mówi, że jesteś w porządku.
+DIA_Torlof_RUF_01_18	Chociaż z nim przegrałeś. Ale podobno upadłeś z dobrym zeskokiem.
+DIA_Torlof_RUF_01_19	Buster mówił mi, że wyzwał cię na pojedynek, a ty stchórzyłeś.
+DIA_Torlof_RUF_01_20	To był kiepski pomysł. Może wróć i wyzwij go jeszcze raz?
+DIA_Torlof_RUF_01_21	A Dar uważa, że jesteś kapusiem. Masz szczęście, że jego głosu nikt tu nie liczy.
+DIA_Torlof_RUF_01_22	Reszta najemników jeszcze się nie zdecydowała.
+DIA_Torlof_RUF_01_23	Większość czeka, czy przejdziesz moją próbę.
+DIA_Torlof_RUF_01_24	Przeszedłeś próbę i większość dała się przekonać.
+DIA_Torlof_RUF_01_25	Chociaż paru uważa, że wycisnąć czynsz z farmera to za łatwa próba.
+DIA_Torlof_RUF_01_26	Mój głos w każdym razie masz.
+DIA_Torlof_RUF_01_27	I wygrałeś kilka uczciwych pojedynków.
+DIA_Torlof_RUF_01_28	To dla najemników bardzo ważne.
+DIA_Torlof_RUF_01_29	W każdym razie parę uczciwych pojedynków już wygrałeś.
+DIA_Torlof_RUF_01_30	Większość najemników jest za tobą. Policzyłem DWA razy, nauczyłem się. Jeśli o mnie chodzi, zaczynaj od zaraz.
+DIA_Torlof_RUF_01_31	Idź do Lee. On powie ci resztę.
+DIA_Torlof_RUF_01_32	Całkiem nieźle, ale jeszcze za mało.
+DIA_Torlof_RUF_01_33	Musisz się jeszcze trochę postarać.
+DIA_Torlof_RUF_01_34	Musisz się jeszcze długo starać, chłopcze. Chcesz do nas, to się pomęcz. Na razie masz mniej głosów niż ja na okręcie.
+DIA_Torlof_Respekt_01_01	Większości wystarczy, że zrobisz moje zadanie.
+DIA_Torlof_Respekt_01_02	Ale niektórych trzeba przekonać inaczej.
+DIA_Torlof_Respekt_01_03	Jedni będą chcieli na tobie zarobić, innym może się nie spodobać twoja gęba.
+DIA_Torlof_Respekt_01_04	Dogadaj się z jak największą liczbą chłopaków. Większość! To słowo zapamiętaj na całe życie. A jak się nie da, to jest jeszcze pojedynek.
+DIA_Torlof_Respekt_01_05	Wygrasz, to większość będzie cię szanować. Tylko nikogo przy tym nie zabij, bo wtedy będziesz miał prawdziwy kłopot.
+DIA_Torlof_SekobSuccess_01_01	Tak? Robił jakieś problemy?
+DIA_Torlof_SekobSuccess_01_03	Dobra robota! Próba zaliczona. Wielu najemników uwierzy teraz, że się nadajesz.
+DIA_Torlof_SekobSuccess_01_04	I co? Przepiłeś wszystko? Dawaj pieniądze, i to już!
+DIA_Torlof_Teach_01_01	Powiedziałem, że MÓGŁBYM ci pomóc, a nie, że POMOGĘ.
+DIA_Torlof_Teach_01_02	Nie jesteś z naszej załogi, to szukaj innego nauczyciela.
+DIA_Torlof_Teach_Back_01_00	Świetnie! Teraz lepiej wykorzystasz to, co umiesz.
+DIA_Torlof_TheOtherMission_01_00	Dobrze, że jesteś. Mam dla ciebie robótkę...
+DIA_Torlof_TheOtherMission_01_02	Tylko masz skończyć do jutra!
+DIA_Torlof_WOISTSYLVIO_01_01	Sylvio wziął paru chłopaków i poszedł z nimi na przełęcz.
+DIA_Torlof_WOISTSYLVIO_01_02	Podobno są tam smoki. Jak tylko Sylvio to usłyszał, nikt go już nie zatrzymał. Nikt się zresztą nie rzucał.
+DIA_Torlof_WOISTSYLVIO_01_03	Kto wie? Za smoczy łeb pewnie płacą kupę pieniędzy.
+DIA_Torlof_WOISTSYLVIO_01_04	Ale to nie dla mnie. Ja jestem żeglarz. Moje miejsce jest na morzu, a nie w smoczej jamie. Ani pod kopcem. Ani między rzepą, ale o tym cicho.
+DIA_Torlof_WannaJoin_01_01	Tak? A niby dlaczego mam pozwolić, żebyś do nas dołączył?
+DIA_Torlof_Welcome_01_00	Witamy wśród najemników!
+DIA_Torlof_Welcome_01_02	Jak trafi się jakaś robota, dam ci znać.
+DIA_Torlof_WhatCanYouTeach_01_01	Mogę ci pokazać, jak dobrze użyć siły, kiedy bijesz się z bliska.
+DIA_Torlof_WhatCanYouTeach_01_02	Wielu dostaje baty, bo siłę ma, a nie wie, co z nią zrobić. Jak Gorn z drzwiami.
+DIA_Torlof_WhatCanYouTeach_01_03	Ze zręcznością i strzelaniem jest tak samo.

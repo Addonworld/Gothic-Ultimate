@@ -1,0 +1,52 @@
+1|Dobrze, przynajmniej nie będzie mnie już wkurzał! I nie złoży reklamacji.
+2|Zostawiłeś tę świnię przy życiu?
+3|Nieważne. Ich też się pozbędę... Mam cennik.
+4|Słuchaj uważnie. Trzeba coś z tym zrobić. Jasne?
+5|Mam swoje kłopoty. Tu JA jestem poszkodowany. Jak zawsze.
+6|Słono zapłaciłem za ostatnią dostawę.
+7|I nigdy jej nie dostałem! Jakaś świnia ją zabrała!
+8|Okradli mnie. I to jeden z naszych! Najpierw wóz w Kolonii, potem cały towar w nocy, a teraz to!
+9|A co do ciebie...
+10|Dobrze znam Huna.
+11|Powiem mu, żeby sprzedał ci pancerz taniej. Dla ciebie cena specjalna. Tym razem naprawdę niższa.
+12|Ten kamień mam od Corristo.
+13|Tylko to udało mi się wynieść z Kolonii. Worka z łyżkami nie wziąłem. Z zasady. Tobie bardziej się przyda.
+14|Dam ci też jedną ze swoich broni. Jedyny taki egzemplarz. Mam jeszcze trzydzieści dziewięć.
+15|Ręka rękę myje. Nic się nie zmieniło.
+16|Naprawdę? Potrząśnij. Dobrze dzwoni. A co z Juanem?
+17|Bardzo dobrze. Ludzie już na to czekają. Policzę jeszcze raz. Z tobą zawsze liczę jeszcze raz.
+18|Za mało! Chyba nie chcesz zatrzymać sobie reszty? ZNOWU?!
+19|Hej, jeśli szukasz uczciwego handlarza, to właśnie go znalazłeś. A ty... zaraz. Pokaż kucyk. Ty mi kiedyś sprzedałeś worek TALERZY!
+20|Mam chatę zaraz za Estebanem. Jak będziesz czegoś potrzebował, wpadnij. Bez worka.
+21|Co?
+22|Masz rację. Ale chyba rozumiesz, czemu ci nie powiedziałem.
+23|Cały obóz wie, że pracujesz dla Estebana.
+24|Nie dam się w to wciągnąć tylko dlatego, że chcesz ten swój czerwony kamień.
+25|Aha! Chcesz zrobić w konia starego głupca? To umiesz. Pamiętam łyżki.
+26|To dam ci dobrą radę: nie chwal się tym.
+27|Jeśli chodzi o Estebana, nie wierz tu nikomu. Nawet mnie. Zwłaszcza kiedy mówię „jedyny taki egzemplarz”.
+28|Dobra, koniec gadania, bo ktoś nas jeszcze usłyszy!
+29|A wierz sobie, w co chcesz! Ale ostrzegam: nagadasz na mnie Estebanowi, to skopię ci tyłek! Reklamacji nie przyjmuję!
+30|Dobrze, tylko nie tak głośno! Ktoś może słuchać.
+31|Paczka pełna wytrychów. Miała przyjść od piratów.
+32|Ale przejął ją niejaki Juan. A ja tyle złota za nią dałem!
+33|Ten sukinsyn siedzi gdzieś na bagnie...
+34|Tak. Esteban mi przeszkadza.
+35|Nie wpuszcza moich ludzi do kopalni. Pilnuje, żeby wszyscy pracowali dla niego. TYLKO dla niego.
+36|Bierze haracz z handlu i tak trzyma w garści cały obóz. Bloodwyn przynajmniej miał skarbonkę.
+37|Nie, ja tylko handluję. Nie chcę, żeby ktoś mi się wtrącał do interesu.
+38|Pozbędziemy się Estebana. To znaczy ty go zabijesz i zajmiesz jego miejsce. Podział pracy.
+39|To zajmiemy się i nimi. Powiemy prawdę. Wiem, sam jestem w szoku.
+40|Zrobiłeś, co miałeś zrobić, i wiesz, że to ja stoję za zamachem.
+41|Powiedz to Estebanowi, a wyśle swoich zbirów, żeby mnie zabili. Będę tu na nich czekał.
+42|Ty załatwisz tego sukinsyna, a ja jego strażników. Hurtem.
+43|Esteban nie żyje. Mogę wrócić do handlu...
+44|Proszę, to dla ciebie... Bez dopłaty. Bierz szybko.
+45|A pomyślałeś, co potem? Dostałbyś to, czego chcesz?
+46|Zapomnij o tym. Mam lepszy pomysł.
+47|Mogłem się domyślić! Nie wytrzymałeś, co? Ty każdy worek musisz otworzyć!
+48|A wytrychy chociaż masz? Czy same talerze?
+49|I co ważniejsze: co z Juanem?
+50|Długo na to czekałem.
+51|Ty masz pewnie dużo roboty, a ja wracam do interesu.
+52|Jak będziesz czegoś potrzebował, wiesz, gdzie mnie szukać. Zwrotów nie ma.

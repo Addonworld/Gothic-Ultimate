@@ -1,0 +1,227 @@
+1|Mogłem się spodziewać. Nie twoja sprawa. Dwa kroki w tył.
+2|Mnie to nie dotyczy. Wiem tyle, że to tajna gildia i stoją za nią Magowie Wody. Tajna tak bardzo, że Lares mówił mi o niej trzy razy.
+3|Odkąd padła Bariera, umowa z Magami Wody mnie nie wiąże. Dziesięć lat pilnowałem ich kupy rudy. Wystarczy.
+4|Pomogę, jeśli będzie trzeba. Ale czasu mam mało. Mam własny plan i czterdziestu ludzi, którzy próbują go zepsuć.
+5|Chcesz wiedzieć więcej, idź do Corda. O ile wiem, należy do nich. Udaje, że nie należy. Źle udaje.
+6|Pamiętasz go chyba? Trudno zapomnieć. Zwykle zostaje siniak.
+7|Duży, ciemne włosy, wielki topór. Wysłałem was dwóch na Wolną Kopalnię. Koledzy do dziś mówią, że się pomyliłem w liczeniu.
+8|Złapali go paladyni i odesłali do Górniczej Doliny. Karny konwój. Podobno konwojentów trzeba było potem leczyć.
+9|Gdyby na drogach nie było tylu paladynów i orków, posłałbym po niego ludzi. Trzeźwych. Czyli obu.
+10|Nie mogę ryzykować. Szkoda człowieka. Przy nim nawet Sylvio mówił ciszej.
+11|Daj mi spokój z owcami. Dowodziłem armią króla. Teraz dostaję meldunki o owcach.
+12|I co z tego? Postaw mu się.
+13|I powiedz mu, że jak się nie uspokoi, potrącę mu owce z żołdu. Po sztuce.
+14|Aaa... Dobrze, że jesteś. Stań tam. Trochę dalej. Dziękuję.
+15|Zobacz, co znalazłem w starej kaplicy.
+16|Runa. Jeśli się nie mylę, przeniesie cię z powrotem na farmę. Sprawdziłbym na kimś, ale wszyscy nagle mieli wartę.
+17|Pomyślałem, że ci się przyda. Mnie nie. Ja nie zamierzam tu wracać.
+18|Byłem generałem w armii króla. Może pamiętasz. To długa historia, opowiem krótko.
+19|Kilku dworaków uznało, że za dużo wiem. Dostałem proces. Dwa zdania i koniec.
+20|Wrzucili mnie do Kolonii, a król nie kiwnął palcem. Stał przy oknie. Widziałem go.
+21|Miałem dużo czasu na myślenie. W Kolonii można było myśleć albo pić. Moi ludzie wybrali za mnie.
+22|Zamierzam się zemścić.
+23|Na królu i na każdym, kto mu wtedy szeptał do ucha. Zapłacą za te lata. Listę mam w głowie. Jest krótka i dokładna.
+24|Czyli to prawda. Lares mówił o smokach pod miastem. Lares mówił też kiedyś, że rozmawiał z ryżem, więc to odłożyłem.
+25|Co z paladynami?
+26|BARDZO dobrze. Może Lord Hagen przeczyta moją propozycję jeszcze raz. Tym razem do końca.
+27|A jak nie, znajdziemy inną drogę. Cierpliwość mam. Kończą się tylko zapasy piwa, a to przyspiesza decyzje.
+28|Świetnie! Może Hagen weźmie teraz ludzi i sam pojedzie do Doliny...
+29|Im mniej paladynów na miejscu, tym lepiej. To nie złośliwość. To strategia.
+30|A potem złożę królowi wizytę. Nie zapowiem się.
+31|Długo na to czekałem. Dziesięć lat i jedno śniadanie. Nie pytaj o śniadanie.
+32|I co odpowiedział?
+33|Nadęty głupiec. Moi ludzie to baranki przy niektórych z jego armii. Pijane baranki, ale baranki.
+34|Znajdę inny sposób. Jak będzie trzeba, wezmę królewski okręt. Daj mi pomyśleć. I ciszej tam, przy beczce!
+35|Nie zostawię tu swoich ludzi. Wykluczone. Są, jacy są, ale to ja ich policzyłem.
+36|Podobno w więzieniu go nie poturbowali. To dobrze. Kowal bez rąk to tylko świadek.
+37|Dobra robota.
+38|Nie. Za mało wiemy. Od godziny przychodzą tu ludzie i mówią mi, że nic nie wiedzą. Po kolei.
+39|Jasne, że mam!
+40|Wykonałeś zadanie.
+41|Mam dla ciebie solidniejszą zbroję. Jeśli masz czym zapłacić. Poprzedni właściciel nie narzekał. Tak, żyje. Przytył.
+42|Torlof ma zlecenie od Onara. Powinno być załatwione dawno temu. Ludzie losowali, kto pójdzie, i zgubili zapałki.
+43|Załatw to, a porozmawiamy o zbroi.
+44|Proszę. Porządny pancerz. Sam taki noszę. Mój ma mniej wgnieceń, bo nie stoję obok Gorna.
+45|Znasz zasady. Najpierw złoto. Zaufanie mam, ale trzymam je osobno.
+46|Proszę, to dobry pancerz.
+47|Prezentów nie rozdaję. Raz rozdałem buty i następnego dnia pół obozu przyszło boso. Najpierw złoto.
+48|Możesz. Trochę rozumu na pewno nie zaszkodzi. Tu nikt go nie nadużywa.
+49|Innos widzi, ilu idiotów się tu kręci. Ja też widzę. Mam na nich listę obecności.
+50|Idź do miasta i wyciągnij Benneta.
+51|I szybko. Nie wiem, ile jeszcze utrzymam ludzi. Dwóch już ostrzy widły. To nawet nie nasze widły.
+52|Dwuręczny. Mogę ci pokazać, jak się nim walczy.
+53|Ale podstaw uczyć nie będę. Nie mam czasu. Za którą stronę się trzyma, dowiesz się gdzie indziej.
+54|Poucz się u kogoś innego. Jak będziesz gotowy, pokażę ci resztę. Spokojnie. Bez krzyku i bez bicia.
+55|Słyszałem, że dobrze sobie radzisz. Paru rzeczy jeszcze nie widziałeś. Pokażę.
+56|Mogę cię uczyć. Ale to kosztuje.
+57|Tysiąc sztuk złota. Generałowie nie są tani. Jest nas mało.
+58|Zastanów się. Drugiego takiego nauczyciela nie znajdziesz. Tamci są jeszcze przy dworze.
+59|Dobrze. Nie pożałujesz.
+60|Szefem jest tu Onar, właściciel tych ziem. Zostaniesz, jeśli on się zgodzi. Ja dowodzę. On płaci. Codziennie mi o tym przypomina.
+61|I są jeszcze chłopcy. Przyjmę cię, jeśli większość się za tobą wstawi. Głosują podniesieniem ręki. Zwykle z kubkiem.
+62|Nie idź do Onara, zanim nie wyjaśnisz reszty. To niecierpliwy człowiek. Dla niego nawet zboże rośnie za wolno.
+63|Ktoś musi pilnować statku. Zostaję. Będziesz miał do czego wrócić.
+64|Bez obaw. Pełna kontrola. Jeden próbował usiąść w moim miejscu. Poprosiłem raz.
+65|W porządku. Czekam, aż te orki wrócą. Od dawna nie miałem przeciwnika, który przychodzi na czas.
+66|A czego dokładnie chcesz się uczyć?
+67|Parujesz żałośnie. Ale widziałem gorszych. Mam ich czterdziestu na farmie.
+68|Za sztywne nadgarstki. Nie duś tego miecza. Nic ci nie zrobił.
+69|Najmocniejszy cios jest nic niewart, jeśli nie trafia. Gorn do dziś mi nie wierzy. Mniej siły, więcej głowy.
+70|Świetnie. Każ kapitanowi podnieść kotwicę.
+71|Na kontynent mnie zabierzesz? Pytam raz.
+72|Cierpliwość się opłaca. Dziesięć lat to mówię. Dziś pierwszy raz mam dowód.
+73|No właśnie. Tym razem bez bitki się nie obejdzie. Walczyć przy tobie to zaszczyt. Nawet jeśli stoisz za blisko.
+74|Mam nadzieję, że jeszcze się spotkamy. A najpierw kupię chleb. Sam. Nie pytaj.
+75|Można było się spodziewać. Najpierw owce, teraz jaja. Czas się stąd wynosić.
+76|Rozbić. A co innego? Nie, Fester, nie na jajecznicę.
+77|Może skorupy nadadzą się na zbroję albo coś takiego.
+78|Wyglądają solidnie. Pogadaj o tym z Bennetem.
+79|Jeszcze nie wiem. Chłopcy chcą biec do miasta i wbić Hagenowi zęby do gardła. Połowa nie wie, w którą stronę jest miasto.
+80|Na szczęście jest nas za mało na taki szturm. I to nie mój styl. Mój styl to poczekać, aż druga strona zgłodnieje.
+81|W żadnym wypadku.
+82|Lares siedzi w mieście i kombinuje, jak wyciągnąć Benneta. Przysyła raporty. Trzy strony. Dwie są o mewach.
+83|Ja trzymam ludzi w ryzach. Oby Lares się pospieszył. Skończyły mi się groźby, zostały prośby.
+84|I zanim zapomnę: Buster chce z tobą mówić. Nie powiedział mi o co. Powiedział „to tajne” tak, że słyszała cała farma. Zajrzyj do niego.
+85|Gdybym wiedział, to bym tu siedział? Ten okręt jest pilnowany lepiej niż konwoje Starego Obozu. A tamte Lares brał raz w miesiącu, z przerwą na obiad.
+86|Wejść na pokład to akurat łatwizna.
+87|Mamy w garści sędziego. Idź do niego i wyduś pismo, że wolno ci zająć okręt. Jak się będzie wahał, uśmiechnij się. Długo.
+88|Mam tu sfałszowane pełnomocnictwo. Z nim strażnicy powinni cię wpuścić. Pieczęć robił człowiek, który wcześniej robił sery. Nie dawaj im powąchać.
+89|To nie wszystko. Najpierw znajdź kapitana, załogę i całą resztę.
+90|Sam okręt nie popłynie. Dużo roboty przed tobą. Zacznij po kolei. Tak się robi plany.
+91|Twoja decyzja. Ja brałbym tylko tych, którym mogę ufać. Policz ich. Jeśli wyszło ci więcej niż pięciu, policz jeszcze raz.
+92|Jeśli potrzebujesz kowala, weź Benneta. Lepszego nie ma. I jest ci coś winien.
+93|Torlof kiedyś dużo pływał, jeśli dobrze pamiętam. On będzie wiedział. O morzu mówi głośno, więc nie stój blisko.
+94|A nie mówiłem? Wiedziałem, że ten sukinsyn się jeszcze przyda. Zły sędzia, dobry stempel.
+95|Kto cię tu, do diabła... TY?! Myślałem, że nie żyjesz. Wypiliśmy za ciebie. Chłopcy pili za ciebie cały tydzień.
+96|Gorn powiedział, że to ty zniszczyłeś Barierę. Powiedział to tak, że usłyszał też kontynent.
+97|No, no. Kto by pomyślał, że wyjdziesz z tego cało. Co cię sprowadza? Bo chyba nie wspomnienia. Wspominamy tu tylko po trzecim kubku.
+98|Nie przeszedłeś jeszcze próby u Torlofa.
+99|Czyli próbę Torlofa masz za sobą?
+100|Bardzo dobrze.
+101|Co mówią o tobie inni najemnicy?
+102|To zapytaj Torlofa. On wie o wszystkim, co się mówi na farmie. Mówi się dużo i niemądrze, więc go podziwiam.
+103|To idź do Onara. Ja już z nim rozmawiałem. Trwało to godzinę. O tobie były dwie minuty, reszta była o owcach.
+104|Ale żołd negocjujesz sam. Dowodziłem trzema kampaniami i z Onarem nie wygrałem ani grosza.
+105|Rozmawiałeś z Onarem?
+106|To witamy u nas!
+107|Masz porządny pancerz. Przyda ci się. Od pierwszego wieczoru.
+108|Cieszę się, że jesteś z nami. Dwa kroki w tył.
+109|Mam już dla ciebie pierwsze zadanie.
+110|Chodzi o paladynów. Czas, żebyś ich odwiedził.
+111|I tak chciałeś tam iść. Lubię, jak rozkaz zgadza się z planem żołnierza. Zdarzyło mi się to dwa razy.
+112|Odkąd poszedł Sylvio, jest spokój. Pierwszej nocy nie mogłem przez to spać.
+113|Niby tak. Ale roboty zostało tyle samo, a ludzi mniej. Chłopcy narzekają, bo robią teraz za siebie i za tych, których zabrał. Przedtem nie robili za nikogo.
+114|Mój problem. Poradzę sobie.
+115|Widzę, że służysz u paladynów. Błyszczysz. Słychać cię z daleka.
+116|W klasztorze? Po tobie wszystkiego bym się spodziewał. Ale nie tego.
+117|Najemnikiem już raczej nie zostaniesz.
+118|Ale kto wie. Może zrobisz mi przysługę albo dwie. Albo ja tobie.
+119|Tak czy inaczej, powodzenia.
+120|Tylko żadnych numerów. Proszę raz.
+121|Żartujesz? Oczywiście. Mam na kontynencie parę rachunków. I króla.
+122|Po drodze pokażę ci coś z dwuręcznego. Na pokładzie jest mało miejsca, więc nauczysz się nie machać.
+123|Ty wiesz najlepiej. Ale dobrych żołnierzy nigdy za wielu.
+124|Chyba że to idioci jak Sylvio. Takich za wielu jest już przy jednym.
+125|Co? Teraz? Naprawdę teraz?
+126|Dziesięć lat miałem plan. Zajmował trzy mapy i wymagał świtu. Dobrze. Może być teraz. Licz na mnie.
+127|Jak chcesz. Wiesz, gdzie mnie szukać? Stoję dwa kroki dalej niż wszyscy.
+128|Proste. Szukam sposobu, jak nas wyrwać z tej przeklętej wyspy.
+129|Onar wynajął nas do obrony farmy i farmy bronimy. Umowa to umowa.
+130|Ale nie robię tego tylko dla złota. Kiedy pomagamy chłopom, do miasta nie idzie jedzenie.
+131|A im bardziej głodny paladyn, tym uważniej słucha. Tego mnie uczyła armia. I Gorn.
+132|Szkoda, że związałeś się akurat z nimi.
+133|W skrócie: wolność dla nas i powrót na kontynent. Szczegóły, kiedy przyjdzie pora. Jeszcze nie przyszła. Sprawdzam codziennie.
+134|Udowodnij, że się nadajesz. Nie muszą cię lubić. Mnie połowa nie lubi, ale wstają, kiedy mówię.
+135|Idź do Torlofa. Stoi przed domem. Zrobi ci próbę.
+136|Przejdziesz ją, to będziesz prawie jednym z nas. „Prawie” znaczy, że nie śpisz jeszcze przy oknie.
+137|Torlof powie ci wszystko, co trzeba. I kilka rzeczy, których nie trzeba.
+138|Kto cię tu, do cholery... To TY jesteś ten nowy, co narobił tyle bałaganu? Powinienem był poznać po bałaganie.
+139|Gorn mówił, że żyjesz. Że przyjdziesz tutaj i od razu... mniejsza z tym.
+140|Dobrze, że przyszedłeś do mnie, zanim zrobiło się naprawdę źle.
+141|Najemnicy są twardzi, a chłopi też mają widły. Nie możesz zabijać, kogo popadnie. Nawet jeśli bardzo popadnie.
+142|O reszcie twoich wyczynów nie wspomnę. Mam je spisane. Dwie strony.
+143|Mogę ci pomóc z tego wyjść.
+144|Ale to kosztuje. Onar jest chciwy, a sprawa zniknie dopiero wtedy, gdy ON jej nie zobaczy. Oczy zamyka mu złoto.
+145|Dobrze, że cię widzę. Podobno coś stąd ukradłeś. W Kolonii byś dostał za to awans. Tu nie.
+146|I pobiłeś paru wieśniaków.
+147|I zabiłeś kilka owiec. Znowu te owce.
+148|Tak się tu nie robi. Onar chce ode mnie winnego. Codziennie. Przed śniadaniem.
+149|Więc tak: ty płacisz, Onar chowa złoto do kieszeni, wszyscy zapominają. Ja najchętniej.
+150|Bójka z najemnikami to nie sprawa. To wieczór.
+151|Ale rusz wieśniaka, a pobiegnie do Onara. A Onar do mnie. A ja nie lubię, jak ktoś do mnie biegnie.
+152|A co się dzieje po zabiciu owcy, tego nie opiszę. Byłem na wojnie. Tam było ciszej.
+153|Musisz zapłacić. Pieniądze weźmie Onar i będzie po sprawie.
+154|Onar płaci mi za ochronę farmy. Owce też się liczą. Tak, spytałem. Jest to w umowie, trzy razy.
+155|Musisz mu to wynagrodzić.
+156|To je zdobądź. Szybko.
+157|Tylko nie okradaj nikogo na farmie. Jak cię złapią, siedzisz po uszy. Wtedy nawet ja cię nie znajdę.
+158|Mądrze. Pieniądze trafią do Onara. Sprawa zamknięta. Możesz odejść. Tak, już.
+159|Masz pieniądze dla Onara?
+160|Prosiłem, żebyś nie robił nic głupiego. Prosiłem raz.
+161|Onar wie, że przez ten czas jeszcze coś dołożyłeś.
+162|Teraz chce więcej.
+163|Myślałem, że jesteś mądrzejszy. To był optymizm. Wyleczyłem się.
+164|Mam dla ciebie dobrą wiadomość.
+165|Nie został żaden świadek morderstwa. Nie pytam, jak to się stało. Naprawdę nie pytam.
+166|Nikt już nie chce zeznawać, że widział, jak kradłeś. Nagle wszyscy byli wtedy w stodole. Mała ta stodoła.
+167|Nie ma nikogo, kto WIDZIAŁ, jak pobiłeś tego wieśniaka. Wieśniak też nie widział.
+168|Wygląda na to, że wszystkie zarzuty wycofano.
+169|To też jest sposób. Na moim procesie zadziałał w drugą stronę.
+170|W każdym razie nie musisz już płacić.
+171|Na przyszłość uważaj.
+172|Jedno jest pewne: grzywnę i tak zapłacisz.
+173|No i?
+174|A co cię tak ciągnie do paladynów?
+175|Mam czas. Czekanie to moja specjalność.
+176|Dalej z tym nekromantą? Rozumiem. Każdy ma jakiegoś znajomego, o którym się nie mówi. A amulet mają paladyni?
+177|Pomogę ci do nich dotrzeć. Ale najpierw musisz być jednym z nas.
+178|Zaufaj mi. Mam plan, a ty do niego pasujesz. Pierwszy raz od dawna ktoś pasuje do planu, a nie odwrotnie.
+179|Ja zaprowadzę cię do paladynów, ty wyświadczysz mi drobną przysługę. Ale najpierw do nas dołącz.
+180|Wiedziałem, że długo na farmie nie usiedzisz. Ściany cię parzą.
+181|To rozejrzyj się za Gornem. Paladyni zaciągnęli go z powrotem do Kolonii. Podobno we czterech, na zmianę.
+182|Gorn to porządny człowiek. Kogoś takiego mi tu brakuje. Jeśli da się go wyciągnąć, wyciągnij. Drzwi możesz mu zostawić.
+183|Ciągle ci mało? Siedzisz po uszy, a prosisz o głębsze.
+184|Dobrze. Mam coś w sam raz dla ciebie.
+185|Mam rachunek z miejskim sędzią. Najchętniej załatwiłbym to sam.
+186|Ale paladyni nie dopuszczą mnie do jego domu nawet na rzut kamieniem. Mierzyłem. Dorzuciłem.
+187|To delikatna sprawa. Pójdziesz do sędziego i zaproponujesz mu usługi. Grzecznie. Tak, ty.
+188|Zdobędziesz jego zaufanie, zrobisz parę brudnych robót i znajdziesz na niego haka.
+189|Ten wieprz siedzi w takim błocie, że wystarczy patrzeć, gdzie stawia nogi.
+190|Ale dowody mają być SOLIDNE. Takie, po których posiedzi do końca życia. Wiem, jak wyglądają słabe dowody. Skazano mnie na podstawie słabych.
+191|I nie zabijaj go. Pod żadnym pozorem. To za proste. Ma mieć czas pomyśleć. Ja miałem dziesięć lat.
+192|Dasz radę?
+193|Naprawdę? Co znalazłeś?
+194|Pokaż.
+195|Nareszcie. No, panie sędzio, teraz ja poproszę wszystkich o powstanie. Dobra robota!
+196|Zasłużyłeś. Proszę, twoja nagroda.
+197|Nikomu ani słowa.
+198|Dobrze, tylko że sprawa sama się rozwiązała. Sędzia nie żyje.
+199|Rozwalił go jakiś idiota. Trudno. Miałem przygotowaną całą przemowę. Trzy zdania.
+200|Masz tu parę monet. Więcej za martwego sędziego nie dam.
+201|Spokojnie z tym honorem. To on kazał cię wrzucić za Barierę. Mnie zresztą też ktoś taki. Dlatego robi się to powoli i do końca.
+202|Zresztą rób, jak chcesz. Moim zdaniem popełniasz błąd.
+203|Zależy, co przyniesiesz. Postaraj się.
+204|Sylvio, ten sukinsyn, usłyszał o smokach w Górniczej Dolinie i namieszał ludziom w głowach. Miejsca tam było dużo.
+205|Namawiał chłopaków, żeby poszli z nim do Doliny. Bogactwo, sława, zaszczyty. O smokach wspomniał na końcu. Szeptem.
+206|Większość go nie słuchała. Paru idiotów posłuchało. Zapisałem nazwiska, żeby już ich nie przyjąć.
+207|Kazali Bennetowi zrobić sobie sprzęt i poszli. Jeden wrócił po kanapkę. Potem też poszedł.
+208|Prawdę mówiąc, cieszę się, że Sylvio wreszcie poszedł do diabła. Diabłu współczuję.
+209|A jak chcesz to zrobić?
+210|Jak chcesz. Ja planowałem to miesiącami. Ty wejdziesz i zapytasz. Najgorsze, że to może zadziałać.
+211|Wiedziałem. Do zobaczenia na statku.
+212|Wiesz co? Najpierw mam przyjść, potem mam odejść. Dowodziłem armią. Nawet król był bardziej zdecydowany.
+213|Poszukaj sobie kogoś innego.
+214|Mówiłeś. Dobra robota. A nawet gdybyś nie mówił, to go słychać.
+215|Jest wart więcej niż Sylvio i cała jego banda. I tyle samo je.
+216|Już wiesz? Sukinsyny zamknęły go w lochu!
+217|Mało mam kłopotów z własnymi ludźmi, teraz doszli paladyni. Jedni piją, drudzy się modlą. Z obydwoma się nie dogadasz przed południem.
+218|Jesteś teraz prawdziwym mistrzem dwuręcznego.
+219|Nauczyciela już nie potrzebujesz. Rzadko to mówię. Zapamiętaj, bo nie powtórzę.
+220|To proste. Zaniesiesz im moją propozycję pokoju.
+221|Lorda Hagena, ich dowódcę, znam jeszcze z królewskiej armii. Dobry żołnierz. Dopóki mu ktoś nie da mapy.
+222|Wiem, co teraz myśli: że ma za mało ludzi. Więc przyjmie moje warunki. A przynajmniej cię wysłucha.
+223|Napisałem do niego list. Masz. Bez błędów, chłopcom nie dałem przeczytać.
+224|Dzięki niemu dopuszczą cię przed dowódcę paladynów.
+225|Liczyłem, że to powiesz. Potrzebuję ludzi, na których mogę polegać. Na razie polegam na ścianie.
+226|Ostatni, których przyjąłem, narobili tylko kłopotów. Jeden zgubił własną zbroję. Miał ją na sobie.
+227|Możesz zacząć choćby zaraz. Tylko najpierw wyjaśnimy parę spraw. Drobiazgi. Na przykład Onara.

@@ -1,0 +1,5 @@
+# bajty bez zmian: programy, nagrania i teksty musza zgadzac sie z gra
+* -text
+*.md text eol=lf diff=markdown
+mod/** linguist-vendored
+kod/zrodla/lib/** linguist-vendored

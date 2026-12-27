@@ -1,0 +1,80 @@
+1|Mogę cię podszkolić w alchemii. To cicha sztuka. Czasem tylko trochę bulgocze.
+2|Mogę ci też pokazać, jak nauczyć twojego ognika szukania różnych rzeczy.
+3|Mikstury robi się na stole alchemicznym. Stoi na piętrze, w naszym domu. Na parterze stał, dopóki Cronos o niego nie zahaczył. Mówi, że to nie on.
+4|Potrzebujesz pustej butelki, składników i wiedzy. O butelki w Nowym Obozie było najłatwiej.
+5|Wiedzę możesz wziąć ode mnie. Reszty musisz poszukać sam.
+6|Co chcesz przyrządzić? Na kaca i na poklepanie przez Gorna mam gotowe.
+7|Nic nowego już cię nie nauczę. Dobrze mi się ciebie uczyło.
+8|Dokładnie nie powiem. Kilkaset lat na pewno. Wiek poznaję po ciszy.
+9|Tak. Do niedawna myśleliśmy, że znamy całą wyspę.
+10|Byliśmy pewni, że cały północny wschód to jedna wielka góra. Nikt nie sprawdził. Każdy myślał, że sprawdził ktoś inny.
+11|Myliliśmy się.
+12|Za górami jest dolina. Stało tam miasto bardzo starej cywilizacji.
+13|Chciałbym zobaczyć ich domy. Ale pewnie dawno rozpadły się w pył. Ludzie zwykle dbają o to szybciej niż czas.
+14|Wszystkie stały tam, gdzie mówiłem?
+15|Bardzo dobrze. Czyli te noce nad zapiskami nie poszły na marne.
+16|Dziękuję.
+17|Tak?
+18|Myślisz, że umieją czytać ten stary język? Nasz Saturas nie umie i strasznie by się obraził.
+19|Upewnij się lepiej, że nie narobią kłopotu.
+20|Ciągle stoi?
+21|Smutno patrzeć, jak giną świadkowie przeszłości. Szczególnie w domu, w którym kiedyś leczono.
+22|Mądry wybór. Kruk zawsze umiał sobie wybrać miejsce. Gorzej z towarzystwem.
+23|Podobno to najbezpieczniejsza forteca w całej okolicy.
+24|Dziwne, że te stworzenia są akurat tutaj, prawda? Myślałem, że zostawiliśmy je w kopalniach.
+25|O, Adanosie. Dzieją się tu dziwne rzeczy.
+26|To bardzo niedobrze. Strażnicy umarłych padli ofiarą tego, co sami umieli.
+27|Za blisko stali świata umarłych. Znałem kogoś, kto też stał za blisko złych ludzi. Mam nadzieję, że uwolnisz ich od tej męki.
+28|Co chcesz wiedzieć?
+29|Kręcą się na zachodzie.
+30|Chyba na coś polowali. Śpiewali przy tym, więc nic nie upolowali.
+31|Mają na wschodzie coś w rodzaju fortecy i pełno posterunków.
+32|Żeby tam dojść, trzeba przejść wielkie bagno. Weź coś na komary. I coś na bandytów.
+33|Tak, narysował ją Cronos. Na pewno ci da. Jeśli zapyta o hasło, powiedz cokolwiek.
+34|Jeśli wierzyć zapiskom budowniczych, jest tam duża dolina, a wokół niej wysokie skały.
+35|Sucho tam i pusto. Weź wodę. Mówię to jako uzdrowiciel i jako Mag Wody.
+36|Wielkie bagno. Bardzo tam niebezpiecznie.
+37|Są tam bandyci, a do tego wyjątkowo groźne zwierzęta. Jednych i drugich leczyć nie zamierzam.
+38|Uważaj na siebie. Wolę szyć szaty niż ludzi.
+39|Na południu są prawie same skały.
+40|Kręte ścieżki, wodospady, kamienne ruiny. Ładnie tam. Patrz pod nogi, a nie na widoki.
+41|Nie, ale na pewno jest tam wybrzeże.
+42|Podejrzewam, że tam piraci mają obóz.
+43|Niedaleko stąd, na wschodzie, znaleźliśmy ciało rybaka.
+44|Powinieneś je obejrzeć. Zamknąłem mu oczy. Więcej nie dało się zrobić.
+45|Badam, jak żył ten stary lud.
+46|Z napisów wiemy, że mieszkali tu bardzo dawno temu.
+47|Nie wiem dokładnie, KIEDY to zbudowali. Ale umieli więcej od nas. My zbudowaliśmy jedną Barierę i to od złej strony.
+48|Za górami postawili miasto. I świątynię Adanosa.
+49|Ani trochę. Nie myślałem, że to miasto będzie takie wielkie.
+50|Większość domów leży pod ziemią i kamieniami, ale wszędzie widać ruiny, które przetrwały.
+51|Mieszkały tu tysiące ludzi. Każdy miał jakieś imię.
+52|Długo szukałem tych domów w zapiskach budowniczych. Jeden z nich pisał jak kura pazurem. Pewnie lekarz.
+53|Ale teraz mogę ci je dokładnie opisać.
+54|Skąd ta pewność?
+55|Oby to była prawda.
+56|Takich kłopotów naprawdę teraz nie potrzebujemy. Kończą mi się bandaże.
+57|Wiem już, że ta stara cywilizacja czciła Adanosa!
+58|Raczej nie. Zajrzyj później.
+59|Czyżby ruszył naprzód ze swoimi badaniami? To już do niego idę. Jeśli był czerwony, to powiedz, wezmę zioła.
+60|Jeśli chcesz wiedzieć więcej o tym miejscu, porozmawiaj z Nefariusem.
+61|Jest w głębi krypt.
+62|Twój ognik znajdzie już wszystko, co pożyteczne. Więcej go nie nauczę. Jest lepszym uczniem niż większość ludzi.
+63|Czego ma szukać twój ognik?
+64|Ach! To rzadka rzecz. Dzięki temu możesz wyszkolić ognika.
+65|Oczywiście. Długo zajmowałem się tą magią. Ognik nie pije, nie bije się i wraca, kiedy się go zawoła.
+66|Teraz twój ognik znajdzie więcej rzeczy, które ci się przydadzą.
+67|Na wschodzie, przy wielkim bagnie, jest ogromna forteca.
+68|O ile wiemy, siedzą tam teraz bandyci.
+69|Na twoim miejscu bym tam nie szedł. Mają pełno posterunków i strażników. Paru z nich pamiętam ze Starego Obozu. Nie wydoroślali.
+70|Omijaj bagno, póki nie nabierzesz wprawy albo nie znajdziesz sposobu na bandytów.
+71|Na zachodzie widzieliśmy paru piratów.
+72|Nie jestem pewien, ale chyba nas zauważyli. Jeden pomachał.
+73|Nie wygląda na to, żebyśmy im przeszkadzali.
+74|Dom uczonych to wielka biblioteka. Musi być daleko na północy.
+75|Dom wojowników to forteca wśród skał. Jest na wschodzie.
+76|Domy kapłanów i strażników umarłych stały blisko siebie. Szukaj ich na południowym zachodzie.
+77|Uzdrowiciele leczyli na południowym wschodzie. Dziś to bagno. Do nich poszedłbym najchętniej.
+78|Jeśli jeszcze stoją, poznasz je po budowie.
+79|Są na podwyższeniu. Do wejścia prowadzą strome schody, a dookoła są wysokie kolumny.
+80|Mam nadzieję, że to ci pomoże.

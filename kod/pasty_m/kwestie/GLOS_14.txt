@@ -1,0 +1,11 @@
+# Mieszkancy Khorinis, glos 14
+DIA_Zuris_Sperre_14_00	Skazaniec z Kolonii! Wynocha! Wy tam piliście mikstury skrzynkami, a butelek nikt nie oddał!
+DIA_Fernando_Hello_14_01	Fatalnie. Za Bariery to był interes! Każdy siedział, gdzie trzeba, i kopał. Teraz siedzę tu tylko ja.
+DIA_Fernando_Hello_14_02	Skazańcy kopali rudę tonami, a moje statki woziły ją na kontynent. Podpisywałem tylko papiery. Piękny miałem podpis.
+DIA_Fernando_Hello_14_03	Z powrotem wracały pełne jedzenia. A do Kolonii szła lista życzeń z zamku. Raz ktoś zamówił tam czterdzieści grzebieni dla łysych.
+DIA_Fernando_Hello_14_04	A teraz ani statków, ani rudy, i jemy to, co chłop da. A chłop nie daje. Wczoraj miałem na obiad wspomnienie.
+DIA_Fernando_Minental_14_00	Ej, ty, czekaj! Idziesz do Górniczej Doliny, prawda? Masz minę kogoś, komu nikt nie odradził.
+DIA_Onar_PERM_14_02	Mam nadzieję! W końcu płacę ci za to, żeby było w porządku. Za nieporządek mam własną rodzinę.
+DIA_Onar_PERM_14_04	Taa, jasne. Idź polować na te swoje smoki. A jak któryś umie orać, to przyprowadź.
+DIA_Zuris_GREET_14_00	Jestem Zuris, Mistrz Mikstur. Czerwona leczy, niebieska czaruje, a zielonej proszę nie ruszać, to moja zupa.
+DIA_Kardif_Hi_14_01	Pijesz, to zamawiaj. Nie pijesz, to siadaj tak, żeby wyglądało, że pijesz.

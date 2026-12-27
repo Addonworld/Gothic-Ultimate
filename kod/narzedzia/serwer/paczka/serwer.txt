@@ -1,0 +1,9 @@
+# Ustawienia serwera Gothic Ultimate. Po zmianie uruchom serwer ponownie.
+# Port TCP. Hosting zwykle sam go przydziela (zmienna SERVER_PORT) i wtedy ten wpis nie ma znaczenia.
+port=47512
+# Haslo do gry. Puste = kazdy, kto zna adres, moze wejsc.
+haslo=
+# Ile osob moze grac naraz (1-64).
+gracze=30
+# Po ilu godzinach prawdziwego czasu wracaja zabite stwory. Mozna ulamek, np. 0.5
+odrodzenieGodziny=3

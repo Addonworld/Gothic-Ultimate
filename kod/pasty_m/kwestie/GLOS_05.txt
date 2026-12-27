@@ -1,0 +1,22 @@
+# Mieszkancy Khorinis, glos 05
+DIA_Vino_HALLO_05_01	Jak zwykle: roboty więcej, pieniędzy mniej. Odkąd nie ma Kolonii, nie ma komu sprzedać złego wina. A dobrego nie robię.
+DIA_Vatras_GREET_05_02	Jestem Vatras, sługa Adanosa i strażnik równowagi. Ostatnio dużo jej ubyło, więc strzegę tego, co zostało.
+DIA_Addon_Vatras_TellMe_Konkret_05_01	Odkąd upadła Bariera, przybyło zagrożeń. Moi bracia lata całe chcieli ją wysadzić, a teraz mówią, że to nie oni.
+DIA_Lobart_Hallo_05_00	Kto cię tu wpuścił? Pytam, bo płot stawiałem trzy dni.
+DIA_Lobart_Hallo_05_01	Mów od razu: jesteś za chłopami czy za Królem? Muszę wiedzieć, na kogo dziś narzekam.
+DIA_Lobart_Hallo_ForThePeasants_05_01	Ha! Onar się zbuntował, a uprzejmych pytań wysłuchuję ja!
+DIA_Lobart_Hallo_ForThePeasants_05_02	Myślisz, że paladyni będą na to patrzeć bez końca? Oni na wszystko patrzą bez końca. To ich metoda.
+DIA_Lobart_Hallo_ForThePeasants_05_03	W mieście aż huczy. Radni zebrali się w tej sprawie i ustalili, że się jeszcze zbiorą.
+DIA_Lobart_Hallo_ForTheKing_05_01	„Za Króla!” Tak powiedział strażnik, zabierając mi owcę. Owca nic nie powiedziała, ale widziałem, co myśli.
+DIA_Lobart_Hallo_ForTheKing_05_02	A gdzie oni byli, kiedy przyszli bandyci? A orkowie? A ten drugi raz bandyci?
+DIA_Lobart_Hallo_ForTheKing_05_03	Powiem ci gdzie: za murem. Ładny mur, gruby. Z mojej owcy.
+DIA_Lobart_Hallo_ForTheKing_05_04	Więc z Królem daj mi spokój. Niech najpierw odda owcę.
+DIA_Lobart_Hallo_What_05_01	Co „co”? Po jednej stronie Król, po drugiej chłopi, pośrodku moja rzepa! No, po czyjej jesteś?
+DIA_Lobart_KLEIDUNG_05_01	Mam czyste ubranie robocze. Czyste, czyli widać, jaki ma kolor.
+DIA_Lobart_KLEIDUNG_05_02	Oczywiście za pieniądze. Za uśmiech ubiera się tylko strach na wróble.
+DIA_Lobart_KLEIDUNG_05_03	A jak nie masz czym płacić, to mam rzepę. Dużo rzepy. Ona sama z ziemi nie wyjdzie, próbowałem czekać.
+DIA_Lobart_WorkNOW_05_07	Trzeba zebrać rzepę z poletka przy stodole. Nie uciekaj, to spokojne warzywo.
+DIA_Vino_HALLO_05_02	Paladyni zajęli całe miasto. Przed orkami nas nie obronią, ale jak ork zapyta o drogę, to wskażą.
+DIA_Carl_Hallo_05_00	Mamy w mieście złodziei, okradają bogatych. Do nas nie przychodzą. Raz przyszli, popatrzyli i zostawili dwie monety.
+DIA_Carl_Hallo_05_01	Straż przeszukała cały port i nic. Znaleźli za to swój własny hełm, zaginął rok temu.
+DIA_Vatras_GREET_05_00	Niech łaska Adanosa będzie z tobą. I wytrzyj nogi, przed chwilą było tu harmonijnie.

@@ -1,0 +1,73 @@
+# Angar (GUR_1202_CORANGAR)
+DIA_AngarDJG_HALLO_04_01	Mów mi po prostu Angar. Bractwa Śniącego już nie ma, więc i tytułu nie ma czego pilnować.
+DIA_AngarDJG_HALLO_04_02	Znam tę twarz... Zaraz. Mam to na końcu języka. Pogadajmy chwilę, wróci samo. U mnie wszystko wraca, tylko powoli.
+DIA_AngarDJG_HALLO_04_04	Ech, od dawna porządnie nie spałem. Koszmary. Dawniej mówiłem, że boli mnie głowa, kiedy nie chciałem gdzieś iść. Teraz boli naprawdę.
+DIA_AngarDJG_UNDEADMAGECOMES_04_00	Ciii... Teraz... Słyszysz?
+DIA_AngarDJG_UndeadMageDead_04_00	Tylko... śmierć i zniszczenie. Muszę się stąd wydostać!
+DIA_AngarDJG_WANTTOGOINTHERE_04_01	Spróbuję. Tym razem naprawdę idę, widzisz? Ale ostrożnie.
+DIA_AngarDJG_WASMACHSTDU_04_01	Słyszysz to? Nigdy w życiu nie słyszałem niczego tak strasznego.
+DIA_AngarDJG_WASMACHSTDU_04_03	Wszystko tu cuchnie śmiercią. Wejścia do tej krypty pilnują potworne istoty.
+DIA_AngarDJG_WASMACHSTDU_04_04	Kryje się tu mroczna, zła siła. To jej słudzy nawiedzają nasz świat.
+DIA_AngarDJG_WASMACHSTDU_04_05	Jestem prawie pewien, że mój amulet jest gdzieś tutaj.
+DIA_AngarDJG_WASMACHSTDU_DJG_04_01	Tak. Liczyłem, że znajdę wśród nich coś takiego jak nasze Bractwo.
+DIA_AngarDJG_WASMACHSTDU_DJG_04_02	A to dzika zgraja osiłków bez rozumu. Pytali, ile płacą za smoka. Zapytałem o ideę. Śmiali się do wieczora. To nie dla mnie.
+DIA_AngarDJG_WHATSINTHERE_04_01	Coś nie pozwala mi podejść do wejścia! Dawniej sam bym wymyślił taką wymówkę. Teraz to prawda.
+DIA_AngarDJG_WHATSINTHERE_04_02	Jaskini pilnuje jakaś magiczna istota. Widziałem w nocy, jak przeszukiwała okolicę. Straszna... ohydna.
+DIA_AngarDJG_WHATSINTHERE_04_03	Sunie między drzewami tam i z powrotem. Do czego się zbliży, z tego jakby wysysała życie.
+DIA_Angar_B_SCTellsAngarAboutMadPsi_04_02	O czym ty mówisz?!
+DIA_Angar_B_SCTellsAngarAboutMadPsi2_04_01	Bogowie! Czemu byłem taki ślepy?! Kazałem im wierzyć i pilnować bramy. Nigdy więcej. Przysięgam!
+DIA_Angar_DI_FOLLOW_04_02	Powodzenia.
+DIA_Angar_DI_FOLLOW_04_03	Jasne. Zostawanie mam przećwiczone.
+DIA_Angar_DI_FOLLOWAGAIN_04_01	Ty przodem.
+DIA_Angar_DI_FOLLOWSTOP_04_00	Aaargh! Moja głowa! Zaraz oszaleję!
+DIA_Angar_DI_HALLO_04_01	Odkąd wylądowaliśmy na tej wyspie, głowa boli mnie tak, że nie da się wytrzymać.
+DIA_Angar_DI_HALLO_04_02	Cholera. To się musi wreszcie skończyć.
+DIA_Angar_DI_HALLO_04_03	Nie martw się o mnie. Wynośmy się stąd!
+DIA_Angar_DI_ORKS_04_00	Szybciej, do diaska! Następnego ataku orków możemy nie przeżyć.
+DIA_Angar_DI_ORKS_04_02	To rób więcej!
+DIA_Angar_DI_ORKS_follow_04_01	Dobrze. Pomogę. No, idź, ja za tobą! Naprawdę idę!
+DIA_Angar_DI_ORKS_no_04_01	Łatwo ci mówić, a ja tu odchodzę od zmysłów.
+DIA_Angar_DI_UNDEADDRGDEAD_04_01	Możemy się stąd wreszcie wynieść?
+DIA_Angar_DI_UNDEADDRGDEAD_04_03	To nie traćmy czasu. Idź do kapitana i każ mu podnieść kotwicę.
+DIA_Angar_DI_UNDEADDRGDEAD_04_05	Wszystko możliwe. Poszukiwacze dobrze znają swoją robotę. Mało brakowało, a też bym im uległ. Kto wie, czym bym teraz był.
+DIA_Angar_DI_UNDEADDRGDEAD_04_07	Może osiądę gdzieś na wsi i zostanę rolnikiem? Rzepy nie trzeba przekonywać do żadnej idei. Mam dość wojaczki.
+DIA_Angar_DJG_ANWERBEN_04_01	Czemu nie. Pomoc się przyda.
+DIA_Angar_DJG_ANWERBEN_DJG_04_01	Pogadam z nimi później. Może potrzebują kogoś takiego jak ja. Umiem stać i patrzeć przed siebie.
+DIA_Angar_DJG_ANWERBEN_gehen_04_01	Uważaj na siebie.
+DIA_Angar_DJG_ANWERBEN_wann_04_01	Jak tylko wrócą mi siły. Wiem, jak to brzmi. Dziesięć lat „już wychodziłem”. Tym razem pójdę.
+DIA_Angar_DJG_ANWERBEN_wo_04_01	Pójdę na południe, tam, skąd przyszedłem.
+DIA_Angar_DJG_ANWERBEN_wo_04_02	Jest tam jaskinia między głazami, a w niej grobowiec...
+DIA_Angar_FOUNDAMULETT_04_01	Dzięki! Już myślałem, że go nigdy nie zobaczę!
+DIA_Angar_FOUNDAMULETT_besonders_04_01	To prezent... Resztę zostawię dla siebie.
+DIA_Angar_FOUNDAMULETT_nun_04_01	Wynieść się z tej przeklętej doliny! I tym razem nikt nie musi mnie wyganiać.
+DIA_Angar_FOUNDAMULETT_nun_04_02	Kto wie, może się jeszcze spotkamy. Bywaj!
+DIA_Angar_NW_AllDragonsDead_04_01	Nie najgorzej, tylko głowa dalej boli. Ale odkąd wyszedłem z Górniczej Doliny, jest dużo lepiej.
+DIA_Angar_NW_AllDragonsDead_04_02	Zostanę tutaj. Gdybyś mnie potrzebował, wiesz, gdzie stoję.
+DIA_Angar_NW_KnowWhereEnemy_04_01	Hmmm. Im dalej od Górniczej Doliny, tym lepiej. Kiedy ruszamy? Ja już właściwie wychodzę.
+DIA_Angar_NW_KnowWhereEnemy_04_03	Jak chcesz. Wiesz, gdzie mnie szukać.
+DIA_Angar_NW_KnowWhereEnemy_No_04_01	W porządku.
+DIA_Angar_NW_KnowWhereEnemy_Yes_04_01	W porządku. Idę. Widzisz? Idę!
+DIA_Angar_NW_LeaveMyShip_04_01	W porządku. Może tak będzie lepiej.
+DIA_Angar_NW_StillNeedYou_04_01	Jesteś jeszcze gorszy ode mnie! Idź, zostań, wróć. Zdecyduj się wreszcie! Bywaj.
+DIA_Angar_PERMKAP4_04_01	Oczywiście. Idź śmiało. W czekaniu jestem najlepszy.
+DIA_Angar_WASISTLOS_04_01	Nie mogę iść z tobą dalej.
+DIA_Angar_WASISTLOS_04_02	Coś mi mówi, że nie wyszedłbym z tego żywy.
+DIA_Angar_WASISTLOS_04_03	Nie umiem tego wytłumaczyć, ale...
+DIA_Angar_WASISTLOS_04_04	Muszę stąd uciekać, i to szybko, zanim skończę jak moi dawni ludzie.
+DIA_Angar_WASISTLOS_04_05	Za każdym razem, kiedy walczę z tymi... upiorami... czuję się, jakbym bił się z własnymi braćmi. Połowę z nich sam uczyłem trzymać miecz.
+DIA_Angar_WHYAREYOUHERE_04_01	Szedłem na przełęcz i wpadłem na bandę orków. Myślałem, że już się nie wywinę!
+DIA_Angar_WHYAREYOUHERE_04_02	Trochę odczekam i spróbuję jeszcze raz. Zobaczymy się po drugiej stronie!
+DIA_Angar_WIEKOMMSTDUHIERHER_04_01	Kiedy padła Bariera, ukryłem się w górach. Potem postanowiłem coś ze sobą zrobić.
+DIA_Angar_WIEKOMMSTDUHIERHER_04_02	Kilka dni błąkałem się po okolicy, aż obudziłem się w zamku. Nie pytaj, co było pomiędzy, bo nie wiem. I nie, nic nie paliłem.
+DIA_Angar_WIEKOMMSTDUHIERHER_04_03	Co gorsza, zgubiłem gdzieś amulet, który miałem od lat. Oszaleję, jeśli go nie znajdę.
+DIA_Angar_WIEKOMMSTDUHIERHER_amulett_04_01	Gdzieś na południu, zanim trafiłem do zamku.
+DIA_Angar_WIEKOMMSTDUHIERHER_amulett_04_02	Musi być gdzieś tutaj.
+DIA_Angar_WIEKOMMSTDUHIERHER_amulett_04_03	Myślę, że ktoś mi go ukradł. Muszę go odzyskać!
+DIA_Angar_WIEKOMMSTDUHIERHER_andere_04_01	Pamiętam jeszcze, jak padała Bariera. I ten krzyk. Straszny, aż odbierało rozum...
+DIA_Angar_WIEKOMMSTDUHIERHER_andere_04_02	Upadliśmy na ziemię i wiliśmy się z bólu, a krzyk nie cichł... był coraz głośniejszy.
+DIA_Angar_WIEKOMMSTDUHIERHER_andere_04_03	A potem nagle się urwał. I wszyscy uciekli w noc, wrzeszcząc jak opętani. Byłem ich dowódcą. Nikogo nie zatrzymałem.
+DIA_Angar_WIEKOMMSTDUHIERHER_andere_04_04	Nigdy więcej ich nie widziałem.
+DIA_Angar_WIEKOMMSTDUHIERHER_nun_04_01	Najpierw trochę odpocznę. Potem poszukam amuletu.
+DIA_Angar_WIEKOMMSTDUHIERHER_nun_04_02	Słyszałem plotki o smokach.
+DIA_Angar_WIEKOMMSTDUHIERHER_nun_04_03	Podobno do Górniczej Doliny schodzą się wojownicy, żeby z nimi walczyć.
+DIA_Angar_WIEKOMMSTDUHIERHER_nun_04_04	Może się do nich przyłączę? Sam bym poszedł. Właśnie wychodziłem.

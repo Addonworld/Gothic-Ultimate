@@ -1,0 +1,83 @@
+# Cord (SLD_709_CORD)
+DIA_Addon_Cord_Add_14_01	Dobrze. Czego ci potrzeba? Tylko od razu mówię, że miecz trzyma się za rękojeść.
+DIA_Addon_Cord_Add_14_02	Ta, jasne...
+DIA_Addon_Cord_Add_14_03	Czyżby?
+DIA_Addon_Cord_ComeLaterWhenDone_14_00	Dobrze. Bierz się do roboty i wróć, jak skończysz.
+DIA_Addon_Cord_IDoItForYou_14_00	Ach, to. To proste. Wróć jutro, będzie załatwione.
+DIA_Addon_Cord_IDoItForYou_14_01	Oczywiście, ale chcę czegoś w zamian.
+DIA_Addon_Cord_IDoItForYou_14_03	W górach, na południowy wschód stąd, jest mały obóz bandytów.
+DIA_Addon_Cord_IDoItForYou_14_04	Idź w tamtą stronę, a zobaczysz wieżę.
+DIA_Addon_Cord_IDoItForYou_14_05	Parę dni temu poszedł tam jeden z moich ludzi, Patrick. Chciał z tymi łotrami handlować...
+DIA_Addon_Cord_IDoItForYou_14_06	Mówiłem mu, że to kiepski pomysł, ale dureń nie słuchał. Mówię też ludziom, żeby nie łapali za ostrze. Efekt taki sam.
+DIA_Addon_Cord_IDoItForYou_14_07	Myślę, że go dorwali, ale pewności nie mam.
+DIA_Addon_Cord_IDoItForYou_14_08	Sprawdzisz to dla mnie.
+DIA_Addon_Cord_MeetingIsRunning_14_00	Witaj w Wodnym Kręgu, bracie. Broń w Kręgu trzymamy w pochwie. W pochwie. Dobrze.
+DIA_Addon_Cord_MeetingIsRunning_14_01	A teraz idź do Vatrasa.
+DIA_Addon_Cord_RangerHelp2GetSLD_14_01	Hmm... Pomyślmy. Na pewno musisz najpierw pogadać z Torlofem.
+DIA_Addon_Cord_RangerHelp2GetSLD_14_02	Rozmawiałeś z nim o tym?
+DIA_Addon_Cord_RangerHelp2GetSLD_14_05	Rozumiem. A co konkretnie masz zrobić?
+DIA_Addon_Cord_RangerHelpObsolete_14_01	To będzie ciężko.
+DIA_Addon_Cord_RangerHelpObsolete_14_03	O to, że teraz już ci nie pomogę.
+DIA_Addon_Cord_RangerHelpObsolete_14_04	Chyba nie myślisz, że będę się bił z każdym najemnikiem po kolei, żeby cię przyjęli? Po trzecim zacząłbym udzielać im lekcji.
+DIA_Addon_Cord_RangerHelpObsolete_14_05	Nie... To już musisz zrobić sam.
+DIA_Addon_Cord_ReturnPatrick_14_01	Nie myślałem, że go jeszcze zobaczę... I to w jednym kawałku.
+DIA_Addon_Cord_ReturnPatrick_14_03	Jasne.
+DIA_Addon_Cord_ReturnPatrick_14_05	Nie miałem zamiaru.
+DIA_Addon_Cord_ReturnPatrick_14_07	Powiem tylko, że niezły z ciebie numer.
+DIA_Addon_Cord_ReturnPatrick_14_09	Uważaj na siebie!
+DIA_Addon_Cord_TalkedToDexter_14_01	I co?
+DIA_Addon_Cord_TalkedToDexter_14_05	A na pewno nie kłamał?
+DIA_Addon_Cord_TalkedToDexter_14_07	Nie rozumiem. Człowiek zniknął jak kamień w wodę.
+DIA_Addon_Cord_TalkedToDexter_14_08	Ale ty swoje zrobiłeś...
+DIA_Addon_Cord_TalkedToDexter_14_10	Wróć do niego, próba zaliczona. Mówiłem, że to załatwię... Załatwiłem jedną ręką. Dwiema łapią tylko początkujący.
+DIA_Addon_Cord_YouAreRanger_14_01	Który dureń nie umiał trzymać języka za zębami?
+DIA_Addon_Cord_YouAreRanger_14_04	Czyli Lares wie i pół farmy też. Świetna tajna organizacja. Trudno, muszę się z tym pogodzić.
+DIA_Addon_Cord_YouAreRanger_14_06	Tylko uważaj, co teraz powiesz. Jak mi się nie spodoba, pożałujesz!
+DIA_Addon_Cord_YouAreRanger_FRESSE_14_00	Dość! Przegiąłeś. Teraz pożałujesz! Lekcja pierwsza!
+DIA_Addon_Cord_YouAreRanger_Gold_14_01	Nie ma mowy. Szantażować się nie dam.
+DIA_Addon_Cord_YouAreRanger_SLDAufnahme_14_01	A to dobre. Jasne, spróbuję. Coś jeszcze?
+DIA_Addon_Cord_YouAreRanger_WARN_14_00	Jeśli usłyszę, że gadałeś, to omijaj mnie szerokim łukiem. Drugi raz nie powtórzę! A zwykle powtarzam, bo jestem nauczycielem.
+DIA_Addon_Cord_YouAreRanger_kampf_14_01	Dobra. Co jeszcze?
+DIA_Addon_Cord_YouAreRanger_nix_14_01	Jak chcesz.
+DIA_Addon_Cord_YouAreRanger_reicht_14_01	Skoro to wszystko...
+DIA_Addon_Cord_YouAreRanger_ruestung_14_01	Jeszcze jedno takie zdanie i będziesz zbierał zęby z podłogi! Jedną ręką!
+DIA_Addon_Cord_YouAreRanger_weg_14_01	Nie zaczynaj ze mną, bo policzę ci kości.
+DIA_Cord_ExplainSkills_14_01	Te dwa rodzaje broni są do siebie dość podobne.
+DIA_Cord_ExplainSkills_14_02	Dlatego kiedy zrobisz postęp z jedną, uczysz się przy okazji trochę walki drugą.
+DIA_Cord_ExplainSkills_14_03	Powiedzmy, że jednoręcznym mieczem machasz już dobrze, a z dwuręcznym idzie ci słabo...
+DIA_Cord_ExplainSkills_14_04	...to za każdym razem, kiedy ćwiczysz jednoręcznym, poprawia ci się i dwuręczny. Magia. Najlepsza, bo bez magów.
+DIA_Cord_ExplainSkills_14_05	Jeśli ćwiczysz tylko jedną broń, bardziej się przy tym zmęczysz.
+DIA_Cord_ExplainSkills_14_06	Jeśli ćwiczysz obie, dojdziesz do tego samego mniejszym wysiłkiem.
+DIA_Cord_ExplainSkills_14_07	W sumie wychodzi na jedno, więc wybieraj sam. Ja tylko pilnuję, żebyście nie wybrali ostrza.
+DIA_Cord_ExplainWeapons_14_01	Dobre pytanie. Widzę, że myślisz. U moich uczniów to rzadkość.
+DIA_Cord_ExplainWeapons_14_02	Broń jednoręczna jest szybsza, ale bije trochę słabiej.
+DIA_Cord_ExplainWeapons_14_03	Dwuręczna bije mocniej, ale szybko nią nie pomachasz.
+DIA_Cord_ExplainWeapons_14_04	Do tego dwuręczna potrzebuje więcej siły, czyli więcej ćwiczeń.
+DIA_Cord_ExplainWeapons_14_05	Żeby być naprawdę dobrym, trzeba się sporo namęczyć. Drogi na skróty nie ma. Szukali, mają blizny.
+DIA_Cord_Hallo_14_00	Jeśli chodzi o wilki albo polne bestie, idź do któregoś z młodszych najemników.
+DIA_Cord_Hallo_14_01	Do mnie przyjdź, jak pojawią się tu paladyni.
+DIA_Cord_Hallo_14_03	Jak przychodzi do mnie wieśniak, to zawsze po to, żebym zarżnął jakieś biedne zwierzątko. Mistrz miecza, a proszą o krety.
+DIA_Cord_Hallo_14_05	Tak? To czego chcesz?
+DIA_Cord_Teach_14_01	Mogę cię nauczyć walki każdą bronią. Od czego zaczynamy?
+DIA_Cord_Teach_14_02	Mieczem jednoręcznym mogę cię nauczyć. Na dwuręczny jeszcze za mało umiesz.
+DIA_Cord_Teach_14_03	Na amatorów nie tracę czasu. Kowale nie nadążają.
+DIA_Cord_Teach_14_04	Jednoręcznym walczysz jak żółtodziób! Za to z dwuręcznym idzie ci dużo lepiej. Pewnie dlatego, że nie masz którą ręką się pomylić.
+DIA_Cord_Teach_14_05	Jednoręcznego już cię nie nauczę, szukaj kogoś innego.
+DIA_Cord_Teach_14_06	Uczę tylko najemników albo takich, co już coś umieją!
+DIA_Cord_Teach_BACK_14_00	Już lepiej, tak trzymać! Dosłownie tak trzymać. Nie zmieniaj chwytu.
+DIA_Cord_WannaJoin_14_01	Wyglądasz raczej na takiego, co się urodził do rzepy, chłopcze.
+DIA_Cord_WannaJoin_14_02	Umiesz trzymać broń? Pokaż. Nie w tę stronę.
+DIA_Cord_WannaJoin_14_03	Podszkoliłeś się trochę?
+DIA_Cord_WannaJoin_14_04	To może jednoręczna?
+DIA_Cord_WannaJoin_14_07	To może dwuręczna?
+DIA_Cord_WannaJoin_14_10	No, przynajmniej coś tam umiesz. Dobra, biorę cię.
+DIA_Cord_WannaJoin_14_11	Mogę cię nauczyć, czego zechcesz.
+DIA_Cord_WannaJoin_14_12	Czyli jesteś cholernym amatorem!
+DIA_Cord_WannaJoin_14_13	Każdy najemnik musi wiedzieć, że może liczyć na resztę. Od tego zależy nasze życie.
+DIA_Cord_WannaJoin_14_14	Dopóki nie nauczysz się porządnie trzymać broni, nie masz tu czego szukać! Za ten koniec, co nie boli!
+Dia_Addon_Cord_IDoItForYou_Dexter_14_01	Bo wiem, jak nazywa się ich szef. Dexter. Udawaj, że go znasz.
+Dia_Addon_Cord_IDoItForYou_Dexter_14_02	Dwa razy pomyślą, zanim cię zaatakują. Dla nich to dużo myślenia.
+Dia_Addon_Cord_IDoItForYou_Dexter_14_03	I tak może być dość niebezpiecznie.
+Dia_Addon_Cord_IDoItForYou_Dexter_14_04	Ale jakoś sobie poradzisz.
+Dia_Addon_Cord_IDoItForYou_mist_14_01	Niekoniecznie. Taki mały spryciarz jak ty nie będzie im podejrzany.
+Dia_Addon_Cord_IDoItForYou_mist_14_02	A ja tego nie zrobię. Zobaczą najemnika i od razu chwycą za broń. Źle chwycą, ale jednak.

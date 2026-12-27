@@ -1,0 +1,56 @@
+# Mieszkancy Khorinis, glos 06
+DIA_VLK_6_STANDARD_06_01	Od upadku Bariery roi się tu od bandytów. Tyle lat ich tam wrzucali, a wyszli wszyscy jednego popołudnia. I wszyscy głodni.
+DIA_MIL_6_LOCATION_06_04	Nie bój się, to dobry człowiek. Przeważnie kończy się grzywną. Kiedyś straszył Kolonią, teraz straszy drugą grzywną.
+DIA_MIL_6_STANDARD_06_01	Coraz więcej szumowin w mieście. Zatrzymałem wczoraj trzech z Kolonii. Każdy mówił, że był tam kucharzem.
+DIA_SLD_6_PEOPLE_06_01	Farma jest Onara, a my jesteśmy od Lee. Onar płaci, Lee myśli, a my stoimy. Każdy robi to, co umie.
+DIA_SLD_6_PEOPLE_06_02	Lee był kiedyś królewskim generałem. Król się na niego obraził, a on na króla. Na przeprosiny czekają obaj, z bronią.
+DIA_SLD_6_PEOPLE_06_03	Zapamiętaj to imię. Jak wpadniesz w tarapaty, tylko Lee cię z nich wyciągnie. Reszta przyjdzie popatrzeć i skomentować.
+DIA_Randolph_Geschichte_06_01	Jestem z południowych wysp. Przypłynąłem kopać magiczną rudę. W ogłoszeniu stało: stała posada. No i miała być bardzo stała.
+DIA_Randolph_Geschichte_06_02	Patrzę, a tu Bariera! Do środka wpuszczali, z powrotem nie. Zostałem w porcie. A teraz padła i ci ze środka zabrali mi robotę w porcie.
+DIA_MIL_6_STANDARD_06_02	Złodziei coraz więcej. Lord Andre mówi, że to gang. Mieliśmy na to dowody, ale ktoś je ukradł.
+DIA_MIL_6_STANDARD_06_03	Przeszukaliśmy cały port i nic. To znaczy było wszystko, tylko nikt nie wiedział czyje.
+DIA_MIL_6_STANDARD_06_04	Z bandytami chyba spokój. Napady prawie ustały. Jeden bandyta przyszedł nawet zapytać, czy coś się stało.
+DIA_MIL_6_STANDARD_06_05	Coraz gorzej z tymi szumowinami. Wczoraj nocą śledziłem typa w czarnej szacie aż do górnego miasta. Bardzo szybko chodził, nie spał, nie jadł.
+DIA_MIL_6_STANDARD_06_06	Od razu był podejrzany, bo się ukłonił. Doszedł pod dom gubernatora i zniknął. W raporcie napisałem, że skręcił.
+DIA_MIL_6_STANDARD_06_07	Lord Hagen wynajął najemników na smoki. I dobrze. Ja na smoka mam za krótką włócznię i za długie życie.
+DIA_MIL_6_STANDARD_06_08	Smoki pokonane! Paladyni zbierają ludzi do Górniczej Doliny. Zbierają od rana. Na razie mają dwóch i gońca.
+DIA_SLD_6_STANDARD_06_01	Teraz, dzieciaku, jesteś jednym z nas. Składka na piwo co tydzień, narzekanie codziennie.
+DIA_SLD_6_STANDARD_06_02	Czego? Stoję. Widać chyba.
+DIA_SLD_6_STANDARD_06_03	Jak usłyszałem o smokach, nie uwierzyłem. W Kolonii też gadali o wielkim potworze, a potem patrzę: naprawdę był.
+DIA_SLD_6_STANDARD_06_04	Smok, to jest przeciwnik! Nie owca, nie strażnik. Choć jedna owca Sekoba też nieźle walczyła.
+DIA_SLD_6_STANDARD_06_05	I jak tam twój Lord Hagen? Dalej siedzi pod stołem i mówi, że szuka pióra?
+DIA_SLD_6_STANDARD_06_06	Wygląda na to, że będzie musiał wreszcie ruszyć się z miasta. Buty ma podobno jeszcze z metką.
+DIA_SLD_6_STANDARD_06_07	Hagen miał szczęście. Jeszcze parę dni i sami poszlibyśmy po Benneta. Mieliśmy już plan. No, taran mieliśmy.
+DIA_SLD_6_STANDARD_06_08	Jak za parę dni nie wypuszczą Benneta, pójdziemy po niego. Bez kowala wszyscy mamy tępe miecze i ostre humory.
+DIA_SLD_6_STANDARD_06_09	Ty tu jeszcze? Reszta poszła do Doliny na smoki. Zostali rozsądni i ci, co zaspali. Ja zaspałem.
+DIA_SLD_6_STANDARD_06_10	Co do mnie, to nie musicie wracać. Zajęliśmy już wasze łóżka.
+DIA_SLD_6_STANDARD_06_11	Idź do Górniczej Doliny. Te biedne psubraty same sobie nie poradzą. Jeden poszedł na smoka z procą.
+DIA_SLD_6_STANDARD_06_12	Jak się tylko pojawiłeś, wiedziałem, że przewrócisz tu wszystko do góry nogami. Zacząłeś od mojej skrzyni.
+DIA_SLD_6_STANDARD_06_13	Ale smoki? No, to już coś. Teraz nikt nie skrzyżuje z tobą miecza. Ja nawet spojrzenia nie krzyżuję.
+DIA_SLD_6_STANDARD_06_14	Szacunek. Nie jesteśmy po jednej stronie, ale smok to smok. Napijmy się, a potem znów się nie lubmy.
+DIA_VLK_6_STANDARD_06_02	Bandyci jakby przycichli. Ktoś się nimi zajął. Mówią, że przyszedł, pobił, przeszukał kieszenie i poszedł dalej. Sumienny człowiek.
+DIA_VLK_6_STANDARD_06_03	Wypuścili tego najemnika, mordercę paladyna! A ja już miałem dobre miejsce pod szubienicą. Zająłem ręcznikiem.
+DIA_VLK_6_STANDARD_06_04	Człowiek Onara zabił paladyna! Siedzi już w celi. Jak mieli wieszać mojego szwagra, to przynajmniej była muzyka.
+DIA_VLK_6_STANDARD_06_05	Ciekawe, czy z tymi smokami to prawda. Pytałem w ratuszu. Powiedzieli, że smoków nie ma i żebym nie patrzył w górę.
+DIA_VLK_6_STANDARD_06_06	Paladyni zbierają wojsko i idą wyzwolić Górniczą Dolinę! Nareszcie coś się dzieje! Oby daleko stąd.
+DIA_Mil_333_Stadtwache_FirstWarn_06_00	STÓJ! Ręce tam, gdzie je widzę! Nogi też!
+DIA_Mil_333_Stadtwache_FirstWarn_06_06	A niby dlaczego mamy cię wpuścić? Tamci przy drugiej bramie mają dziś dzień dobroci. My mieliśmy wczoraj.
+DIA_Mil_333_Stadtwache_FirstWarn_06_08	Wyglądasz na biedaka. Biedaków mamy komplet, zapisujemy na przyszły miesiąc.
+DIA_Mil_333_Stadtwache_FirstWarn_06_12	Heh! Tamta brama wierzy w cuda, idź tam. My wierzymy w sto sztuk złota.
+DIA_Mil_333_Stadtwache_SecondWarn_06_00	Masz coś ze słuchem? Powtórzę mieczem, on mówi wyraźniej.
+DIA_VLK_6_PEOPLE_06_01	Popytaj u kowala albo u cieśli w dolnym mieście. Mistrzowie są tam tak szanowani, że aż nie odpowiadają na dzień dobry.
+DIA_VLK_6_PEOPLE_06_02	Poza strażą i paladynami liczy się tu tylko zdanie mistrzów. Mają je zawsze i nie trzeba pytać.
+DIA_VLK_6_LOCATION_06_01	Łatwo się tu zgubić, co? Drogowskazy stawiał mój szwagier. Wszystkie prowadzą do karczmy.
+DIA_VLK_6_LOCATION_06_02	Jak nie masz orientacji, idź do portu, do kartografa. Trafisz po zapachu ryb i atramentu.
+DIA_VLK_6_LOCATION_06_03	Mieszka przy pomoście, koło knajpy. Brahim ma mapę na wszystko, tylko okulary mu ktoś przerysował na mapę.
+DIA_MIL_6_PEOPLE_06_01	Paladyni? Zeszli ze statku i od razu poszli do górnego miasta. Nawet nie zapytali, gdzie jest. Poszli tam, gdzie czyściej.
+DIA_MIL_6_PEOPLE_06_02	Teraz wchodzą tam tylko obywatele i straż. Straż po to, żeby wyprosić obywateli.
+DIA_MIL_6_PEOPLE_06_03	Kilku stoi przy statku w porcie. Rozmowni jak kotwica. Kotwica przynajmniej czasem zgrzytnie.
+DIA_MIL_6_LOCATION_06_01	Miastem rządzą paladyni, a my im podlegamy. Oni wydają rozkazy, my wydajemy odgłosy.
+DIA_MIL_6_LOCATION_06_02	Lord Andre dowodzi strażą i jest też sędzią. Sam łapie, sam sądzi, sam liczy. Bardzo sprawnie to idzie.
+DIA_MIL_6_LOCATION_06_03	Jak złamiesz prawo, to się mu wytłumaczysz. Najlepiej tłumaczy się złotem.
+DIA_SLD_6_LOCATION_06_01	Chronimy farmę Onara i całą dolinę. Głównie przed nudą, i przegrywamy.
+DIA_SLD_6_LOCATION_06_02	Onar każe zajmować się każdym, kto sprawia kłopoty. A że płaci od sztuki, to rozglądamy się uważnie.
+DIA_Randolph_Geschichte_06_03	Potem port stanął i trafiłem do Akila. Kopanie rzepy to też górnictwo, tylko płytkie.
+DIA_Thorben_Hallo_06_00	O, nowa twarz! Nie jesteś z Khorinis, prawda? Tutejsi pukają, zanim zajrzą do skrzyni.
+DIA_Thorben_Hallo_06_01	Złe czasy na podróże. Bandyci, bezrobocie, chłopi się buntują. A cieśli każą robić zamki, bo ktoś ciągle otwiera cudze drzwi.

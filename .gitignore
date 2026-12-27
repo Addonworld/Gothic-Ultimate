@@ -1,0 +1,22 @@
+# gotowy instalator i folder roboczy: za duze na repozytorium, instalator idzie do Releases
+/wydanie/
+/_sklad/
+
+# budowanie kodu
+bin/
+obj/
+/kod/zrodla/build*/
+*.pdb
+
+# nigdy: zapisy, ustawienia gracza, klucze, pliki z oryginalnych gier
+*.sav
+*.log
+Gothic.ini
+crash.log
+claude.klucz
+*.vdf
+*.VDF
+*.mod
+*.zen
+*.ZEN
+*.DAT

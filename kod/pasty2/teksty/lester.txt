@@ -1,0 +1,90 @@
+1|Widzisz? Moja rada zadziałała. Zdarza się. Średnio raz na sto skrętów.
+2|Khorinis? Miasto. Ma port. Jedno i drugie stoi w miejscu. Bez różnicy.
+3|A czemu pytasz? Albo nie mów, zaraz i tak zapomnę.
+4|Do paladynów? Ty? Hm. Ciebie nie wpuszczą nawet przez bramę, a co dopiero do kogoś, kto się myje.
+5|Mam sposób. Dawno temu... albo zaraz... pracowałem u starego alchemika. Constantino się nazywał. Chyba że to ja się tak nazywałem.
+6|Załatwił sobie w mieście, że strażnicy wpuszczają każdego, kto niesie mu rzadkie zioła. Piękne prawo. Płakałem, jak je usłyszałem.
+7|Więc nazbieraj zielska i powiedz, że to dla Constantina. Ja całe życie noszę zielsko i nikt się nigdy nie zdziwił.
+8|Tylko nie bierz, co popadnie. Strażnicy mądrzy nie są, na alchemii się nie znają, ale bukiet od chwastów odróżnią.
+9|Ma wyglądać porządnie. Jak dla kogoś. Inaczej cię nie wpuszczą.
+10|Dziesięć sztuk jednej rośliny wystarczy. Dziesięć. Ja zawsze przynosiłem sześć i mówiłem, że to przez wilki.
+11|O, jesteś. Idź od razu do Xardasa. Mamy problem. Miałem go zapamiętać i proszę, zapamiętałem.
+12|Jak ostatnio tu byłeś, było spokojnie. Potem mrugnąłem i zrobiło się piekło.
+13|Pogadaj z Xardasem. Czeka na ciebie. On nie mówi, że bez różnicy, więc to poważne.
+14|Dał mi dla ciebie runę. Szybciej do niego trafisz. Nie sprawdzałem jej. To znaczy sprawdzałem, i dlatego nie mam brwi. Spotkamy się na miejscu.
+15|Mario zwiał ze statku, kiedy napadli nas orkowie. Patrzyłem na niego. Na niego jednego, bo reszta się za szybko ruszała.
+16|Przeszedł przez cały szereg orków, a oni nic. Nikt go nie zatrzymał. Ja tak wchodziłem do Bractwa.
+17|Od początku mi się nie podobał. To szpieg. Ja mało wiem, ale to akurat wiem.
+18|Ten Mario jest jakiś dziwny. A ja mieszkałem z guru, który podstawiał ludziom nogi, więc mam porównanie. Coś od niego bije. Zimno.
+19|Uważaj na siebie, przyjacielu. Ja będę cię osłaniał. Myślami.
+20|Nie teraz. Później. Teraz właśnie jest mi dobrze.
+21|A widzisz? Bystry nie jestem. Ale siedzę cicho i patrzę, a wtedy ludzie sami wyłażą na wierzch.
+22|Na drugi raz lepiej dobieraj ludzi. Weź kogoś, kto wygląda jak ja. Tacy nie zdradzają, bo zapominają komu.
+23|To ty? Naprawdę ty? Czekaj, dotknę. No. Tym razem prawdziwy. Człowieku, jak dobrze!
+24|O ile pamiętam, wszyscy trzej przeżyli, jak Bariera spadła. O ile pamiętam.
+25|Gdzie są teraz, nie wiem. Pewnie dalej w Górniczej Dolinie. Diego stoi, Milten stoi przy drzwiach, Gorn drzwi wyjmuje.
+26|Jak ich spotkasz, powiedz, że żyję. I daj mi znać, bo sam nie zawsze jestem pewien.
+27|Długa historia. Bariera spadła, a ja chodziłem. Najpierw w kółko. Potem w większe kółko.
+28|Potem przez las, parę dni albo tydzień, albo sześć skrętów. I trafiłem na tę kotlinkę. Miękko tu.
+29|Diego, Milten i Gorn chyba zostali w Dolinie. Mówię „chyba”, bo widziałem ich wczoraj na drzewie.
+30|Ty nic nie pamiętasz? Kamienie, troll, kopiec rudy magów wody? Moja patelnia? Patelni też nie?! Przecież to ty ją zabiłeś.
+31|Przypomni ci się. Mnie się połowa przypomniała, a druga połowa niech zostanie, gdzie jest.
+32|Halo. Jest tam ktoś? Szedłem za tobą po ten twój kamień! Dobrze, ty szedłeś przodem. Ale ja byłem tuż za tobą. Myślami.
+33|Jesteś mi winny patelnię. Tyle mógłbyś pamiętać.
+34|Diega chociaż pamiętasz? Miltena? Gorna? Kotlinę, skręty, ryżówkę?
+35|Wiesz, mam przeczucie, że powinienem iść z tobą. Zwykle mam przeczucie, żeby usiąść. To jest nowe.
+36|Trudno wytłumaczyć. Jakby odpowiedzi na moje pytania były tam, gdzie ty idziesz. Pytań też nie pamiętam, ale będę wiedział, że to te.
+37|Może i tak... Człowiek jest jak skręt. Krótki, a jak się dobrze zastanowić... Nie wiem. Zgubiłem.
+38|Wiesz, co robić. Idź i pokaż Złu, gdzie jego miejsce. O mnie się nie martw, ja się nie ruszam.
+39|Ja tam nic nie znaczę. I wiesz, jaki to jest spokój?
+40|Rozumiem. Pewnie bym się i tak nie przydał. Raz obudziłem węża kaczką.
+41|Bierz, kogo chcesz. Byle takich, którym możesz zostawić śniadanie i wrócić.
+42|Uważaj na siebie. Czasem nawet patrz pod nogi, Namib gdzieś tu może być.
+43|To szybko. Mamy mało czasu. Tak mówię, chociaż nigdy nie wiedziałem, ile to jest.
+44|Rozumiem. Na twoim miejscu też bym mnie nie wziął. Na moim zresztą też.
+45|Jak będę potrzebny, wiesz, gdzie siedzę. Ja się dowiem od ciebie.
+46|Bo się kiepsko czuję. Nie śpię, nie jem, głowa mi pęka. I to nie po zielu. Po zielu pęka ładniej.
+47|A jak przychodzą te czarne kaptury, robi się gorzej. Jakby ktoś mi mówił w środku, a ja go kiedyś znałem.
+48|Wiesz? Hm. Chyba wolę nie. Dotąd niewiedza mi służyła.
+49|Mówi? Nie... Poczekaj. Nie mów mi, że to są...
+50|Bałem się tego. Znałem ich. Przychodziłem dla darmowego ziela, a oni przychodzili naprawdę. Czy to znaczy, że ON wrócił? Śniący tu jest?
+51|Nie podoba mi się to. Ale masz rację. Kapturów było dużo, a pod każdym ktoś, kto kiedyś pożyczył mi ognia. Przepraszam. Muszę usiąść.
+52|Głowa dalej boli. Ale to się w końcu jakoś rozwiąże.
+53|Tak albo inaczej. Pierwszy raz nie powiem, że bez różnicy.
+54|Nie do wytrzymania. A do tego napadają mnie jaszczurki, które chodzą prosto. Najpierw myślałem, że to moje. Ale one biją.
+55|Boli bez przerwy. Szykuje się coś dużego. Kiedyś jak mnie bolało, padał deszcz. To nie będzie deszcz.
+56|Muszę odpocząć. Od siedzenia też się człowiek męczy.
+57|Tą drogą w dół jest farma, a za farmą miasto. Jak wejdziesz do wody, to za daleko.
+58|Tylko ostrożnie. Są tu gorsze rzeczy niż wilki i szczury. Gobliny, bandyci. Z goblinem da się pogadać. Bandyta nie umie.
+59|Nie wiem. Tydzień? Czas tu leci dziwnie. I jeszcze coś. Tylko się nie śmiej.
+60|Przyszedłem wieczorem, patrzę na górę, a tam parę drzew. Zwykłych. Policzyłem, bo co miałem robić.
+61|Rano wstaję, a tam wieża! CAŁA WIEŻA! Od tego dnia nie palę przed snem i nie ruszam się stąd na krok.
+62|Xardas? Ten od demonów? To jego? Czyli wieża jest naprawdę. Nie wiem, czy mi ulżyło.
+63|To mi się nie przywidziało? Naprawdę widziałem...
+64|Znowu siedzisz po uszy w czymś wielkim, co? Ty nawet po wodę nie umiesz iść, żeby świat się nie zawalił.
+65|Dobrze. Jak to ważne, pójdę do niego. Tylko nie teraz. Teraz właśnie nie idę.
+66|Muszę odpocząć. Uciekałem z Kolonii, a ja nie jestem stworzony do uciekania. Milten by mi pokazał.
+67|Masz tę swoją minę. Znowu coś kombinujesz. Spotkamy się u Xardasa. Bez pośpiechu, on ma wieżę, nie ucieknie.
+68|Bardzo. Opowiedziałem Xardasowi wszystko, co wiem. Trwało to chwilę i długo milczał. Teraz się zdrzemnę. Dzień wystarczy...
+69|No... dwa. Trzy, jak nikt nie będzie smażył.
+70|Wiedziałem! Jak za dawnych czasów! Tylko teraz weź własną patelnię.
+71|Niech siły zła się boją. Idziemy MY! To znaczy ty przodem, a ja zaraz za tobą. Myślami i trochę nogami.
+72|Nie. Jednak zostanę. Powodzenia. Ktoś musi pilnować, żeby wieża nie zniknęła z powrotem.
+73|Śniący padł i całe Bractwo oszalało. Wszyscy naraz. Pół życia pytali go, co robić, a on im nagle przestał odpowiadać.
+74|Biegali po bagnie i szukali kogoś, kto powie im, co dalej. Mnie też pytali. MNIE. Tak źle było.
+75|Ja też oberwałem. Koszmary, zwidy, głosy. Ale ja zwidy miałem wcześniej, więc szybciej wróciłem. I w nogi.
+76|Raz widziałem wielki cień. Spadł na ludzi, którzy uciekali, i zrobiła się chmura ognia. Cicho było. Potem już cicho.
+77|Pomyślałem, że to smok. Potem pomyślałem, że muszę zmienić dostawcę.
+78|Nie! Wziąłem nogi za pas! Pierwszy raz w życiu się spieszyłem i nie polecam.
+79|Nie ma go. Poszedł sobie, a na straży zostawił demony. Jeden zapytał, czy jestem umówiony.
+80|Chyba nie chce, żeby mu ktoś łaził po wieży. Ja nie łażę. Ja siedzę.
+81|Nie powiedział. Dał mi tylko ten list dla ciebie.
+82|Przepraszam. Przeczytałem go. Myślałem, że to bibułki.
+83|I nic. Ani słowa nie zrozumiałem. Dwa razy obróciłem do góry nogami i dalej nic. Jedno wiem: szybko go nie zobaczymy.
+84|Myślę, że zrobiło się dla niego za gorąco i zwiał. A jak ktoś, kto trzyma demony w przedpokoju, mówi, że za gorąco...
+85|Nie boli! Głowa mnie nie boli! Cicho jest! Słyszysz? No właśnie nic!
+86|Co ty zrobiłeś?
+87|To musiało być coś wielkiego. Tak wielkiego, że aż ja poczułem. Co to było?
+88|Tak. Wiara czyni cuda. Ich zaprowadziła aż tutaj. Szkoda, że nikt im nie powiedział, za kim idą. Ja też wtedy nie dosłuchałem.
+89|Dużo czasu minie, zanim dojdę do siebie. Ale raz już szedłem w kółko i doszedłem.
+90|Oby to się nigdy nie powtórzyło. A teraz przepraszam. Na całym świecie nie ma tyle ziela, ile ja mam dziś do wypalenia. Zaczynam od lewej.

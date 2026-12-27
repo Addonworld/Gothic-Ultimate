@@ -1,0 +1,12 @@
+# Grimes (VLK_586_GRIMES)
+DIA_Grimes_Erz_05_01	Kilka skrzyń. Ale nic tu już nie zostało. Przyjdzie człowiek z kilofem na gotowe, a gotowego nie ma.
+DIA_Grimes_Erz_05_02	Paladyn Marcos postanowił zabrać rudę do zamku, bo orkowie atakowali nas bez przerwy.
+DIA_Grimes_Grimes_05_01	Nie, będę kopał dalej. Co ja bym robił na słońcu?
+DIA_Grimes_Grimes_05_02	Paru zgniłych orków mnie nie zatrzyma. Bywało gorzej. Raz przez tydzień jadłem potrawkę Snafa.
+DIA_Grimes_Grimes_05_03	Kiedyś na przykład kopaliśmy tunel w starej kopalni i nagle wdarła się tam woda...
+DIA_Grimes_Grimes_05_04	Ale to stare dzieje. Kto miał wypłynąć, ten wypłynął.
+DIA_Grimes_Hallo_05_00	To ty? Kto by pomyślał, że się jeszcze spotkamy. Bariera spadła, świat stanął otworem, a my obaj znowu w tej samej dziurze.
+DIA_Grimes_Hallo_05_01	Widzę, że obaj wiemy, jak się nie dać zabić. A ja, jak widzisz, dalej kopię. Tylko że teraz za Innosa, a nie za Gomeza. Kilof ten sam.
+DIA_Grimes_PERM_05_01	Te skały są cholernie twarde. Mówię im o tym codziennie.
+DIA_Grimes_Weg_05_01	Nie poszedł najkrótszą drogą. Chciał przejść rzekę tam, gdzie zamarzła.
+DIA_Grimes_Weg_05_02	Miał zrobić łuk i dojść do zamku od zachodu.

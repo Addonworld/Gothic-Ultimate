@@ -1,0 +1,4 @@
+# porownuje ekwipunek w kolejnych zrzutach "state:" z log.txt: perl porownaj.pl <Wspolne.cs> <log.txt>
+use strict; my($w,$l)=@ARGV; local $/; open I,'<:raw',$w; my $t=<I>; my %m; $m{$2}=$1 while $t=~/\b(\w+)=(\w+)/g; delete $m{x}; open I,'<:raw',$l; $t=<I>; my($p,%o);
+sub n{ my($s,$cz)=@_; return $cz==2 ? ($s=~/^G1_(.*)/ ? "1:$1" : $m{$s} ? "1:$m{$s}" : "2:$s") : ($s=~/^G2_(.*)/ ? "2:$1" : "1:$s") }
+while($t=~/state: part (\d) world (\S+) [^\n]*\n((?:\[test\] eq:[^\n]*\n)*)/g){ my($cz,$sw,$i)=($1,$2,$3); my %n; $n{n($1,$cz).($3?'*':'')}+=$2 while $i=~/(\w+)=(\d+)(\*?)/g; print "czesc $cz $sw: ",scalar(keys %n)," pozycji"; if($p){ my @r; for(sort keys %{{%n,%o}}){ my($a,$b)=($o{$_}//0,$n{$_}//0); push @r,"$_ $a->$b" if $a!=$b } print @r ? "  ROZNICE: ".join(', ',@r) : "  bez zmian" } print "\n"; %o=%n; $p=1 }

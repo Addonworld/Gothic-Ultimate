@@ -1,0 +1,124 @@
+1|Farmer Bengar marudzi, że straż miejska ciągle go nachodzi.
+2|Utrudniają mu życie, jak mogą. Pewnie chcą, żeby zerwał z Onarem.
+3|Pójdziesz na jego farmę i wbijesz tym strażnikom do głowy, że nie mają tam czego szukać. Najpierw ich policz. Ja kiedyś nie policzyłem i trafiłem do Kolonii. Jakieś pytania?
+4|Na południowym zachodzie doliny są wielkie schody na płaskowyż. Na górze jest farma Bengara.
+5|Jak się zgubisz, wieśniacy na polach pokażą ci kurs.
+6|Dobrze. Słuchaj: farmer Sekob od paru tygodni nie płaci Onarowi czynszu.
+7|Onar chce, żebyśmy wydusili z niego 50 sztuk złota. Jakieś pytania?
+8|W północnej części doliny. Płyniesz stąd do dużych rozstajów i tam skręcasz na prawą burtę. Idziesz. Idziesz stąd.
+9|Jak się zgubisz, wieśniacy na polach pokażą ci kurs.
+10|Cholernie długo to trwało. Onar nie będzie zachwycony. Mówił o tobie „ta barka”.
+11|Dobra robota! Jak będzie coś nowego, dam ci znać!
+12|Chociaż Cord trochę ci w tym pomógł. Wiem, wiem. Na statku też wszystko wiedziałem ostatni, ale wiedziałem.
+13|A co będzie z paladynami w Górniczej Dolinie, to on ma głęboko... pod pokładem.
+14|Gdzieś ty był?
+15|Czyżby? Czyli w tych opowieściach jest trochę prawdy. A ja się śmiałem. Marynarz, i się śmiał.
+16|Lee na pewno to zainteresuje.
+17|Onar wynajął nas do dwóch rzeczy: mamy trzymać straż miejską z daleka i pilnować porządku na farmach.
+18|To znaczy, że zbieramy też czynsz, jak któryś z mniejszych farmerów nie chce płacić.
+19|No to co wybierasz?
+20|No, nareszcie ktoś zapytał! Tak, do diaska, jestem żeglarzem! Dziesięć lat pilnowałem kopca i nikt nie zapytał! A co?
+21|Na wyspę? Chłopcze, ty nie masz nawet statku, a co dopiero załogi.
+22|Nie, nie, nie. Jeśli mam być twoim kapitanem i cię uczyć, to najpierw pokaż, że wiesz, na czym to polega. Ostatni rejs zacząłem bez planu i skończył się pod Barierą.
+23|Zresztą mam teraz inny kłopot. Myśleliśmy, że paladyni wyjdą z miasta, a oni siedzą.
+24|Trzeba czegoś naprawdę dużego, żeby ich stamtąd wyciągnąć.
+25|Idź do zamku w Górniczej Dolinie, ukradnij strażnikowi klucz do głównej bramy i ją otwórz. Resztę zrobią orkowie. Tym razem policzyłem. Orków jest więcej.
+26|Świetna wiadomość! Teraz już nic mnie nie zatrzyma. Wyrywam się z tego przeklętego miejsca!
+27|A, racja. Chciałeś, żebym z tobą popłynął. Słuchaj, zrobimy tak:
+28|Dajesz mi 2500 sztuk złota, a ja prowadzę twój okręt.
+29|I za te same pieniądze nauczę cię wszystkiego, co wiem o sile i zręczności. Bunt gratis. Znaczy się, bez buntu.
+30|Świetnie. To mów, co mam robić.
+31|Parę monet i już mam być kapitanem? Przynieś całość, wtedy pogadamy.
+32|Fachowiec kosztuje. A wyboru i tak nie masz, nikt inny tutaj nie umie dowodzić okrętem. Ja też głównie patrzyłem, ale z bliska.
+33|Więc płać i nie marudź.
+34|Dobrze. Daj mi statek i porządną załogę, a popłynę z tobą choćby na koniec świata. Załoga ma być po MOJEJ stronie. To ważne.
+35|A mapę morską masz? Bez mapy daleko nie dopłyniemy.
+36|Ciekawe, jak ty to zrobisz.
+37|A na pewno nie wrócą tam jutro?
+38|Dobra robota!
+39|Zaliczone. Kto dał radę straży, ten ma u nas szacunek.
+40|Widziałeś tych w czarnych kapturach, co się tu kręcą? Coś jest z nimi nie tak, mówię ci.
+41|Na morzu widziałem różne dziwne rzeczy. Raz ryba spojrzała na mnie jak kapitan. Ale tych w kapturach naprawdę się boję.
+42|Poszli w stronę obozu bandytów, pod góry, na południowym końcu doliny.
+43|Może przejdziesz się tam i zrobisz z nimi porządek?
+44|Na razie tak... Ale to się może szybko zmienić. Uważaj na siebie.
+45|Jeśli ci przeklęci orkowie nie podejdą, będzie dobrze. Statku pilnuję. Statek, w odróżnieniu od kopca, przynajmniej wie, do czego służy.
+46|Wcale się nie dziwię. To jak, odbijamy?
+47|To się pospiesz! Kotwica już mnie świerzbi.
+48|Pokaż, że poradzisz sobie jako najemnik, to tak.
+49|Załatwiłeś ich? Gratuluję.
+50|Coś mi w nich śmierdziało, i nie rybą. Założę się, że mielibyśmy z nimi niezłe kłopoty.
+51|Bardzo proste. Każdy musi zdążyć wyciągnąć broń, zanim padnie pierwszy cios.
+52|Nie możesz tak po prostu komuś przyłożyć bez ostrzeżenia.
+53|Najpierw trzeba kogoś wyzwać. Wystarczy porządna obelga. U nas na okręcie najlepiej działało „szczur lądowy”, tylko że tu wszyscy są lądowi.
+54|Kto patrzy, ten się nie wtrąca. Chyba że ktoś z walczących zginie.
+55|Ej, czego ode mnie chcesz?
+56|Dobra. Dawaj mapę i odpływamy.
+57|Wszyscy na pokład! Dziesięć lat czekałem, żeby to krzyknąć!
+58|Na pewno masz wszystko? W połowie drogi nie zawracam!
+59|Jeśli jesteś pewien, to walnij się na koję w kajucie kapitana. Kapitan śpi dziś przy sterze. Trochę to potrwa.
+60|Nie ma statku, nie ma załogi, nie ma mapy, nie ma płynięcia!
+61|Potrzebuję co najmniej pięciu ludzi, którzy przydadzą się na morzu. I nie będą głosować.
+62|Chyba śnisz! Nie ma mowy! Zapłaciłeś z góry, a potem zmieniłeś zdanie. Twój kłopot. To się nazywa bunt pasażera.
+63|Przysłał cię Lee?
+64|Aj... Dobra, niech będzie. Zanim cię przyjmiemy, musisz zrobić dwie rzeczy.
+65|Po pierwsze: musisz pokazać, że nadajesz się na najemnika. Do tego dostaniesz ode mnie próbę.
+66|Po drugie: chłopaki muszą cię szanować.
+67|To po cholerę zawracasz mi głowę?
+68|Pomyślmy...
+69|Wilk nic do ciebie nie ma. Pamięta kopalnię.
+70|Jarvis uważa, że się nadajesz.
+71|Jarvis dalej nie wie, czy się nadajesz.
+72|Nie chce tu więcej idiotów takich jak Sylvio. Szczerze mówiąc, ja też nie.
+73|Cord uważa, że możesz do nas przyjść.
+74|Cord uważa, że najpierw musisz się podszkolić w walce. Mówił coś o trzymaniu miecza za niewłaściwy koniec.
+75|Cipher mówi, że musimy cię wziąć koniecznie. Bardzo cię chwali. Był przy tym jakiś taki rozmarzony.
+76|Cipher mówi, że jesteś mu winien przysługę i że będziesz wiedział, o co chodzi. Ja nie chcę wiedzieć.
+77|Rod chce tylko swojego miecza z powrotem.
+78|Roda chyba przekonałeś, że masz dość siły.
+79|Rod uważa cię za mięczaka.
+80|Sentenza zagłosuje na ciebie. Mówi, że równy z ciebie gość. Ciekawe, ile to kosztowało.
+81|Sentenza na ciebie nie zagłosuje. Podobno wisisz mu 50 sztuk złota.
+82|Raoul jest przeciw. Chyba po prostu cię nie lubi.
+83|O Sylviu i Bullku nawet nie mówię. Te dwa kretyny nie poprą nikogo.
+84|Buster mówi, że jesteś w porządku.
+85|Chociaż z nim przegrałeś. Ale podobno upadłeś z dobrym zeskokiem.
+86|Buster mówił mi, że wyzwał cię na pojedynek, a ty stchórzyłeś.
+87|To był kiepski pomysł. Może wróć i wyzwij go jeszcze raz?
+88|A Dar uważa, że jesteś kapusiem. Masz szczęście, że jego głosu nikt tu nie liczy.
+89|Reszta najemników jeszcze się nie zdecydowała.
+90|Większość czeka, czy przejdziesz moją próbę.
+91|Przeszedłeś próbę i większość dała się przekonać.
+92|Chociaż paru uważa, że wycisnąć czynsz z farmera to za łatwa próba.
+93|Mój głos w każdym razie masz.
+94|I wygrałeś kilka uczciwych pojedynków.
+95|To dla najemników bardzo ważne.
+96|W każdym razie parę uczciwych pojedynków już wygrałeś.
+97|Większość najemników jest za tobą. Policzyłem DWA razy, nauczyłem się. Jeśli o mnie chodzi, zaczynaj od zaraz.
+98|Idź do Lee. On powie ci resztę.
+99|Całkiem nieźle, ale jeszcze za mało.
+100|Musisz się jeszcze trochę postarać.
+101|Musisz się jeszcze długo starać, chłopcze. Chcesz do nas, to się pomęcz. Na razie masz mniej głosów niż ja na okręcie.
+102|Większości wystarczy, że zrobisz moje zadanie.
+103|Ale niektórych trzeba przekonać inaczej.
+104|Jedni będą chcieli na tobie zarobić, innym może się nie spodobać twoja gęba.
+105|Dogadaj się z jak największą liczbą chłopaków. Większość! To słowo zapamiętaj na całe życie. A jak się nie da, to jest jeszcze pojedynek.
+106|Wygrasz, to większość będzie cię szanować. Tylko nikogo przy tym nie zabij, bo wtedy będziesz miał prawdziwy kłopot.
+107|Tak? Robił jakieś problemy?
+108|Dobra robota! Próba zaliczona. Wielu najemników uwierzy teraz, że się nadajesz.
+109|I co? Przepiłeś wszystko? Dawaj pieniądze, i to już!
+110|Powiedziałem, że MÓGŁBYM ci pomóc, a nie, że POMOGĘ.
+111|Nie jesteś z naszej załogi, to szukaj innego nauczyciela.
+112|Świetnie! Teraz lepiej wykorzystasz to, co umiesz.
+113|Dobrze, że jesteś. Mam dla ciebie robótkę...
+114|Tylko masz skończyć do jutra!
+115|Sylvio wziął paru chłopaków i poszedł z nimi na przełęcz.
+116|Podobno są tam smoki. Jak tylko Sylvio to usłyszał, nikt go już nie zatrzymał. Nikt się zresztą nie rzucał.
+117|Kto wie? Za smoczy łeb pewnie płacą kupę pieniędzy.
+118|Ale to nie dla mnie. Ja jestem żeglarz. Moje miejsce jest na morzu, a nie w smoczej jamie. Ani pod kopcem. Ani między rzepą, ale o tym cicho.
+119|Tak? A niby dlaczego mam pozwolić, żebyś do nas dołączył?
+120|Witamy wśród najemników!
+121|Jak trafi się jakaś robota, dam ci znać.
+122|Mogę ci pokazać, jak dobrze użyć siły, kiedy bijesz się z bliska.
+123|Wielu dostaje baty, bo siłę ma, a nie wie, co z nią zrobić. Jak Gorn z drzwiami.
+124|Ze zręcznością i strzelaniem jest tak samo.

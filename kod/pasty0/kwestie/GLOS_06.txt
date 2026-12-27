@@ -1,0 +1,9 @@
+# Khorinis w rozdziale 0, glos 06
+DIA_VLK_6_STANDARD_06_01	Bandytów jak mrówek, a to tylko ci, których nie zmieścili za Barierą! Strach pomyśleć, że tamci w środku mają już własne obozy i karczmę, która pływa.
+DIA_MIL_6_LOCATION_06_04	Nie bój się, to dobry człowiek. Przeważnie kończy się grzywną. Najgorszych wysyła za Barierę, ale tam ponoć nieźle karmią.
+DIA_MIL_6_STANDARD_06_01	Coraz więcej szumowin w mieście. Za Barierę ich nie nadążamy wrzucać, a tam na dole podobno jeden taki każdego wita pięścią i też już nie nadąża.
+DIA_SLD_6_PEOPLE_06_01	Farma jest Onara. A dowódcy na razie nie mamy, tylko krzesło dla niego. Kto się na nim pierwszy położy, ten rządzi.
+DIA_SLD_6_PEOPLE_06_02	Czekamy na generała. Mówią, że najlepszy siedzi za Barierą, bo Król się na niego obraził, i dowodzi tam karczmą.
+DIA_SLD_6_PEOPLE_06_03	Jak wpadniesz w tarapaty, nikt ci nie pomoże. Ale popatrzymy wszyscy, tego możesz być pewien.
+DIA_Randolph_Geschichte_06_01	Jestem z południowych wysp. Przypłynąłem, bo szukali ludzi do kopania rudy. W ogłoszeniu nie napisali, że na zawsze.
+DIA_Randolph_Geschichte_06_02	Na miejscu patrzę: Bariera! Pytam strażnika, jak się stamtąd wychodzi. Śmiał się tak długo, że zdążyłem odejść. Zostałem w porcie.

@@ -1,0 +1,47 @@
+# Huno (VLK_538_HUNO)
+DIA_Addon_Huno_Abwimmeln_06_00	Czego jeszcze chcesz? Spadaj! I nie dotykaj kowadła!
+DIA_Addon_Huno_Abwimmeln_06_01	Na co czekasz? Idź się napić!
+DIA_Addon_Huno_Armor_06_01	No, możesz ją mieć. A że taka droga, to wina Estebana.
+DIA_Addon_Huno_Armor_06_02	Ten parszywy pies bierze haracz od każdej zbroi, którą sprzedam.
+DIA_Addon_Huno_Armor_06_04	Fisk, mówisz... Hmm, dobrze, jestem mu winien przysługę. Jedyny taki pancerz. Drugi jedyny za godzinę.
+DIA_Addon_Huno_Armor_Buy_06_01	Wygląda nieźle.
+DIA_Addon_Huno_Armor_Buy_06_02	Nie ma złota, nie ma zbroi.
+DIA_Addon_Huno_Attentat_06_00	Czego ode mnie chcesz? Jak pokuć, to nie. Tu młotek jest MÓJ.
+DIA_Addon_Huno_Attentat_06_02	I z tym przychodzisz do mnie?
+DIA_Addon_Huno_Attentat_06_04	To źle myślałeś!
+DIA_Addon_Huno_Blitz_06_01	Kiedy zniknęła Bariera, zrobił się chaos.
+DIA_Addon_Huno_Blitz_06_02	Jedni się pochowali, inni uciekli, a wszystko rozkradli. Nawet ten niewykończony miecz. Dziesięć lat go kuli i ktoś go w końcu wziął.
+DIA_Addon_Huno_Blitz_06_04	Uciekałem z obozu i nagle zrobiło się strasznie jasno, a potem strasznie zabolało.
+DIA_Addon_Huno_Blitz_06_05	Trafił we mnie cholerny piorun! Ciągle mi się wydaje, że go słyszę... Jakby ktoś obcy młotkował mi w głowie.
+DIA_Addon_Huno_Blitz_06_06	Potem powiedzieli mi, że znalazł mnie Thorus i zabrał ze sobą.
+DIA_Addon_Huno_Hi_06_01	Już mi to ktoś mówił... Przynosisz stal?
+DIA_Addon_Huno_Hi_06_03	Hmm... Skądś cię znam. Spotkaliśmy się już?
+DIA_Addon_Huno_Hi_JA_06_01	W Starym Obozie... Racja... To ty wszędzie wtykałeś nos... I kułeś na moim kowadle bez pytania! Myślałem, że nie żyjesz.
+DIA_Addon_Huno_Hi_JA_06_03	Paru. Niektórzy uciekli z Krukiem, tak jak ja. Wielu zostało w obozie. Na zawsze.
+DIA_Addon_Huno_Hi_NO_06_01	Hmm... Sam mam w głowie mętlik... Szlag by to trafił... Mnie już trafił.
+DIA_Addon_Huno_Paket_06_01	I co? Był tam Juan?
+DIA_Addon_Huno_Paket_06_03	Wiedziałem! Za wszystkim stał ten szczur, Esteban.
+DIA_Addon_Huno_Paket_06_04	Jesteś w porządku. Szczerze? Nie spodziewałem się. Krzywy nie jesteś. To kowadło czasem kłamie.
+DIA_Addon_Huno_Paket_06_05	Proszę, twoja nagroda.
+DIA_Addon_Huno_Paket_06_07	Ten, którego szukasz, czeka na ciebie w knajpie. Porozmawiaj z oberżystą.
+DIA_Addon_Huno_SomeThings_06_01	Hę?
+DIA_Addon_Huno_SomeThings_06_02	Znowu ty? Oby tym razem to było coś ważnego... Żelazo stygnie.
+DIA_Addon_Huno_SomeThings_06_04	Tak?
+DIA_Addon_Huno_SomeThings_06_06	Czyżby? Coś jeszcze?
+DIA_Addon_Huno_SomeThings_06_08	Czyli pogadałeś sobie ze starym Emiliem, co?
+DIA_Addon_Huno_SomeThings_06_10	Jak to?
+DIA_Addon_Huno_SomeThings_06_11	Może też z nim pogadam. Mam młot. Na pewno zmieni zdanie!
+DIA_Addon_Huno_SomeThings_Contra_06_01	Przeciwko Estebanowi? Naprawdę? To udowodnij!
+DIA_Addon_Huno_SomeThings_Contra_06_02	Za długo już czekam na stal od piratów. Z niczego miecza nie zrobię. Próbowałem.
+DIA_Addon_Huno_SomeThings_Contra_06_03	Myślę, że przejął ją Esteban. Chce mi ją sprzedać drożej.
+DIA_Addon_Huno_SomeThings_Contra_06_04	Sam rąk nie brudzi, jasne. Ma od tego paru bandytów na bagnie.
+DIA_Addon_Huno_SomeThings_Contra_06_06	Pijani bandyci dużo mówią...
+DIA_Addon_Huno_SomeThings_Contra_06_08	To nie twoja sprawa. Ale ten, którego SZUKASZ, nazywa się Juan. Dawno nie widziałem go w obozie.
+DIA_Addon_Huno_SomeThings_Contra_06_09	Musisz poszukać go na bagnie.
+DIA_Addon_Huno_SomeThings_Mission_06_01	Dobrze. Zobaczymy, czy można ci ufać.
+DIA_Addon_Huno_SomeThings_Pro_06_01	Idiota z ciebie! Naprawdę chcesz się podlizywać Estebanowi?
+DIA_Addon_Huno_SomeThings_Pro_06_02	Spadaj stąd!
+DIA_Addon_Huno_SomeThings_TellMeNow_06_01	Nie. Nie ufam ci.
+DIA_Addon_Huno_SomeThings_TellMeNow_06_04	Dobrze, niech będzie! Umówię cię z nim. Ale na moich zasadach, jasne?
+DIA_Addon_Huno_SomeThings_TellMeNow_06_05	Idź do knajpy i porozmawiaj z oberżystą. Powie ci, co dalej.
+DIA_Addon_Huno_Stress_06_00	A teraz słuchaj! Zabieraj stąd tyłek, zanim przestanę nad sobą panować! Mam piorun w głowie i młot w ręku!
