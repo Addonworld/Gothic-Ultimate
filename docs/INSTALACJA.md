@@ -8,7 +8,7 @@
 
 ## Gotowy instalator
 
-1. Pobierz `Instaluj Gothic Ultimate.exe` z zakładki **Releases**.
+1. Pobierz `Instaluj Gothic Ultimate.exe` z [Dysku Google](https://drive.google.com/drive/folders/1TruVZfVJH606jIBh54BysOEixknAb2Rg).
 2. Uruchom go i wskaż foldery obu gier oraz miejsce na nową grę.
 3. Włącz `Gothic Ultimate Launcher.exe`.
 

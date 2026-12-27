@@ -7,7 +7,7 @@
 Jeden bohater od placu wymian do końca Nocy Kruka, dwa światy połączone tunelem,
 rozmowy z postaciami przez lokalną AI i wspólna gra przez sieć.
 
-[Instalacja](docs/INSTALACJA.md) · [Gra wieloosobowa i serwer](docs/SERWER.md) · [Budowanie z kodu](docs/BUDOWANIE.md) · [Pełny opis](OPIS_PELNY.txt)
+[**Pobierz**](https://drive.google.com/drive/folders/1TruVZfVJH606jIBh54BysOEixknAb2Rg) · [Instalacja](docs/INSTALACJA.md) · [Gra wieloosobowa i serwer](docs/SERWER.md) · [Budowanie z kodu](docs/BUDOWANIE.md) · [Pełny opis](OPIS_PELNY.txt)
 
 </div>
 
@@ -30,7 +30,7 @@ rozmowy z postaciami przez lokalną AI i wspólna gra przez sieć.
 
 Potrzebne są **własne kopie** Gothic i Gothic II: Noc Kruka, Windows 10 lub 11 i karta z DirectX 12.
 
-1. Pobierz `Instaluj Gothic Ultimate.exe` z zakładki **Releases**, jeśli jest tam wydanie. Jeśli go nie ma, pobierz to repozytorium i uruchom `ZLOZ-INSTALATOR.cmd`.
+1. Pobierz `Instaluj Gothic Ultimate.exe` z [Dysku Google](https://drive.google.com/drive/folders/1TruVZfVJH606jIBh54BysOEixknAb2Rg). Możesz też pobrać to repozytorium i złożyć instalator plikiem `ZLOZ-INSTALATOR.cmd`.
 2. Uruchom instalator i wskaż foldery obu gier. Oryginały zostają bez zmian.
 3. Włącz `Gothic Ultimate Launcher.exe` i zacznij nową grę.
 
