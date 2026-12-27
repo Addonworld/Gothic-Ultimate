@@ -1,0 +1,20 @@
+# Zły (STT_315_SLY)
+DIA_STT_315_LostNek_10_01	Zniknął nam strażnik. Nek ma na imię. Może uciekł do Nowego Obozu. Tak mówią. Ja nic złego nie mówię, przepraszam.
+DIA_STT_315_LostNek_10_02	Ty jesteś nowy i wszędzie zaglądasz. Po prostu się rozglądaj. A jakbyś przy okazji widział wilka, szary, smutny, w pysku but, to też powiedz.
+DIA_STT_315_LostNek_10_03	Jak go znajdziesz, to cię poprę. I tak bym poprał, ale koledzy mówią, że trzeba mieć warunki.
+DIA_STT_315_LostNek_DoIt_10_01	Zapytaj Fletchera, jak go spotkasz. Dostał rewir po Neku, kiedy Nek zniknął. Tylko grzecznie, on się tym martwi.
+DIA_STT_315_LostNek_DoIt_10_03	Zwykle chodzi koło areny. W kółko. Smutno tak.
+DIA_STT_315_LostNek_Why_10_01	Żeby cię przyjęli, musi cię poprzeć paru ważnych ludzi. Ja podobno jestem ważny. Nikt mi nie mówił, czemu.
+DIA_STT_315_LostNek_Why_10_02	Jak szepnę o tobie dobre słowo, Diego spojrzy na ciebie milej. Ja zawsze szepczę, głośniej nie umiem.
+DIA_STT_315_LostNekSuccess_10_01	Naprawdę? To świetnie! A... masz może jakiś dowód? Przepraszam, że pytam.
+DIA_STT_315_LostNekSuccess_NoProof_10_01	Nie? Ojej. A nic przede mną nie ukrywasz? Bo Nek miał taki dziwny amulet. Nie zdejmował go.
+DIA_STT_315_LostNekSuccess_NoProof_10_02	Nie lubię, jak ktoś ukrywa. To znaczy, zrozumiem. Ale jakbyś go znalazł, to przynieś mi go, dobrze?
+DIA_STT_315_LostNekSuccess_Proof_10_01	To ten. To jego amulet. Dziękuję. Daj mi chwilkę, coś mi wpadło do oka.
+DIA_STT_315_LostNekSuccess_Proof_10_02	Pewnie kusiło cię, żeby go zatrzymać? Rafał by zatrzymał. Ale ty przyniosłeś. Dobry jesteś.
+DIA_STT_315_LostNekSuccess_Proof_10_03	Jak Diego zapyta, powiem o tobie samo dobre. Innego nie umiem.
+DIA_STT_315_Sly_10_01	Nowy jesteś? Nie widziałem cię tu. Przepraszam, jeśli widziałem.
+DIA_STT_315_Sly_10_02	Mam na imię Zły. To tylko imię. Miałbym dla ciebie robotę, ale jak nie chcesz, to ja rozumiem.
+DIA_STT_315_Sly_AfterSuccess_10_01	Dobrze! A co dobrze? A, już wiem. Diego usłyszy ode mnie, że porządny z ciebie gość!
+DIA_STT_315_Sly_AfterSuccess_10_03	Dokładnie. Umyłem dziś obie.
+DIA_STT_315_LostNekSuccess_10_01#2	Naprawdę naprawdę? A jest na to jakiś... dowód? Nie żebym nie wierzył. Trochę nie wierzę.
+DIA_STT_315_Sly_AfterSuccess_10_03#2	Tak. I umyłem ręce. Potem dotknąłem klamki, więc umyłem znowu.

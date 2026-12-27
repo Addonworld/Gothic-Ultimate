@@ -1,0 +1,21 @@
+# Fisk (STT_311_FISK)
+Stt_311_Fisk_ARMOR_Info_12_02	Coś się znajdzie. Jedyny taki egzemplarz. Mam jeszcze trzy takie.
+Stt_311_Fisk_First_12_00	Witaj! Fisk jestem. Handluję wszystkim. Czegoś potrzebujesz, przyjdź. Tylko worek otwórz przy mnie, bo ja się już raz nabrałem.
+Stt_311_Fisk_ForgetSword_12_01	Powiedz mu, że tego miecza nie dostanie. Nigdy. Reklamacje przyjmuję w dni, których nie ma.
+Stt_311_Fisk_HehlerSuccess_12_01	No nie! Kto by pomyślał. Bardzo ci zależy, żeby cię w tym obozie ktoś lubił...
+Stt_311_Fisk_HehlerSuccess_12_02	I udało ci się! Kogo mi przyprowadziłeś? Ma wóz? Oby miał wóz.
+Stt_311_Fisk_HehlerSuccess_12_04	Sharky? On jest gorszy niż Mordrag! Mordrag przynajmniej wycierał z towaru krew!
+Stt_311_Fisk_HehlerSuccess_12_05	A Diego już się nie martw. Załatwione.
+Stt_311_Fisk_MordragKO_12_00	Hej, ty!
+Stt_311_Fisk_MordragKO_12_01	Mordrag był moim najlepszym dostawcą, ty głupcze! Kto mi teraz będzie przynosił te jedyne egzemplarze?!
+Stt_311_Fisk_MordragKO_12_02	Chcesz do obozu, to na mój głos nie licz! Mój głos ma cenę i właśnie poszła w górę!
+Stt_311_Fisk_MordragKO_Petze_12_01	Nawet nie próbuj, kolego! Połowa Magnatów też u mnie kupuje. Swoje.
+Stt_311_Fisk_MordragKO_Relax_12_01	Wątpię. No chyba że znajdziesz mi nowy kontakt w Nowym Obozie!
+Stt_311_Fisk_MordragKO_Relax_12_03	Mówiłem, że ci się nie uda. Lubię mieć rację, to jedyne, czego mi nie ukradli.
+Stt_311_Fisk_WhistlersSword_12_01	Mam coś w sam raz. Cień, który to zamówił, już się tu nie pokaże. Nie pytaj, nie reklamował.
+Stt_311_Fisk_WhistlersSword_12_02	Jedyne sto dziesięć bryłek. Dla ciebie cena specjalna. Wyższa. Bierzesz?
+Stt_311_Fisk_WhistlersSword_Fault_12_01	Zaraz... Racja! Mało brakowało, a sprzedałbym za tanio. Oczywiście miałem na myśli pięćset.
+Stt_311_Fisk_WhistlersSword_Fault_12_03	Mało? To może tysiąc? Albo wiesz co? Ten miecz nie jest na sprzedaż. Przywiązałem się do niego. Przed chwilą.
+Stt_311_Fisk_WhistlersSword_TakeIt_12_01	Trafiła ci się wielka okazja. Mnie też. Tylko się cieszę ciszej.
+Stt_311_Fisk_WhistlersSword_TakeIt_12_02	Masz za mało rudy. Odłożę go dla ciebie, ale się pospiesz! I nie przynoś zamiast rudy worka łyżek. Już miałem taki worek.
+Stt_311_Fisk_ARMOR_Info_12_02#2	Zawsze coś mam. Ostatnia sztuka. Od rana sprzedałem takich pięć.

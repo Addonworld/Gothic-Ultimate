@@ -1,0 +1,34 @@
+# Baal Kagan (NOV_1332_BAALKAGAN)
+DIA_BaalKagan_GimmeKraut_13_01	Chętnych będzie dużo. Pogadaj z ludźmi. Tylko każdemu JEDNĄ porcję. Jedną. Będą mówić, że są we dwóch.
+DIA_BaalKagan_GimmeKraut_13_02	I jeszcze coś: jak pozwolisz sobie zabrać ziele albo sam je wypalisz, umowy nie było.
+DIA_BaalKagan_Hello_13_01	Jesteśmy Bractwem Śniącego, ale tak, jestem z obozu na bagnie. Dział sprzedaży.
+DIA_BaalKagan_Hello_13_02	Baal Kagan. Niech Śniący zawsze będzie z tobą. Teraz akurat jest promocja.
+DIA_BaalKagan_OrderHelp_13_01	Miał mi pomagać Baal Isidro, ale woli siedzieć całymi dniami w karczmie na jeziorze i zamieniać swoje ziele na ryżówkę.
+DIA_BaalKagan_OrderHelp_13_02	Boję się, że już od niej nie wstanie. Na jego pomoc raczej nie liczę.
+DIA_BaalKagan_SUCCESS_13_01	Przyszli już do mnie pierwsi klienci. Uśmiechnięci. Kawał dobrej roboty.
+DIA_BaalKagan_SUCCESS_13_02	Co chcesz w zamian?
+DIA_BaalKagan_NO_SUCCESS_13_00	Nie przyszedł do mnie jeszcze nikt nowy. Rozdaj trochę więcej.
+DIA_BaalKagan_SUCCESS_Erz_13_01	Proszę bardzo.
+DIA_BaalKagan_SUCCESS_Join_13_01	Skromna prośba. Pomogę, tylko słuchaj uważnie. Baal Tyon jest jednym z młodszych Guru, tak jak ja.
+DIA_BaalKagan_SUCCESS_Join_13_02	Y'Berion zrobił go swoim osobistym doradcą. Obawiam się, że to nie był najlepszy pomysł. To był wieczór.
+DIA_BaalKagan_SUCCESS_Join_13_03	Tyon zrobił się od tego tak ważny, że pomaga już tylko swoim uczniom.
+DIA_BaalKagan_SUCCESS_Join_13_04	Daj mu to, jeśli chcesz, żeby zaczął mówić. Potem będzie trudniej, żeby przestał.
+DIA_BaalKagan_SUCCESS_WhatSpells_13_01	Uderzenie wiatru, Urok, Telekinezę, Pirokinezę i Sen. Możesz wybrać trzy.
+DIA_BaalKagan_SUCCESS_TakeScrolls_13_01	Mądra decyzja. Wybierz trzy.
+DIA_BaalKagan_TRADE_13_01	Jak sobie życzysz.
+DIA_BaalKagan_WannaHelp_13_01	Tak duże ładunki powierzam tylko Bractwu. Obcemu nagle robi się lekko na duszy i na wozie.
+DIA_BaalKagan_WannaHelp_13_02	Ale możesz mi pomóc rozdawać prezenty.
+DIA_BaalKagan_WannaHelp_13_03	Wielu ludzi jeszcze nie próbowało mojego towaru. Jak spróbują, to wrócą z rudą. Pierwszy raz zawsze stawia Śniący.
+DIA_BaalKagan_WannaHelp_13_05	Problem Baala Isidro już załatwiłem. Napisałem do Cor Kaloma.
+DIA_BaalKagan_WasDrin_13_01	Mogę ci zapłacić na parę sposobów.
+DIA_BaalKagan_WasDrin_13_02	Mogę dać ci zwoje z zaklęciami Śniącego.
+DIA_BaalKagan_WasDrin_13_03	Albo pomóc ci do nas wstąpić, jeśli chcesz. Znam się dobrze z Cor Kalomem i Baal Tyonem.
+DIA_BaalKagan_WasDrin_13_04	A oni są blisko samego Y'Beriona, naszego wielkiego mistrza. Zaraz obok, tam gdzie dym.
+DIA_BaalKagan_WasDrin_13_05	A jak wolisz, to zapłacę rudą. Sto bryłek chyba wystarczy?
+DIA_BaalKagan_WhyHere_13_01	Najpierw przyszedłem tu szukać nowych ludzi dla Bractwa.
+DIA_BaalKagan_WhyHere_13_02	Ale ci barbarzyńcy mają zbawienie w nosie. Pytali tylko, czy zbawienie się pali. No więc teraz sprzedaję ziele.
+DIA_BaalKagan_WhyHere_13_03	Palenie jest tu popularne. Może nawet za bardzo. Ledwie nadążam z dostawami.
+DIA_BaalKagan_SUCCESS_13_01#2	Wieść się niesie! Przyszli nowi, usiedli i już nie wstali. Piękna robota.
+DIA_BaalKagan_SUCCESS_13_02#2	Czego chcesz za to? Tylko nie oświecenia, bo jestem pusty.
+DIA_BaalKagan_NO_SUCCESS_13_00#2	Nikogo nowego nie widziałem, a siedzę tu i patrzę. Rozdaj jeszcze trochę.
+DIA_BaalKagan_TRADE_13_01#2	Niech będzie po twojemu, bracie.

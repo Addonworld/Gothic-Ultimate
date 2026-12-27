@@ -1,0 +1,10 @@
+# Szantażysta (ORG_888_ERPRESSER)
+Info_BereitsAufsMaul_Info_13_02	Spadaj, zanim zetrę ci z gęby ten głupi uśmiech!
+Info_BereitsErpresst_Info_13_02	Zapłaciłeś, to przechodź. Szybko, zanim zmienię cennik.
+Info_Erpresser_Info_13_01	Hej, chłopcze! Chcesz wejść, to dziesięć bryłek, kapujesz?
+Info_Erpresser_Choice_AufsMaul_13_02	Dzięki, stary. Już się zaczynałem nudzić.
+Info_Erpresser_Choice_Zahlen_13_02	Jaka szkoda. Już miałem rozgrzaną rękę.
+Info_Erpresser_Choice_Zahlen_13_04	Wielka szkoda...
+Info_BereitsAufsMaul_Info_13_02#2	Jeszcze jeden uśmiech i będziesz go nosił w kieszeni!
+Info_BereitsErpresst_Info_13_02#2	Zapłacone, więc zmykaj. Powrót to osobna taryfa.
+Info_Erpresser_Info_13_01#2	Stój, chłopcze! Wejście dziesięć bryłek! Wyjście jeszcze negocjujemy!

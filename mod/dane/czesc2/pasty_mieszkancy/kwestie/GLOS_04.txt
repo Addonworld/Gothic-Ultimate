@@ -1,0 +1,15 @@
+# Mieszkancy Khorinis, glos 04
+DIA_PAL_4_STANDARD_04_01	Wciąż walczymy ze smokami. Kapitan zaraz podejmie zdecydowane kroki. Zdecydował już, że będą to kroki.
+DIA_PAL_4_STANDARD_04_02	Z obozu w Górniczej Dolinie dalej żadnych wieści. Posłaliśmy gońca po wieści. Teraz nie ma wieści od gońca.
+DIA_PAL_4_STANDARD_04_03	Błogosławiony niech będzie Innos! Smoki pokonane! Żeby dojść do rudy, trzeba tylko minąć orków i znaleźć rudę.
+DIA_PAL_4_PEOPLE_04_01	Lord Hagen dowodzi wszystkimi oddziałami na wyspie. Póki tu jest, jest też gubernatorem. Gubernator jest tymczasem smutny.
+DIA_PAL_4_PEOPLE_04_02	Ale jest bardzo zajęty. Od rana patrzy na mapę, a mapa na niego. Z problemem idź do Lorda Andre.
+DIA_PAL_4_LOCATION_04_01	Nie wolno mi o tym mówić. O tym, że nie wolno, też mi nie wolno. Zapomnij.
+DIA_PAL_4_STANDARD_04_04	Nie mam czasu na plotki. Zwłaszcza na tę o tysiącu bryłek, których nikt nie umiał policzyć.
+DIA_Herold_Announce_04_00	Słuchajcie, słuchajcie! Lord Hagen ogłasza, a ja krzyczę, bo on ma delikatne gardło!
+DIA_Herold_Announce_04_01	Dla własnego dobra nie wchodzić do lasu! Kto wszedł, niech wyjdzie! Kto nie wyszedł, niech się zgłosi!
+DIA_Herold_Announce_04_02	Zakazuje się rozmów ze zbuntowanymi chłopami! O pogodzie także! Pogoda jest po ich stronie!
+DIA_Herold_Announce_04_03	Od dziś strażą dowodzi Lord Andre! Straż została powiadomiona i w połowie się obudziła!
+DIA_Herold_Announce_04_04	Kto umie walczyć, niech wstąpi do straży! Kto nie umie, też, damy mu hełm!
+DIA_Herold_Announce_04_05	Zaostrza się środki bezpieczeństwa w górnym mieście! Były ostre, będą ostrzejsze! Uprasza się nie dotykać!
+DIA_Herold_Announce_04_06	Strażnicy przy bramach nie wpuszczą nikogo bez zezwolenia! Zezwolenia wydaje się w środku!

@@ -1,0 +1,14 @@
+# Bloodwyn (GRD_233_BLOODWYN)
+DIA_Addon_Bloodwyn_Dead_04_00	Hej, jak się tu dostałeś? Wejście jest płatne!
+DIA_Addon_Bloodwyn_Dead_04_02	Żartujesz sobie? NIENAWIDZĘ żartów. Żarty są po piętnaście bryłek.
+DIA_Addon_Bloodwyn_Lach_04_00	HAHAHA! I tak wygram! I tak zapłacisz!
+DIA_Addon_Bloodwyn_SayChoice_2_04_00	Bariera spadła, a ja nie mam nawet draśnięcia! Zbiłem tylko skarbonkę. Za to też mi odpowiesz.
+DIA_Addon_Bloodwyn_SayChoice_3_04_00	Nie pokonasz mnie! Kruk nikomu nie ufa tak jak mnie! Jestem jego prawą ręką! Mam to na piśmie!
+DIA_Addon_Bloodwyn_Wait_04_00	Zabiłeś pełzacze? Dobrze, resztą ja się zajmę. Ochrona robi się sama. Zjeżdżaj.
+DIA_Addon_Bloodwyn_Wait_04_02	Jeszcze tu jesteś? Za stanie też się płaci.
+DIA_Addon_Bloodwyn_Wait_Raven_04_01	Taak. A czego Kruk mógłby chcieć od CIEBIE... Zaraz... Tę twarz... Dziesięć bryłek dziennie... To TY?!
+DIA_Addon_Bloodwyn_Wait_Raven_04_02	To ciebie szukamy, bydlaku! Co ty tu, u diabła, robisz? Już dawno miałeś gryźć ziemię! Ostrzegałem, że szkoda by było, gdyby coś ci się stało!
+DIA_Addon_Bloodwyn_Wait_Raven_04_04	Tamtym nierobom się nie udało... Ale koło mnie nie przejdziesz. Koniec trasy. I tym razem opłaty nie przyjmuję!
+DIA_Addon_Bloodwyn_Wait_Raven_04_06	Zabiję cię! Wygrałem każdą walkę! Każdą, za którą mi zapłacili!
+DIA_Addon_Bloodwyn_Wait_Raven_FIGHT_04_01	I tak się spóźniłeś. Kruk zaraz otworzy świątynię. Giń, robaku! Gratis!
+DIA_Addon_Bloodwyn_Wut_04_00	Aaagh! Ty psie! To nie było w cenniku!

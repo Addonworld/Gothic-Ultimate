@@ -1,0 +1,17 @@
+# Talas (NOV_1300_TALAS)
+Nov_1300_Talas_BACK_Info_02_01	Masz almanach! Dobra robota! Wracajmy szybko do obozu, zanim one policzą, ilu nas jest!
+Nov_1300_Talas_BACKAGAIN_Info_02_01	Za ten most z tobą nie pójdę. Nie jestem samobójcą. Mam to nawet po mamie.
+Nov_1300_Talas_BACKAGAIN_Info_02_02	Zwariowałeś? Chcesz tam wejść?! Nawet Baal Lukor nie wrócił, a miał ze sobą Strażników Świątynnych!
+Nov_1300_Talas_BRIDGE_Info_02_01	Te przeklęte stworki mieszkają w jaskini za mostem. Uważaj na siebie! Mają moją księgę i mój kapelusz!
+Nov_1300_Talas_BRIDGE_Info_02_03	Ja tu zostanę i będę... osłaniał tyły. Swoje.
+Nov_1300_Talas_HELP_Info_02_02	Naprawdę? Okradły mnie gobliny! Takie do pasa! A teraz mam je znaleźć i odebrać księgę!
+Nov_1300_Talas_HELP_Info_02_03	Mam pomysł: ja ci pokażę, gdzie jest almanach, a ty go odbierzesz! Podział po równo!
+Nov_1300_Talas_HELP_OK_02_02	Świetnie. Ruszymy, jak tylko będziesz gotów.
+Nov_1300_Talas_HELP_BRING_02_02	W porządku. Ruszymy, jak tylko będziesz gotów.
+Nov_1300_Talas_HELP_MORE_02_02	Co? To rozbój! Drugi w tym tygodniu! A zresztą. Daj znać, kiedy ruszamy.
+Nov_1300_Talas_OGY_02_02	Czyli znowu mam robić za przewodnika. Niech to szlag! Że też w ogóle nauczyłem się nosić książki!
+Nov_1300_Talas_OGY_02_03	No dobra, chodź za mną.
+Nov_1300_Talas_READY_Info_02_02	Dobrze. Chodź za mną. Jak zacznę biec w drugą stronę, to też.
+Info_Talas_RETURNED_02_01	No, jesteśmy. Najlepiej od razu zanieś almanach Cor Kalomowi. I powiedz, że dzielnie wskazywałem.
+Info_Talas_RETURNED_02_03	Spokojna głowa. Nic mi nie będzie. O mnie się nie martw, ja usiądę tu.
+Nov_1300_Talas_UR_Info_02_02	Zostaw mnie! Nie chcę o tym mówić! Było ich dwudziestu! No, trzech! Ale bardzo szybkich!

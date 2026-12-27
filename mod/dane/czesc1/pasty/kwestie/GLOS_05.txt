@@ -1,0 +1,30 @@
+INFO_NOV_5_EINERVONEUCHWERDEN_05_01	Nic prostszego. Idź do młodszych Guru. Starsi też by pomogli, ale musieliby otworzyć oczy.
+INFO_NOV_5_EINERVONEUCHWERDEN_05_01#2	Łatwizna. Zagadaj młodszych Guru. Jak milczą, to się podobasz.
+INFO_NOV_5_EINERVONEUCHWERDEN_05_02	Spodoba ci się, wierz mi. Mnie się spodobało tak bardzo, że nie pamiętam, skąd przyszedłem.
+INFO_NOV_5_EINERVONEUCHWERDEN_05_02#2	Zostaniesz u nas. Wszyscy tak mówią, że na chwilę.
+INFO_NOV_5_WICHTIGEPERSONEN_05_01	Rządzą Guru. Nie wychylaj się, to cię nie zauważą. Mnie nie zauważyli od roku.
+INFO_NOV_5_WICHTIGEPERSONEN_05_01#2	Guru decydują o wszystkim. Siedź cicho i kiwaj głową, to zrobisz karierę.
+INFO_NOV_5_DASLAGER_05_01	Najlepsze miejsce w całej kolonii! Wilgotno, ale za to nikt nie krzyczy, bo się nie chce.
+INFO_NOV_5_DASLAGER_05_01#2	Bracie, piękniej już nie ma. Byłem w Starym Obozie i tam ludzie się nie uśmiechają. Straszne.
+INFO_NOV_5_DASLAGER_05_02	Nie musisz wierzyć. Dostaniesz jedzenie i ziele od Fortuno, a wiara przyjdzie sama, koło trzeciego skręta.
+INFO_NOV_5_DASLAGER_05_02#2	Nawet niewierzącym należy się racja. Zgłoś się do Fortuno. Po niej wszyscy wyglądają na wierzących.
+INFO_NOV_5_DASLAGER_05_04	Pod laboratorium Cor Kaloma, niedaleko dziedzińca świątyni. Jak zobaczysz kolejkę szczęśliwych, to tam.
+INFO_NOV_5_DASLAGER_05_04#2	Szukaj pod pracownią Kaloma, blisko dziedzińca. Zgubisz się, to usiądź. Wszyscy tak trafiają.
+INFO_NOV_5_DIELAGE_05_01	Nie narzekam. Próbowałem raz, ale zapomniałem na co. Nowy jesteś?
+INFO_NOV_5_DIELAGE_05_01#2	W porządku, bracie. Tak w porządku, że aż się zastanawiam, czy to dzisiaj. Nowy?
+SVM_5_SMALLTALK01	Widziałem, jak zjadł surowe mięso, trzy grzyby i kwiatek. I pobiegł dalej.
+SVM_5_SMALLTALK02	Kyle mówi, że Bezi przeszedł mu przez chatę osiem razy. Tam i z powrotem.
+SVM_5_SMALLTALK03	Bezi zapytał Thorusa, czy może wejść. Thorus liczył do tysiąca i zasnął.
+SVM_5_SMALLTALK04	Wziął dwie roboty naraz i dla jednego niósł ziele, a dla drugiego łapał złodzieja ziela.
+SVM_5_SMALLTALK05	Podobno zna każdego z imienia. Mnie nazwał Kopacz.
+SVM_5_SMALLTALK06	Dotknął Bariery. Pytam go, i co? A on: kopie.
+SVM_5_SMALLTALK07	Bezi kupił u Fiska miecz, a potem sprzedał mu ten sam miecz. Fisk do dziś liczy.
+SVM_5_SMALLTALK08	Ktoś przesunął mi wszystkie beczki. Bezi szukał przycisku.
+SVM_5_SMALLTALK09	Bezi sprzedał Fiskowi czterysta skór. Z czego? Tylu wilków tu nie ma.
+SVM_5_SMALLTALK10	Zapalił skręta i przez godzinę oglądał własną rękę. Potem drugą.
+SVM_5_SMALLTALK11	Podszedł do mnie, powiedział: jak leci, i odszedł w połowie odpowiedzi.
+SVM_5_SMALLTALK12	Cały dzień machał mieczem w powietrzu. Powietrze się poddało.
+SVM_5_SMALLTALK13	Pokłócił się z wilkiem. Wilk miał rację.
+SVM_5_SMALLTALK14	Zabił kretoszczura i cieszył się, jakby to był smok.
+SVM_5_SMALLTALK15	Ja mu opowiadam o żonie, a on przewija palcem. Dziwny gest.
+SVM_5_SMALLTALK16	Słyszałeś? Bezi zjadł cały garnek u Snafa. I poprosił o pokrywkę.

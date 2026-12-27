@@ -1,0 +1,3 @@
+# Strażnik (GRD_264_GARDIST)
+Grd_264_Gardist_GARDEAUFNAHME_Info_07_01	Hej, nieźle dałeś tym pełzaczom! Zasłużyłeś na przyjęcie do Strażników!
+Grd_264_Gardist_GARDEAUFNAHME_Info_07_02	Idź do Starego Obozu i pogadaj z Thorusem!

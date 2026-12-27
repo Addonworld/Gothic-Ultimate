@@ -1,0 +1,30 @@
+# Scatty (GRD_210_SCATTY)
+DIA_Addon_Scatty_Bier_01_01	Och, ale dobre. Dzięki, jesteś moim bohaterem. Bilet na balkon masz za darmo. Jak będzie balkon.
+DIA_Addon_Scatty_Gold_01_00	Bierzesz kilof i walisz w kawał złota... Każdy to potrafi. Kirgo też by potrafił, gdyby pamiętał, że trzeba bić.
+DIA_Addon_Scatty_Gold_01_01	Tylko że wtedy złoto rozsypie się na drobne kawałki. Dlatego powinien kopać ktoś, kto się zna.
+DIA_Addon_Scatty_Gold_01_02	Jak będziesz miał trochę wprawy, powiem ci jeszcze parę rzeczy.
+DIA_Addon_Scatty_Gruft_01_01	To przeklęta krypta! Jej strażnicy zabili masę ludzi! I nikt na nich nie stawiał!
+DIA_Addon_Scatty_Gruft_01_03	Tak! Wyszły prosto ze skały! Całe tuziny!
+DIA_Addon_Scatty_Gruft_01_04	Od początku mówiłem, że otwieranie krypty to kiepski pomysł. Zwrotów nie ma.
+DIA_Addon_Scatty_Gruft_01_05	Kruk miał na jej punkcie bzika. Ledwo ją odsłonili, a on już był w środku razem ze strażnikami.
+DIA_Addon_Scatty_GruftAgain_01_01	Hmm. Wścibski jesteś. Przypominasz mi gościa, którego kiedyś znałem. Taki z kucykiem. Zepsuł mi całą arenę, bo wygrywał.
+DIA_Addon_Scatty_GruftAgain_01_02	Też wszędzie wtykał nos. I pewnego dnia źle się to dla niego skończyło. Świątynia mu spadła na głowę. Takie kursy trafiają się raz w życiu.
+DIA_Addon_Scatty_GruftAgain_01_04	No cóż... Ee, zaschło mi w gardle. Napiłbym się czegoś.
+DIA_Addon_Scatty_GruftAgain_01_06	Dobrze już, dobrze... On... wezwał coś. Mówił w jakimś dziwnym języku. Nawet dykcję miał ładną.
+DIA_Addon_Scatty_GruftAgain_01_07	Z krypty zaczęło bić światło, a potem usłyszałem wrzask. Straszny. Demoniczny. Takiej publiczności nie miałem nigdy.
+DIA_Addon_Scatty_GruftAgain_01_09	Więcej nie widziałem. Z krypty wyszedł Bloodwyn i kazał mi się wynosić, więc się wyniosłem. Bez biletu nie dyskutuję.
+DIA_Addon_Scatty_GruftAgain_01_10	Zaraz potem Kruk ze swoimi wyszedł ze świątyni. Od tamtej pory go tu nie było.
+DIA_Addon_Scatty_Hi_01_01	Odkąd otworzyli kryptę, coraz gorzej... Miałem arenę, zakłady, miejsca kryte i niekryte. A teraz mam kilof i smutek.
+DIA_Addon_Scatty_Hi_01_02	Kruk nie potrzebuje już niewolników. Bloodwyn kazał im kopać złoto.
+DIA_Addon_Scatty_Hi_01_03	A kopacze mają wolne. Jak kopacz leży, to ja nie zarabiam.
+DIA_Addon_Scatty_Trinken_01_01	Napiłbym się piwa. Trudno je dostać w tym obozie.
+DIA_Addon_Scatty_Trinken_01_02	Może Lucia ma jeszcze gdzieś butelkę.
+DIA_Addon_Scatty_last_01_01	Rządzi kopalnią, ale rzadko tu zagląda. Większość czasu siedzi z Krukiem w świątyni.
+DIA_Addon_Scatty_last_01_03	Ostatnio widziałem go, jak wychodził z krypty...
+DIA_Addon_Scatty_last_01_04	Nie, czekaj! To było chyba wtedy, gdy wysłał niewolników do kopania złota.
+DIA_Addon_Scatty_last_01_05	On złoto uwielbia. Kruk nie. Bloodwyn od zawsze brał dziesięć. Od każdego. Ode mnie też.
+DIA_Addon_Scatty_teach_01_01	Pamiętaj, że złoto to nie ruda. Jest miękkie jak masło. Uderzysz za mocno i masz same okruchy.
+DIA_Addon_Scatty_teach_01_02	Każdy kopacz ma swoje sztuczki, żeby wyłuskać ze skały ładną bryłkę.
+DIA_Addon_Scatty_teach_01_03	Po tym poznasz dobrego kopacza.
+DIA_Addon_Scatty_teach_01_04	No i trzeba ćwiczyć. Pokopiesz trochę, to pójdzie ci lepiej. Stawiałbym na ciebie. Małą kwotę.
+DIA_Addon_Scatty_tot_01_01	Hmm, nie powinienem się cieszyć z takiej wiadomości. Ale Bloodwyna wolę martwego. A jaki był kurs?

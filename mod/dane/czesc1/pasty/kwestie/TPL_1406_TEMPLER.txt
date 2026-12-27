@@ -1,0 +1,3 @@
+# Ochroniarz Kaloma (TPL_1406_TEMPLER)
+DIA_KalomsGuard_PERM_13_01	Okazuj mojemu mistrzowi szacunek albo długo nie pożyjesz! I nie dotykaj kociołka. Nikt nie dotyka kociołka.
+DIA_KalomsGuard_PERM_13_01#2	Do mojego mistrza mówi się z szacunkiem! I od kociołka z daleka! Pamiętasz, co było ostatnio? Ja pamiętam!

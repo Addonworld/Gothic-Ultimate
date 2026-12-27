@@ -1,0 +1,34 @@
+# Joru (NOV_1305_JORU)
+DIA_Joru_GetMagic_07_01	Baal Cadar sprzedaje runy i zwoje, ale mała to pociecha, bo z tobą nie będzie gadał. Ze mną też tylko wzdycha.
+DIA_Joru_GetMagic_07_02	Może pomoże ci inny Guru.
+DIA_Joru_Greet_07_01	Przekazuję Nowicjuszom mądrość Śniącego. To, co zapamiętam.
+DIA_Joru_Greet_07_02	Sam jestem jeszcze Nowicjuszem, ale już niedługo zostanę Baalem, jednym z Guru.
+DIA_Joru_Greet_07_03	Rozmawiałem nawet z Y'Berionem. Wielki Wybraniec. Powiedział, że mam w sobie coś z mistrza. Potem poszedł do następnego.
+DIA_Joru_Greet_07_04	Ale to przyszłość. Nie spieszy mi się, rozumiesz? Zostanę mistrzem w odpowiednim czasie. Dziś na przykład nie.
+DIA_Joru_Greet_07_05	Na razie bardzo lubię moją pracę.
+DIA_Joru_ImpressGurus_07_01	Baal Cadar uczy Nowicjuszy magii.
+DIA_Joru_ImpressGurus_07_02	Chcesz, żeby cię zauważył, to użyj czarów.
+DIA_Joru_ImpressGurus_07_03	Tylko nie walnij go od razu Uderzeniem Wiatru! Uśpij któregoś z jego uczniów czy coś. Połowa roboty i tak zrobiona.
+DIA_Joru_ImpressGurus_07_04	Baal Namib to ten przy bramie. Jeden z najpotężniejszych ludzi w obozie. Pomoże ci Lester. Pogadaj z nim, jak mistrz na chwilę odejdzie.
+DIA_Joru_ImpressGurus_07_05	Pozostali Guru są mniej wymagający. Spraw im przyjemność i raz-dwa jesteś w Bractwie!
+DIA_Joru_ImpressGurus_07_07	Umowa to umowa, nie?
+DIA_Joru_JoinPsi_07_01	Chcesz do nas! Świetnie! Zaczekaj... co to ja... Tak, chyba mogę ci pomóc!
+DIA_Joru_JoinPsi_07_02	Nie jestem jeszcze Guru, ale coś tu znaczę. Dają mi pierwszemu próbować.
+DIA_Joru_JoinPsi_07_03	Oczywiście drobna przysługa za przysługę. Rozmawiałeś już z Fortuno?
+DIA_Joru_JoinPsi_Nein_07_00	To idź do niego i odbierz dzienną rację. Oddasz mi całe ziele od niego i mamy umowę.
+DIA_Joru_JoinPsi_Ja_07_00	Masz już dzienną rację? Oddaj mi ją i mamy umowę.
+DIA_Joru_JointsRunning_07_01	Dobrze. Pewnie zauważyłeś, że żaden Guru nie chce z tobą gadać.
+DIA_Joru_JointsRunning_07_02	To się zmieni, jak zrobisz na nich wrażenie. Powiem ci jak.
+DIA_Joru_JointsRunning_NO_JOINTS_07_00	Miał być Mrok Północy, a nie jakaś trawa! Przynieś to, o co prosiłem, i wtedy pogadamy!
+DIA_Joru_SleeperContact_07_01	Nie, jeszcze nie! Ale tylko dlatego, że dają nam za mało ziela. Raz widziałem but. Bardzo wyraźnie.
+DIA_Joru_SleeperContact_07_02	Kalom zawsze pyta, jak działa, ale mam wrażenie, że moje zdanie wcale go nie obchodzi. Zapisuje tylko, czy stoję.
+DIA_Joru_SleeperContact_07_03	A jak coś działa naprawdę, to od razu idzie do Guru...
+DIA_Joru_SleeperContact_07_04	Ale niedługo sam będę Guru. Dostanę odpowiednią porcję i sam posłucham Śniącego.
+DIA_Joru_Tester_07_01	Z kolegami testuję magiczne rzeczy, które Cor Kalom robi w laboratorium.
+DIA_Joru_Tester_07_02	Co parę dni jego pomocnik przynosi coś nowego, a my to testujemy. Kolegów było więcej.
+DIA_Joru_Tester_07_03	To ziele otwiera duszę. Zapal dość dużo, a pogadasz ze Śniącym! Albo z drzewem. Też miłe.
+DIA_Joru_GetMagic_07_01#2	Runy i zwoje ma Baal Cadar, ale on z tobą nie pogada. Milczy tak głośno, że aż głupio stać.
+DIA_Joru_GetMagic_07_02#2	Popytaj innych Guru. Któryś może akurat nie śpi.
+DIA_Joru_ImpressGurus_07_01#2	Magii uczy Baal Cadar. Nowicjusze siadają, on mówi, a potem jest cicho i nikt nie wie, czy to już koniec.
+DIA_Joru_ImpressGurus_07_07#2	Umowa była? Była. No to co?
+DIA_Joru_JointsRunning_NO_JOINTS_07_00#2	To jest zwykła trawa! Miał być Mrok Północy! Od tego nawet komar się nie uśmiechnie!

@@ -1,0 +1,20 @@
+# Drake (GRD_260_DRAKE)
+Grd_260_Drake_Crawler_Okay_11_02	Dzięki. A pełzacze? Żyją w dużych stadach, głównie w bocznych jaskiniach. Od razu mi się przypomniało.
+Grd_260_Drake_Crawler_Okay_11_03	Tu, w głównym szybie, jeszcze ich nie widziano. Jak spotkasz pełzacza, uciekaj, ile sił w nogach!
+Grd_260_Drake_Crawler_Okay_11_04	Albo stań plecami do ściany. Wtedy masz jakąś szansę! Ściana ma większą.
+Grd_260_Drake_Crawler_Okay_11_06	Żartujesz sobie? Wróć z piwem. Suche gardło nic nie pamięta.
+Grd_260_Drake_GARDEAUFNAHME_Info_11_01	Hej, nieźle dałeś tym pełzaczom! Zasłużyłeś na przyjęcie do Strażników.
+Grd_260_Drake_GARDEAUFNAHME_Info_11_02	Idź do Starego Obozu i pogadaj z Thorusem! Mów powoli.
+Grd_260_Drake_Gefahr_Info_11_02	Przede wszystkim na pełzacze. Groźne bestie. Potem na belki. Potem na Iana, jak trzyma brzytwę.
+Grd_260_Drake_Gefahr_Info_11_03	Przez nie przestaliśmy kopać w paru jaskiniach. Pożarły nam już sporo kopaczy.
+Grd_260_Drake_Gefahr_Info_11_05	Wiesz, zaschło mi w gardle...
+Grd_260_Drake_Gefahr_Info_11_06	Przynieś piwo, to ci opowiem o pełzaczach. Za dwa opowiem z gestami.
+Grd_260_Drake_Ian_Info_11_02	Szukaj na środku głównego szybu, koło składowiska. Tam, gdzie krzyk.
+Grd_260_Drake_Ian_Info_11_03	I jeszcze jedno: znasz Thorusa, prawda? To o nim zapomnij!
+Grd_260_Drake_Ian_Info_11_04	W kopalni rządzi jeden człowiek, Ian. To nasz szef.
+Grd_260_Drake_Ian_Info_11_05	Jak jemu podpadniesz, podpadłeś nam wszystkim. Jasne?
+Grd_260_Drake_Mine_Info_11_02	To główny szyb. Na dół schodzi się po rusztowaniach. Albo spada, wtedy szybciej.
+Grd_260_Drake_Mine_Info_11_03	Wszędzie dookoła kopacze wydobywają rudę. Uważaj na pełzacze. One też są wszędzie dookoła!
+Grd_260_Drake_Mine_Info_11_04	Na samym dole część rudy, ta na nasze potrzeby, jest od razu przetapiana.
+Grd_260_Drake_Mine_Mehr_Info_11_02	Chcesz wiedzieć więcej, pogadaj z Wężem. On zajmuje się wytopem.
+Grd_260_Drake_Mine_Mehr_Info_11_03	Albo zapytaj Iana. On tu rządzi i odpowiada za robotę w całej kopalni. Za wszystko odpowiada. Biedny chłop.

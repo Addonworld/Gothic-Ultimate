@@ -1,0 +1,21 @@
+# Świstak (STT_309_WHISTLER)
+DIA_Whistler_Favour_11_01	Chcę jedną broń od Fiska. To handlarz z targu. Ten, co każdy worek wącha.
+DIA_Whistler_Favour_11_02	Nie chce mi jej sprzedać. To miecz, bardzo ładnie zdobiony. Do mnie pasuje. Inne do mnie nie pasują.
+DIA_Whistler_Favour_11_03	Dam ci sto bryłek, a ty kupisz mi ten miecz. Tylko nie mów, że to ja przysłałem. On ma do mnie żal, a ja do niego gust.
+DIA_Whistler_Favour_Ok_11_01	Masz. Tylko się nie grzeb! Jestem już umówiony z lustrem.
+DIA_Whistler_Favour_OreAway_11_01	To mała kolonia. Prędzej czy później bym cię znalazł. Po tym, że gwiżdżę, poznasz, że już.
+DIA_Whistler_Favour_WhyNotSell_11_01	Trochę się posprzeczaliśmy. O kolor.
+DIA_Whistler_Favour_WhyNotSell_11_03	I tyle ci wystarczy!
+DIA_Whistler_IAmNew_11_01	Czego chcesz? Tylko mi tu nie zasłaniaj, dobrze mi tak pada światło.
+DIA_Whistler_IAmNew_11_03	Szukasz takich, co cię poprą, tak?
+DIA_Whistler_IAmNew_11_04	Chcesz, żebym szepnął o tobie Diego, to coś dla mnie zrób.
+DIA_Whistler_MySword_Success_11_01	Nie było trudno, prawda? Ale przysługa to przysługa. Patrz, jak leży! Patrz na rękojeść!
+DIA_Whistler_MySword_Success_11_02	Jak Diego zapyta, opowiem się za tobą. Na razie, trzymaj się! I nie gwiżdż mojego.
+DIA_Whistler_MySword_TooLate_11_00	Tu jesteś! Chciałeś zwiać z moją rudą, co? Chodź no tu, chłopcze!
+DIA_Whistler_Running110_11_01	I pewnie mam ci dołożyć te dziesięć bryłek... Za co? Za to, że oddychał obok?
+DIA_Whistler_Running110_11_03	Masz. Tylko się pospiesz! Zanim dołoży za cień!
+DIA_Whistler_RunningPayBack_11_01	Ty idioto! Takich nam tu nie trzeba! Zejdź mi z oczu, psujesz widok!
+DIA_Whistler_RunningPayBack_11_02	Ale ja tu nie widzę żadnych stu bryłek. Niech się szybko znajdą, bo inaczej...
+DIA_Whistler_StandardKap1_11_01	Świetnie! Ty zrobiłeś coś dla mnie, ja zrobię coś dla ciebie. Powiem Diego, że można na tobie polegać. I że masz oko do rękojeści.
+DIA_Whistler_RunningPayBack_11_01#2	Kretyn! Taki miecz! Taka okazja! Odejdź, bo mi się rękojeść będzie śnić!
+DIA_Whistler_RunningPayBack_11_02#2	A sto bryłek? Nie widzę. Patrzę i nie widzę. Poszukaj, zanim ja poszukam...

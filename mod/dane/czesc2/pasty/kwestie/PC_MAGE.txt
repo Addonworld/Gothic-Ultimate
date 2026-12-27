@@ -1,0 +1,144 @@
+# Milten (PC_MAGE)
+DIA_MiltenNW_AllDragonsDead_03_01	Wszystkie?! Naprawdę wszystkie? To mamy nadzieję! Zapiszę sobie, bo dawno nie mieliśmy. Teraz trzeba już tylko uderzyć w samo serce Zła.
+DIA_MiltenNW_AllDragonsDead_03_02	Jeśli i to ci się uda, wygraliśmy. My, czyli ty. Ja zabezpieczałem tyły.
+DIA_MiltenNW_AllDragonsDead_03_04	No a kto? Ja mam drzwi.
+DIA_MiltenNW_AllDragonsDead_03_05	Nie ma czasu do stracenia. Leć. Ja dopilnuję, żeby nikt tędy nie poleciał za tobą.
+DIA_MiltenNW_FourFriends_03_01	Gorn? Dobrze zniósł więzienie. Więzienie jego gorzej.
+DIA_MiltenNW_FourFriends_03_03	Musiałem trochę okłamać Garonda. Powiedziałem, że Gorn jest niegroźny. W tym momencie coś w lochu pękło, ale Garond już podpisał.
+DIA_MiltenNW_FourFriends_03_04	Tylko niech to zostanie między nami. Mag nie kłamie. Mag przedstawia wydarzenia w innej kolejności.
+DIA_MiltenNW_FourFriends_03_05	W każdym razie poszedł do Lee, sprawdzić, co słychać na farmie. Słychać teraz jego.
+DIA_MiltenNW_FourFriends_03_06	Jak go znam, odrabia dni postu. Spiżarnia najemników pewnie już ogłosiła odwrót.
+DIA_MiltenNW_FourFriends_03_07	Gorn został. Nie udało się. Nie chcę o tym mówić przy drzwiach.
+DIA_MiltenNW_FourFriends_03_08	Diego mruczał coś o wyrównaniu rachunków. Nie dopytywałem, bo sam mu jestem winien za dwa wina.
+DIA_MiltenNW_FourFriends_03_09	Pewnie wrócił do miasta. Znasz go: gdzie są pieniądze, tam i on, a po chwili już tylko on.
+DIA_MiltenNW_FourFriends_03_10	Diego nie miał szczęścia. Bariera padła, a jego zatrzymała na zawsze. To on wziął mnie w lochu pod opiekę, wiesz?
+DIA_MiltenNW_KAP3_Entry_03_01	W porządku. Oto klucz. Wreszcie ktoś, kogo wolno mi wpuścić! Czekaj, poprawię rękawy. Proszę wejść.
+DIA_MiltenNW_KAP3_Entry_03_02	Nie mogę cię wpuścić! Znam cię, lubię cię, ale stoję tu właśnie po to, żeby nie wpuszczać. Rada by mnie zjadła.
+DIA_MiltenNW_KAP3_Entry_03_03	Bez zgody przełożonych nie wejdziesz. Przepraszam. Ćwiczyłem to zdanie na wielu ludziach, na tobie najtrudniej.
+DIA_MiltenNW_KAP3_Entry_Important_03_01	Przykro mi. Pyrokar urwałby mi głowę. Corristo tylko krzyczał, tu są bardziej nowocześni.
+DIA_MiltenNW_KAP3_Entry_Permit_03_01	Pokaż. Zaadresowany do właściwej osoby? Raz przyjąłem list do niewłaściwej i zjechałem po schodach.
+DIA_MiltenNW_KAP3_Entry_Permit_03_02	No dobrze. To klucz, a to klasztor. Pyrokar siedzi w świątyni. Jakby pytał, kto cię wpuścił, to długo się opierałem.
+DIA_MiltenNW_KAP3_Hello_03_00	Nie wierzę... Ty? Paladynem? Oni wiedzą, co ty robiłeś z cudzymi skrzyniami?
+DIA_MiltenNW_KAP3_Hello_03_02	Ho, ho! Z tobą po naszej stronie armia Beliara może sama zacząć się cofać. Doradzę im, jak to robić z godnością.
+DIA_MiltenNW_KAP3_Hello_03_03	Kto położył Śniącego, temu garstka orków niestraszna. Mnie straszna, ale ja jestem ostrożny.
+DIA_MiltenNW_KAP3_Hello_03_05	Wiem, wiem. Ale i tak dobrze, że jesteś po naszej stronie. Po drugiej stawałbym jeszcze dalej.
+DIA_MiltenNW_KAP3_Hello_03_07	Co robisz w klasztorze? Nie mów, zgadnę. Nauki u Magów Ognia? Drzwi masz szukać? Drzwi są zajęte.
+DIA_MiltenNW_KAP3_Hello_03_09	Wiedziałem! Idź do Marduka, on zajmuje się paladynami. Stoi przed kaplicą. Dobry człowiek, umie stać.
+DIA_MiltenNW_KAP3_Hello_03_10	Czyli plotki nie kłamały.
+DIA_MiltenNW_KAP3_Hello_03_12	Że poszedłeś do łowców smoków. Mówił o tym każdy, kto tu wchodził. A ja ich wszystkich wpuszczam, więc wiem.
+DIA_MiltenNW_KAP3_Hello_03_13	Wolałbym cię widzieć w szacie albo w zbroi paladyna. Ale przynajmniej bijesz tych, co trzeba.
+DIA_MiltenNW_KAP3_Hello_03_15	Oczywiście, że się cieszę! Tak wyglądam, kiedy się cieszę. Orkowie na twój widok też się ucieszą, tylko krócej.
+DIA_MiltenNW_KAP3_Hello_03_17	Wiem, ale orkowie dalej są groźni. Raz przede mną pobiegli. To znaczy ja przed nimi. Kierunek ten sam.
+DIA_MiltenNW_KAP3_Hello_03_18	Ty pokonałeś Śniącego. Ja w tym czasie pilnowałem, żeby nikt obcy nie wszedł. Każdy miał swoją część.
+DIA_MiltenNW_KAP3_NovizenChase_03_01	Gdybym wiedział, gdzie jest Pedro, myślisz, że bym tu stał? No dobrze, stałbym. Ale z miną.
+DIA_MiltenNW_KAP3_NovizenChase_03_02	Zapłaci za to świętokradztwo! Przeszedł przez MOJE drzwi! Powiedział „dobranoc”, a ja mu odpowiedziałem! Oby Oko dało się odzyskać!
+DIA_MiltenNW_KAP3_NovizenChase_03_03	Znajdź go i odzyskaj święte Oko Innosa! Sam bym pobiegł, ale jak odejdę, to ukradną nam jeszcze drzwi.
+DIA_MiltenNW_KAP3_Perm_03_01	Nie wiem, kim są te zakapturzone postacie. Ale kto w upał chodzi w kapturze, ten coś ukrywa. Albo łysinę, jak Bractwo.
+DIA_MiltenNW_KAP3_Perm_03_02	Nie wchodź im w drogę. Ja mam do nich tak złe przeczucia, że aż przestałem mieć inne.
+DIA_MiltenNW_KAP4_PERM_03_01	To ja powinienem pytać. Tu się wszyscy martwią, każdy w swoim kącie. Mój jest przy drzwiach, więc martwię się w przeciągu.
+DIA_MiltenNW_KAP4_PERM_03_02	Rada próbuje odgadnąć, co zrobi wróg. Siedzą nad tym od rana. Zgadli na razie, że nic dobrego.
+DIA_MiltenNW_KAP4_PERM_03_04	Coraz częściej słychać o orkach, i to poza Doliną. Ja już kiedyś słyszałem orków. Miałem wtedy bardzo dobry czas do Khorinis.
+DIA_MiltenNW_KAP4_PERM_03_05	Nie podoba mi się to. Boję się, że zostało mało czasu. A na bramie zawsze się wydawało, że jest go za dużo.
+DIA_MiltenNW_KAP4_PERM_03_06	Jakiś wieśniak widział koło zagrody łuskowate stwory. Pytał, czy to nasi. Powiedziałem, że nie prowadzimy takich.
+DIA_MiltenNW_KAP4_PERM_03_07	Nie wiem już, co myśleć. Wróg szykuje kolejne uderzenie, to pewne. Sprawdziłem zasuwę. Dwa razy.
+DIA_MiltenNW_KAP4_PERM_03_08	Znowu mówią o opętanych. To rośnie szybciej, niż ktokolwiek tu przewidział. Po zamku nauczyłem się nie czekać, aż ktoś przewidzi.
+DIA_MiltenNW_KAP4_PERM_03_09	Jest źle. Cała nadzieja w Innosie. I w zasuwie.
+DIA_MiltenNW_KnowWhereEnemy_03_01	To ruszajmy! Naprawdę, tym razem mówię „ruszajmy” i mam na myśli do przodu! Druga taka szansa się nie trafi.
+DIA_MiltenNW_KnowWhereEnemy_03_02	A Diego? Zapytaj go, na pewno popłynie. Powie, że nie, a potem zapyta, ile miejsc ma ładownia.
+DIA_MiltenNW_KnowWhereEnemy_03_03	A Gorn? Podobno wrócił z Doliny. Porozmawiaj z nim, tylko stań tak, żeby nie dosięgnął pleców.
+DIA_MiltenNW_KnowWhereEnemy_03_04	I nie zapomnij o Lesterze! Gdybyś go nie wyciągnął z tamtej kotliny, siedziałby tam do dziś i mówił, że bez różnicy.
+DIA_MiltenNW_KnowWhereEnemy_03_05	Ja też się przydam. Pomogę ci z magiczną mocą i z runami. I każdy statek ma jakieś drzwi. Kiedy ruszamy?
+DIA_MiltenNW_KnowWhereEnemy_03_07	Rozumiem. Zawsze możesz na mnie liczyć. Wiesz, gdzie stoję. Wszyscy wiedzą, gdzie stoję.
+DIA_MiltenNW_KnowWhereEnemy_03_08	Powodzenia! Niech Innos ma was w opiece. A ja będę miał na oku wejście.
+DIA_MiltenNW_KnowWhereEnemy_No_03_01	Na mnie możesz liczyć zawsze. Będę tutaj. Dokładnie tutaj, w tym miejscu, widać nawet wydeptane.
+DIA_MiltenNW_KnowWhereEnemy_Yes_03_02	W porządku. Będę przed czasem. Kto stał na tylu wartach, ten się nie spóźnia, najwyżej przysypia.
+DIA_MiltenNW_LeaveMyShip_03_01	Trudno. Sam wiesz, kto ci potrzebny. Gdybyś zmienił zdanie, to klasztor, brama, po lewej. Ja.
+DIA_MiltenNW_Mana_03_00	Masz więcej mocy niż ja i pół Rady. Niczego cię już nie nauczę. Cieszę się. Naprawdę. Tak wygląda, jak się cieszę.
+DIA_MiltenNW_Monastery_03_01	Głupie pytanie! Przemknąłem przez przełęcz i prosto do klasztoru. W tym kierunku zawsze byłem szybki.
+DIA_MiltenNW_Monastery_03_02	Koło paru bestii trudno było przejść. Ale mam na nie sposób: bać się wcześniej niż one zaczną. Poszło łatwiej, niż myślałem.
+DIA_MiltenNW_SCWasInLib_03_00	Podobno długo siedziałeś w klasztornych podziemiach. Mnie wpuszczają tylko pod drzwi. I co tam jest? Powiedz, że nie następne drzwi.
+DIA_MiltenNW_StillNeedYou_03_01	Potrzebujesz MNIE? Nie do pilnowania? To zaszczyt. Chodźmy, zanim ktoś mi każe tu zostać.
+DIA_MiltenNW_StillNeedYou_03_02	To widzimy się na przystani. Zostawiam bramę. Pierwszy raz w życiu ją zostawiam. Nie oglądam się.
+DIA_MiltenNW_Teach_03_01	Nie masz drugiego kręgu magii. Nic ci nie pokażę. U Corrista za samo pytanie byłyby trzy schody w dół.
+DIA_MiltenNW_WhereCaptain_03_01	Porozmawiaj z Jorgenem, był żeglarzem. Jest w klasztorze i zamiata. Morze miało fale, a on ma nowicjuszy.
+DIA_MiltenNW_WhereCaptain_03_02	Jak on nie pomoże, pytaj w mieście albo na farmach. Jacyś żeglarze muszą być. To jednak wyspa.
+DIA_MiltenNW_WhereCaptain_03_03	Ja bym zapytał Lee albo ludzi na przystani w Khorinis. Tam jest woda, to i kapitan się może trafić.
+DIA_MiltenOW_Bericht_03_01	Paladyni przyjechali po magiczną rudę. Jak najwięcej, jak najszybciej. Skądś to znam, tylko tamci mieli gorsze zbroje.
+DIA_MiltenOW_Bericht_03_02	A że z góry są smoki, a dookoła orkowie, to idzie im średnio. Mówię „średnio”, żeby nie siać paniki.
+DIA_MiltenOW_Bericht_03_03	Nie, na Innosa. Coś tu jest. Coś mrocznego i bardzo złego. Włosy mi stają, a to nie jest ten zwykły strach. Zwykły znam.
+DIA_MiltenOW_Bericht_03_04	Za Śniącego zapłaciliśmy dużo. Kopacze zawsze mówili, że Bariera była źle wymyślona. Dziś bym ją chętnie postawił z powrotem.
+DIA_MiltenOW_Bericht_03_05	Jak to przeżyjemy, będziemy mogli mówić o szczęściu. Ja już raz przeżyłem ten zamek. Stałem na dworze.
+DIA_MiltenOW_Equipment_03_01	Wyposażenie? Mam drzwi, wartę i zapas tłumaczeń. Mogę ci dać kamień runiczny, jeśli chcesz.
+DIA_MiltenOW_Erz_03_01	Ile rudy? Ani bryłki! Od górników nie ma wieści. Piszemy do nich, a goniec też nie wraca. Oszczędny system.
+DIA_MiltenOW_Erz_03_02	Nie zdziwiłbym się, gdyby już nie żyli. A do tego smoki i horda orków. Zgłaszałem to Garondowi. Powiedział „wiem” i zamknął okno.
+DIA_MiltenOW_Erz_03_03	Cała ta wyprawa to jedna wielka porażka! Strategicznie nazywamy to „utrzymywaniem pozycji”.
+DIA_MiltenOW_Frei_03_01	Dobra robota! Podłoga aż się zatrzęsła, więc wiedziałem, że idzie. Zastanówmy się, co dalej.
+DIA_MiltenOW_Gorn_03_01	To nie takie proste! Gorn jest skazańcem. Stawiał opór. On twierdzi, że tylko się witał.
+DIA_MiltenOW_Gorn_03_02	Jak dobrze pójdzie, Garond wyznaczy grzywnę, my zapłacimy i Gorn wyjdzie. Mam nadzieję, że drzwiami.
+DIA_MiltenOW_Gorn_03_04	Daj znać, jak się czegoś dowiesz. Ja tu będę. Zamek w oblężeniu, a mnie i tak nikt nie zmienia.
+DIA_MiltenOW_Hello_03_00	Kogo ja widzę! Bohater zza Bariery! Wchodź, proszę! To znaczy, już jesteś w środku. Znowu mi ktoś przeszedł.
+DIA_MiltenOW_Hello_Forget_03_01	Dużo zapomniałeś... Zazdroszczę. To zostawmy, co było, i zajmijmy się tym, co jest.
+DIA_MiltenOW_Hello_Forget_03_02	Chociaż to, co jest, też najchętniej bym zapomniał.
+DIA_MiltenOW_Hello_Friends_03_01	Gorn i Diego daleko nie uszli. Paladyni złapali ich w Dolinie. Diego negocjował, Gorn też, tylko pięściami.
+DIA_MiltenOW_Hello_Friends_03_02	Uciekł jedynie Lester. Nie wiem, gdzie jest. On pewnie też nie wie.
+DIA_MiltenOW_Hello_Friends_03_04	U Xardasa? No, chociaż jedna dobra wiadomość. Mam nadzieję, że niczego tam nie podpalił.
+DIA_MiltenOW_Hello_Friends_03_05	A ja dla ciebie dobrych nie mam. Szukałem jednej od rana, żeby było od czego zacząć.
+DIA_MiltenOW_Hello_NO_03_01	Przeszedłeś przez piekło, co? Ja tylko obok, a do dziś mi się śni.
+DIA_MiltenOW_Hello_NO_03_02	A Gorna, Diega i Lestera pamiętasz? Kotlina, ryżówka, moje wino? Śmialiście się ze mnie.
+DIA_MiltenOW_Hello_YES_03_01	Znowu. Po upadku Bariery wróciłem do klasztoru Magów Ognia. Postawili mnie na bramie. Poczułem się jak w domu.
+DIA_MiltenOW_Hello_YES_03_02	Potem paladyni szykowali się do Doliny i ktoś powiedział: „Milten zna teren”. Znałem głównie drogę ucieczki, ale nie zdążyłem dopowiedzieć.
+DIA_MiltenOW_Hello_YES_03_03	I Rada wysłała mnie jako magiczne wsparcie całej wyprawy. Cały dwór. Jeden mag. Jedna lodowa lanca.
+DIA_MiltenOW_Lehren_03_01	Nauczę cię paru zaklęć z drugiego kręgu albo powiększę ci trochę moc. Lodową lancę umiem najlepiej, zaczynałem od lodu do starki.
+DIA_MiltenOW_Lehren_03_02	Jak chcesz zwiększyć moc, to pomogę. Usiądź, oddychaj, a jak coś zaiskrzy, to uciekamy. Strategicznie.
+DIA_MiltenOW_Mana_03_00	Ty masz już mocy więcej niż ja. Powinieneś mnie uczyć. Nie, nie teraz. Pilnuję.
+DIA_MiltenOW_Mehr_03_01	Więcej złota... Diego by wiedział. Zna każdą monetę w okolicy z imienia. Tylko że go nie ma.
+DIA_MiltenOW_Mehr_03_02	A może Gorn coś odłożył? Wiem, jak to brzmi. Ale raz odłożył kość na później, więc umie.
+DIA_MiltenOW_Mehr_03_03	Czekaj, napiszę do niego list. Dużymi literami. Przemyć mu go jakoś do lochu, byle nie w jedzeniu, bo zje.
+DIA_MiltenOW_Perm_03_01	Miałem badać czystość rudy. Rudy nie ma, więc jest bardzo czysta.
+DIA_MiltenOW_Perm_03_02	Na razie bawię się w alchemika. Wybuchło tylko raz. Garond myślał, że to smok, i przez chwilę było prawie normalnie.
+DIA_MiltenOW_Plan_03_01	Wracam do klasztoru. Trochę jeszcze poczekam, ale skoro Gorn jest wolny, to pójdę z nim. On przodem.
+DIA_MiltenOW_Plan_03_02	Pyrokar musi wiedzieć, co się tu dzieje. Napisałem mu trzy wersje. Prawdziwą zostawiłem na koniec.
+DIA_MiltenOW_Plan_03_04	Oby tylko Lord Hagen zrozumiał, jak jest źle. Jeden mur już przy mnie padł. Nie chcę patrzeć, jak orkowie przechodzą przełęcz.
+DIA_MiltenOW_Preis_03_01	Tysiąc! Niezła sumka. Mogę dorzucić dwieście pięćdziesiąt. Zbierałem na własny pokój bez drzwi.
+DIA_MiltenOW_Teach_03_01	Bez drugiego kręgu magii nic z tego. Zasady to zasady. Raz jedną złamałem i Corristo złamał o mnie laskę.
+DIA_MiltenOW_Versteck_03_01	Przy DAWNEJ południowej bramie. Smok zrobił z niej podjazd. Stało tam dwóch strażników. Też już dawnych.
+DIA_MiltenOW_Versteck_03_03	To blisko orkowego tarana. Brama była na prawo od niego. Patrząc od nas. Od orków nie patrz.
+DIA_MiltenOW_Versteck_03_04	Łatwo nie będzie. Uważaj na siebie i się pospiesz! Ja ci będę machał z muru. Nisko, żeby nikt nie zobaczył.
+DIA_MiltenOW_Wo_Forget_03_01	Gorn siedzi w lochu. Stawiał opór paladynom. Było ich sześciu, więc się rozluźnił i przegrał.
+DIA_MiltenOW_Wo_Forget_03_02	A Diega wzięli do kopania. Diega! Porozmawiaj z paladynem Parcivalem, on dobierał ludzi. Widać, że nie znał Diega.
+DIA_Milten_Add_03_01	Właściwie powinien to zrobić któryś z nauczycieli zakonu. Z papierem, świecami i chórem...
+DIA_Milten_Add_03_02	...ale tu jest smok na dachu, więc zrobimy wyjątek.
+DIA_Milten_Add_03_03	Nie wiem, czy pamiętam całą formułkę. Mnie Corristo mówił ją z góry schodów, a ja byłem już na dole.
+DIA_Milten_Add_03_04	„Oto wkraczasz w drugi krąg magii. Eee... Magia wskaże ci drogę, a twoje czyny...” Coś o prowadzeniu. I nie dotykać świeczników.
+DIA_Milten_Add_03_05	Rozumiesz, o co chodzi. Gratuluję. Jak ktoś spyta, to był też chór.
+DIA_Milten_DI_DementorObsessionBook_03_01	Od takich rzeczy jest Pyrokar. Ja nawet nie otwieram książek, które oddychają.
+DIA_Milten_DI_DementorObsessionBook_03_02	Przykro mi, za mało wiem. A to, co wiem, każe mi odsunąć się o krok. Już się odsunąłem.
+DIA_Milten_DI_DragonEgg_03_01	Niewiele. Podobno jakiś alchemik zrobił z nich potężną miksturę. Podobno przeżył.
+DIA_Milten_DI_DragonEgg_03_02	Przepisu nie znam. Znam przepis na lód. Bierzesz wodę i się boisz.
+DIA_Milten_DI_Hello_03_01	Święta prawda. Tylko ognisko większe. Ciekawe, czy i tym razem ci się uda.
+DIA_Milten_DI_Hello_03_03	Wyjść cało, kiedy dookoła wszystko się wali. Ja mam na to metodę, ale ty nigdy nie lubiłeś cofać się pierwszy.
+DIA_Milten_DI_PEDROTOT_03_01	PEDRO?! Tutaj?! Przeszedł mi przez bramę i dopłynął aż tu? Niech go szlag. Powiedział mi „dobranoc”!
+DIA_Milten_DI_PEDROTOT_03_02	Nie myślałem, że taka z niego twarda sztuka. W klasztorze bał się zamiatać w piwnicy.
+DIA_Milten_DI_PEDROTOT_03_04	Nie żyje? No to pokój jego duszy. Tęsknić nie będę. Ale chciałem mu powiedzieć jedno zdanie. Przygotowałem.
+DIA_Milten_DI_PEDROTOT_03_05	Mam z nim rachunki. Przez niego tydzień stałem na bramie z tabliczką „pytaj, kto wchodzi”.
+DIA_Milten_DI_Rat_03_01	Radę? Ode mnie? To miłe, zwykle proszą, żebym się odsunął. Jest jedna rzecz, która nie daje mi spać.
+DIA_Milten_DI_Rat_03_02	Masz przy sobie Oko Innosa?
+DIA_Milten_DI_Rat_ja_03_01	Przepraszam, głupie pytanie. Trochę się denerwuję. Od wczoraj. No dobrze, od urodzenia.
+DIA_Milten_DI_Rat_nein_03_01	Jak można być tak... Nie masz?! A co zrobisz, jak spotkasz smoka? Przedstawisz się?!
+DIA_Milten_DI_Rat_nein_03_02	Ty się nic nie zmieniłeś! Mamy tu pracownię alchemiczną, amulet można naładować na miejscu! NA MIEJSCU!
+DIA_Milten_DI_Rat_nein_03_03	Wiesz co, teraz rozumiem Corrista. Brzmię jak on. Obyśmy za twoją głowę nie zapłacili wszyscy swoimi.
+DIA_Milten_DI_TRADE_03_01	Coś jeszcze mam. Część się nawet nie pieni.
+DIA_Milten_DI_TeachMagic_03_01	Zrobię, co mogę. Krótko to potrwa, ale zrobię.
+DIA_Milten_DI_TeachMagic_03_02	Pomogę, ale jest warunek: orkowie zostają tam, gdzie są. Ja też. Między nami powinno być dużo miejsca.
+DIA_Milten_DI_TeachMagic_03_03	W porządku. Czego ci trzeba?
+DIA_Milten_DI_TeachMagic_MANA_1_03_00	Niech Innos wskazuje ci drogę. Tę do przodu, tę drugą znam ja.
+DIA_Milten_DI_TeachMagic_MANA_5_03_00	Niech światło Innosa rozświetla ci drogę. Uwaga na próg.
+DIA_Milten_DI_TeachMagic_RUNES_03_00	To nie moja specjalność, ale damy radę. Ostatnio przy runach straciłem tylko brwi.
+DIA_Milten_DI_TeachMagic_RUNES_03_01	Jeszcze nie jesteś gotów. Zdobądź wyższe kręgi, wtedy ci pomogę. Ja też się wtedy może czegoś dowiem.
+DIA_Milten_DI_UndeadDragonDead_03_01	Powiedz mi, jak ty to robisz? Ja się pół drogi trzymałem relingu.
+DIA_Milten_DI_UndeadDragonDead_03_03	Czy my kiedyś odpoczniemy? Innos świadkiem, że zasłużyliśmy. Ja bym usiadł. Nie stanął. Usiadł.
+DIA_Milten_DI_UndeadDragonDead_03_05	Myślałem o własnej akademii. Uczyłbym wiary i jednego porządnego zaklęcia. I na bramie nikt by nie stał. Ale kto wie, co będzie.
+DIA_Milten_DI_UndeadDragonDead_03_06	Nigdy nie żałowałem, że zostałem Magiem Ognia. Nawet tamtego dnia w zamku. Ktoś musi o nich pamiętać. A ty żałujesz?
+DIA_Milten_DI_UndeadDragonDead_03_08	Jak zwykle wylewny. Uratowałeś ŚWIAT! Gorn za mniejsze rzeczy tańczył na stole! Dwóch stołach!
+DIA_Milten_DI_UndeadDragonDead_03_10	Ech, marudo. Idź się wyspać. Tym razem ja popilnuję, i pierwszy raz sam się zgłaszam.
+DIA_Milten_DI_UndeadDragonDead_03_11	Powiedz kapitanowi, że ma podnosić kotwicę. To odwrót, ale zwycięski. Takiego jeszcze nie miałem w kolekcji.

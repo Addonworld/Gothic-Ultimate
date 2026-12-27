@@ -1,0 +1,54 @@
+# Snaf (VLK_581_SNAF)
+DIA_Addon_Snaf_Abrechnung_01_01	Hmmm... Zamieszam i powiem.
+DIA_Addon_Snaf_Abrechnung_01_02	Kiepsko to widzę. Niektórzy zauważyli, że kręcisz się przy Senyanie.
+DIA_Addon_Snaf_Abrechnung_01_03	Musisz się od niego odciąć. Inaczej nie znajdziesz tego, kto zlecił zabójstwo.
+DIA_Addon_Snaf_Abrechnung_01_04	Musisz załatwić jednego z ludzi Estebana. Wtedy ten, którego szukasz, uwierzy, że jesteś z nim.
+DIA_Addon_Snaf_Abrechnung_01_05	Ale tak łatwo się nie pokaże. Musisz jeszcze czegoś dosypać.
+DIA_Addon_Snaf_Abrechnung_01_06	Finn po rozmowie z tobą chodzi cały podminowany. Potrawki nie dojadł!
+DIA_Addon_Snaf_Abrechnung_01_07	A każdy wie, że trzyma z Estebanem.
+DIA_Addon_Snaf_Abrechnung_01_08	Czyli powiedziałeś mu coś, czego nie chciał usłyszeć.
+DIA_Addon_Snaf_Abrechnung_01_09	Ten, którego szukasz, bardzo się ucieszy...
+DIA_Addon_Snaf_Abrechnung_01_10	Ale Finn może pobiec do Estebana. Sam zresztą o tym wiesz.
+DIA_Addon_Snaf_Abrechnung_01_11	Podobno powiedziałeś Finnowi, że chętnie popracujesz dla Estebana.
+DIA_Addon_Snaf_Abrechnung_01_12	Nie wiem, co ty gotujesz, ale ten, którego szukasz, będzie teraz bardzo ostrożny.
+DIA_Addon_Snaf_Abrechnung_01_13	No, może wyjść wszystko. Jak z nowym przepisem.
+DIA_Addon_Snaf_Abschied_01_15	Hej, nie powiedziałem ci nic, czego byś już nie wiedział, jasne?
+DIA_Addon_Snaf_Abschied_01_17	No właśnie.
+DIA_Addon_Snaf_Attentat_01_01	Chodzi ci o ten zamach na Estebana?
+DIA_Addon_Snaf_Attentat_01_02	Wiesz, jak jest. Oberżysta widzi wszystko i nie staje po niczyjej stronie. Raz gotowałem dla jednego takiego, co miał strony. Gomez się nazywał.
+DIA_Addon_Snaf_Attentat_GoWhere_01_01	Na boga! To przecież to samo! Zapomnij o tym i jedz.
+DIA_Addon_Snaf_Attentat_Something_01_01	TEGO nie powiedziałem.
+DIA_Addon_Snaf_Attentat_YouBeingMe_01_01	Pomyślałbym, co już wiem o tym, kto zlecił zabójstwo.
+DIA_Addon_Snaf_Attentat_YouBeingMe_01_02	Po pierwsze: to pewnie jeden z bandytów, więc jest tutaj, w obozie. I je U MNIE.
+DIA_Addon_Snaf_Attentat_YouBeingMe_01_03	Po drugie: skoro jest w obozie, to cię obserwuje.
+DIA_Addon_Snaf_Attentat_YouBeingMe_01_04	Po trzecie: jeśli uzna, że trzymasz z Estebanem, to nigdy się nie pokaże.
+DIA_Addon_Snaf_Attentat_YouBeingMe_01_05	I teraz pytanie: jak chcesz go znaleźć?
+DIA_Addon_Snaf_Booze_01_01	Doskonale! Zaraz to skończę. Nie mieszaj. NIE MIESZAJ. Ja mieszam.
+DIA_Addon_Snaf_Booze_01_02	Teraz spróbuj trochę. Doda ci sił. To nie pali, to się wita z podniebieniem.
+DIA_Addon_Snaf_Booze_01_03	Zaczekaj. Jak będziesz potrzebował pomocy, wszystkiego dowiesz się u mnie za darmo. Dokładka też gratis.
+DIA_Addon_Snaf_Cook_01_01	Pracuję nad nowym przepisem. Ognisty gulasz w mocnym sosie. Po tylu latach potrawki z chrząszcza artysta musi iść dalej!
+DIA_Addon_Snaf_Cook_FEUER_01_01	Kruche, delikatne pieczone mięso z ognistym korzeniem. Chciałem piekielniki, ale tu nie rosną. Płakałem trzy dni.
+DIA_Addon_Snaf_Cook_FEUER_01_02	Spokojnie, składniki już mam. Chrząszczy nie ma. Prawie.
+DIA_Addon_Snaf_Cook_HAMMER_01_01	Sos z bardzo mocnego bimbru. Przepis mam od niejakiego Lou.
+DIA_Addon_Snaf_Cook_HAMMER_01_02	Zdobądź składniki i przyrządź bimber w laboratorium, a ja zrobię sos. Co ty na to? Raz już kogoś wysłałem po składniki... Nieważne. Nie on pierwszy. To jak?
+DIA_Addon_Snaf_Cook_HAMMER_NO_01_01	Dobra, nieważne. Kto całe życie jadł kretoszczury, ten nie zrozumie.
+DIA_Addon_Snaf_Cook_HAMMER_YES_01_01	Świetnie! Masz tu przepis. Nie pobrudź.
+DIA_Addon_Snaf_HOCH_01_01	Wygląda na to, że znalazłeś, kogo szukałeś.
+DIA_Addon_Snaf_HOCH_01_02	Idź na górę. Ktoś tam na ciebie czeka. Zaniosłem mu miskę, nie tknął. Nerwy.
+DIA_Addon_Snaf_Hi_01_00	Pijesz czy gadasz? Mów, czego chcesz. Zaraz... mizerny jak dawniej. Dalej nie żujesz z szacunkiem, co?
+DIA_Addon_Snaf_Himself_01_01	Kto o nim mówi, ten szybko przestaje jeść. I oddychać...
+DIA_Addon_Snaf_NotEnough_01_00	Za mało pieniędzy, mały!
+DIA_Addon_Snaf_PERM_01_01	No cóż. Paru ludzi świętuje śmierć Estebana... Stypa z dokładką. Najlepszy utarg od lat.
+DIA_Addon_Snaf_People_01_01	O kogo konkretnie ci chodzi?
+DIA_Addon_Snaf_People_01_02	Każda informacja kosztuje. Jedzenie jest za darmo, ale nikt nie pyta o jedzenie.
+DIA_Addon_Snaf_People_01_04	10 sztuk złota. Miska gratis.
+DIA_Addon_Snaf_People_Emilio_01_01	Świeczki na grobie to by mu raczej nie zapalił. Rozumiesz, o czym mówię?
+DIA_Addon_Snaf_People_Finn_01_01	Dobry kopacz. Ma nosa do złota. Do potrawki już nie.
+DIA_Addon_Snaf_People_Finn_01_02	Esteban go za to ceni. Wygląda na to, że dobrze się dogadują.
+DIA_Addon_Snaf_People_Fisk_01_01	Fisk to Fisk. Płaci Estebanowi haracz i oddaje mu część tego, co dostaje od piratów. Swoje łyżki przelicza po każdym obiedzie. Nie wiem czemu.
+DIA_Addon_Snaf_People_Fisk_01_02	Ale wydaje mi się, że Esteban mało go obchodzi.
+DIA_Addon_Snaf_People_Huno_01_01	Ha. Huno. Właściwie nic o nim nie wiem.
+DIA_Addon_Snaf_People_Huno_01_02	To akurat za darmo.
+DIA_Addon_Snaf_People_Lennar_01_01	O ile mi wiadomo, Lennar NIE myśli. Ale zjada wszystko. Cenię go.
+DIA_Addon_Snaf_People_Paul_01_01	Za Estebanem chyba nie przepada. Pracuje dla Huna, więc do kopalni już nie schodzi.
+DIA_Addon_Snaf_People_Senyan_01_01	Senyan to człowiek Estebana. Pracuje dla niego już od jakiegoś czasu.

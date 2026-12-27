@@ -1,0 +1,3 @@
+# Strażnik (GRD_281_GARDIST)
+DIA_Grd_281_GuardGate_07_01	Wszystko w porządku. Jak okiem sięgnąć, ani jednego bandyty z Nowego Obozu! Tylko sakiewka mi gdzieś zginęła.
+DIA_Grd_281_GuardGate_07_01#2	Cisza. Żadnego Szkodnika na widoku. Dziwne tylko, że nie mam już butów.

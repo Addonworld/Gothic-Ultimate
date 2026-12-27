@@ -1,0 +1,6 @@
+# Baal Netbek (NOV_1371_BAALNETBEK)
+Nov_1371_BaalNetbek_AGAIN_Info_03_02	Nie depcz, proszę. Tu rosną stokrotki. I uważaj na moje kochane drzewa!
+Nov_1371_BaalNetbek_CRAZY_Info_03_02	Jestem Guru z obozu na bagnie. Moi słudzy mówią na mnie Baal Netbek.
+Nov_1371_BaalNetbek_CRAZY_Info_03_04	Och, są wszędzie. Popatrz na drzewa, jak tańczą! To cię lubi. Tamto jeszcze myśli.
+Nov_1371_BaalNetbek_CRAZY_Info_03_06	Zaczekaj! Pomóż mi zmienić to bagno z powrotem w łąkę pełną kwiatów! Tu naprawdę była łąka!
+Nov_1371_BaalNetbek_AGAIN_Info_03_02#2	Ostrożnie, proszę. Ta sosna dopiero zasnęła, a ty tak tupiesz.

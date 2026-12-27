@@ -1,0 +1,92 @@
+INFO_BAU_2_WICHTIGEPERSONEN_02_01	Rządzi Ryżowy Książę. Ja tu jestem na ochotnika. Ochotnik to taki, co się zgłosił, zanim go uderzyli.
+INFO_BAU_2_WICHTIGEPERSONEN_02_01#2	Książę Ryżu, a kto by inny. Zgłosiłem się sam, bo zbirom Księcia ładnie wychodzi przekonywanie.
+INFO_BAU_2_DASLAGER_02_01	Żyje się ciężko, ale mokro. Najemnicy i magowie są w porządku, za to Szkodniki kradną nawet to, czego nie mamy.
+INFO_BAU_2_DASLAGER_02_01#2	Obóz jak obóz. Lee porządny, magowie porządni, a Szkodnik wczoraj ukradł mi cień.
+INFO_BAU_2_DIELAGE_02_01	Pracuję! Pracuję przecież! A, ty nie od Księcia. To poudaję, że pracuję, trochę wolniej.
+INFO_BAU_2_DIELAGE_02_01#2	Jak leci? W dół, chłopie. Plecy w dół, ryż w dół. Książę cię przysłał?
+INFO_BAU_2_WASSER_02_01	O, dzięki! Myślałem już, że język to mi zabrali Szkodnicy.
+INFO_BAU_2_WASSER_02_01#2	Woda! Prawdziwa! Taka, w której nikt nie stał!
+INFO_BAU_2_WASSER_NOWATER_02_00	Pusto! Butelka pusta! Znowu wszyscy pili, a ja machałem z końca pola!
+INFO_BAU_2_WASSER_NOWATER_02_00#2	I to ma być woda? To jest powietrze w butelce! Tego mam dookoła pełno!
+INFO_NOV_2_EINERVONEUCHWERDEN_02_01	Chcesz służyć Śniącemu? Droga stoi otworem! Idź nią powoli, tu się nikt nie spieszy.
+INFO_NOV_2_EINERVONEUCHWERDEN_02_01#2	Bracie! Śniący na ciebie czekał! To znaczy spał, ale z myślą o tobie!
+INFO_NOV_2_EINERVONEUCHWERDEN_02_02	Idź do Cor Kaloma. On oceni, do czego się nadajesz. Nie płacz, on tak do wszystkich.
+INFO_NOV_2_EINERVONEUCHWERDEN_02_02#2	Zgłoś się do Cor Kaloma. Uśmiechnij się. On się nie uśmiechnie, ale ty się uśmiechnij.
+INFO_NOV_2_WICHTIGEPERSONEN_02_01	Y'Berion, Cor Kalom i Cor Angar. Trzej wielcy. Jeden śni, drugi miesza, trzeci stoi.
+INFO_NOV_2_WICHTIGEPERSONEN_02_01#2	Prowadzą nas Y'Berion, Cor Kalom i Cor Angar. Dokąd, dowiemy się na miejscu.
+INFO_NOV_2_WICHTIGEPERSONEN_02_02	To oni rozmawiają ze Śniącym podczas inwokacji. My stoimy z tyłu i kiwamy się dla otuchy.
+INFO_NOV_2_WICHTIGEPERSONEN_02_02#2	Dzięki nim łączymy się ze Śniącym. Czasem przerywa, jak Bariera trzaska.
+INFO_NOV_2_DASLAGER_02_01	To miejsce wiary, bracie. Mamy mało, ale chętnie się dzielimy. Mało na dwóch to wciąż mało, tylko weselej.
+INFO_NOV_2_DASLAGER_02_01#2	Tu się wierzy, bracie. Kto nie wierzy, ten chociaż oddycha głęboko i po godzinie wierzy.
+INFO_NOV_2_DASLAGER_02_02	Porozmawiaj z którymś z Guru. Jeśli nie odpowie, to znaczy, że mówi w środku.
+INFO_NOV_2_DASLAGER_02_02#2	Niech Guru napełni ci duszę. Miskę napełnia Fortuno, to osobna kolejka.
+INFO_NOV_2_DIELAGE_02_01	Nie mam czasu, bracie. Muszę skończyć nic nie robić, zanim zacznę robić.
+INFO_NOV_2_DIELAGE_02_01#2	Pracy tyle, że aż usiadłem. Potem wstanę i będzie jej dalej tyle.
+INFO_SFB_2_EINERVONEUCHWERDEN_02_01	Ja jestem malutki, jeszcze mniejszy niż moja pensja. Idź do Swineya.
+INFO_SFB_2_EINERVONEUCHWERDEN_02_01#2	Nie pomogę ci, ja tu tylko kopię. Od pomagania jest Swiney, tak przynajmniej mówi.
+INFO_SFB_2_WICHTIGEPERSONEN_02_01	Kotłem trzęsą Najemnicy. W Obozie trzęsie się każdy przed kimś innym.
+INFO_SFB_2_WICHTIGEPERSONEN_02_01#2	Tutaj rządzą Najemnicy. W Obozie to już zależy od pory dnia i ryżówki.
+INFO_SFB_2_WICHTIGEPERSONEN_02_02	Patrz więc, na kogo krzyczysz. Połowa ma kuzyna, a kuzyn ma topór.
+INFO_SFB_2_WICHTIGEPERSONEN_02_02#2	Uważaj, z kim zadzierasz. Ja zadarłem raz i kopię to do dziś.
+INFO_SFB_2_DASLAGER_02_01	Tu ci nie pomogę. Zapytaj Swineya albo Najemników. Mnie nie pytaj, ja się w tym obozie zgubiłem i zostałem.
+INFO_SFB_2_DASLAGER_02_01#2	Nie wiem, naprawdę. Swiney wie, Najemnicy wiedzą. Ja wiem, gdzie jest łopata.
+INFO_SFB_2_DIELAGE_02_01	Nie narzekam. Narzekanie jest po szychcie, a szychta się nie kończy.
+INFO_SFB_2_DIELAGE_02_01#2	Leci. Każdy musi swoje odrobić, ja robię też za Zenka.
+INFO_SFB_2_DIELAGE_02_02	Zawsze lepiej niż w Starym Obozie. Tam płacisz za to, że cię biją.
+INFO_SFB_2_DIELAGE_02_02#2	Mimo wszystko lepiej tu niż u Gomeza. Tu przynajmniej wiemy, po co kopiemy. Chyba.
+INFO_SFB_2_DIELAGE_02_03	A ty nie ze Starego Obozu przypadkiem?
+INFO_SFB_2_DIELAGE_02_03#2	Czekaj, ty jesteś od Gomeza?
+INFO_SFB_2_DIELAGE_02_04	Bo jak od Gomeza, to ja nic nie mówiłem, nic nie widziałem i w ogóle to jestem kamieniem.
+INFO_SFB_2_DIELAGE_02_04#2	Jeżeli stamtąd, to ja nie chcę kłopotów! Własne mam porządnie poukładane!
+INFO_SFB_5_EINERVONEUCHWERDEN_02_01	Do nas? A w jakiej roli? Podpórki pod sufit?
+INFO_SFB_5_EINERVONEUCHWERDEN_02_01#2	Ty do nas? Szukamy akurat kogoś, kto będzie trzymał świeczkę zębami.
+INFO_SFB_5_EINERVONEUCHWERDEN_02_03	Słuchaj, nikt normalny nie zgłasza się na Kreta! Do tego trzeba mieć pecha albo wyrok!
+INFO_SFB_5_EINERVONEUCHWERDEN_02_03#2	Zapamiętaj sobie: Kretem się zostaje, bo się komuś podpadło! Ochotnik to jest podejrzany!
+INFO_SFB_5_EINERVONEUCHWERDEN_02_04	Ale jak musisz, to idź do Swineya. Może się wzruszy i da ci kilof. Własny, bo on go nie używa.
+INFO_SFB_5_EINERVONEUCHWERDEN_02_04#2	Uparty jesteś... Dobra, Swiney rozdaje kilofy. Weź lżejszy, i tak po godzinie będzie ciężki.
+INFO_SFB_5_WICHTIGEPERSONEN_02_01	Kto jest ważny? No patrz na mnie! Ważny jak nic!
+INFO_SFB_5_WICHTIGEPERSONEN_02_01#2	Największa szycha? Stoi przed tobą i ma pył w uszach.
+INFO_SFB_5_WICHTIGEPERSONEN_02_02	A, tobie chodzi o takiego, którego ktoś słucha.
+INFO_SFB_5_WICHTIGEPERSONEN_02_02#2	Czekaj, ty pytasz o prawdziwego szefa. Szkoda.
+INFO_SFB_5_WICHTIGEPERSONEN_02_03	Pogadaj z Najemnikami albo Szkodnikami. Do Magów Wody nie dojdziesz, chyba że z prądem.
+INFO_SFB_5_WICHTIGEPERSONEN_02_03#2	Najemnicy, ewentualnie Szkodniki. Magów zostaw, do nich nawet pogoda ma przepustkę.
+INFO_SFB_5_WICHTIGEPERSONEN_02_04	A Swiney to wieprz! Rozdaje kilofy, jakby to były ordery, i biega za Okylem jak pies za kością!
+INFO_SFB_5_WICHTIGEPERSONEN_02_04#2	Swiney nosi nos tak wysoko, że mu w nim pada. Tylko kilofy rozdaje i podlizuje się Okylowi!
+INFO_SFB_5_DASLAGER_02_01	Zależy, ile sobie wyrwiesz. Jedni harują, drudzy się bawią, a trzeci kopią dołki pod pierwszymi.
+INFO_SFB_5_DASLAGER_02_01#2	Dla jednego dziura, dla drugiego interes. Ja mam widok na oba i kopię.
+INFO_SFB_5_DIELAGE_02_01	Bajecznie!
+INFO_SFB_5_DIELAGE_02_01#2	Cudownie, po prostu cudownie!
+INFO_SFB_5_DIELAGE_02_02	Tak nam tu dobrze, że od lat zbieramy na to, żeby stąd wylecieć w powietrze.
+INFO_SFB_5_DIELAGE_02_02#2	Z tego szczęścia usypaliśmy górę rudy, byle tylko wyjść.
+INFO_SFB_5_DIELAGE_02_03	A czego się spodziewałeś?! To więzienie! Ma sufit z błyskawic! Kto by to lubił?!
+INFO_SFB_5_DIELAGE_02_03#2	Człowieku, siedzimy pod wielką misą i nikt jej nie podnosi! Jak ma lecieć?!
+INFO_VLK_2_EINERVONEUCHWERDEN_02_01	Na ochotnika do kopalni? Ty? Z taką szyją to prędzej do Strażników.
+INFO_VLK_2_EINERVONEUCHWERDEN_02_01#2	Po co ci kopalnia? Takich barczystych biorą do zamku, żeby stali. Stanie to też robota.
+INFO_VLK_2_WICHTIGEPERSONEN_02_01	Za ochronę zbierają Fletcher, Bloodwyn i Szakal. Każdy ma swój rewir, a my mamy trzy powody, żeby nie wychodzić.
+INFO_VLK_2_WICHTIGEPERSONEN_02_01#2	Bloodwyn, Fletcher i Szakal chodzą po Zewnętrznym Pierścieniu i zbierają na ochronę. Ochrona jest przed nimi.
+INFO_VLK_2_WICHTIGEPERSONEN_02_02	Płacisz, to cię bronią. Nie płacisz, to bronią innych przed tobą.
+INFO_VLK_2_WICHTIGEPERSONEN_02_02#2	Dopóki cię lubią, jesteś bezpieczny. Lubią w dniu wypłaty.
+INFO_VLK_2_DASLAGER_02_01	Pogadaj z Cieniami, wiedzą więcej ode mnie. Tylko nie wierz im do końca. Do połowy też ostrożnie.
+INFO_VLK_2_DASLAGER_02_01#2	Zapytaj Cieni. Powiedzą ci wszystko, a potem innym powiedzą, że pytałeś.
+INFO_VLK_2_DIELAGE_02_01	Jak jesteś od Magnatów, to przekaż, że ja jestem grzeczny. Nic nie wiem i bardzo mi z tym dobrze.
+INFO_VLK_2_DIELAGE_02_01#2	Magnaci cię przysłali? Ja nic nie mówiłem! Nawet teraz nic nie mówię!
+INFO_VLK_2_DIELAGE_02_02	Mnie starcza to, co dają. A jak nie dają, to starcza to, co było.
+INFO_VLK_2_DIELAGE_02_02#2	Wystarcza mi. Mało, ale moje, dopóki nikt nie patrzy.
+INFO_VLK_2_DIELAGE_02_04	Żółtodziób? O nie. Wy ciągle w coś wdeptujecie, a potem wszyscy mamy brudne buty. Nie znam cię, jasne?
+INFO_VLK_2_DIELAGE_02_04#2	Nowy? To odsuń się trochę. Nowi przyciągają kłopoty, a ja stoję w zasięgu.
+SVM_2_SMALLTALK01	Raz stał i nic nie robił przez cały dzień. Mówią, że poszedł na obiad, a ciało zostawił.
+SVM_2_SMALLTALK02	Bezi poprosił Skipa o miecz z najwyższej półki. Skip nie dosięgnął.
+SVM_2_SMALLTALK03	Zabrał jajo pełzacza i niósł jak dziecko. Pełzacz szedł za nim i płakał.
+SVM_2_SMALLTALK04	Wczoraj uderzył w kowadło raz i wyszedł mu miecz. Huno płakał.
+SVM_2_SMALLTALK05	Bezi mówi, że wyjdzie zza Bariery. Wszyscy tak mówią, ale on już trzeci raz pakował chleb.
+SVM_2_SMALLTALK06	Stał przy sakwie z rudą i gwizdał. Potem sakwy nie było.
+SVM_2_SMALLTALK07	Obiecał pomóc dwunastu ludziom naraz. Dwunastu ludzi czeka.
+SVM_2_SMALLTALK08	Spał przy ognisku na siedząco i chrapał w rytm Bariery.
+SVM_2_SMALLTALK09	Bezi klęczał w lesie i zrywał coś niebieskiego. Zjadł. Pobiegł bardzo szybko.
+SVM_2_SMALLTALK10	Podobno Bezi nosi przy sobie czterdzieści mieczy. Gdzie on to trzyma?
+SVM_2_SMALLTALK11	Ryżowy Książę dał mu butelki, a on wypił je po drodze. Zbieracze lizali kamienie.
+SVM_2_SMALLTALK12	Widziałeś te jego spodnie? Kopacz by w nich do kopalni nie wyszedł.
+SVM_2_SMALLTALK13	Bezi goni mnie, żeby coś mi oddać. Uciekam, bo może to rachunek.
+SVM_2_SMALLTALK14	Smok? Jaki smok? Smoków nie ma. Bezi pytał.
+SVM_2_SMALLTALK15	Jak podejdzie, to mów, że ja o niczym nie wiem.
+SVM_2_SMALLTALK16	Widzieli go w Starej Kopalni. Kopał minutę, potem zapytał, gdzie wyjście.

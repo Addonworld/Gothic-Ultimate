@@ -1,0 +1,18 @@
+# Nyras (NOV_1303_NYRAS)
+DIA_Nyras_Hallo_03_01	Niech Śniący będzie z tobą, nieznajomy.
+DIA_Nyras_Ort_03_01	Najważniejsi w obozie są Guru. Głoszą słowo Śniącego i mówią Nowicjuszom o wizjach naszego Mistrza.
+DIA_Nyras_Ort_03_02	On sam jest oczywiście zbyt zajęty, żeby z każdym rozmawiać. Mnie raz powiedział, że jestem wybrańcem. MNIE.
+DIA_Nyras_Ort_03_03	Czasem przemawia na dziedzińcu świątyni i objawia święte prawdy Śniącego. Zapisuję wszystko. Mam to na ścianie.
+DIA_Nyras_Ort_Holy_03_01	To on wyprowadzi nas na wolność.
+DIA_Nyras_Ort_Holy_03_02	Y'Berion powiedział, że poznamy właściwą drogę, kiedy uda się skontaktować ze Śniącym.
+DIA_Nyras_Ort_Holy_03_03	Mistrz szykuje wielkie przyzwanie. Razem z najlepszymi Nowicjuszami nawiąże kontakt. Najlepszymi. Rozumiesz, o kim mowa.
+DIA_Nyras_Ort_Holy_03_04	Pomaga mu Cor Kalom, alchemik. Robi magiczne napoje, po których wpadamy w trans.
+DIA_Nyras_Ort_Holy_03_05	Tylko w transie albo we śnie można usłyszeć naszego Wyzwoliciela. Ja słyszę też przy śniadaniu.
+DIA_Nyras_Ort_Casual_03_01	Śniący pokazuje nam jedyną właściwą drogę. Ale niewierny tego nigdy nie zrozumie!
+Nov_1303_Nyras_GREET_Info_03_00	Precz! Nie masz tu czego szukać!
+Nov_1303_Nyras_LEAVE_Info_03_02	No to się spóźniłeś! Ja go znalazłem pierwszy!
+Nov_1303_Nyras_LEAVE_Info_03_03	I zatrzymam go sobie! Od wybrańca się nie odbiera!
+Nov_1303_Nyras_LEAVE_Info_03_04	Śniący przemówił do mnie zeszłej nocy i uczynił mnie swoim arcykapłanem!
+Nov_1303_Nyras_LEAVE_Info_03_05	Teraz ja jestem jego jedynym prawdziwym sługą! Żadnej Straży, żadnych Guru! Żadnych dyżurów!
+Nov_1303_Nyras_LEAVE_Info_03_06	TYLKO JA!!!
+Nov_1303_Nyras_LEAVE_Info_03_07	GIŃ!

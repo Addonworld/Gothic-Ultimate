@@ -1,0 +1,10 @@
+# Fortuno (NOV_1357_FORTUNO)
+DIA_Fortuno_BuyJoints_05_01	Mój ulubiony klient! Czego szukasz? A może chcesz coś sprzedać? Spod lady czy z półki? Cena ta sama, ale spod lady milej.
+DIA_Fortuno_DailyRation_05_01	Proszę bardzo! Trzy sztuki Mroku Północy. Tylko nie wszystko naraz, zwrotów po wypaleniu nie przyjmuję!
+DIA_Fortuno_DailyRation_05_02	Dzisiejszą porcję już dostałeś, kochany. Chcesz więcej, to zapłać. Najlepiej przyjdź jutro. Ja będę. Zawsze jestem.
+DIA_Fortuno_GetGeschenk_05_01	To Mrok Północy. Dobry towar!
+DIA_Fortuno_GetGeschenk_05_02	Przychodź codziennie po nową porcję, ale jak chcesz więcej niż dzienną rację, to się płaci. Paragonów nie daję, zapomnij, że pytałeś.
+DIA_Fortuno_GetGeschenk_05_03	A jakbyś znalazł zioła albo owoce, przynieś mi. Chętnie odkupię. Prawie za tyle, ile są warte.
+DIA_Fortuno_Greet_05_00	Podejdź bliżej! Każdy nowy dostaje od Bractwa prezent na powitanie! Podawanie rzeczy to moje powołanie!
+DIA_Fortuno_BuyJoints_05_01#2	O, moja ulubiona twarz! Kupujesz, sprzedajesz czy po prostu wdychasz? Wdychanie jest gratis!
+DIA_Fortuno_DailyRation_05_02#2	Porcję już miałeś, kochany! Pamiętam, bo sam ci dawałem. Chyba tobie. Jutro będzie następna!

@@ -1,0 +1,74 @@
+INFO_GRD_7_EINERVONEUCHWERDEN_07_01	Ty?! Dobre! Ledwo wszedłeś, a już chcesz na górę. Na górze wieje, żółtodziobie!
+INFO_GRD_7_EINERVONEUCHWERDEN_07_01#2	Do nas? Tak od razu? Ja na tę bramę czekałem cztery lata i to jest dopiero boczna!
+INFO_GRD_7_EINERVONEUCHWERDEN_07_02	Strażnicy Gomeza to elita. Najlepsi z najlepszych. Reszta najlepszych nie zdążyła.
+INFO_GRD_7_EINERVONEUCHWERDEN_07_02#2	My jesteśmy najlepsi. Sprawdzaliśmy między sobą i wyszło jednogłośnie.
+INFO_GRD_7_EINERVONEUCHWERDEN_07_03	Najpierw zostań Cieniem i pokaż, że jesteś lojalny. Cień to taki strażnik, tylko bez krzesła.
+INFO_GRD_7_EINERVONEUCHWERDEN_07_03#2	Zacznij od Cienia. Powoli, po szczebelku. Kto biegł, ten już nie chodzi.
+INFO_GRD_7_WICHTIGEPERSONEN_07_01	Thorus rządzi, Diego podpowiada. Jeden ma siłę, drugi ma wszystko inne.
+INFO_GRD_7_WICHTIGEPERSONEN_07_01#2	Pilnuje tego Thorus, a Diego jest jego prawą ręką. Lewą trzyma się za głowę.
+INFO_GRD_7_WICHTIGEPERSONEN_07_02	Chcesz coś osiągnąć, to gadaj z nimi. Ze mną możesz najwyżej postać.
+INFO_GRD_7_WICHTIGEPERSONEN_07_02#2	Idź do nich. Ja mogę ci załatwić tylko wyjście.
+INFO_GRD_7_DASLAGER_07_01	Nie, to w większości Kopacze. Poznasz po tym, że patrzą w ziemię, jakby im coś wypadło.
+INFO_GRD_7_DASLAGER_07_01#2	Skąd. Prawie sami Kopacze. Oni pracują, my patrzymy. Ktoś musi patrzeć.
+INFO_GRD_7_DASLAGER_07_02	Dla Gomeza robią tylko Cienie i my, Strażnicy. Cienie chodzą, my stoimy.
+INFO_GRD_7_DASLAGER_07_02#2	Ludzie Gomeza to Cienie i Strażnicy. Reszta to ludzie Gomeza, tylko nikt im nie płaci.
+INFO_GRD_7_DIELAGE_07_01	O tobie? Cisza. Dopóki nie masz obozu, to jesteś jak przeciąg. Czuć, ale nikt się nie kłania.
+INFO_GRD_7_DIELAGE_07_01#2	Nikt o tobie nie mówi. Raz ktoś zaczął, ale zmienił temat na zupę.
+INFO_MINE_GRD_7_MINE_07_01	Kopacze walą w ścianę, a my walimy w pełzacze, które ze ściany wychodzą.
+INFO_MINE_GRD_7_MINE_07_01#2	Oni kopią, my bronimy. Czasem pełzacz też kopie i wtedy robi się rodzinnie.
+INFO_MINE_GRD_7_WICHTIGEPERSONEN_07_01	Ian i Asghan. Idź do nich. Ja jestem od stania w tym miejscu i idzie mi dobrze.
+INFO_MINE_GRD_7_WICHTIGEPERSONEN_07_01#2	Masz sprawę, to do Iana albo Asghana. Ja mam sprawę z tamtą dziurą, coś tam mruga.
+INFO_MINE_GRD_7_MINECRAWLER_07_01	Wytłuc to wszystko raz, a porządnie. Ale zawsze ktoś chce zostawić jednego na jaja.
+INFO_MINE_GRD_7_MINECRAWLER_07_01#2	Pełzacze? Zatkać dziurę, usiąść na niej i czekać. Tylko nikt nie chce być tym, co siada.
+INFO_MINE_GRD_7_DIELAGE_07_01	Denerwujesz mnie, chłopcze. A ja mam przed sobą jeszcze pół szychty.
+INFO_MINE_GRD_7_DIELAGE_07_01#2	Było dobrze. Potem przyszedłeś i zapytałeś.
+INFO_MINE_ORG_7_MINE_07_01	W Kotle jest całkiem nieźle. Krety kopią, Najemnicy pilnują Kretów, a my pilnujemy, żeby coś nam skapnęło.
+INFO_MINE_ORG_7_MINE_07_01#2	Kocioł? Każdy ma tu swoją rolę. Jedni robią, drudzy patrzą, a my patrzymy, kiedy drudzy nie patrzą.
+INFO_MINE_ORG_7_WICHTIGEPERSONEN_07_01	A to zależy, kogo słuchasz. Ja mam słabe uszy.
+INFO_MINE_ORG_7_WICHTIGEPERSONEN_07_01#2	Kto rządzi? Tego dnia czy w ogóle?
+INFO_MINE_ORG_7_WICHTIGEPERSONEN_07_02	Jak Okyl czegoś chce, to mu to daj. Wkurzony Okyl jest głośniejszy od Bariery.
+INFO_MINE_ORG_7_WICHTIGEPERSONEN_07_02#2	Okylowi się nie odmawia. Jeden odmówił i teraz nosi zęby w sakiewce.
+INFO_MINE_ORG_7_DIELAGE_07_01	Chłopcze, od twoich pytań swędzi mnie pięść.
+INFO_MINE_ORG_7_DIELAGE_07_01#2	Leciało dobrze, dopóki nie przyszedłeś. Denerwujesz mnie.
+INFO_ORG_7_EINERVONEUCHWERDEN_07_01	Możesz być nasz. Ale pokaż najpierw, że z Gomezem ci nie po drodze.
+INFO_ORG_7_EINERVONEUCHWERDEN_07_01#2	Do bandy? Czemu nie. Tylko udowodnij, że nie siedzisz u Gomeza na kolanach.
+INFO_ORG_7_EINERVONEUCHWERDEN_07_03	Zwiń coś ważnego ze Starego Obozu albo Starej Kopalni i zanieś Laresowi. Nic tak nie zbliża ludzi jak cudze rzeczy.
+INFO_ORG_7_EINERVONEUCHWERDEN_07_03#2	Buchnij Gomezowi coś, za czym zapłacze, i daj Laresowi. To u nas taki list motywacyjny.
+INFO_ORG_7_WICHTIGEPERSONEN_07_01	Herszt to Lares. Większość go słucha, a reszta słucha większości.
+INFO_ORG_7_WICHTIGEPERSONEN_07_01#2	Bandą dowodzi Lares. Raczej prosi, ale prosi tak, że się idzie.
+INFO_ORG_7_WICHTIGEPERSONEN_07_02	On nam nie rozkazuje. Mówi, co by zrobił na naszym miejscu, i odchodzi.
+INFO_ORG_7_WICHTIGEPERSONEN_07_02#2	Nie mówi, co mamy robić. Mówi, gdzie coś leży, i resztę rozumiemy sami.
+INFO_ORG_7_DASLAGER_07_01	Zebrali się tu wszyscy, których gdzie indziej nie chcieli. Jest nas tylu, że Gomez woli się gniewać z daleka.
+INFO_ORG_7_DASLAGER_07_01#2	Każdy robi, co chce. Taka wielka rodzina, w której nikt nikogo nie lubi. Dlatego Gomez się boi.
+INFO_ORG_7_DASLAGER_07_02	Chociaż pewnie nocami mu się to śni. Mnie też by się śniło.
+INFO_ORG_7_DASLAGER_07_02#2	On by chciał, tylko kto mu potem zabierze konwoje?
+INFO_ORG_7_DASLAGER_07_04	Kradniemy mu wszystko! Raz ukradliśmy listę rzeczy, które ukradliśmy!
+INFO_ORG_7_DASLAGER_07_04#2	Okradamy go! Regularnie, z uczuciem, przy każdej pogodzie!
+INFO_ORG_7_DIELAGE_07_01	Nowy jesteś, co? Stary by nie pytał, stary by już uciekał.
+INFO_ORG_7_DIELAGE_07_01#2	Od niedawna tu siedzisz, prawda? Masz jeszcze wszystkie guziki.
+INFO_ORG_7_DIELAGE_07_02	Magowie szykują się, żeby wysadzić kopiec. Mówią, że już zaraz. Zaraz trwa u nich parę lat.
+INFO_ORG_7_DIELAGE_07_02#2	Będzie wielkie bum! Magowie prawie gotowi, a ja już wybrałem kamień, za którym się schowam.
+INFO_ORG_7_DIELAGE_07_03	Patrząc na tę górę rudy, chyba tym razem mówią serio. Taka góra nie rośnie dla żartu.
+INFO_ORG_7_DIELAGE_07_03#2	Krety usypały tyle, że zasłania mi widok. To musi się skończyć hukiem.
+INFO_ORG_7_KRAUTPROBE_07_01	Dziesięć bryłek, równo. Liczyłem dwa razy, bo nie wierzyłem, że tyle mam.
+INFO_ORG_7_KRAUTPROBE_07_01#2	Masz za to dziesięć bryłek. I nikomu nie mów, że zapłaciłem, bo stracę szacunek.
+INFO_ORG_7_KRAUTPROBE_07_02	Będzie coś na zbyciu, to najpierw do mnie. Potem też do mnie.
+INFO_ORG_7_KRAUTPROBE_07_02#2	Zostanie ci trochę, to wal prosto tutaj. Mnie nigdy nie przeszkadzasz, jak coś niesiesz.
+INFO_ORG_7_KRAUTPROBE_NO_JOINT_07_00	Ziele niewidzialne? Rudę też ci dam niewidzialną.
+INFO_ORG_7_KRAUTPROBE_NO_JOINT_07_00#2	Nie widzę ziela. Czuję tylko rozczarowanie.
+SVM_7_SMALLTALK01	Bezi biegał wokół zamku i liczył kroki. Doszedł do trzech i zaczął od nowa.
+SVM_7_SMALLTALK02	Oddał Strażnikowi dziesięć bryłek, a potem wyjął mu z kieszeni dwadzieścia.
+SVM_7_SMALLTALK03	Kruk pyta, kto rysuje wąsy na obrazie Gomeza. Bezi pytał o farbę.
+SVM_7_SMALLTALK04	Dał żebrakowi bryłkę, a potem wrócił i zabrał dwie.
+SVM_7_SMALLTALK05	Bezi wygrał walkę, bo tamten się potknął o poprzedniego.
+SVM_7_SMALLTALK06	Przyszedł w nocy, stanął nade mną i zapytał, co słychać. Teraz ja nie śpię.
+SVM_7_SMALLTALK07	Podobno walczył ze ścierwojadem i uciekł na kamień. Siedział tam do zmroku.
+SVM_7_SMALLTALK08	Wszedł mi do chaty, otworzył skrzynię, popatrzył i wyszedł. Nawet dzień dobry nie powiedział.
+SVM_7_SMALLTALK09	O wilku mowa. Tylko wilk by najpierw zawył.
+SVM_7_SMALLTALK10	Mud chodzi za Bezim trzeci dzień. Obu mi szkoda.
+SVM_7_SMALLTALK11	Położył się spać w południe i kazał się obudzić o północy. Kogo on o to prosił?
+SVM_7_SMALLTALK12	Zwój rzucił w drzwi. Drzwi były otwarte.
+SVM_7_SMALLTALK13	Znowu ktoś mi zabrał kilof. Stał obok Bezi i patrzył w niebo.
+SVM_7_SMALLTALK14	Cicho, stoi za tobą i słucha.
+SVM_7_SMALLTALK15	Nosi amulet na szczęście. Widocznie zepsuty.
+SVM_7_SMALLTALK16	Bezi uczył się wytrychów na mojej skrzyni. Czternaście złamał. Skrzynia była otwarta.

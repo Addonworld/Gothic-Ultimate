@@ -1,0 +1,4 @@
+# Strażnik (GRD_277_GARDIST)
+Grd_277_Gardist_SITTINGORK_Info_06_02	Nasz jeniec. Ma szczęście, że w młocarni pękło koło zębate. Dlatego może trochę odpocząć. My nie.
+Grd_277_Gardist_SITTINGORK_Info_06_03	Ale jak ją naprawimy, koniec wakacji!
+Grd_277_Gardist_WORKINGORK_Info_06_02	Tak, dbamy, żeby nikomu nie brakowało tu zajęcia. Ian płakał, jak ruszyła.

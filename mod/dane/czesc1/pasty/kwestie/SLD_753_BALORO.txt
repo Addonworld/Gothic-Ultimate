@@ -1,0 +1,29 @@
+# Baloro (SLD_753_BALORO)
+DIA_SLD_753_Baloro_Intro_08_01	Hej, ty! Co słychać? Dobrze słychać? Bo może być lepiej!
+DIA_SLD_753_Baloro_Angebotdochannehmen_Info_08_01	Teraz to już za późno. Oferta była do wyczerpania. Wyczerpałeś.
+DIA_SLD_753_Baloro_Exit_Info_08_02	Jak chcesz! Marnujesz okazję życia! Drugą taką mam dopiero jutro!
+DIA_SLD_753_Baloro_Exit_Info_08_04	O, zajęty! Człowiek interesu! Pogadamy innym razem!
+DIA_SLD_753_Baloro_habsdabei_Info_08_01	Najpierw pokaż, co dla mnie masz.
+DIA_SLD_753_Baloro_habsdabei_Info_08_02	Nooo... Pięknie! Nawet ser się nie zgniótł!
+DIA_SLD_753_Baloro_habsdabei_Info_08_03	Zapomnij o tym!
+DIA_SLD_753_Baloro_habsdabei_Info_08_04	Naprawdę myślałeś, że coś za to dostaniesz? Jeśli jesteś aż taki głupi, to ci współczuję! Szczerze, z pełnymi ustami!
+DIA_SLD_753_Baloro_habsdabei_Info_08_05	Dziwne, że jeszcze żyjesz! Jak będziesz wierzył każdemu tutaj, długo nie pociągniesz!
+DIA_SLD_753_Baloro_habsdabei_Info_08_06	A tą niezwyciężoną bronią jest pusty brzuch, a właśnie go straciłem! Mamy ucztę! Wielkie dzięki! Może się jeszcze spotkamy! He, he, he!
+DIA_SLD_753_Baloro_habsnichtdabei_Info_08_01	Jasne. Słuchaj uważnie. Masz mi przynieść...
+DIA_SLD_753_Baloro_habsnichtdabei_Info_08_02	5 jabłek, 2 butelki ryżówki, 5 butelek piwa, 3 bochenki chleba, 2 kawałki sera i 2 kiście winogron! Zapamiętasz? Mogę zaśpiewać.
+DIA_SLD_753_Baloro_letztes_Wort_Info_08_01	Czego znowu? Reklamacja? Idź powkurzaj kogo innego! No już, spadaj!
+DIA_SLD_753_Baloro_SC_wills_wissen_Info_08_01	Pośmialiśmy się, ja bardziej, a teraz sio!
+DIA_SLD_753_Baloro_SC_wills_wissen_Info_08_02	No dobra! Sam się prosiłeś! I to po obiedzie, kiedy nie wolno się ruszać!
+DIA_SLD_753_Baloro_Wasmeinstdu_Info_08_02	Kręcisz się, jakbyś czegoś szukał!
+DIA_SLD_753_Baloro_Wasmeinstdu_Info_08_04	Świetnie! Zapytaj MNIE! Mam dziś dzień pomagania!
+DIA_SLD_753_Baloro_Worumgehts_Info_08_01	A czego ci trzeba?
+DIA_SLD_753_Baloro_Worumgehts_Info_08_02	Phi! Drobiazg! Coś takiego to rozdaję!
+DIA_SLD_753_Baloro_Worumgehts_Info_08_03	Mam tu taką rzecz, że oczy ci wyjdą. Broń, z którą pokonasz każdego! Jedną! Ostatnią! Leży pod materiałem!
+DIA_SLD_753_Baloro_Worumgehts_Info_08_04	A chcę tylko jednej malutkiej przysługi. I po sprawie! Co ty na to?
+DIA_SLD_753_Baloro_Worumgehts_ja_08_03	Proste!
+DIA_SLD_753_Baloro_Worumgehts_ja_08_04	Przynieś mi 5 jabłek, 2 butelki ryżówki, 5 butelek piwa, 3 bochenki chleba, 2 kawałki sera i 2 kiście winogron.
+DIA_SLD_753_Baloro_Worumgehts_ja_08_05	Uwierz mi, nie pożałujesz! Tą bronią pokonasz każdego! Jeszcze nikt nie wrócił ze skargą, którą bym usłyszał!
+DIA_SLD_753_Baloro_Worumgehts_ja_08_06	Świetnie! Tylko szybko, bo broń czeka. I ser się przyda.
+DIA_SLD_753_Baloro_Worumgehts_ja_08_07	I nie zapomnij: 5 jabłek, 2 butelki ryżówki, 5 butelek piwa, 3 bochenki chleba, 2 kawałki sera i 2 kiście winogron! Jasne?
+DIA_SLD_753_Baloro_Exit_Info_08_02#2	Twoja strata! Taka okazja trafia się raz w życiu i w każdy wtorek!
+DIA_SLD_753_Baloro_Exit_Info_08_04#2	Rozumiem, rozumiem, człowiek zajęty! To ja cię złapię później! Ja łapię każdego!

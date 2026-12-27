@@ -1,0 +1,153 @@
+# Diego (PC_THIEF)
+Info_Diego_Barriere_11_01	Świeci, trzeszczy i nie wypuszcza. Dwunastu magów to robiło i żaden nie pomyślał o drzwiach. Nie do sforsowania.
+Info_Diego_Barriere_11_03	Ostatni, który spróbował, wyszedł. Pięknie wyszedł, tylko że martwy. Wejść może każdy głupek, czego żywym dowodem jesteś ty. Wyjść się nie da.
+Info_Diego_Barriere_11_05	Pięć minut za Barierą i już ci się nie podoba? Ludzie czekają tu latami, żeby tak narzekać.
+Info_Diego_Brief_11_01	No proszę. List. Do magów. Ty.
+Info_Diego_Brief_11_03	Masz szczęście, że mnie do magów nie wpuszczają. Zawaliłem im kiedyś wieżę. Ktoś inny już by ci za ten list poderżnął gardło, i to bez rabatu.
+Info_Diego_Brief_11_04	Bo magowie płacą kurierom jak głupi, a reszta tutaj ma majątku tyle, co za paznokciem.
+Info_Diego_Brief_11_05	Dobra rada, pierwsza za darmo: morda w kubeł, dopóki nie staniesz przed magiem. A nie staniesz, bo na takiego nie wyglądasz.
+Info_Diego_Brief_11_07	Bo siedzą w zamku, w Starym Obozie, a do zamku wchodzą tylko ludzie Gomeza. Mnie nie pytaj, zjadłem im kolację.
+Info_Diego_BringList_Offer_11_01	Pójdziesz do Starej Kopalni i znajdziesz Iana. Da ci listę. Mógłbym pójść sam, ale wtedy to by była moja próba, a nie twoja.
+Info_Diego_BringList_Offer_11_02	Lista to rzecz święta. Jest na niej wszystko, czego kopalnia od nas chce. Połowa to piwo, ale oficjalnie narzędzia.
+Info_Diego_BringList_Offer_11_03	Następny konwój im to zawiezie. Jeśli po drodze nie zgubi, jak zwykle, dwóch worków.
+Info_Diego_BringList_Offer_11_05	Jest problem. Jak ta lista trafi do Nowego Obozu, to będą wiedzieli, co i kiedy kraść. A tak muszą zgadywać.
+Info_Diego_BringList_Offer_11_06	Przynieś listę w całości, a daleko tu zajdziesz. Zgub ją, a też zajdziesz daleko, tylko że biegiem.
+Info_Diego_BringList_Success_11_01	Masz ją! I nikt jej nie zjadł, nie sprzedał i nie zalał piwem. Zaczynam się bać, że coś z ciebie będzie.
+Info_Diego_Bullit_11_03	Nosi z resztą towary z placu wymiany do obozu. To znaczy inni noszą, a on idzie obok i jest groźny.
+Info_Diego_Bullit_11_04	Jak chcesz go bić, to uważaj. On się w życiu niczego innego nie nauczył, więc tego jednego nauczył się porządnie.
+Info_Diego_Celebs_11_01	Na jednego właśnie patrzysz. Nie, nie za mną. Na mnie. Drugi to Thorus, tego od bramy już znasz.
+Info_Diego_Celebs_11_02	Resztę wypatrz sam. Podpowiem: ważny jest ten, kto nie pracuje. Jak nie umiesz ich poznać, to nie masz tu czego szukać.
+Info_Diego_Celebs_11_03	Przejdź się po Zewnętrznym Pierścieniu i gadaj z ludźmi. Gadanie jest za darmo. Na razie, Thorus coś kombinuje.
+Info_Diego_EXIT_Gamestart_11_01	Jak chcesz. Miałem jeszcze pół gadki, ładna była, z pauzami. Nikt nigdy nie dosłuchał do końca.
+Info_Diego_EXIT_Gamestart_11_02	Znajdziesz mnie w Starym Obozie. Stoję i udaję, że nie stoję.
+Info_Diego_EXIT_11_01	Chodźmy. Tylko idź, a nie skacz.
+Info_Diego_Gamestart_11_00	Jestem Diego. Dla znajomych też Diego, bo za ksywkę trzeba dopłacić.
+Info_Diego_Gamestart_11_02	Nie pytałem. Nowi mają tu imiona tylko do pierwszego ścierwojada, szkoda zapamiętywać. Zajmuję się nowymi, bo reszta Cieni nie robi nic, a ktoś musi.
+Info_Diego_Gamestart_11_03	Chcesz pożyć, to słuchaj. Nie chcesz, to też spoko, tylko zostaw buty tam, gdzie je znajdę. No to jak, robimy to po ludzku?
+Info_Diego_IanPassword_Info_11_02	Bo powiesz mu, że przysłał cię Diego. Ian wisi mi posadę, spokój i jedno zdejmowanie z drzewa.
+Info_Diego_JoinAnalyze_11_01	Popytałem tu i tam. Dwa piwa mnie to kosztowało, dopisuję do rachunku.
+Info_Diego_JoinAnalyze_Scatty_11_01	Scatty mówi, że położyłeś Kirgo. Podobno Kirgo mówi co innego, ale mówi to na leżąco.
+Info_Diego_JoinAnalyze_Scatty_11_02	Scatty mówi, że Kirgo wytarł tobą arenę. Zachwycony nie jest. Czysto przynajmniej było.
+Info_Diego_JoinAnalyze_Scatty_11_03	Scatty nie może się doczekać twojej walki z Kirgo. Zakłady już zbiera, więc wyjdź chociaż i się przewróć.
+Info_Diego_JoinAnalyze_Scatty_11_04	Za to z Kharimem dostałeś tak, że ludzie wstali z ławek. Ale sam do niego wyszedłeś, a na to trzeba odwagi albo braku rozumu. Scatty ceni jedno i drugie.
+Info_Diego_JoinAnalyze_Scatty_11_05	A po walce z Kharimem Scatty gada tylko o tobie. Bez przerwy. Przy jedzeniu też.
+Info_Diego_JoinAnalyze_Scatty_11_06	I liczy na to, że staniesz z Kharimem. On liczy, bo to on bierze procent.
+Info_Diego_JoinAnalyze_Whistler_11_01	Świstak opowiedział mi o tobie i Fisku. Ja bym wziął rudę i zniknął, ale ty widać masz zasady. Świstak cię za nie lubi, bo mu się opłacają.
+Info_Diego_JoinAnalyze_Whistler_11_02	Świstak płacze, że zwiałeś z jego rudą. No, cwaniaku! Gdyby to nie był kumpel, to bym ci pogratulował głośniej.
+Info_Diego_JoinAnalyze_Whistler_11_03	Świstak czeka na miecz, Fisk na rudę, a ty stoisz tutaj. Zdecyduj się, bo chłop zaraz uzna, że uciekłeś z kasą.
+Info_Diego_JoinAnalyze_Sly_11_01	Zły mówi, że znalazłeś Neka. Ucieszył się. To znaczy, przez chwilę wyglądał normalnie, u niego to na jedno wychodzi.
+Info_Diego_JoinAnalyze_Sly_11_02	Zły uważa, że Nek uciekł do Nowego Obozu. Nek marudził, fakt, ale uciekać mu się nie chciało. Nikomu tu się nie chce. Poszukałbym go bliżej.
+Info_Diego_JoinAnalyze_Fingers_11_01	O Rączce już mówiłem. Idź do niego, a nauczy cię wyjmować ludziom z kieszeni to, czego im i tak nie potrzeba.
+Info_Diego_JoinAnalyze_Fingers_11_02	Rączka mówi, że coś już umiesz, ale kieszenie dalej szeleszczą. Popracuj nad tym.
+Info_Diego_JoinAnalyze_Dexter_11_01	Dexter wysłał cię po przepis Kaloma? Pogadam z nim. Załatwia tobą własne rachunki, a to jest moja robota.
+Info_Diego_JoinAnalyze_Dexter_11_02	Z drugiej strony, przy teście wolno wszystko. Jak przyniesiesz TAKI papier, to pół obozu będzie ci stawiać. Drugie pół będzie chciało go odkupić.
+Info_Diego_JoinAnalyze_Dexter_11_03	Naprawdę wyniosłeś przepis Kaloma? Od samego Kaloma? Dexter jest pod wrażeniem. Ja też, i zaraz sprawdzę, czy mam sakiewkę.
+Info_Diego_JoinAnalyze_Thorus_11_01	Z Mordragiem to grubsza sprawa. Chłop umie się bić, a do tego nosi listy magów. Potrenuj, bo wynosić będziemy jednego z was.
+Info_Diego_JoinAnalyze_Thorus_11_02	Thorus cię chwali. Thorus! Człowiek, który ostatnio pochwalił bramę. Wykorzystaj to, zanim policzy, ile go to kosztowało.
+Info_Diego_JoinAnalyze_Thorus_11_03	Thorusowi wyszła żyłka. Potem druga. Liczył je i się pomylił. Jak można AŻ TAK spartaczyć prostą robotę?
+Info_Diego_JoinAnalyze_Fisk_11_01	Fisk mówi, że go zaskoczyłeś. U handlarza to komplement, zwykle zaskakuje go tylko uczciwość. Masz jego głos.
+Info_Diego_JoinAnalyze_Fisk_11_02	Fisk jest wściekły, bo stracił paser... to znaczy przyjaciela. Znajdź mu kogoś na miejsce Mordraga, to mu przejdzie.
+Info_Diego_Points_11_00	Masz za sobą dość ludzi. Nie wiem, jak to zrobiłeś, ale mów wszystkim, że to moja zasługa.
+Info_Diego_Points_11_01	Próbę zaufania też masz z głowy. Idź do Thorusa, już wie. Wpuści cię do Gomeza, i to bez tysiąca bryłek, więc nie patrz mu w oczy.
+Info_Diego_Points_11_02	Zostaje jeszcze próba zaufania. Tak, ta z listą. Nie, nie pójdę za ciebie.
+Info_Diego_Points_11_10	Jak na żółtodzioba, całkiem nieźle. Większość na tym etapie siedzi na drzewie.
+Info_Diego_Points_11_20	Do roboty. Daleka droga przed tobą, a ty stoisz i na mnie patrzysz. To ja jestem od stania.
+Info_Diego_JoinOldcamp_11_01	Przy bramie zamku stoi Thorus. Powiedz, że przysłał cię Diego. I nie zasłaniaj mu widoku na bramę, on to kocha.
+Info_Diego_Kolonie_11_01	To jest Górnicza Dolina, po naszemu kolonia karna. Kopiemy rudę dla króla, a król udaje, że to on tu rządzi.
+Info_Diego_Kolonie_11_02	To znaczy, my w Starym Obozie kopiemy. To znaczy kopacze kopią, a my pilnujemy, żeby się nie nudzili.
+Info_Diego_Kolonie_11_03	Są trzy obozy. Największy i najstarszy to Stary. Nazwę wymyślali cały tydzień.
+Info_Diego_MapToOldMine_Info_11_01	Idź do Grahama, naszego kartografa, i powiedz, że Diego cię przysyła po mapę. Na mapie masz kopalnię. To ta dziura, przy której jest napisane: kopalnia.
+Info_Diego_MapToOldMine_Info_11_02	Graham mieszka na lewo od północnej bramy. Jak trafisz do kogoś, kto nie ma map, to nie był Graham.
+Info_Diego_OCFAVOR_11_02	Znajdź Lestera i Gorna. Muszą wiedzieć, co się stało. Lesterowi powtórz dwa razy, Gornowi głośno.
+Info_Diego_OCFAVOR_11_03	Powiedz im, że spotykamy się we czwórkę tam, gdzie zawsze. Każdy przynosi swoje. Milten wina nie zapomni, on już pije.
+Info_Diego_OCFAVOR_11_05	Dzięki. Porządny z ciebie chłop, tylko nie mów nikomu, że to powiedziałem. Leć, jeszcze się zobaczymy.
+Info_Diego_OCFM_11_02	Długa historia. A ty masz opinię człowieka, który wychodzi w połowie.
+Info_Diego_OCGUARDS_11_02	Omijaj ich szerokim łukiem. Rzucą się na każdego, kto podejdzie do bramy. Bez pytania, bez cennika, zupełnie jak nie Thorus.
+Info_Diego_OCGUARDS_11_03	Boją się odwetu za Wolną Kopalnię. I słusznie, bo Lee ma pamięć jak poborca.
+Info_Diego_OCKDF_11_02	Długa historia. I ta akurat nie jest śmieszna.
+Info_Diego_OCMINE_11_02	Jeden kopacz, który wylazł, mówi, że na samym dole przebili się do podziemnej rzeki. Chcieli więcej rudy, dostali więcej wody.
+Info_Diego_OCMINE_11_03	Woda weszła w szyby, podpory strzeliły i góra zjechała na dół. Ktoś podobno mówił, że trzeba to podeprzeć porządnie. Zawsze ktoś mówił.
+Info_Diego_OCMINE_11_04	Wyszła garstka. Resztę znałem z imienia, połowa wisiała mi rudę. Umarzam.
+Info_Diego_OCMURDER_11_02	Corristo i jego magowie jako jedyni w tym obozie nie stracili głowy. Wtedy jeszcze.
+Info_Diego_OCMURDER_11_03	Zabronili ataku i kazali gadać z pozostałymi obozami. Rozsądnie. Nikt tu tego nie lubi.
+Info_Diego_OCMURDER_11_05	Zabronili. Gomezowi. Prosto w twarz, przy ludziach. Myśleli, że szata wystarczy za zbroję. Kazał ich wymordować, wszystkich. Tylko Milten stał akurat na dworze.
+Info_Diego_OCRETREAT_11_02	Zostajemy w okolicy i pilnujemy drogi, żeby nikt z naszych nie wszedł prosto na straż. Milten bierze drugą stronę. Stoi, umie to jak nikt.
+Info_Diego_OCRETREAT_11_03	A ty mógłbyś coś dla nas załatwić. Bez zapłaty, ale z wdzięcznością, a moja jest warta więcej niż ruda.
+Info_Diego_OCSTORY_11_02	Dobra, siadaj. Byłem akurat u Magnatów, w interesach, kiedy wpadł goniec z wieścią o kopalni. Wieści miał złe, a buty mokre.
+Info_Diego_OCSTORY_11_03	Gomez się wściekł. Rzucał wszystkim, co miał pod ręką, a że wszystko wokół jest jego, to rzucał długo. Dziwić się? Bez kopalni jest tylko facetem na dużym krześle.
+Info_Diego_OCSTORY_11_05	Właśnie. Nie ma rudy, nie ma dostaw. Król za ładne oczy wina nie przyśle, a oczy Gomeza widziałeś.
+Info_Diego_OCSTORY_11_06	Jak szybko nie znajdzie nowego źródła, ludzie przestaną go słuchać. A jak przestaną go słuchać, to przypomną sobie, ile im jest winien.
+Info_Diego_OCSTORY_11_08	Na zimno licząc, to jego jedyna szansa. Zła, głupia i krwawa, ale jedyna. Liczyłem dwa razy.
+Info_Diego_OCSTORY_11_09	Dwie godziny temu wyszło dwa tuziny strażników. Kierunek: Wolna Kopalnia. Śpiewali, więc trochę im zejdzie.
+Info_Diego_OCWARN_11_01	Ej! Ciii! Morda w kubeł i do mnie, ale normalnie, bez podskoków!
+Info_Diego_OCWARN_11_03	Dobra, to Milten ci już powiedział. Oszczędzę ślinę.
+Info_Diego_OCWARN_11_04	A o ataku na Wolną Kopalnię też mówił? Czy znowu zaczął od pogody?
+Info_Diego_OCWARN_11_06	Ty naprawdę o niczym nie wiesz? Gdzieś ty był, znowu w lesie?
+Info_Diego_OCWARN_11_08	Stara Kopalnia zalana. Magowie Ognia wymordowani. Straż idzie na Wolną Kopalnię. Wychodzisz na chwilę i wszystko się sypie.
+Info_Diego_OCWARNNC_11_02	To biegnij, bo oni już są pod kopalnią! Raz w życiu to twoje bieganie się na coś przyda.
+Info_Diego_OCWARNNC_11_04	Nie muszą się przedzierać. Parę miesięcy temu znaleźliśmy ścieżkę przez góry, prosto pod Wolną Kopalnię. Nikt o niej nie wie. Gdybym wiedział, co z tym zrobią, to bym ją zgubił.
+Info_Diego_OldCamp_11_01	Największy i najmocniejszy z trzech. Gomez trzyma kopalnię, a kto trzyma kopalnię, ten trzyma handel z królem. Reszta trzyma miskę.
+Info_Diego_OldCamp_11_02	Raz w miesiącu król przysyła nam, co sobie zamówimy. Trzymamy staruszka za sakiewkę, kapujesz?
+Info_Diego_OldCamp_11_03	Broń, chleb, mięso, wino. Raz przyszła kapusta. Do dziś szukamy winnego.
+Info_Diego_OldCamp_11_04	Możesz mieć z tego kawałek. Wystarczy wejść do ludzi Gomeza. Zarobek dobry, wysiłek mały, sam sprawdzałem.
+Info_Diego_OtherCamps_11_01	W tamtych dwóch siedzą wariaci, którzy chcą stąd wyjść. Wyjść! A gdzie im będzie lepiej?
+Info_Diego_OtherCamps_11_02	Na zachodzie jest Nowy Obóz. Magowie zbierają tam wielką kupę rudy i chcą nią wysadzić Barierę. Śpią obok tej kupy. Spokojnie śpią, rozumiesz?
+Info_Diego_OtherCamps_11_03	Na wschodzie, w środku bagna, siedzi Bractwo. Palą ziele i czekają, aż bóstwo ich wyprowadzi. Po trzecim skręcie część już widzi drzwi.
+Info_Diego_OtherCamps_11_04	Trochę jeszcze poczekają. Bogowi się nie spieszy, a im już w ogóle.
+Info_Diego_OtherCamps_11_05	Skrót mojej gadki: słaby do Starego, silny do Nowego, samotny do Bractwa. A mądry do Starego, bo tam jestem ja. Na wariatów szkoda czasu.
+Info_Diego_Rules_11_01	Chcesz do nas, to najpierw niech cię polubi parę osób. Wiem, patrzę na ciebie i też widzę kłopot.
+Info_Diego_Rules_11_02	W Zewnętrznym Pierścieniu kręci się paru wpływowych, głównie Cienie. Poznasz po tym, że nic nie robią. Przekonaj ich do siebie, a masz szansę.
+Info_Diego_Rules_11_03	Potem jest próba zaufania. Ulubiona, bo ja siedzę, a ty chodzisz.
+Info_Diego_Rules_11_04	No i ucz się czegoś. Im więcej umiesz, tym więcej roboty mogę na ciebie zwalić, a to się nazywa kariera.
+Info_Diego_Teach_11_01	Mogę. Siła albo zręczność. Rozumu nie uczę, na to nie ma stawki.
+Info_Diego_Teach_BACK_11_00	No, silniejszy jesteś. Tylko nie próbuj tego od razu na Wrzodzie. Wiem, że kusi.
+Info_Diego_Teach_BACK_11_01	Z łuku i kuszy strzelasz już tak, że stanąłbym obok celu. Nie przed, ale obok.
+Info_Diego_Teach_BACK_11_02	Wróć niedługo. Dużo ci jeszcze brakuje, a mnie jeszcze trochę brakuje do nowej zbroi.
+Info_Diego_Teachers_11_01	Zacznij od Rączki. Najzręczniejszy w obozie. Jak ci poda dłoń, to policz potem palce.
+Info_Diego_Teachers_11_02	A dalej miej oczy otwarte. Każdy tu kogoś czegoś nauczy, tylko nie zawsze tego, za co zapłaciłeś.
+Info_Diego_Teachers_11_04	Chata na uboczu, zaraz przy murze zamku. Stąd idź w stronę areny.
+Info_Diego_Teachers_11_05	Przy bramie zamku w lewo i już jesteś na drodze do areny. Nie skacz przez dachy, ludzie pod nimi śpią.
+Info_Diego_ThorusSays_11_01	I co? Kazał ci pisać wniosek?
+Info_Diego_ThorusSays_11_03	Czyli Thorus znowu zrzucił robotę na mnie. Dziesięć bryłek dziennie i jeszcze myśl za wszystkich.
+Info_Diego_ThorusSays_11_05	Powoli. Najpierw się dowiesz, co i jak. I tym razem wysłuchasz do końca, a nie pobiegniesz w pół zdania machając rękami.
+Info_Diego_WarumGeholfen_11_01	Bo by cię zatłukli. Bullit zawsze jest przede mną i zawsze wita pierwszy. Mam to wliczone w koszty.
+Info_Diego_WarumGeholfen_11_02	A ja mam miękkie serce, tylko nie mów nikomu, bo mi stawki spadną. No i przeszedłem kawał drogi, żeby coś ci zaproponować.
+Info_Diego_WarumGeholfen_11_04	Propozycję. Po tym powitaniu z Bullitem chyba już wiesz, że przyda ci się ktoś za plecami. Najlepiej ktoś większy.
+Info_Diego_WarumGeholfen_11_05	Każdy ma tu wybór. Są trzy obozy i do któregoś musisz trafić. Samemu też można, ale wtedy trafia się do ścierwojada.
+Info_Diego_WarumGeholfen_11_06	A ja stoję tu po to, żeby nowym wytłumaczyć, że najlepszy jest Stary. Gadka jest gotowa, wyuczona, z pauzami. Doceń.
+Info_Diego_WayToOldcamp_11_01	Prosto ścieżką. Stary Obóz to najbliższe miejsce, w którym zjedzą cię dopiero po podpisaniu papierów.
+Info_Diego_WayToOldcamp_11_02	Po drodze łazi zwierzyna i cała jest głodna. Załatw sobie broń. I nie wchodź w las, choćbyś miał silną wolę.
+Info_Diego_WhatToSayToGomez_Info_11_01	Gomez patrzy na gębę. Spodoba mu się, to zostajesz. Nie spodoba, to cóż, miło było. Nie pytaj go o strażnika mostu. Błagam.
+Info_Diego_WhatToSayToGomez_Info_11_02	Dalej idziesz sam. Postaraj się. Jak się uda, to ja cię odkryłem. Jak nie, to pierwszy raz cię widzę.
+Info_Diego_WhosGomez_11_01	Najważniejszy z Magnatów. Trzyma handel rudą, trzyma Stary Obóz i ma w kolonii ostatnie słowo. Pierwszych też nie oddaje.
+Info_Diego_WoWaffe_11_01	Poszukaj koło Opuszczonej Kopalni. Leżą tam rzeczy po tych, którym już niepotrzebne. Za darmo, aż serce boli.
+Info_Diego_WoWaffe_11_02	Kawałek w dół kanionu, trafisz. Jak coś kłapie, to za daleko.
+PC_Thief_AFTERTROLL_Info_11_01	Położyłeś go. Trolla. A ja cię chciałem uczyć siły za punkty. Idź po kamień, zasłużyłeś.
+PC_Thief_AFTERTROLL_Info_11_02	Ja popilnuję, żeby nic nas nie zaskoczyło. Od trolli wzwyż doliczam extra.
+PC_Thief_ARMOR_Info_11_02	Taką jak moja? A masz za co? Bo ładna mina to jeszcze nie waluta.
+PC_Thief_ARMOR_Info_11_03	Przynieś rudę, dostaniesz zbroję. Na kredyt już raz sprzedałem. Klient nie żyje, zbroja też.
+PC_Thief_FIXWHEEL_Info_11_01	No! Powinno działać. Puknąłem, gdzie trzeba. Za pukanie bryłka, za wiedzę gdzie, dziesięć.
+PC_Thief_GOTIT_Info_11_01	Masz kamień! Świetnie. Nie rzucaj nim, nie gryź go i nie sprzedawaj Fiskowi.
+PC_Thief_GOTIT_Info_11_02	Zajrzę chyba do Starego Obozu, bo jak mnie nie ma, to nikt nic nie robi. Jak jestem, to też, ale przynajmniej to widzę. Powodzenia!
+PC_Thief_GOTIT_Info_11_04	Jeszcze się zobaczymy. Wisisz mi trolla.
+PC_Thief_MEETAGAIN_Info_11_00	O, żyjesz! A ja już rozdałem twoje rzeczy. Żartuję. Nie miałeś żadnych.
+PC_Thief_MEETAGAIN_Info_11_02	Trochę się działo. Podobno maczałeś palce w tym wielkim przywołaniu na bagnie. Straciłem przez to dwóch najlepszych klientów, wiesz?
+PC_Thief_MEETAGAIN_Info_11_04	Lepiej, niż mi z tym wygodnie. A teraz szukasz kamienia ogniskującego, zgadłem?
+PC_Thief_MEETAGAIN_Info_11_06	Wiem, gdzie leży. Jest tylko jeden problem. Duży.
+PC_Thief_MEETAGAIN_Info_11_08	Cenę? Patrzcie, uczy się! Ale nie, tym razem nie o rudę chodzi. Sam się sobie dziwię.
+PC_Thief_MEETAGAIN_Info_11_10	Taki problem na trzy tony! Kosmaty, w złym humorze i stoi w przejściu!
+PC_Thief_MEETAGAIN_Info_11_11	Chodź, zaraz sam zobaczysz. Ja idę z tyłu, bo stamtąd lepiej widać.
+PC_Thief_SHOWFOCUS_Info_11_01	Po lewej stronie kanionu jest wejście do jaskini, a w środku kamień. Prosta sprawa, gdyby nie to włochate w środku drogi.
+PC_Thief_SHOWFOCUS_Info_11_03	Poszukaj na trolla jakiegoś sposobu. Słaby punkt, zaklęcie, cokolwiek. Możesz mu opowiedzieć o strażniku mostu, mnie to prawie zabiło.
+PC_Thief_SHOWFOCUS_Info_11_04	Ja go zagadam. To znaczy będę biegał i krzyczał. Zawodowo.
+PC_Thief_WAITATFOCUS_Info_11_01	Leć po kamień, ja tu poczekam. Stanie mam opanowane.
+PC_Thief_WHEEL_Info_11_01	No nie, kołowrót się zaciął! Ruda na konserwację poszła na piwo, założę się.
+PC_Thief_WHEEL_Info_11_02	Czekaj, może to naprawię! W Khorinis otwierałem gorsze rzeczy, i to po ciemku!
+Info_Diego_EXIT_11_01#2	Prowadź. I bez biegania, na bieganie trzeba mieć powód.
+Info_Diego_JoinAnalyze_11_01#2	Rozpytałem ludzi. Każdy coś wie, jak się postawi. Rachunek dostaniesz na końcu.
+Info_Diego_Points_11_02#2	Brakuje ci jeszcze próby zaufania. Lista sama nie przyjdzie, pytałem.
+Info_Diego_Points_11_10#2	Nieźle ci idzie, żółtodziobie. Nikt jeszcze nie prosił mnie, żebym cię zabrał.
+Info_Diego_Points_11_20#2	Idź, idź. Jak będziesz tu stał, to zaczną nas mylić.
+Info_Diego_Teach_11_01#2	Nauczę. Siła albo zręczność, wybieraj. Trzeciego nie ma, trzecie to ja.
+PC_Thief_ARMOR_Info_11_02#2	Zbroja jak moja? Stać cię? Pokaż sakiewkę. Nie, tej pustej nie musiałeś.
+PC_Thief_ARMOR_Info_11_03#2	Będzie ruda, będzie zbroja. Kredytu nie daję, bo potem trzeba chodzić na pogrzeby i odbierać.

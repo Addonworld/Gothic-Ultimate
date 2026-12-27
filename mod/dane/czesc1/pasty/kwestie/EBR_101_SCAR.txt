@@ -1,0 +1,12 @@
+# Blizna (EBR_101_SCAR)
+DIA_SCAR_Frau_08_01	I co z tego? Masz dla mnie jakieś zadanie czy tylko pytasz?
+DIA_SCAR_Frau_08_03	Jeśli robisz sobie nadzieje, to dam ci dobrą radę: zapomnij.
+DIA_SCAR_Frau_08_04	Dopiero ją przywieźli. Gomez kazał ją zamknąć u siebie i nikomu się nie tłumaczy.
+DIA_SCAR_Frau_08_05	To nie jest twoja sprawa. Odejdź, póki możesz. Też kiedyś szedłem za każdą sprawą, jaką zobaczyłem.
+DIA_SCAR_Hello_08_01	Mówią na mnie Blizna. Drugie pytanie już od ciebie nie przejdzie.
+DIA_SCAR_PERM_08_01	To najpotężniejszy człowiek w kolonii. Tyle ci wystarczy.
+DIA_SCAR_PERM_08_02	Dostaje wszystko, czego zechce, a i tak zależy mu tylko na władzy. Mnie na władzy nie zależało nigdy. Zawsze po drodze było coś ważniejszego.
+DIA_SCAR_What_08_01	Ja i Arto pilnujemy, żeby nikt nieproszony nie przeszkadzał Gomezowi. Między gośćmi liczę cegły. Tysiąc dwieście sześć po tej stronie.
+DIA_SCAR_What_08_02	Oprócz tego pilnuję zejścia do lochów i mówię nowym, żeby zostawili skrzynię w spokoju. Od jednej się zaczyna.
+DIA_SCAR_PERM_08_01#2	Najpotężniejszy człowiek pod Barierą. Więcej wiedzieć nie musisz, a i to już dużo.
+DIA_SCAR_PERM_08_02#2	Ma wszystko, a i tak chce więcej. Ja chcę tylko, żeby nikt nie wchodził, kiedy jem.

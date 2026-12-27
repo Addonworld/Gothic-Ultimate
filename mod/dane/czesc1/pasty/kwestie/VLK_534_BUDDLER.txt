@@ -1,0 +1,5 @@
+# Kopacz (VLK_534_BUDDLER)
+DIA_Vlk_534_LeaveMe_02_01	Czekam, aż wróci z kopalni kolega. Wisi mi parę bryłek. Od wiosny. Zaraz przyjdzie.
+DIA_Vlk_534_LeaveMe_02_02	Bez rudy nie pokażę się w obozie. Nie mam na ochronę, a wolę nie sprawdzać, co się dzieje bez niej. Mówią, że to ona się dzieje.
+DIA_Vlk_534_LeaveMe_02_01#2	Czekam na kolegę, wisi mi rudę. Obiecał, że wróci. Kopalnia chyba nie obiecała.
+DIA_Vlk_534_LeaveMe_02_02#2	Do obozu nie wrócę bez rudy. Bloodwyn by zapytał o zdrowie, a ja je jeszcze mam.

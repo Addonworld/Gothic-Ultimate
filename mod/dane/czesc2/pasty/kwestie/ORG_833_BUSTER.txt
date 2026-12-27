@@ -1,0 +1,83 @@
+# Buster (ORG_833_BUSTER)
+DIA_Buster_ANIMALTROPHYSHADOWBEAST_13_04	Nie wiesz? Oj chłopie, liczyłem na więcej. Skakać cię nauczyłem, a noża nie umiesz trzymać.
+DIA_Buster_AboutSentenza_13_01	Jak przyjdziesz na farmę, będzie chciał od ciebie złota. Robi tak ze wszystkimi nowymi. Szkodnik wśród Szkodników.
+DIA_Buster_AboutSentenza_13_02	Na twoim miejscu bym zapłacił. Ja zapłaciłem i potem na mnie głosował.
+DIA_Buster_AboutSentenza_13_03	Przysługa za przysługę, tak powiedział. Straciłem całe złoto, całe trzy monety. W sumie wyszedłem na swoje.
+DIA_Buster_AboutSentenza_13_04	Widziałem kiedyś, jak pobił gościa, który NIE zapłacił. Gość skakał bardzo ładnie. Ale za nisko.
+DIA_Buster_AboutSentenza_13_06	No właśnie, wskazówka. Jest dla ciebie coś warta?
+DIA_Buster_AboutSentenza_Give_13_01	Dzięki. Czyli wieczorem jednak coś łyknę. Nie zapomnę ci tego. Do rana.
+DIA_Buster_AboutSentenza_No_13_01	Tak myślałem.
+DIA_Buster_BringTrophyShadowbeast_13_00	Mój kupiec wyjechał z miasta.
+DIA_Buster_BringTrophyShadowbeast_13_02	Nie żyje. Wyjechał na dobre. Zatrzymaj sobie te rogi, nie wiem, co z nimi teraz robić. Możesz powiesić na nich pranie.
+DIA_Buster_BringTrophyShadowbeast_13_07	Świetnie. Dawaj. I przynieś więcej. Kto wie, jak długo ten kupiec będzie to brał.
+DIA_Buster_BringTrophyShadowbeast_13_08	Masz, twoja część.
+DIA_Buster_BringTrophyShadowbeast_back_13_01	Mam nadzieję. Ja się stąd nie ruszam. Rozgrzewam się.
+DIA_Buster_BringTrophyShadowbeast_teach_13_01	To słuchaj. Zabijasz cieniostwora i łapiesz go prawą ręką za róg. Mocno, ile masz siły. Najpierw zabijasz. Kolejność jest ważna.
+DIA_Buster_BringTrophyShadowbeast_teach_13_02	Potem wbijasz mu nóż w czoło i nacinasz skórę dookoła rogu.
+DIA_Buster_BringTrophyShadowbeast_teach_13_03	Potem podważasz nożem, wyrywasz róg z czaszki i masz.
+DIA_Buster_BringTrophyShadowbeast_teach_13_04	A potem przynosisz go do mnie. To najłatwiejsza część, nawet skakać nie trzeba.
+DIA_Buster_Duell_13_01	Ha! Chyba nie myślisz, że pójdzie ci łatwo? Dobra, chodź! Tylko się rozciągnę.
+DIA_Buster_Duell_13_02	Chcesz jeszcze raz? No to chodź, gówniarzu! Pierwszą rundę traktowałem jako rozgrzewkę!
+DIA_Buster_Duell_13_03	Tylko nie uciekaj znowu! Skakać też nie wolno!
+DIA_Buster_FightNone_13_00	Czego chcesz, mięczaku?
+DIA_Buster_Hello_13_00	Kogo my tu mamy? Czy ja cię skądś nie znam? Przeskocz przez coś, to sobie przypomnę.
+DIA_Buster_Hello_GoingToFarm_13_01	No, no... Hmmm. Nie wyglądasz groźnie.
+DIA_Buster_Hello_IKnowLee_13_01	Lee znają wszyscy. To nic nie znaczy, koleś. Teraz rozmawiasz ze MNĄ!
+DIA_Buster_Hello_IKnowLee_13_02	Dokąd idziesz?
+DIA_Buster_Hello_IfYouSaySo_13_01	Ruszaj się, mięczaku! Kolana wyżej!
+DIA_Buster_Hello_ImNoDanger_13_01	Taa, koleś. Po paru latach poznaje się to na oko. Po łydkach.
+DIA_Buster_Hello_ImNoDanger_13_02	My tu często bijemy się z orkami. Albo ze strażą z miasta. Uparte dranie. I nie umieją skakać przez płoty.
+DIA_Buster_Hello_Impressive_13_01	Taka branża, mały! Sami robimy broń i pancerze! To znaczy, robi Bennet. Ja patrzę.
+DIA_Buster_Hello_Impressive_13_02	Codziennie patrzymy śmierci w oczy. Dziś akurat patrzyłem na owce, ale to dlatego, że mam wolne. Taki wsiok jak ty tego nie zrozumie.
+DIA_Buster_Hello_JustJoking_13_01	No ja myślę. Uspokój się trochę! I zejdź mi z oczu.
+DIA_Buster_Hello_LetMeShowYou_13_01	Oho, jednoosobowe powstanie chłopskie?
+DIA_Buster_Hello_LetMeShowYou_13_02	To pokaż, co umiesz.
+DIA_Buster_Hello_NotYourBusiness_13_01	Tak się do mnie nie mówi, robaku! Chyba czas policzyć ci kości.
+DIA_Buster_Hello_RealOrcs_13_01	Zaraz, zaraz! Robisz sobie ze mnie jaja?
+DIA_Buster_Hello_RealOrcs_13_03	Ty robaku! Sam się o to prosisz, co?
+DIA_Buster_Hello_RealOrcs_13_04	To chodź i pokaż, bohaterze.
+DIA_Buster_Hello_SlewBeasts_13_01	Ha! Pewnie rozdeptałeś parę chrząszczy na polu i przegoniłeś dwa szczury.
+DIA_Buster_Hello_SlewBeasts_13_02	My tu mamy orków! I jeszcze te szumowiny ze straży miejskiej. Orkowie przynajmniej nie chcą podatku.
+DIA_Buster_Hello_SoWhat_13_01	Mówisz, jakbyś coś o tym wiedział. Wydaje ci się, że taki z ciebie siłacz, co?
+DIA_Buster_Hello_SoWhat_13_02	To może ktoś ci w końcu da lekcję! Ja daję lekcje. Zwykle skakania.
+DIA_Buster_Hello_WannaTestIt_13_01	Ojej! Trafiłem na niewłaściwego, co? Już się trzęsę. To znaczy rozgrzewam.
+DIA_Buster_Hello_WannaTestIt_13_03	No to chodź, pokaż, co umiesz.
+DIA_Buster_Hello_Whenever_13_01	To podejdź bliżej, koleś!
+DIA_Buster_Hello_WhoAreYou_13_01	Jestem Buster, najemnik Lee! Dawniej pierwszy skoczek Nowego Obozu. Drugiego nie było, spadł.
+DIA_Buster_Hello_WhoAreYou_13_02	I LEPIEJ bądź grzeczniejszy, bo dostaniesz!
+DIA_Buster_Hello_WhoAreYou_13_03	Dobra, czego tu szukasz?
+DIA_Buster_LeeLeader_13_01	Dobra, hej, już wiem, skąd cię znam! Też byłeś w Kolonii. Uczyłem cię skakać! Potem skakałeś nawet na pogrzebach!
+DIA_Buster_LeeLeader_13_03	Nie widziałem cię, kiedy to wszystko się zaczęło. Wcześniej też nie. Pewnie znowu wskoczyłeś gdzieś, skąd nie da się zejść.
+DIA_Buster_LeeLeader_13_05	Sporo cię ominęło, odkąd siedzieliśmy razem w Kolonii.
+DIA_Buster_OtherSld_13_01	O okolicy dużo ci nie powiem. Zapytaj wieśniaków, oni tu mieszkają. Ja tu tylko stoję.
+DIA_Buster_OtherSld_13_02	A u nas, najemników, zasada jest prosta: kto umie ustać w walce, ten jest z nami. Kto umie przeskoczyć, ten idzie po piwo.
+DIA_Buster_OtherSld_13_03	Coś mi mówi, że się nadajesz.
+DIA_Buster_OtherSld_13_04	Tylko nie myśl sobie, że to nie był fart. Miałeś szczęście. I zeskok miałeś dobry.
+DIA_Buster_OtherSld_13_05	Na farmie jest mnóstwo ludzi lepszych ode mnie...
+DIA_Buster_OtherSld_13_06	Na przykład Sentenza. Pilnuje wejścia na farmę. Z nim nie zaczynaj.
+DIA_Buster_OtherSld_13_07	Ale po co ja to mówię TOBIE, mięczaku!
+DIA_Buster_Perm4_13_01	Chłopaki mogą wrócić z workami złota, jeśli wcześniej nie wykitują. Smok lata. Ja tylko skaczę. Nierówna walka.
+DIA_Buster_Perm4_13_02	Ja tam wolę trzymać się Lee.
+DIA_Buster_SHADOWBEASTS_13_00	Hej ty, koleś!
+DIA_Buster_SHADOWBEASTS_13_02	Od paru dni myślę, jak by tu szybko zarobić w tej dziurze. Myślałem na stojąco, więc trochę trwało.
+DIA_Buster_SHADOWBEASTS_13_04	I chyba wymyśliłem, jak się szybko wzbogacić.
+DIA_Buster_SHADOWBEASTS_13_05	Jest w mieście kupiec, który za pewną rzecz zapłaci kupę forsy.
+DIA_Buster_SHADOWBEASTS_ich_13_01	Sam nie mogę. Muszę tu stać i pilnować tych głupich owiec.
+DIA_Buster_SHADOWBEASTS_ich_13_03	No o nich właśnie mówię.
+DIA_Buster_SHADOWBEASTS_was_13_01	Ten kupiec mówi, że umie dobrze sprzedać rogi cieniostworów.
+DIA_Buster_SHADOWBEASTS_was_13_02	Ktoś musi pójść do lasu i na nie zapolować. I tu wchodzisz ty. Ja będę cię dopingował. Stąd.
+DIA_Buster_SHADOWBEASTS_was_wieviel_13_01	Kupa forsy, mówię ci. Starczy dla nas obu.
+DIA_Buster_SHADOWBEASTS_was_wieviel_13_02	A że oddałeś mi wtedy całe złoto, dam ci lepszą cenę.
+DIA_Buster_SHADOWBEASTS_wer_13_01	Nie powiem, chłopie. Musiałbym być głupi, żeby zdradzić ci źródło. Chcesz przeskoczyć mnie w interesach?
+DIA_Buster_SHADOWBEASTS_wer_13_02	Robisz to ze MNĄ albo wcale. Jasne?
+DIA_Buster_Teach_13_01	Może pokażę ci jedną czy dwie sztuczki...
+DIA_Buster_Teach_13_02	Nie jesteś taki tępy, na jakiego wyglądasz. Dobra, powiem ci, co wiem. Może wtedy będziesz miał ze mną jakieś szanse... Skoki masz już opłacone.
+DIA_Buster_WannaJoin_13_01	Kto umie tak przywalić jak ty, nie będzie miał tu kłopotów.
+DIA_Buster_WannaJoin_13_02	Najlepszy w walce może nie jesteś, ale tchórzem nikt cię nie nazwie.
+DIA_Buster_WannaJoin_13_03	Mój głos dużo nie znaczy, bo jestem tu od niedawna, ale jak Lee zapyta, zagłosuję na ciebie. Podniosę rękę wysoko. Umiem wysoko.
+DIA_Buster_WannaJoin_13_04	Ty? Nie pamiętam, żeby do najemników przyjęli kiedyś tchórza...
+DIA_Buster_WannaJoin_13_05	Uciec z pojedynku! Tak daleko tu nie zajdziesz! Chociaż biegłeś ładnie.
+DIA_Buster_WhatHappened_13_01	Kiedy padła Bariera, Lee wyprowadził nas z Kolonii. Powiedział, że jak będziemy trzymać się razem, nic się nam nie stanie. I miał rację.
+DIA_Buster_WhatHappened_13_02	Niedługo potem znaleźliśmy to miłe miejsce. Właściciel ziemi płaci nam za to, że lejemy straż miejską.
+DIA_Buster_WhatHappened_13_03	Większość z nas lałaby ich i za darmo, ale nikt mu tego nie mówi.
+DIA_Buster_WhatHappened_13_04	Onar wszystkich nas karmi, a my spokojnie czekamy na okazję, żeby się wynieść z tej przeklętej wyspy. Dalej niż do Khorinis nie doskoczę. Mierzyłem.

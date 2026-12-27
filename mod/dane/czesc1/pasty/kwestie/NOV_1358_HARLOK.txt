@@ -1,0 +1,9 @@
+# Harlok (NOV_1358_HARLOK)
+DIA_Harlok_Angry_01_00	Zostaw mnie! Przecież idę! Patrz, jedna noga już idzie!
+DIA_Harlok_FetchHarlok_01_01	Co?
+DIA_Harlok_FetchHarlok_OrElse_01_01	Tylko spróbuj, frajerze! Zaraz wstanę! Zaraz! Jeszcze chwila i wstanę!
+DIA_Harlok_FetchHarlok_Please_01_01	To bardzo miłe. Przypomnij mi jeszcze raz, jak się wyśpię, dobra? Tak za tydzień.
+DIA_Harlok_HarlokAgain_01_01	Słuchaj, koleś. Mówiłem ci, żebyś spadał! Śniło mi się, że poszedłeś, i było pięknie!
+DIA_Harlok_SendHarlok_01_01	Wiesz co? Jesteś gorszy niż Wrzód! Czemu wtykasz nos w cudze spanie?
+DIA_Harlok_SendHarlok_01_03	Dobra, dobra, już idę... Frajer! Śniący śpi tysiące lat i nikt go nie kopie!
+DIA_Harlok_Angry_01_00#2	Już idę, idę! Myślami już tam jestem, tylko nogi mają naradę!

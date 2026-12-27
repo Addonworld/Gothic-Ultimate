@@ -1,0 +1,5 @@
+# Strażnik Świątynny (TPL_1436_TEMPLER)
+Tpl_1436_Templer_CRAWLER_Info_13_02	Polujemy na pełzacze. Przy okazji bronimy przed nimi kopaczy. Kopacze mówią "dziękuję" z daleka.
+Tpl_1436_Templer_CRAWLER_Info_13_03	Ale tak naprawdę chodzi nam o wydzielinę. Nasz Guru Cor Kalom zrobi z niej magiczny napój. Ja poproszę wodę.
+Tpl_1436_Templer_CRAWLER_Info_13_02#2	Bijemy pełzacze, a przy tym ratujemy kopaczy. Kopacze o tym nie wiedzą, bo uciekają od nas obu.
+Tpl_1436_Templer_CRAWLER_Info_13_03#2	Najważniejsza jest wydzielina. Cor Kalom robi z niej napój. Widziałem jak i dlatego nie piję.

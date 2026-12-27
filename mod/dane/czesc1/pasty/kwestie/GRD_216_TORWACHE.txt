@@ -1,0 +1,10 @@
+# Strażnik bramy (GRD_216_TORWACHE)
+DIA_Grd_216_Dusty_Zoll_13_00	Stój! Dokąd zabierasz naszego drogiego przyjaciela? Tego, co wszystkim mówi, że ucieka?
+DIA_Grd_216_Dusty_Zoll_PIssOff_13_00	Ja uważam trochę inaczej!
+DIA_Grd_216_Dusty_Zoll_ToPsi_13_00	I nigdy tam nie dojdziecie...
+DIA_Grd_216_Dusty_Zoll_LittleWalk_13_00	Nic nie widziałem. Nawet słuch mi się pogorszył.
+DIA_Grd_216_Dusty_Zoll_LittleWalk_13_02	Myślisz, że jestem taki głupi? Tak łatwo nie będzie, mały!
+DIA_Grd_216_First_13_00	Hej, ty! Chyba cię tu jeszcze nie widziałem!
+DIA_Grd_216_First_13_02	To uważaj! Za murem jest bardzo niebezpiecznie. Tylko w obozie możesz spać spokojnie. Zapłacisz i śpisz.
+Grd_216_Torwache_SEETHORUS_Info_13_01	Dobrze, że jesteś. Thorus chce z tobą mówić.
+Grd_216_Torwache_SEETHORUS_Info_13_03	Pogadaj z nim, to się dowiesz. Weź coś do siedzenia.

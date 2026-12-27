@@ -1,0 +1,26 @@
+# Aleph (VLK_585_ALEPH)
+VLK_585_Aleph_ANGRY_Info_05_01	Doniosłeś na mnie Brandickowi? Spadaj! Akurat miałem przerwę! Od rana!
+VLK_585_Aleph_CLEVER_Info_05_01	He, he, he, mnie strażnicy nigdy nie złapią! Musieliby najpierw patrzeć!
+VLK_585_Aleph_DIRTY_Info_05_02	To zależy...
+VLK_585_Aleph_DIRTY_Info_05_04	Szybko się uczysz. Sto bryłek.
+VLK_585_Aleph_DIRTY_100_Info_05_02	Trzeba było ze mną nie zadzierać. Masz klucz.
+VLK_585_Aleph_DIRTY_100_Info_05_03	Masz mnie za głupka?! Sto bryłek, to moje ostatnie słowo! Przedostatnie jest droższe!
+VLK_585_Aleph_DIRTY_NO_Info_05_02	To po co w ogóle zaczynasz? Zmęczyłem się słuchaniem.
+VLK_585_Aleph_Exit_Info_05_02	Wiesz, gdzie mnie szukać. Tu. W cieniu.
+VLK_585_Aleph_GLEN_Info_05_02	W kopalni jest mnóstwo zamkniętych skrzyń. Glen, kopacz na górze, może ci załatwić wytrychy.
+VLK_585_Aleph_GUARDS_Info_05_02	Kopię tylko wtedy, gdy patrzy strażnik. Resztę czasu oszczędzam skałę.
+VLK_585_Aleph_GUARDS_Info_05_04	Jasne! Wydobywam mniej niż inni, więc dorabiam sobie drobnym handlem.
+VLK_585_Aleph_GUARDS_Info_05_05	Mam oczy otwarte i wiem parę ciekawych rzeczy. Masz trochę rudy? Tak z dziesięć bryłek?
+VLK_585_Aleph_INFO_Info_05_02	Dzięki. Idź do głównego szybu i zejdź po rusztowaniu. Trafisz na dwie boczne jaskinie.
+VLK_585_Aleph_INFO_Info_05_03	W drugiej jest strażnik i stara młocarnia.
+VLK_585_Aleph_INFO_Info_05_04	Gdzieś tam leży napój leczniczy. Tylko uważaj na pełzacze! Sam bym poszedł, ale to pod górę z powrotem.
+VLK_585_Aleph_INFO_Info_05_05	Jakbyś chciał świeżych wieści, przychodź. Zawsze coś mam, mam na to czas.
+VLK_585_Aleph_KEY_Info_05_02	Jasne, a masz dziesięć bryłek?
+VLK_585_Aleph_SCHUPPEN_Info_05_02	No... To zależy...
+VLK_585_Aleph_SCHUPPEN_Info_05_04	Szybko się uczysz.
+VLK_585_Aleph_SCHUPPEN_50_05_02	Hojny jesteś! Masz klucz. I weź ten pierścień. Zawsze przynosił mi szczęście, czyli nic do roboty.
+VLK_585_Aleph_SCHUPPEN_50_05_03	Tyle nie masz!
+VLK_585_Aleph_SCHUPPEN_30_05_02	W porządku. Tak się składa, że mam ten klucz przy sobie. Od dawna, tylko nikt nie pytał ładnie.
+VLK_585_Aleph_SCHUPPEN_30_05_03	Tyle nie masz!
+VLK_585_Aleph_SCHUPPEN_15_05_02	Piętnaście? Za piętnaście nie wiem nawet, co to jest klucz!
+VLK_585_Aleph_Exit_Info_05_02#2	Jakbyś mnie szukał, to mnie nie widać. Znaczy, że jestem na miejscu.

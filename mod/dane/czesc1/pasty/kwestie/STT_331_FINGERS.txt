@@ -1,0 +1,23 @@
+# Rączka (STT_331_FINGERS)
+DIA_Fingers_BecomeShadow_05_01	No i co z tego? Ja chcę spodnie, które nie pękają.
+DIA_Fingers_BecomeShadow_TeachMe_05_01	A czemu do mnie? Kto ci o mnie mówił? Co dokładnie? I kiedy to niby było?
+DIA_Fingers_BecomeShadow_TeachMe_05_03	Trzeba było od razu! Masz sakiewkę z powrotem. Sprawdź kieszenie, to było gratis.
+DIA_Fingers_BecomeShadow_TeachMe_05_04	Chcesz do nas, to bądź dobrym wojownikiem albo zręcznym złodziejem. Wojownik dostaje po gębie częściej. Sprawdzałem oba.
+DIA_Fingers_BecomeShadow_TeachMe_05_05	Ważni ludzie będą mieli dla ciebie roboty, przy których lepiej nie dać się złapać.
+DIA_Fingers_BecomeShadow_TeachMe_05_06	Dlatego zacząłbym od fachu złodziejskiego.
+DIA_Fingers_BecomeShadow_TeachMe_05_07	I tak się składa, zupełnym przypadkiem, że jestem najlepszym złodziejem w Starym Obozie. Kto mówi inaczej, niech poszuka swoich butów.
+DIA_Fingers_BecomeShadow_AnyTips_05_01	Nie mam pojęcia jak. Zdarza się raz na rok, zapamiętaj tę chwilę.
+DIA_Fingers_Learnt_05_01	Czemu nie. Czegoś się nauczyłeś i się przydasz.
+DIA_Fingers_Learnt_05_02	Dobrych złodziei nigdy za wiele. No, chyba że w jednej chacie naraz. Możesz na mnie liczyć.
+DIA_Fingers_Learnt_05_03	To zależy...
+DIA_Fingers_Learnt_05_04	Pokaż, że nauczyłeś się czegoś w fachu, a uznam, że będzie z ciebie pożytek.
+DIA_Fingers_Learnt_05_06	Naucz się jednej rzeczy porządnie: skradać, kraść z kieszeni albo otwierać zamki. Wtedy masz mój głos. Zapasowe spodnie załatw sobie sam.
+DIA_Fingers_Lehrer_05_02	To zależy, co chcesz wiedzieć. O wozie Fiska nic nie wiem. Nie prowadziłem.
+DIA_Fingers_Lehrer_Schleichen_05_01	Mówiąc bez fałszywej skromności, jestem jednym z najlepszych złodziei, jakich wrzucono do tej dziury.
+DIA_Fingers_Lehrer_Schleichen_05_02	Ale ze skradaniem idź do Cavalorna. Ma tego dość, więc powiedz, że to nie ja cię przysłałem.
+DIA_Fingers_WhereCavalorn_05_01	Poluje gdzieś za obozem, przy drodze do Nowego Obozu. Na zachód stąd jest kanion.
+DIA_Fingers_WhereCavalorn_05_02	W kanionie stoi opuszczona chata drwala. Cavalorn kręci się koło niej. Jak się dobrze skrada, to go nie zobaczysz, i to będzie pierwsza lekcja.
+DIA_Fingers_BecomeShadow_05_01#2	I po co mi ta wiadomość? Zszyje mi ktoś nią spodnie?
+DIA_Fingers_Learnt_05_04#2	Naucz się czegoś z naszego fachu, to cię poprę. Na razie słychać cię z drugiego końca targu.
+DIA_Fingers_Lehrer_05_02#2	A co chcesz wiedzieć? Byle nie o wóz. Wóz sam pojechał.
+DIA_Fingers_WhereCavalorn_05_01#2	Szukaj go za obozem, przy drodze do Nowego Obozu. Kanion na zachód stąd.

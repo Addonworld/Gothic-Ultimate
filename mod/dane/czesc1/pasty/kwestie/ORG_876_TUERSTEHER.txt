@@ -1,0 +1,27 @@
+# Wykidajło (ORG_876_TUERSTEHER)
+DIA_Org_876_AmSfb_06_01	Fakt, wyglądasz jak jeden z tych brudnych szczurów. Właź! Silas akurat próbuje, czy świeże.
+DIA_Org_876_AmSfb_NOSFB_06_00	Nie wyglądasz mi na Kreta. Za czysty. Tak łatwo tu nie wejdziesz, chłopcze.
+DIA_Org_876_Bribe_06_01	Parę to ile?
+DIA_Org_876_Bribe_100Erz_06_01	Święte słowa. Jesteś dziś honorowym Kretem. Wchodź.
+DIA_Org_876_Bribe_100Erz_06_02	Wystarczyłoby, ale coś mi się zdaje, że tyle nie masz.
+DIA_Org_876_Bribe_50Erz_06_01	To połowa tego, co my tutaj nazywamy "paroma bryłkami"!
+DIA_Org_876_Bribe_50Erz_06_02	Niby gdzie? Nie widzę żadnych pięćdziesięciu bryłek.
+DIA_Org_876_Bribe_10Erz_06_01	Za dziesięć mogę nie dać ci w gębę i pozwolić spróbować jeszcze raz.
+DIA_Org_876_Bribe_10Erz_06_02	Gdzie? Nie widzę żadnych dziesięciu bryłek!
+DIA_Org_876_GibKraut_06_01	Zawsze jesteś tu mile widziany. Codziennie od nowa.
+DIA_Org_876_GibKraut_KEIN_06_00	Trudno. Pamiętaj o mnie następnym razem.
+DIA_Org_876_PERM_06_01	Pogadaj z Silasem. On generalnie nie pije, więc wie najwięcej. MY nie narzekamy.
+DIA_Org_876_ScSekte_06_00	Wpuszczamy tylko swoich, ale do gości z Bractwa nic nie mamy.
+DIA_Org_876_ScSekte_06_01	Zwłaszcza jak mają coś do palenia.
+DIA_Org_876_ScSld_06_00	Stój! Znasz zasady: tylko Krety i Szkodniki!
+DIA_Org_876_ScSld_06_02	Nie... Wchodź... Już zapomniałem, że stoję.
+Info_Org_876_FirstWarn_Info_06_00	A dokąd to?
+Info_Org_876_FirstWarn_Info_06_02	Dobre. Silas wpuszcza tylko Krety i Szkodniki. Zresztą połowa i tak wypada oknem.
+Info_Org_876_LastWarn_06_00	Ogłuchłeś czy co?!
+DIA_Org_876_AmSfb_06_01#2	Tak, brudny jesteś jak trzeba. Wchodź! Tylko nie siadaj przy oknie, tam jest wyjście.
+DIA_Org_876_AmSfb_NOSFB_06_00#2	Kret? Ty? Pokaż paznokcie. No właśnie. Nie wejdziesz, chłopcze.
+DIA_Org_876_GibKraut_06_01#2	O, to ty! Właź! Miejsce przy oknie stygnie!
+DIA_Org_876_GibKraut_KEIN_06_00#2	Twoja strata. Jak się namyślisz, to stoję tu. Pionowo jeszcze przez godzinę.
+DIA_Org_876_PERM_06_01#2	Zapytaj Silasa, on widzi wszystkich i wszystkich pamięta, zwłaszcza na kredyt. MY mamy tu dobrze.
+Info_Org_876_FirstWarn_Info_06_02#2	Wejść mogą Krety i Szkodniki. Wyjść może każdy, i to szybciej, niż by chciał.
+Info_Org_876_LastWarn_06_00#2	Mam ci to wypisać na czole?!

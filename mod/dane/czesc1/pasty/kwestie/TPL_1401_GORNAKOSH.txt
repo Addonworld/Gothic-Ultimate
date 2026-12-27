@@ -1,0 +1,13 @@
+# Gor Na Kosh (TPL_1401_GORNAKOSH)
+Tpl_1401_GorNaKosh_CRAWLER_Info_13_02	Te bestie działają instynktownie. Zabijają wszystko, co nie jest pełzaczem. Udawanie nie pomaga, próbowaliśmy.
+Tpl_1401_GorNaKosh_CRAWLER_Info_13_03	Pamiętaj o tym w walce z nimi.
+Tpl_1401_GorNaKosh_Exit_Info_13_02	Niech Śniący zbudzi się ku naszemu zbawieniu!
+Tpl_1401_GorNaKosh_INFO_Info_13_02	Poluję na pełzacze.
+Tpl_1401_GorNaKosh_INFO_Info_13_04	Jest jedna zasada: widzisz pełzacza, to rzuć się na niego i spróbuj zabić pierwszym ciosem. Drugi cios jest już jego.
+Tpl_1401_GorNaKosh_INFO_Info_13_05	Walcz bez strachu i zabijaj bez litości. Potem usiądź, bo nogi się trzęsą.
+Tpl_1401_GorNaKosh_SUGGEST_Info_13_02	To przyda ci się pomoc. Idę z tobą.
+Tpl_1401_GorNaKosh_VICTORY_Info_13_02	Wspaniale! Wracaj do obozu i dokończ, co ci kazano. Cor Kalom na pewno się niecierpliwi! On się zawsze niecierpliwi, tylko teraz ma powód!
+Tpl_1401_GorNaKosh_CRAWLER_Info_13_02#2	Pełzacz nie myśli, pełzacz gryzie. Wszystko, co nim nie jest, to dla niego obiad.
+Tpl_1401_GorNaKosh_CRAWLER_Info_13_03#2	Nie zapomnij o tym, jak na niego trafisz. Przypomni ci szybko, ale tylko raz.
+Tpl_1401_GorNaKosh_Exit_Info_13_02#2	Niech Śniący się obudzi i niech wstanie prawą nogą!
+Tpl_1401_GorNaKosh_INFO_Info_13_02#2	Tropię pełzacze. One tropią mnie. Kiedyś się spotkamy w połowie.

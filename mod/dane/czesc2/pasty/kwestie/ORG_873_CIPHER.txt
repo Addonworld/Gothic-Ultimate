@@ -1,0 +1,62 @@
+# Cipher (ORG_873_CIPHER)
+DIA_CipherDJG_GO_07_01	No to chodźmy!
+DIA_CipherDJG_GOTOGETHERAGAIN_07_01	Powiedz tylko kiedy!
+DIA_CipherDJG_GoForSwampDragon_07_00	Do ataku! Za firmę!
+DIA_CipherDJG_GoForSwampDragon_07_01	Już go słyszę. Musimy uważać!
+DIA_CipherDJG_GoForSwampDragon_07_02	No dalej, zobaczmy, czy da się go podejść.
+DIA_CipherDJG_HELLOAGAIN_07_01	Siedzę tu już jakiś czas i czekam na dobry moment.
+DIA_CipherDJG_HELLOAGAIN_07_03	Gdzieś tu jest smok. Odkąd się pojawił, zrobiło się tu ohydne bagno. A nawet ziela nie rośnie. Bagno bez ziela! Marnotrawstwo.
+DIA_CipherDJG_HELLOAGAIN_07_04	Dobrze pamiętam, jak chodziło się tędy suchą nogą...
+DIA_CipherDJG_HELLOAGAIN_07_05	Teraz sam bym tu nie wszedł.
+DIA_CipherDJG_HELLOAGAIN_07_06	No, jest jeszcze Rod. Ale Rod uciekłby przed jednym chrząszczem. Z wizytą u chrząszcza byśmy go nie wysłali.
+DIA_CipherDJG_HELLOAGAIN_07_07	A ty? Na spacer tu nie przyszedłeś, co? To chodźmy tam razem.
+DIA_CipherDJG_HELLOAGAIN_GoAlone_07_01	Jak wolisz. Czyli pomyliłem się co do ciebie!
+DIA_CipherDJG_HELLOAGAIN_GoTogether_07_01	To dobrze. Wreszcie się stąd ruszę. Ten smród jest nie do wytrzymania, a paliłem już wszystko. Powiedz tylko kiedy!
+DIA_CipherDJG_SWAMPDRAGONDEAD_07_00	Cholera, nie żyje?
+DIA_CipherDJG_SWAMPDRAGONDEAD_07_02	O rany, ale w dechę, koleś!
+DIA_CipherDJG_SwampWait2_07_00	Bagno zaczyna się za następnym zakrętem. Najlepiej iść prosto.
+DIA_CipherDJG_SwampWait2_07_01	Albo zajrzyj w tamten korytarz, żeby żadna bestia nie zaszła nas od tyłu. Co wolisz?
+DIA_CipherDJG_WHATNEXT_07_01	Nie mam pojęcia. Serio, nie myślałem o tym. Myślałem, że nie dożyjemy. W każdym razie ty możesz wrócić do Khorinis jako bohater.
+DIA_CipherDJG_WHATNEXT_07_02	Założę się, że da się na tym zarobić. Smok w porcjach. Pomyśl o tym.
+DIA_Cipher_DarDieb_07_01	Kto? Bodo, tak?
+DIA_Cipher_DarDieb_07_03	A to bydlak! Gdzie on jest?
+DIA_Cipher_DarDieb_07_05	GDZIE ON JEST!?!
+DIA_Cipher_DarDieb_07_07	SKASUJĘ GNOJKA!
+DIA_Cipher_DarLOST_07_01	Taak, przyjemne to było. Lepsze niż skręt. No, prawie.
+DIA_Cipher_DarLOST_07_03	Ten mały żebrak nie ma czego szukać w mojej skrzyni! Od okradania jesteśmy MY!
+DIA_Cipher_DoWithThief_07_01	Kiedyś przyłapię go, jak pali moje ziele.
+DIA_Cipher_DoWithThief_07_02	Wtedy znajdę spokojne miejsce i dam mu taką lekcję, że zapamięta.
+DIA_Cipher_DoWithThief_07_03	Jak spiorę go tutaj, na środku podwórka, to zobaczą wieśniacy i nie wypłacę się z grzywien.
+DIA_Cipher_DoWithThief_07_05	To proste. Chłopów nie wolno ruszać, bo Lee każe nam za to słono płacić. Onar tak to wymyślił. W Kolonii nie było grzywien. W Kolonii było pięknie.
+DIA_Cipher_DoWithThief_07_06	Im więcej świadków, tym większy smród. A im większy smród, tym drożej.
+DIA_Cipher_DoWithThief_07_07	Więc zrobię to po cichu...
+DIA_Cipher_HALLO_07_01	Święte słowa. Śmierdzi tu jak w rzeźni. Wszędzie martwe zwierzęta i zgniłe drzewa. Silas miał w karczmie podobnie, ale nalewał.
+DIA_Cipher_Hello_07_01	Hej, czy ja cię skądś nie znam?
+DIA_Cipher_Hello_07_03	W Kolonii handlowałem bagiennym zielem, pamiętasz? Tylko poważne ilości!
+DIA_Cipher_Joints_07_01	Moja paczka! Przyniosłeś moją paczkę! Świat znowu ma sens.
+DIA_Cipher_Joints_07_02	Na pewno na ciebie zagłosuję...
+DIA_Cipher_Joints_Success_07_01	Ach! Mój człowiek!
+DIA_Cipher_Joints_Success_07_02	Masz mój głos.
+DIA_Cipher_Joints_Success_07_03	To wszystko? Tyle to ja wypalam przed śniadaniem!
+DIA_Cipher_Joints_Success_07_04	Musi być co najmniej 10 skrętów. Mówiłem: poważne ilości.
+DIA_Cipher_Joints_Success_07_05	Tak czy inaczej, mój głos już masz.
+DIA_Cipher_KrautPaket_07_01	A niech mnie! Skąd to masz?
+DIA_Cipher_KrautPaket_07_03	Zresztą nieważne. Porządny z ciebie gość.
+DIA_Cipher_KrautPaket_07_04	Masz, to twoja nagroda. Miłych snów!
+DIA_Cipher_KrautPaket_07_05	Najpierw daj mi sobie skręcić...
+DIA_Cipher_TRADE_07_01	Jasne. Częstuj się. Za pieniądze.
+DIA_Cipher_TRADE_07_02	Ziela akurat nie mam. Dalej boli. Chcesz coś innego?
+DIA_Cipher_TradeWhat_07_01	Ech, nie pytaj.
+DIA_Cipher_TradeWhat_07_02	Przytaszczyłem z Kolonii wielką paczkę bagiennego ziela. Bariera spada, ludzie łapią złoto, miecze, dzieci. Ja złapałem paczkę.
+DIA_Cipher_TradeWhat_07_03	Wielu najemników lubi sobie czasem zapalić, więc odłożyłem mały majątek.
+DIA_Cipher_TradeWhat_07_04	I jakiś gnojek ukradł mi ze skrzyni wszystko! MNIE! Okradł ZŁODZIEJA!
+DIA_Cipher_TradeWhat_07_05	Jestem prawie pewien, że to Bodo. Śpi ze mną w pokoju i ciągle szczerzy się jak idiota... Z niczego tak się nie da.
+DIA_Cipher_WannaJoin_07_01	Do ludzi LEE?! Jak tak dalej pójdzie, to niedługo nie będą jego.
+DIA_Cipher_WannaJoin_07_03	Lee zawsze był spokojny. W Kolonii też.
+DIA_Cipher_WannaJoin_07_04	Ale teraz to przesada. Chce tu siedzieć i czekać, aż paladyni zdechną z głodu.
+DIA_Cipher_WannaJoin_07_05	Sylvio mówi, żeby oskubać parę małych farm za miastem.
+DIA_Cipher_WannaJoin_07_06	Moim zdaniem to dobra odmiana. Znowu trochę piachu w tryby. Tylko czyjeś inne.
+DIA_Cipher_WannaJoin_07_07	Na razie większość z nas zbija bąki. I co, dalej chcesz do nas?
+DIA_Cipher_YesJoin_07_01	A wiesz, że nad każdym nowym głosujemy?
+DIA_Cipher_YesJoin_07_03	No bo widzisz, dawno nie miałem co palić. Przynieś mi trochę bagiennego ziela i mój głos jest twój. Demokracja.
+DIA_Cipher_YesJoin_07_04	Gdzieś na pewno można go trochę nazbierać.

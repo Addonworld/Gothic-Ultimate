@@ -1,0 +1,71 @@
+# Ur-Shak (ORC_2200_SHAMAN)
+Info_OrcShaman_BYEBYE_17_02	Ur-Shak dziękuje Obcy! Obcy uratował Ur-Shak. Ludzie zwykle najpierw bić, potem pytać. Obcy teraz przyjaciel!
+Info_OrcShaman_BYEBYE_17_03	Przyjaciel weźmie talizman Ur-Shak. Talizman ochroni przed oddechem smoka! Przed Snaf nie ochroni.
+Info_OrcShaman_BYEBYE_17_04	Ur-Shak nie może iść do domu. Ur-Shak zostanie tu! Przyjaciel przyjdzie, jak pomoc potrzebna!
+Info_OrcShaman_CURSE_17_02	Bracia dali serca dla KRUSHAK!
+Info_OrcShaman_CURSE_17_03	Ale KRUSHAK zły. Rzucił klątwę na wszystkich, co budowali mu dom. Tak dziękuje.
+Info_OrcShaman_CURSE_17_04	Bracia bez serc, i żyją, i nie. Tak i tak!
+Info_OrcShaman_CURSE_17_05	KRUSHAK ma serca braci. Serca dają mu moc!
+Info_OrcShaman_CURSE_17_07	Wszyscy przeklęci. Wszyscy. Żywi i martwi, tak i tak. Wszyscy.
+Info_OrcShaman_FIGHT_17_02	Bracia w domu bardzo silni! Bracia baaardzo wielu! Przyjaciel jeden!
+Info_OrcShaman_FIGHT_17_03	Obcy nie iść! Dużo wojowników! Obcy zabity! Ur-Shak znowu sam!
+Info_OrcShaman_FIGHT_17_04	Inni syn-ducha w domu. Spalić Obcy! Zabić Obcy!
+Info_OrcShaman_FRIENDLYHELLO_17_02	Ur-Shak zdrowy! Stary, zmęczony, zdrowy.
+Info_OrcShaman_FRIENDLYHELLO_17_03	Ur-Shak potrzebuje ULU-MULU dla siebie!
+Info_OrcShaman_FRIENDLYHELLO_17_04	Może z ULU-MULU Ur-Shak pójdzie do domu!
+Info_OrcShaman_FRIENDLYHELLO_17_05	Przyjaciel przyjdzie, jak pomoc potrzebna!
+Info_OrcShaman_IDOL_17_03	Przyjaciel znalazł figurkę na kolumnie!
+Info_OrcShaman_IDOL_17_04	Przyjaciel może teraz otworzyć bramę do świątyni!
+Info_OrcShaman_IDOL_17_05	Przyjaciel musi zabrać figurkę! Przyjaciel zabiera wszystko, więc Ur-Shak spokojny.
+Info_OrcShaman_IDOL_17_06	Figurka otworzy wejście do świątyni!
+Info_OrcShaman_INTEMPLE_17_02	Ur-Shak dziękuje Obcy. Obcy uratował Ur-Shak.
+Info_OrcShaman_INTEMPLE_17_03	Ale wejście do świątyni jest w domu. Ur-Shak nie może tam iść.
+Info_OrcShaman_KRUSHAK_17_02	Ludzie mówią: SPAĆ.
+Info_OrcShaman_KRUSHAK_17_04	Tak, ludzie mówią ŚNIĄCY! Ładne imię. Ludzie dają ładne imię złym rzeczom.
+Info_OrcShaman_MAP_17_02	Dom Ur-Shaka tam, gdzie mapa pusta. Ludzie nie wiedzieć, to nie rysować.
+Info_OrcShaman_MAP_17_03	Obcy da mapę, Ur-Shak skończy mapę!
+Info_OrcShaman_MAP_17_04	(Rysuje mapę. Język trzyma na wierzchu.)
+Info_OrcShaman_MINE_17_02	Kopalnia pod wioską w Kotle.
+Info_OrcShaman_ORCCITY_17_01	Ur-Shak pozdrawia Przyjaciel!
+Info_OrcShaman_ORCCITY_17_02	Przyjaciel ma ULU-MULU! Dobrze!
+Info_OrcShaman_ORCCITY_17_03	Przyjaciel trzyma ULU-MULU, jak idzie przez most! Trzyma, nie macha!
+Info_OrcShaman_ORCCITY_17_04	Przyjaciel nie ma ULU-MULU! Niedobrze!
+Info_OrcShaman_ORCCITY_17_05	Przyjaciel nie pójdzie przez most! Tam śmierć!
+Info_OrcShaman_OTHERWAY_17_02	Ur-Shak wie jak! Obcy weźmie ULU-MULU!
+Info_OrcShaman_OTHERWAY_17_04	Znak przyjaźni! ULU-MULU! Bracia uszanują! Ludzie mają papier, orki mają ULU-MULU.
+Info_OrcShaman_OTHERWAY_17_05	Obcy weźmie ULU-MULU, to Obcy nie zginie!
+Info_OrcShaman_OUTSIDE_17_02	Oni zamknąć świątynię. Dziś bracia modlą się do KRUSHAK.
+Info_OrcShaman_OUTSIDE_17_03	KRUSHAK dostaje ofiary, żeby nie był zły.
+Info_OrcShaman_OUTSIDE_17_04	Ur-Shak myśli, że ofiary niedobre. Powiedział, że KRUSHAK zły!
+Info_OrcShaman_OUTSIDE_17_05	Bracia nie chcą słuchać. Mówią: Ur-Shak iść. Bić Ur-Shak. Prawda zawsze dostaje w głowę.
+Info_OrcShaman_SCROLL_17_02	Musi iść do jaskini braci, którzy są syn-ducha jak Ur-Shak!
+Info_OrcShaman_SCROLL_17_03	Ale trzeba uważać z magią!
+Info_OrcShaman_SCROLL_17_04	Bracia Ur-Shak nie lubią! ULU-MULU nie pomoże, jak Przyjaciel użyje magii!
+Info_OrcShaman_SEAL_17_02	Bracia Ur-Shak zamknęli świątynię bardzo mocno!
+Info_OrcShaman_SEAL_17_03	Przyjaciel tam nie wejdzie!
+Info_OrcShaman_SEAL_17_04	Przyjaciel musi użyć magii braci, co są syn-ducha jak Ur-Shak!
+Info_OrcShaman_SLEEPER_17_02	Było pięciu braci, dużo zim temu.
+Info_OrcShaman_SLEEPER_17_03	Oni syn-ducha, jak Ur-Shak!
+Info_OrcShaman_SLEEPER_17_05	Wezwali KRUSHAK!
+Info_OrcShaman_SLEEPER_17_06	Chcieli pokonać zły klan! Chcieć dobrze. Od tego zaczyna się dużo złe.
+Info_OrcShaman_SLEEPER_17_07	Pięciu braci zbudowało świątynia dla KRUSHAK. Pod ziemią.
+Info_OrcShaman_THX_17_01	Dziękować, Obcy!
+Info_OrcShaman_THX_17_02	Źli orkowie chcieli mnie zabić.
+Info_OrcShaman_THX_17_03	Kiedyś brat, dzisiaj wróg. Boli bardziej niż topór.
+Info_OrcShaman_TONGUE_17_02	Ur-Shak niewolnik ludzi z kopalni. Nauczyć się słów. Najpierw brzydkich, potem reszta.
+Info_OrcShaman_TONGUE_17_03	Uciec. To wiele zim temu.
+Info_OrcShaman_ULUMULU_17_02	Obcy znajdzie przyjaciel Ur-Shak!
+Info_OrcShaman_ULUMULU_17_03	Przyjaciel Ur-Shak da ULU-MULU! Obcy weźmie ULU-MULU i nie zginie!
+Info_OrcShaman_ULUMULU_17_05	Przyjaciel Ur-Shak w kopalni! On został. Chory. Nie uciekł. Ur-Shak uciekł. Ur-Shak pamięta.
+Info_OrcShaman_ULUMULU_17_13	Ur-Shak niewolnik w kopalni w Kocioł.
+Info_OrcShaman_ULUMULU_17_14	Ur-Shak słyszał, jak ludzie mówili!
+Info_OrcShaman_ULUMULU_17_09	Ur-Shak nie zna słowo.
+Info_OrcShaman_ULUMULU_17_11	Ur-Shak nie rozumie! Obcy mówi jak szaman po grzybach!
+Info_OrcShaman_WHO_17_02	Jestem Ur-Shak.
+Info_OrcShaman_WHO_17_03	Jestem syn-ducha. Ludzie mówią: Szaman. Inni mówią: O nie, ork.
+Info_OrcShaman_WHY_17_02	Ur-Shak w niełasce.
+Info_OrcShaman_WHY_17_03	Nie wierzyć w KRUSHAK.
+Info_OrcShaman_WHY_17_04	KRUSHAK jest zły demon.
+Info_OrcShaman_YOUHERE_17_02	Ur-Shak obserwuje braci w domu. Z daleka dom ładny.
+Info_OrcShaman_YOUHERE_17_03	Ur-Shak boi, że KRUSHAK niedługo obudzi!
+Info_OrcShaman_YOUHERE_17_04	Ur-Shak zaczeka. Jak KRUSHAK obudzi, Ur-Shak zaatakuje. Sam. Trudno.

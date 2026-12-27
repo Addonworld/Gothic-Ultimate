@@ -1,0 +1,7 @@
+# Gilbert (NON_1500_GILBERT)
+DIA_Gilbert_First_04_00	Co tu robisz? Rzadko miewam gości, he, he! Masz ser? Pytam ogólnie.
+DIA_Gilbert_First_04_01	Niezły z ciebie spryciarz! Tak znaleźć moją kryjówkę, no, no! Kufer zostaw, już był opróżniany.
+DIA_Gilbert_Hallo_04_01	Miałem dość Starego Obozu. Podpadłem ludziom Gomeza. Dawno temu. Jednym zdaniem. I po co ja to powiedziałem.
+DIA_Gilbert_Hallo_04_02	Pewnie nikt już o mnie nie pamięta, ale ja się stąd nie ruszam. W Starym Obozie dalej jest za dużo tępych osiłków. A tu wolność. Widok i przeciąg.
+DIA_Gilbert_Hallo_04_01#2	Uciekłem ze Starego Obozu. Powiedziałem Gomezowi prawdę o jego obiedzie. Smakowało tylko jemu.
+DIA_Gilbert_Hallo_04_02#2	Może mnie już nie szukają, ale po co sprawdzać. Tu mam ciszę, dach z kamienia i sąsiadów, którzy nie mówią, tylko wyją.

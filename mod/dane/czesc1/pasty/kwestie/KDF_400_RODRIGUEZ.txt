@@ -1,0 +1,3 @@
+# Rodriguez (KDF_400_RODRIGUEZ)
+DIA_Rodriguez_Hello_12_01	Zgłoś się do Miltena. On jest od kurierów. Ja jestem od niczego i tak ma zostać.
+DIA_Rodriguez_Hello_12_01#2	Od kurierów jest Milten, przy drzwiach. Ja tylko tak wyglądam, jakbym coś załatwiał.

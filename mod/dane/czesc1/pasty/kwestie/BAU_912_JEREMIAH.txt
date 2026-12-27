@@ -1,0 +1,11 @@
+# Jeremiasz (BAU_912_JEREMIAH)
+DIA_Jeremiah_Hallo_04_01	Prowadzę przetwórstwo płynnych produktów ryżowych, chłopcze. To nie bimber. To produkt.
+DIA_Jeremiah_Hallo_04_02	Proszę, weź butelkę, próbka handlowa. Tylko nie mów Silasowi, bo znowu zacznie o łodzi.
+DIA_Jeremiah_Horatio_04_01	Zapchlony wieprz! Jego zbiry siłą gonią słabszych na pole. Stefan już uciekł. Obaj Stefany uciekli.
+DIA_Jeremiah_Horatio_04_02	Jedyny, kto mógłby mu się postawić, to Horacy. Ale on nie lubi przemocy.
+DIA_Jeremiah_Horatio_04_03	Słyszałem, jak mówił, że chętnie połamałby Księciu kości. Ale naprawdę by tego nie zrobił.
+DIA_Jeremiah_Horatio_04_04	To wbrew jego zasadom. Oddycha wtedy tak głośno, że mi się kocioł studzi.
+DIA_Jeremiah_PERM_04_01	Ledwie nadążam z zamówieniami! Ci to umieją pić! Produkcja idzie na sto dwadzieścia procent. Na sześćset już nie próbuję.
+DIA_Jeremiah_PERM_04_02	I mnie to pasuje. Przynajmniej psy Ryżowego Księcia dają mi spokój. Dymi na zielono? To znaczy, że żyje.
+DIA_Jeremiah_PERM_04_01#2	Pędzę i pędzę, a oni piją szybciej! Raz wypili, zanim nalałem. Do dziś nie wiem jak.
+DIA_Jeremiah_PERM_04_02#2	Nie narzekam. Książę potrzebuje ryżówki, więc jego zbiry pukają, zanim wejdą. A jak dymi na niebiesko, to ja też wychodzę.

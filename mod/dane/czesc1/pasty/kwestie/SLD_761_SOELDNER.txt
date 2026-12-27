@@ -1,0 +1,8 @@
+# Najemnik (SLD_761_SOELDNER)
+DIA_SLD_761_Soeldner_Bribe_INFO_03_02	A o czym tu gadać?
+DIA_SLD_761_Soeldner_Bribe_INFO_03_03	Zaraz, jeśli próbujesz mnie przekupić, to trafiłeś na złego człowieka. Dobry ma zmianę jutro.
+DIA_SLD_761_Soeldner_EXIT_1_INFO_03_02	Tak myślałem.
+DIA_SLD_761_Soeldner_EXIT_2_INFO_03_02	W porządku.
+DIA_SLD_761_Soeldner_INMINE_INFO_03_02	Jak widzisz, kopalnia jest zamknięta. Nie ma tu nic do oglądania. Ja też nie.
+DIA_SLD_761_Soeldner_INTRO_INFO_03_01	Co robisz tu przy kopalni?
+DIA_SLD_761_Soeldner_UMSEHEN_INFO_03_02	To źle trafiłeś. Tu jest wejście do kopalni. Nie możesz się tu kręcić. Kręcić się można pół kroku dalej.

@@ -1,0 +1,3 @@
+# Khorinis w rozdziale 0, glos 12
+DIA_Hakon_Sperre_12_00	Precz, skazańcu! Canthar wszystko mi powiedział! Podobno za Barierą nosisz cały dobytek w kieszeniach, razem z łóżkiem!
+DIA_Harad_Hallo_12_00	Czego? Kuję miecze dla paladynów. Oni czekają na rudę zza Bariery, a ja czekam na zapłatę. Zobaczymy, co wyjdzie pierwsze.

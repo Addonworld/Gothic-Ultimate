@@ -1,0 +1,15 @@
+# Kirgo (GRD_251_KIRGO)
+Info_Kirgo_Charge_05_01	Co? Ale ja nie chcę się z tobą bić! Może napijemy się piwa i pogadamy o świecie na zewnątrz?
+Info_Kirgo_Charge_NOW_05_01	No to... Możemy zaczynać, jak będziesz gotowy. Ja się muszę jeszcze polubić z mieczem.
+Info_Kirgo_Charge_Beer_05_01	Proszę bardzo! Zdrowie!
+Info_Kirgo_Charge_Beer_05_03	Szkoda... No trudno... Nieźle się trzymasz jak na kogoś, kto przesiedział dwa miesiące w celi. Piwo też trzymasz ładnie.
+Info_Kirgo_Charge_Beer_05_05	To czemu tak ci zależy, żeby się z którymś z nas bić?
+Info_Kirgo_Charge_Beer_05_07	Czyli chcesz się spodobać Scatty'emu? To jeden z ważniejszych ludzi w Zewnętrznym Pierścieniu... Może zrobi to na nim wrażenie, jak mnie pokonasz. Na mnie zrobi.
+Info_Kirgo_Charge_Beer_05_08	Ale jak naprawdę chcesz mu zaimponować, wyzwij Kharima. Tylko boję się, że jest dla ciebie za dobry! Dla mnie jest!
+Info_Kirgo_Charge_Beer_05_09	Jak dalej chcesz się bić, daj znać! Tylko nie chciałbym ci zrobić krzywdy. Ani sobie.
+Info_Kirgo_ChargeREAL_05_01	Chodź za mną!
+Info_Kirgo_Good_05_01	W walce? Krótko się tym zajmuję, ale pierwszą walkę już wygrałem! Zapomniałem, że trzeba bić, i on się potknął!
+Info_Kirgo_InArena_05_00	Dobra, zaczynamy! Niech wygra lepszy! Czyli któryś!
+SVM_5_LetsForgetOurLittleFight	Zapomnijmy o tej naszej sprzeczce, dobra? Głowa boli tylko z jednej strony.
+Info_Kirgo_What_05_01	Naprawdę? Opowiedz mi coś o świecie! Od miesiąca nic nie słyszałem! Jest tam jeszcze ser?
+Info_Kirgo_What_05_02	Kirgo jestem. Walczę na arenie. Tak to nazywają.

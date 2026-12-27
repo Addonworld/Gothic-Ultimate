@@ -1,0 +1,3 @@
+# Melvin (VLK_582_MELVIN)
+DIA_Melvin_Hello_03_01	Teraz już tak! Tydzień temu odszedłem ze Starego Obozu. Mój kumpel Dusty miał iść ze mną, ale chciał jeszcze chwilę poczekać. Pewnie dalej czeka.
+DIA_Melvin_MetDusty_03_01	Jak go spotkasz, powiedz, że głupio zrobił. W Bractwie jest sto razy lepiej niż w ciągłych kłótniach ze strażnikami. Tu nikt się nie kłóci, bo nikt nie pamięta o co.

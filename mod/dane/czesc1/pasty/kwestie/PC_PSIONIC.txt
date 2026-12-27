@@ -1,0 +1,89 @@
+# Lester (PC_PSIONIC)
+DIA_Lester_CampInfo_05_01	O obozie... Jasne. A o którym? A, o naszym. Pytaj, mam czas. Czas to jest najwyżej trzy skręty stąd.
+DIA_Lester_CampInfo_GIL_05_01	Na górze są Guru. Potężni duchowo i dobrze wyspani. Potem Strażnicy Świątynni, oni walczą siłą ducha. Mieczem też, bo duch czasem nie trafia.
+DIA_Lester_CampInfo_GIL_05_02	U nich ciało i duch to jedność. U mnie też, oba leżą. Ja jestem Nowicjuszem, robimy tu całą resztę i modlimy się do Śniącego. Zwykle na siedząco.
+DIA_Lester_CampInfo_GIL_05_03	Niektórzy Nowicjusze uczą się u samych Guru. Trzeba tu przesiedzieć parę lat. Ja przesiedziałem dwa i nawet nie zauważyłem, że zacząłem.
+DIA_Lester_CampInfo_SLEEPER_05_01	Śniący to boska istota, która zsyła wizje. Zsyła je Guru, bo mnie jak zsyła, to nie wiem, czy to on, czy Północny Mrok.
+DIA_Lester_CampInfo_SLEEPER_05_02	Modlimy się, bo obiecał nam wolność. Terminu nie podał. Bez różnicy.
+DIA_Lester_CampInfo_SLEEPER_05_04	Ej, siedzę tu dwa lata. Wiesz, ile to jest DWA LATA? Ja też nie wiem, dlatego pytam.
+DIA_Lester_CampInfo_SLEEPER_05_05	Człowiek uwierzy we wszystko, byle stąd wyjść. Ja przyszedłem na hasło: darmowe ziele. O Śniącym mówili potem, ale już nie dosłyszałem.
+DIA_Lester_CampInfo_HERB_05_01	Rośnie tylko na bagnach. Zanim da się palić, trzeba je przerobić, i to robią Nowicjusze. Długo im schodzi, bo ciągle sprawdzają, czy już.
+DIA_Lester_CampInfo_HERB_05_02	Uspokaja. Osiągasz taki stan, że możesz porozmawiać ze Śniącym. Albo z kociołkiem. Kociołek szybciej odpowiada.
+DIA_Lester_CampInfo_HERB_05_03	Część sprzedajemy do Starego Obozu. Stamtąd biorą się też nowi bracia. Przychodzą po dokładkę i zostają na wieczność.
+DIA_Lester_CampInfo_HERB_05_04	Wielu przychodzi tylko dla ziela. Ale przynajmniej pracują. Powoli. Raz jeden zamiatał tak wolno, że go zamietli.
+DIA_Lester_GuideOffer_05_01	Mogę ci wszystko pokazać. Nie jest daleko. Nic nie jest daleko, jak się nie spieszysz.
+DIA_Lester_Hallo_05_01	Jestem Lester. Zajmuję się gośćmi. To znaczy siedzę, a oni przychodzą i to się liczy.
+DIA_Lester_Hallo_05_02	Masz szczęście, że nie zagadałeś do Baala Namiba. Do Guru się nie mówi. Można pomyśleć w jego stronę, ale cicho.
+DIA_Lester_HowProofWorthy_05_01	Trudno uwierzyć, ale Guru patrzą na każdy twój krok. Nawet jak mają zamknięte oczy. Zwłaszcza jak chrapią.
+DIA_Lester_HowProofWorthy_05_02	Jak uznają, że się nadajesz, sami się odezwą. Mnie Namib odezwał się nogą. Podstawił.
+DIA_Lester_HowProofWorthy_05_03	W obozie jest pełno okazji, żeby się przydać. Omijam je od dwóch lat, więc wiem dokładnie, gdzie są.
+DIA_Lester_Sakrileg_05_00	Odezwałeś się do Guru! Nie rób tak, to bluźnierstwo! Aż mi się spokój skończył. Jak mistrz będzie chciał, to sam zagada.
+DIA_Lester_Show_05_01	CZYŻBY? A CO CIĘ SKŁONIŁO DO TAK... do tak... DRASTYCZNYCH KROKÓW? Uff, pamiętałem.
+DIA_Lester_Show_05_03	I CO POWIEDZIAŁ? Bo do mnie ostatnio mówił, żebym oddał patelnię.
+DIA_Lester_Show_05_05	SZCZĘŚLIWY Z CIEBIE CZŁOWIEK! NIEWIELU TEGO DOŚWIADCZA! Większość musi dopłacić!
+DIA_Lester_ShowHallo_05_00	O! MIŁO CIĘ ZNÓW WIDZIEĆ! CO SŁYCHAĆ? Mów głośno, on udaje, że nie słucha.
+DIA_Lester_WannaJoin_05_01	O przyjęciu decyduje Cor Kalom. Nie bój się, on patrzy tak na każdego. Na rośliny też.
+DIA_Lester_WannaJoin_05_02	Ale słucha innych Guru, na przykład Baala Namiba. Namib to mój mistrz. Ścigałem się z nim raz... nie, to potem.
+DIA_Lester_WannaJoin_05_03	Najpierw pokaż, że jesteś godny. Wtedy Guru wyślą cię do Cor Kaloma. A on cię wyśle gdzie indziej. Tu się głównie wysyła.
+DIA_Lester_WannaTalkToMaster_05_01	Nie próbuj. Wszystko, co trzeba, powiem ci ja. A czego nie wiem, tego i tak nie potrzebujesz. Bez różnicy.
+DIA_Lester_WeitWeg_05_01	Trzeba wiedzieć, co on by chciał usłyszeć. To cała filozofia. Dosłownie, więcej nie ma.
+DIA_Lester_WeitWeg_05_03	Jak następnym razem staniemy koło niego, zagadaj do mnie. Nie do niego. Do mnie. Zapisz sobie, bo ja zapomnę.
+DIA_Lester_WeitWeg_05_04	Namib się martwi, bo dużo Nowicjuszy modli się do Śniącego, a na boku jeszcze do starych bogów. Tak na wszelki wypadek.
+DIA_Lester_WeitWeg_05_05	Powiesz, że wyrzekłeś się starych bogów i od teraz modlisz się tylko do Śniącego. Głośno, z uczuciem.
+DIA_Lester_WeitWeg_05_06	Ja zapytam, czemu, a ty powiesz, że miałeś wizję i Śniący cię wezwał. Wizje ma tu każdy, nikt nie sprawdza.
+DIA_Lester_WeitWeg_05_07	To go ruszy. Dasz radę? Ja bym nie dał, ale to przez tę połowę zdania, co mi zawsze ucieka.
+PC_Psionic_FOLLOWME_Info_05_01	O, to ty. Co tu robisz? Albo czekaj, co ja tu robię?
+DIA_Fingers_BecomeShadow_05_01	Zalana, mówisz. No i co z tego? Wszystko płynie, bracie. Teraz kopalnia też.
+SVM_5_GetThingsRight	Magowie? Wszyscy? A Milten? Uff. To już nie jest bez różnicy. Tego się nie da odkręcić.
+SVM_5_YeahWellDone	Najwyższy czas! Mam nawet uzbierane na spotkanie. Miałem. To było dwa skręty temu.
+Info_lester_DIEGOMILTEN_05_02	Zostanę tu i przejrzę stare księgi. Mają dobry papier. Do czytania, oczywiście.
+PC_Psionic_TIP_Info_05_02	Mistrz Y'Berion mawiał: uczeń przesuwa rzeczy rękami i nogami, a mistrz siłą ducha. Dlatego wysłał mnie po wodę.
+DIA_Fingers_Lehrer_Pickpocket2_05_03	Uważaj na siebie. Ja tu będę uważał na siebie.
+Info_Lester_EXIT_05_02	Niech Śniący ma cię w opiece! Albo ktoś, kto akurat nie śpi.
+PC_Psionic_BALKON_Info_05_01	Pójdę się rozejrzeć na górze. Tam jest taki dywan. Sprawdzę, czy wygodny.
+PC_Psionic_BROTHERHOOD_TODO_05_02	Koniecznie porozmawiaj z Y'Berionem Oświeconym. To twoja szansa, żeby na ciebie łaskawie spojrzał. Musi tylko otworzyć oko.
+PC_Psionic_BROTHERHOOD_TODO_05_04	W świątyni. Prawie z niej nie wychodzi. Zimno tam, kamień, ciemno. Mówi, że czuje się bliżej Śniącego. Ja się czuję bliżej kataru.
+PC_Psionic_CHANGE_Info_05_02	Wiesz, gdzie mnie szukać. Ja nie zawsze wiem, więc to dobrze, że chociaż ty.
+PC_Psionic_CHESTCLOSED_Info_05_02	Tamta skrzynia jest zamknięta. Gdzieś musi być klucz. Patrzyłem na nią długo i nie ustąpiła.
+PC_Psionic_CHESTCLOSED_Info_05_03	I jak, masz ten dokument? Taki stary papier, z pieczęcią. Nie zwijaj go.
+PC_Psionic_CHESTCLOSED_Info_05_05	A w bibliotece byłeś? Tam są papiery. Dużo papieru. Piękne miejsce.
+PC_Psionic_COMEAGAIN_Info_05_02	Dobrze. Idź pierwszy, ja będę cię osłaniał. Myślami.
+PC_Psionic_COMEBACK_Info_05_01	A ty dokąd? Jeszcze nie skończyliśmy! Chyba. Skończyliśmy? Nie. Nie skończyliśmy.
+PC_Psionic_COMEWITHME_Info_05_02	Niezły pomysł. Prowadź, a ja pójdę z tyłu i po wszystkim powiem, że wiedziałem.
+Info_Lester_EXIT_05_01	Chodźmy. Powoli.
+PC_Psionic_FINISH_Info_05_01	Obaj mamy to, po co przyszliśmy. Zostanę jeszcze, poczytam. Nigdzie mi się nie spieszy, a im się już w ogóle nie spieszy, bo to stare księgi.
+PC_Psionic_FOKUSPLACE_Info_05_01	Patrz, tam u góry. Miałeś rację z tym kamieniem ogniskującym. Wiedziałem. Cały czas wiedziałem.
+PC_Psionic_FOLLOWME_Info_05_03	Kamienie ogniskujące, mówisz. Odważny jesteś. Ja szukam papieru i już się boję.
+PC_Psionic_FOLLOWME_Info_05_05	Wysadzą Barierę? Jak zobaczę, to uwierzę. A jak zobaczę po trzecim, to jeszcze zapytam kogoś obok.
+PC_Psionic_FOLLOWME_Info_05_07	Siedzę i zastanawiam się, czy iść do tej fortecy w górach. Zastanawiam się od wczoraj. Albo od wtorku.
+PC_Psionic_FOLLOWME_Info_05_08	Jest tam jeden dokument, który chciałbym mieć. Ważny. Bardzo ważny papier. Tylko niebezpiecznie tam i pod górę.
+PC_Psionic_NORMAL_Info_05_02	Tego golema? Zagrałem z nim w kamień, papier i nożyce. On zawsze pokazuje kamień. No i Guru mnie paru sztuczek nauczyli.
+PC_Psionic_GUIDEFIRST_SMITH_Info_05_02	Chodź za mną! Tylko nie wyprzedzaj, bo zapomnę, że prowadzę.
+PC_Psionic_GUIDEFIRST_TEMPEL_Info_05_02	Chodź za mną! Świątynia nie ucieknie. Sprawdzałem, raz mi się zdawało.
+PC_Psionic_GUIDEFIRST_TARIN_Info_05_02	Chodź za mną! Nauczyciele są tam, gdzie ktoś macha mieczem i nikt nie leży.
+PC_Psionic_GUIDEFIRST_HERB_Info_05_02	Chodź za mną! Laboratorium poznasz po zapachu. Albo po tym, że Kalom na ciebie wrzeszczy.
+PC_Psionic_HERB_Info_05_01	Na górze drabiny jest laboratorium Cor Kaloma. Trzymaj się, bo kto spadnie, ten nie był umówiony. A tu na dole Fortuno, handluje zielem. Porządny człowiek.
+PC_Psionic_HERB_Info_05_02	Poczekam tu. Tylko nie siedź długo, bo wrócę do Baala Namiba. Albo zasnę. Zależy, co będzie bliżej.
+PC_Psionic_IAMHURT_Info_05_02	Masz, to napój leczniczy. Chyba. Pachnie leczniczo.
+PC_Psionic_LEAVE_Info_05_01	Zostanę jeszcze i poszukam tego papieru. Ty biegaj, ja poszukam na siedząco.
+PC_Psionic_SEND_Info_05_00	Dobrze, że cię widzę. Mam dla ciebie wiadomość. Czekaj. Mam. Mam ją gdzieś... Jest!
+PC_Psionic_SEND_Info_05_02	Nasze Bractwo szykuje wielkie wydarzenie. Ale takie wielkie, że nawet zamietli.
+PC_Psionic_SEND_Info_05_04	Guru chcą pogadać ze Śniącym, wszyscy naraz. Tylko potrzebują czegoś, co im połączy umysły. Skręt nie wystarczył, próbowali.
+PC_Psionic_SEND_Info_05_06	Szukają takiego magicznego kamienia. Ogniskującego. Nie do ogniska, już pytałem.
+PC_Psionic_SMITH_Info_05_01	To kuźnia. Rozejrzyj się. Czekam jakąś godzinę, potem szukaj mnie przy wejściu do obozu. Godzina to jeden skręt i kawałek.
+PC_Psionic_SOON_Info_05_02	Gdybyś nie pytał, to byśmy byli dawno. A tak zatrzymałem się, żeby odpowiedzieć, i nie pamiętam, w którą stronę.
+PC_Psionic_STORY_Info_05_02	Dawno temu w tej fortecy mieszkał władca tych ziem. Miał kopalnię, okolicę, wszystko. I nerwy pewnie też miał.
+PC_Psionic_STORY_Info_05_03	I miał dokument, że to jest jego. Prawdziwy akt własności. Ja go chcę znaleźć. Najpierw szukałem bibułki, ale to jest lepsze.
+PC_Psionic_STORY_Info_05_05	Wiem, pod Barierą to nic niewarte. Ale kiedyś ktoś ją zdejmie i wtedy ta kartka to spokojne życie do końca dni. Widzisz, ja planuję. Tylko powoli.
+PC_Psionic_TEMPEL_Info_05_01	Oto świątynia. Poczekam. A jakby ci zeszło, to będę przy wejściu do obozu. Nie wchodź głośno, oni tam mają ciszę na etacie.
+PC_Psionic_TRAIN_Info_05_01	Tam znajdziesz Baala Cadara, uczy Nowicjuszy. Poznasz go, bo jest łysy. Wszyscy są łysi. To nie pomogłem.
+PC_Psionic_TRAIN_Info_05_02	Nad nami ćwiczą Strażnicy Świątynni. Ja poczekam na dole, albo u Baala Namiba przy wejściu. Na górę nie idę, tam się pocą.
+PC_Psionic_URKUNDE_Info_05_02	Masz go! Wiedziałem! Weź te zwoje, w podzięce. Z nimi dostaniesz się do kamienia, tylko czytaj po kolei, bo ja raz przeczytałem od końca.
+PC_Psionic_URKUNDE_Info_05_03	Czekam przy platformie. Bez pośpiechu. Mnie się tu podoba, wiatr wieje w dobrą stronę.
+DIA_Lester_CampInfo_05_01#2	O obozie? Mogę mówić długo. Zacznę od początku, jak go znajdę. O czym to było?
+DIA_Fingers_BecomeShadow_05_01#2	Zalało ją? No widzisz. Człowiek kopie, kopie, a potem i tak przychodzi woda. To jest głębokie. Kopalnia też.
+Info_Lester_EXIT_05_02#2	Idź w pokoju, bracie. Albo nie w pokoju, jak wolisz na dworze.
+PC_Psionic_CHANGE_Info_05_02#2	Jakbyś mnie szukał, to patrz, gdzie dymi. Pod dymem jestem ja.
+Info_Lester_EXIT_05_01#2	Idziemy. Ja już idę. A nie, to ty idziesz.
+PC_Psionic_SOON_Info_05_02#2	Już prawie jesteśmy. Chyba że to było wczoraj. Idź, idę.
+PC_Psionic_TRAIN_Info_05_01#2	Tamten to Baal Cadar, od magii dla Nowicjuszy. Nie rozmawiaj z nim, on ma ciszę. Taką stałą.

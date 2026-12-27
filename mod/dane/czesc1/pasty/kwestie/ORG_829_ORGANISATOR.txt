@@ -1,0 +1,8 @@
+# Strażnik bramy (ORG_829_ORGANISATOR)
+Info_ORG_829_Hello_06_01	Nieźle, ale nie mam już nic do palenia. Czyli źle.
+Info_ORG_829_OfferJoint_06_01	Jasne! A ty co, handlarz z obozu Sekty? Najlepszy człowiek dzisiaj!
+Info_ORG_829_OfferJoint_No_Joint_06_00	Hej, koleś! Nie rób mnie w konia! Bardzo tego nie lubię! Już czułem zapach!
+Info_ORG_829_PERM_06_01	Najlepiej sam idź i zobacz.
+Info_ORG_829_SpecialInfo_06_01	Jasne! Jak dojdziesz do obozu, idź do Gorna. Wprawdzie jest Najemnikiem u Magów, ale to swój chłop. Kiedyś był jednym z nas. Nie rozmawiaj z nim o mięsie, bo zostaniesz do rana.
+Info_ORG_829_SpecialInfo_06_03	No, Szkodnikiem, rzecz jasna. Postrachem Magnatów! Postrachem spiżarni!
+Info_ORG_829_PERM_06_01#2	Idź, popatrz sam. Ja opowiadam gorzej, niż to wygląda.

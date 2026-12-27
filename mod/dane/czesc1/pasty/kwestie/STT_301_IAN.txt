@@ -1,0 +1,30 @@
+# Ian (STT_301_IAN)
+STT_301_IAN_AFTERALL_Info_13_02	No to nareszcie będzie spokój! Ha, ha, ha! Słyszysz, jaka cisza? Zaraz się coś zawali.
+STT_301_IAN_AFTERALL_Info_13_03	Bez obrazy. Dobra robota, chłopcze. Aż mi ręka przestała drżeć.
+STT_301_IAN_AFTERALL_Info_13_04	Masz skrzynkę piwa. Zasłużyłeś. Zabierz szybko, zanim oni ją zobaczą.
+STT_301_IAN_Exit_Info_13_02	Nie rób kłopotów. Mam własne, ułożone alfabetycznie.
+STT_301_IAN_GEAR_RUN_Info_13_02	Nie mam pojęcia! Jestem tak samo bezradny jak ty! Tylko dłużej!
+STT_301_IAN_GEAR_RUN_Info_13_03	W jednym z bocznych szybów stoi zepsuta młocarnia. Może tam coś będzie. Też jej kiedyś ufałem.
+STT_301_IAN_GEAR_SUC_Info_13_02	Dobra robota! Powinno działać. Do wieczora. No, twoja sprawa. Szukasz gniazda pełzaczy... Hmmm...
+STT_301_IAN_GEAR_SUC_Info_13_03	Znajdź Asghana i powiedz, żeby otworzył ci drzwi. Rozejrzysz się po zamkniętych korytarzach. Zamknęliśmy je nie bez powodu.
+STT_301_IAN_GEAR_SUC_Info_13_04	Powiedz mu "Wszystko będzie w porządku". Pozna, że to ode mnie. Nikt inny już tu tego nie mówi.
+STT_301_IAN_GETLIST_Info_13_02	W porządku, jest lista. Powiedz im, żeby się pospieszyli z dostawami! Trzeci raz proszę o brzytwę, przysyłają cebulę!
+STT_301_IAN_GOMEZ_Info_13_02	Kopalnia należy do Starego Obozu, jasne. Ale pod ziemią szef jest jeden, ja! I każdy dzień tego żałuję!
+STT_301_IAN_GOTOASGHAN_Info_13_02	Mówiłem już, idź do Asghana! To dowódca strażników, siedzi gdzieś na najniższym poziomie. Tam, gdzie jest najgorzej.
+STT_301_IAN_HI_Info_13_02	Tak, to ja. A to moja kopalnia, więc nie rób głupstw. Limit głupstw na dziś wybrał Aleph.
+STT_301_IAN_MAGIC_Info_13_02	Przy przetapianiu ruda traci magię. W hutach Nordmaru znają sposób, żeby nie traciła. U nas znają sposób, żeby zniknęła z worka.
+STT_301_IAN_MAGIC_Info_13_03	Ale nawet bez magii broń z naszej rudy jest mocniejsza i rani głębiej niż zwykła.
+STT_301_IAN_MINE_Info_13_02	Chcesz się rozejrzeć, to uważaj. W jaskiniach siedzą pełzacze. Trzymaj się głównego szybu i belek, które jeszcze stoją.
+STT_301_IAN_MINE_Info_13_03	I daj spokój Strażnikom Świątynnym. Większość czasu stoją i patrzą w ścianę, ale przy pełzaczach lepszych nie znajdziesz.
+STT_301_IAN_MINE_Info_13_05	Mam mnóstwo roboty. I nie zaczepiaj mi ludzi! Jak jeden przestaje kopać, to reszta uważa to za święto!
+STT_301_IAN_MORE_Info_13_02	Tak, nasza ruda jest magiczna. Broń z niej się nie psuje, a miecze i topory są ostrzejsze niż stalowe. Jedyna rzecz tutaj, która się nie psuje.
+STT_301_IAN_MORE_Info_13_03	Armia z taką bronią ma w bitwie wielką przewagę. My mamy kilofy. I Alepha.
+STT_301_IAN_NEST_Info_13_02	Gniazdo? Założę się, że jest ich tu z tuzin. Dziękuję, że poruszyłeś temat.
+STT_301_IAN_NEST_Info_13_04	Nie teraz! Parę godzin temu stanęła młocarnia! Koło zębate poszło w drzazgi!
+STT_301_IAN_NEST_Info_13_05	I skąd ja wezmę nowe? Z cebuli wystrugam?
+STT_301_IAN_NEST_Info_13_06	Przynieś mi koło zębate, to zajmę się twoim problemem. Ustaw się w kolejce, za młocarnią.
+STT_301_IAN_NOTENOUGH_Info_13_02	Co? Tylko tyle jaj? A zresztą... Twardy jesteś. Byłem taki. Pierwszego dnia.
+STT_301_IAN_ORE_Info_13_02	Kopiemy dzień i noc. Wychodzi dwieście worków na miesiąc i jeszcze ze dwadzieścia od razu do przetopienia. Snu wychodzi zero.
+STT_301_IAN_ORE_Info_13_03	Z tego, co wysyłamy królowi, można uzbroić niezłą armię. A mnie nie stać na nową młocarnię.
+STT_301_IAN_WANTLIST_Info_13_02	Każdy może tak powiedzieć. Spadaj, bo mam dziś ostrą brzytwę i mało cierpliwości.
+STT_301_IAN_Exit_Info_13_02#2	Bez awantur. Dziś awantury nie mam w rejestrze.

@@ -1,0 +1,16 @@
+SVM_14_SMALLTALK01	Zabił kretoszczura i cieszył się, jakby to był smok.
+SVM_14_SMALLTALK02	Rzucił się z toporem na beczkę. Beczka była pusta, a on taki dumny.
+SVM_14_SMALLTALK03	Wziął dwie roboty naraz i dla jednego niósł ziele, a dla drugiego łapał złodzieja ziela.
+SVM_14_SMALLTALK04	Bezi wygrał walkę, bo tamten się potknął o poprzedniego.
+SVM_14_SMALLTALK05	Bezi mówi, że każdy ma jakieś zadanie. Na Innosa, ja mam tylko plecy.
+SVM_14_SMALLTALK06	Snaf mówi, że Bezi przyniósł mu robaki. Snaf mówi, że świeże.
+SVM_14_SMALLTALK07	Każdy mu przerywa, jak chce się przedstawić. Ja też przerwałem.
+SVM_14_SMALLTALK08	Zebrał mi wszystkie rzepy z ogródka. Na moich oczach.
+SVM_14_SMALLTALK09	Uderzył mnie, a potem przeprosił i zniknął. A potem stał tam, gdzie wcześniej, i mówił, że nic nie było.
+SVM_14_SMALLTALK10	Zostawił w lesie górę mieczy, bo mu było ciężko. Wrócił po nie sześć razy.
+SVM_14_SMALLTALK11	Bezi uczy się wszystkiego. Wczoraj umiał tylko umierać, a dziś już otwiera zamki.
+SVM_14_SMALLTALK12	Założył pancerz Strażnika i chodził dumny. Potem spotkał Strażnika.
+SVM_14_SMALLTALK13	Wrzucili go do wody za Barierą, a on wstał i zaczął pytać o drogę.
+SVM_14_SMALLTALK14	Podobno zna każdego z imienia. Mnie nazwał Kopacz.
+SVM_14_SMALLTALK15	Bezi biegał wokół zamku i liczył kroki. Doszedł do trzech i zaczął od nowa.
+SVM_14_SMALLTALK16	Diego mówi, że będą z niego ludzie. Tylko nie mówi, ilu.

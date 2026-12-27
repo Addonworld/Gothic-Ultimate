@@ -1,0 +1,19 @@
+# Nefarius (KDW_603_NEFARIUS)
+Info_Nefarius_Hallo_04_01	Nefarius. Mag Kręgu Wody. Stoję tu, gdzie Saturas nie rzuca.
+Info_Nefarius_NowReady_04_01	Najpierw zostań Najemnikiem, potem zobaczymy... U nas zawsze jest najpierw i potem.
+Info_Nefarius_NowReady_04_02	Widzę, że zostałeś Najemnikiem. Dobrze, bardzo dobrze!
+Info_Nefarius_NowReady_04_03	Teraz czekaj cierpliwie na swoją szansę... My czekamy od lat i proszę, jaka góra urosła.
+Info_Nefarius_OCNews_04_00	Są jakieś wieści od naszych przyjaciół ze Starego Obozu?
+Info_Nefarius_OCNews_04_02	Nie! Durny barbarzyńca! Ostrzegałem Corristo, że Gomezowi nie wolno ufać! Musisz to powiedzieć Saturasowi!
+Info_Nefarius_OCNews_04_03	Zaczekaj!
+Info_Nefarius_OCNews_04_04	Naraziłeś się dla nas na wielkie niebezpieczeństwo.
+Info_Nefarius_OCNews_04_05	Myślę, że jesteś już godzien nosić szatę Maga Wody.
+Info_Nefarius_OCNews_04_06	A teraz biegnij do Saturasa! Nie trać czasu!
+Info_Nefarius_WannaMage_04_01	Nie tak szybko, chłopcze! Woda płynie, nie biega!
+Info_Nefarius_WannaMage_04_02	Byle kogo nie przyjmujemy. Najpierw zrób coś niezwykłego. Wybuch się nie liczy, wybuchy mamy swoje.
+Info_Nefarius_WannaMage_04_03	Potem jest okres próbny. Damarok... Nieważne. Tamci mają Damaroka.
+Info_Nefarius_WannaMage_04_04	Jeśli mówisz o tym poważnie, zostań najpierw Najemnikiem. Tak pokażesz, ile jesteś wart.
+Info_Nefarius_WannaMage_04_05	Kto wie, może kiedyś nas przekonasz... Nawet Saturasa. Kiedyś się zgodził na krzesło.
+Info_Nefarius_WoSaturas_04_01	Szukaj za tą wielką okrągłą bramą. Idź za głosem. Będzie mówił, że wszystko pod kontrolą.
+Info_Nefarius_NowReady_04_01#2	Zostań Najemnikiem, wtedy porozmawiamy. Takie mamy zasady, a zasady to jedyne, co tu nie przecieka.
+Info_Nefarius_NowReady_04_03#2	Czekaj na swoją kolej. Cierpliwość to woda, która jeszcze nie wie, że jest wodospadem.

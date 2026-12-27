@@ -1,0 +1,3 @@
+# Strażnik (GRD_245_GARDIST)
+DIA_GRD_245_Hello_13_01	Siedziba Magnatów. Chcesz wejść, to się zachowuj! Wycierasz buty, nie dotykasz skrzyń, śmiejesz się, kiedy Gomez.
+DIA_GRD_245_Hello_13_01#2	Tu mieszkają Magnaci. Mów cicho, chodź prosto i nie oblizuj się na szynkę.

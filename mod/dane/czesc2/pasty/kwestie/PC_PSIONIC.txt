@@ -1,0 +1,91 @@
+# Lester (PC_PSIONIC)
+DIA_Addon_Lester_PASSAGEPLANTSSUCCESS_13_01	Widzisz? Moja rada zadziałała. Zdarza się. Średnio raz na sto skrętów.
+DIA_Addon_Lester_STADT_13_01	Khorinis? Miasto. Ma port. Jedno i drugie stoi w miejscu. Bez różnicy.
+DIA_Addon_Lester_STADT_13_02	A czemu pytasz? Albo nie mów, zaraz i tak zapomnę.
+DIA_Addon_Lester_STADT_13_04	Do paladynów? Ty? Hm. Ciebie nie wpuszczą nawet przez bramę, a co dopiero do kogoś, kto się myje.
+DIA_Addon_Lester_Vorschlag_13_01	Mam sposób. Dawno temu... albo zaraz... pracowałem u starego alchemika. Constantino się nazywał. Chyba że to ja się tak nazywałem.
+DIA_Addon_Lester_Vorschlag_13_02	Załatwił sobie w mieście, że strażnicy wpuszczają każdego, kto niesie mu rzadkie zioła. Piękne prawo. Płakałem, jak je usłyszałem.
+DIA_Addon_Lester_Vorschlag_13_03	Więc nazbieraj zielska i powiedz, że to dla Constantina. Ja całe życie noszę zielsko i nikt się nigdy nie zdziwił.
+DIA_Addon_Lester_Vorschlag_13_04	Tylko nie bierz, co popadnie. Strażnicy mądrzy nie są, na alchemii się nie znają, ale bukiet od chwastów odróżnią.
+DIA_Addon_Lester_Vorschlag_13_05	Ma wyglądać porządnie. Jak dla kogoś. Inaczej cię nie wpuszczą.
+DIA_Addon_Lester_Vorschlag_13_06	Dziesięć sztuk jednej rośliny wystarczy. Dziesięć. Ja zawsze przynosiłem sześć i mówiłem, że to przez wilki.
+DIA_Lester_BACKINTOWN_13_00	O, jesteś. Idź od razu do Xardasa. Mamy problem. Miałem go zapamiętać i proszę, zapamiętałem.
+DIA_Lester_BACKINTOWN_13_02	Jak ostatnio tu byłeś, było spokojnie. Potem mrugnąłem i zrobiło się piekło.
+DIA_Lester_BACKINTOWN_13_03	Pogadaj z Xardasem. Czeka na ciebie. On nie mówi, że bez różnicy, więc to poważne.
+DIA_Lester_BACKINTOWN_13_04	Dał mi dla ciebie runę. Szybciej do niego trafisz. Nie sprawdzałem jej. To znaczy sprawdzałem, i dlatego nie mam brwi. Spotkamy się na miejscu.
+DIA_Lester_DI_Hello_13_01	Mario zwiał ze statku, kiedy napadli nas orkowie. Patrzyłem na niego. Na niego jednego, bo reszta się za szybko ruszała.
+DIA_Lester_DI_Hello_13_02	Przeszedł przez cały szereg orków, a oni nic. Nikt go nie zatrzymał. Ja tak wchodziłem do Bractwa.
+DIA_Lester_DI_Hello_13_03	Od początku mi się nie podobał. To szpieg. Ja mało wiem, ale to akurat wiem.
+DIA_Lester_DI_Hello_13_04	Ten Mario jest jakiś dziwny. A ja mieszkałem z guru, który podstawiał ludziom nogi, więc mam porównanie. Coś od niego bije. Zimno.
+DIA_Lester_DI_Hello_13_05	Uważaj na siebie, przyjacielu. Ja będę cię osłaniał. Myślami.
+DIA_Lester_DI_Hello_13_06	Nie teraz. Później. Teraz właśnie jest mi dobrze.
+DIA_Lester_DI_MarioArsch_13_01	A widzisz? Bystry nie jestem. Ale siedzę cicho i patrzę, a wtedy ludzie sami wyłażą na wierzch.
+DIA_Lester_DI_MarioArsch_13_02	Na drugi raz lepiej dobieraj ludzi. Weź kogoś, kto wygląda jak ja. Tacy nie zdradzają, bo zapominają komu.
+DIA_Lester_Hello_13_00	To ty? Naprawdę ty? Czekaj, dotknę. No. Tym razem prawdziwy. Człowieku, jak dobrze!
+DIA_Lester_Hello_KnowFourFriends_13_01	O ile pamiętam, wszyscy trzej przeżyli, jak Bariera spadła. O ile pamiętam.
+DIA_Lester_Hello_KnowFourFriends_13_02	Gdzie są teraz, nie wiem. Pewnie dalej w Górniczej Dolinie. Diego stoi, Milten stoi przy drzwiach, Gorn drzwi wyjmuje.
+DIA_Lester_Hello_KnowFourFriends_13_03	Jak ich spotkasz, powiedz, że żyję. I daj mi znać, bo sam nie zawsze jestem pewien.
+DIA_Lester_Hello_Lester_13_01	Długa historia. Bariera spadła, a ja chodziłem. Najpierw w kółko. Potem w większe kółko.
+DIA_Lester_Hello_Lester_13_02	Potem przez las, parę dni albo tydzień, albo sześć skrętów. I trafiłem na tę kotlinkę. Miękko tu.
+DIA_Lester_Hello_Lester_13_03	Diego, Milten i Gorn chyba zostali w Dolinie. Mówię „chyba”, bo widziałem ich wczoraj na drzewie.
+DIA_Lester_Hello_WhoFourFriends_13_01	Ty nic nie pamiętasz? Kamienie, troll, kopiec rudy magów wody? Moja patelnia? Patelni też nie?! Przecież to ty ją zabiłeś.
+DIA_Lester_Hello_WhoFourFriends_13_03	Przypomni ci się. Mnie się połowa przypomniała, a druga połowa niech zostanie, gdzie jest.
+DIA_Lester_Hello_YouKnowMe_13_01	Halo. Jest tam ktoś? Szedłem za tobą po ten twój kamień! Dobrze, ty szedłeś przodem. Ale ja byłem tuż za tobą. Myślami.
+DIA_Lester_Hello_YouKnowMe_13_02	Jesteś mi winny patelnię. Tyle mógłbyś pamiętać.
+DIA_Lester_Hello_YouKnowMe_13_03	Diega chociaż pamiętasz? Miltena? Gorna? Kotlinę, skręty, ryżówkę?
+DIA_Lester_KnowWhereEnemy_13_01	Wiesz, mam przeczucie, że powinienem iść z tobą. Zwykle mam przeczucie, żeby usiąść. To jest nowe.
+DIA_Lester_KnowWhereEnemy_13_03	Trudno wytłumaczyć. Jakby odpowiedzi na moje pytania były tam, gdzie ty idziesz. Pytań też nie pamiętam, ale będę wiedział, że to te.
+DIA_Lester_KnowWhereEnemy_13_05	Może i tak... Człowiek jest jak skręt. Krótki, a jak się dobrze zastanowić... Nie wiem. Zgubiłem.
+DIA_Lester_KnowWhereEnemy_13_06	Wiesz, co robić. Idź i pokaż Złu, gdzie jego miejsce. O mnie się nie martw, ja się nie ruszam.
+DIA_Lester_KnowWhereEnemy_13_07	Ja tam nic nie znaczę. I wiesz, jaki to jest spokój?
+DIA_Lester_KnowWhereEnemy_No_13_01	Rozumiem. Pewnie bym się i tak nie przydał. Raz obudziłem węża kaczką.
+DIA_Lester_KnowWhereEnemy_No_13_02	Bierz, kogo chcesz. Byle takich, którym możesz zostawić śniadanie i wrócić.
+DIA_Lester_KnowWhereEnemy_No_13_03	Uważaj na siebie. Czasem nawet patrz pod nogi, Namib gdzieś tu może być.
+DIA_Lester_KnowWhereEnemy_Yes_13_02	To szybko. Mamy mało czasu. Tak mówię, chociaż nigdy nie wiedziałem, ile to jest.
+DIA_Lester_LeaveMyShip_13_01	Rozumiem. Na twoim miejscu też bym mnie nie wziął. Na moim zresztą też.
+DIA_Lester_LeaveMyShip_13_02	Jak będę potrzebny, wiesz, gdzie siedzę. Ja się dowiem od ciebie.
+DIA_Lester_PERM3_13_01	Bo się kiepsko czuję. Nie śpię, nie jem, głowa mi pęka. I to nie po zielu. Po zielu pęka ładniej.
+DIA_Lester_PERM3_13_02	A jak przychodzą te czarne kaptury, robi się gorzej. Jakby ktoś mi mówił w środku, a ja go kiedyś znałem.
+DIA_Lester_PERM3_13_04	Wiesz? Hm. Chyba wolę nie. Dotąd niewiedza mi służyła.
+DIA_Lester_PERM3_13_06	Mówi? Nie... Poczekaj. Nie mów mi, że to są...
+DIA_Lester_PERM3_13_09	Bałem się tego. Znałem ich. Przychodziłem dla darmowego ziela, a oni przychodzili naprawdę. Czy to znaczy, że ON wrócił? Śniący tu jest?
+DIA_Lester_PERM3_13_11	Nie podoba mi się to. Ale masz rację. Kapturów było dużo, a pod każdym ktoś, kto kiedyś pożyczył mi ognia. Przepraszam. Muszę usiąść.
+DIA_Lester_PERM3_13_12	Głowa dalej boli. Ale to się w końcu jakoś rozwiąże.
+DIA_Lester_PERM3_13_13	Tak albo inaczej. Pierwszy raz nie powiem, że bez różnicy.
+DIA_Lester_PERM3_13_14	Nie do wytrzymania. A do tego napadają mnie jaszczurki, które chodzą prosto. Najpierw myślałem, że to moje. Ale one biją.
+DIA_Lester_PERM3_13_15	Boli bez przerwy. Szykuje się coś dużego. Kiedyś jak mnie bolało, padał deszcz. To nie będzie deszcz.
+DIA_Lester_PERM3_13_16	Muszę odpocząć. Od siedzenia też się człowiek męczy.
+DIA_Lester_Perm_13_01	Tą drogą w dół jest farma, a za farmą miasto. Jak wejdziesz do wody, to za daleko.
+DIA_Lester_Perm_13_02	Tylko ostrożnie. Są tu gorsze rzeczy niż wilki i szczury. Gobliny, bandyci. Z goblinem da się pogadać. Bandyta nie umie.
+DIA_Lester_ReturnToColony_13_01	Nie wiem. Tydzień? Czas tu leci dziwnie. I jeszcze coś. Tylko się nie śmiej.
+DIA_Lester_ReturnToColony_13_02	Przyszedłem wieczorem, patrzę na górę, a tam parę drzew. Zwykłych. Policzyłem, bo co miałem robić.
+DIA_Lester_ReturnToColony_13_03	Rano wstaję, a tam wieża! CAŁA WIEŻA! Od tego dnia nie palę przed snem i nie ruszam się stąd na krok.
+DIA_Lester_ReturnToColony_13_05	Xardas? Ten od demonów? To jego? Czyli wieża jest naprawdę. Nie wiem, czy mi ulżyło.
+DIA_Lester_SEND_XARDAS_13_01	To mi się nie przywidziało? Naprawdę widziałem...
+DIA_Lester_SEND_XARDAS_13_03	Znowu siedzisz po uszy w czymś wielkim, co? Ty nawet po wodę nie umiesz iść, żeby świat się nie zawalił.
+DIA_Lester_SEND_XARDAS_13_05	Dobrze. Jak to ważne, pójdę do niego. Tylko nie teraz. Teraz właśnie nie idę.
+DIA_Lester_SEND_XARDAS_13_06	Muszę odpocząć. Uciekałem z Kolonii, a ja nie jestem stworzony do uciekania. Milten by mi pokazał.
+DIA_Lester_SEND_XARDAS_13_07	Masz tę swoją minę. Znowu coś kombinujesz. Spotkamy się u Xardasa. Bez pośpiechu, on ma wieżę, nie ucieknie.
+DIA_Lester_Sleep_13_01	Bardzo. Opowiedziałem Xardasowi wszystko, co wiem. Trwało to chwilę i długo milczał. Teraz się zdrzemnę. Dzień wystarczy...
+DIA_Lester_Sleep_13_02	No... dwa. Trzy, jak nikt nie będzie smażył.
+DIA_Lester_StillNeedYou_13_01	Wiedziałem! Jak za dawnych czasów! Tylko teraz weź własną patelnię.
+DIA_Lester_StillNeedYou_13_02	Niech siły zła się boją. Idziemy MY! To znaczy ty przodem, a ja zaraz za tobą. Myślami i trochę nogami.
+DIA_Lester_StillNeedYou_13_03	Nie. Jednak zostanę. Powodzenia. Ktoś musi pilnować, żeby wieża nie zniknęła z powrotem.
+DIA_Lester_WhatHappened_13_01	Śniący padł i całe Bractwo oszalało. Wszyscy naraz. Pół życia pytali go, co robić, a on im nagle przestał odpowiadać.
+DIA_Lester_WhatHappened_13_02	Biegali po bagnie i szukali kogoś, kto powie im, co dalej. Mnie też pytali. MNIE. Tak źle było.
+DIA_Lester_WhatHappened_13_04	Ja też oberwałem. Koszmary, zwidy, głosy. Ale ja zwidy miałem wcześniej, więc szybciej wróciłem. I w nogi.
+DIA_Lester_WhatHappened_13_05	Raz widziałem wielki cień. Spadł na ludzi, którzy uciekali, i zrobiła się chmura ognia. Cicho było. Potem już cicho.
+DIA_Lester_WhatHappened_13_06	Pomyślałem, że to smok. Potem pomyślałem, że muszę zmienić dostawcę.
+DIA_Lester_WhatHappened_13_08	Nie! Wziąłem nogi za pas! Pierwszy raz w życiu się spieszyłem i nie polecam.
+DIA_Lester_XARDASWEG_13_01	Nie ma go. Poszedł sobie, a na straży zostawił demony. Jeden zapytał, czy jestem umówiony.
+DIA_Lester_XARDASWEG_13_02	Chyba nie chce, żeby mu ktoś łaził po wieży. Ja nie łażę. Ja siedzę.
+DIA_Lester_XARDASWEG_13_04	Nie powiedział. Dał mi tylko ten list dla ciebie.
+DIA_Lester_XARDASWEG_13_05	Przepraszam. Przeczytałem go. Myślałem, że to bibułki.
+DIA_Lester_XARDASWEG_13_07	I nic. Ani słowa nie zrozumiałem. Dwa razy obróciłem do góry nogami i dalej nic. Jedno wiem: szybko go nie zobaczymy.
+DIA_Lester_XARDASWEG_13_08	Myślę, że zrobiło się dla niego za gorąco i zwiał. A jak ktoś, kto trzyma demony w przedpokoju, mówi, że za gorąco...
+DIA_PC_Lester_DI_UndeadDragonDead_13_01	Nie boli! Głowa mnie nie boli! Cicho jest! Słyszysz? No właśnie nic!
+DIA_PC_Lester_DI_UndeadDragonDead_13_02	Co ty zrobiłeś?
+DIA_PC_Lester_DI_UndeadDragonDead_13_04	To musiało być coś wielkiego. Tak wielkiego, że aż ja poczułem. Co to było?
+DIA_PC_Lester_DI_UndeadDragonDead_13_07	Tak. Wiara czyni cuda. Ich zaprowadziła aż tutaj. Szkoda, że nikt im nie powiedział, za kim idą. Ja też wtedy nie dosłuchałem.
+DIA_PC_Lester_DI_UndeadDragonDead_13_08	Dużo czasu minie, zanim dojdę do siebie. Ale raz już szedłem w kółko i doszedłem.
+DIA_PC_Lester_DI_UndeadDragonDead_13_09	Oby to się nigdy nie powtórzyło. A teraz przepraszam. Na całym świecie nie ma tyle ziela, ile ja mam dziś do wypalenia. Zaczynam od lewej.

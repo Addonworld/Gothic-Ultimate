@@ -1,0 +1,44 @@
+INFO_NOV_3_EINERVONEUCHWERDEN_03_01	To łatwe. Otwórz się. Szerzej. O, już widać poprawę.
+INFO_NOV_3_EINERVONEUCHWERDEN_03_01#2	Trzeba się tylko otworzyć, bracie. Jak małż. Śniący lubi małże.
+INFO_NOV_3_EINERVONEUCHWERDEN_03_02	Idź do Guru, oni wskażą ci drogę. Czasem wskazują dwie i wtedy się czeka.
+INFO_NOV_3_EINERVONEUCHWERDEN_03_02#2	Pogadaj z Guru. Znają drogę. Prawie nią nie chodzą, ale znają.
+INFO_NOV_3_WICHTIGEPERSONEN_03_01	Y'Berion! Chwała Śniącemu! Przyprowadził nas na to piękne bagno. Buty zostały po drodze.
+INFO_NOV_3_WICHTIGEPERSONEN_03_01#2	Oczywiście Y'Berion! On jeden widział we śnie bagno i pomyślał: tak, tutaj.
+INFO_NOV_3_WICHTIGEPERSONEN_03_02	Wszystko powstało z jego wizji. Kładki też. Dlatego jedna kończy się nagle.
+INFO_NOV_3_WICHTIGEPERSONEN_03_02#2	Co widzisz, to on wyśnił. Komary dośniły się same.
+INFO_NOV_3_DASLAGER_03_01	Hmm... Fortuno! Codziennie rozdaje braciom darmowe ziele. Najlepszy zabytek w całym obozie.
+INFO_NOV_3_DASLAGER_03_01#2	Zobacz Fortuno. Daje ziele za darmo. Ludzie przyszli do niego raz i zostali na wiarę.
+INFO_NOV_3_DASLAGER_03_02	Siedzi pod laboratorium Cor Kaloma. Idź za zapachem, aż przestaniesz pamiętać, dokąd idziesz.
+INFO_NOV_3_DASLAGER_03_02#2	Pod pracownią Cor Kaloma go znajdziesz. Kalom na górze krzyczy, Fortuno na dole się uśmiecha.
+INFO_NOV_3_DIELAGE_03_01	Cudownie... Bosko... O co pytałeś?
+INFO_NOV_3_DIELAGE_03_01#2	Pięknie, bracie... wszystko jest takie... zielone...
+INFO_VLK_3_EINERVONEUCHWERDEN_03_01	Ja jestem tylko Kopacz. Moje zdanie liczy się pod ziemią, i to po ciemku. Idź do Strażników albo Cieni.
+INFO_VLK_3_EINERVONEUCHWERDEN_03_01#2	Co ja tam wiem, kopię i tyle. Zapytaj Cieni albo Strażników, oni mają czas na posiadanie zdania.
+INFO_VLK_3_WICHTIGEPERSONEN_03_01	Rządzi Gomez, ale on siedzi w zamku. My mamy jego Strażników i ani trochę nie prosiliśmy.
+INFO_VLK_3_WICHTIGEPERSONEN_03_01#2	Gomez, tam w zamku. Nigdy go z bliska nie widziałem, za to Strażników widzę aż za dobrze, zwłaszcza od dołu.
+INFO_VLK_3_WICHTIGEPERSONEN_03_02	Trzymaj się od nich z daleka. Wejdziesz im w drogę, a oni cię z tej drogi zamiotą.
+INFO_VLK_3_WICHTIGEPERSONEN_03_02#2	Najlepiej ich omijać. Mnie to weszło w krew, chodzę już tylko bokiem.
+INFO_VLK_3_DASLAGER_03_01	Lubisz hazard, to wieczorem na arenę. Lubisz zakupy, to na targ. Nie lubisz rudy, to w oba miejsca.
+INFO_VLK_3_DASLAGER_03_01#2	Arena wieczorem, targ przez cały dzień. Ja byłem raz na obu i teraz nie mam czym zapłacić za trzeci.
+INFO_VLK_3_DASLAGER_03_02	Mają tam prawie wszystko. Po mapę idź do Grahama, mieszka prawie naprzeciw bramy zamkowej. Sam nie wychodzi, ale drogę zna.
+INFO_VLK_3_DASLAGER_03_02#2	Na targu znajdziesz, co chcesz. Mapę sprzeda ci Graham z chaty naprzeciwko bramy zamku. Północ jest u niego zwykle na górze.
+INFO_VLK_3_DIELAGE_03_01	Pożyjesz, to się dowiesz. Miej oczy otwarte, a nocą otwórz trzecie.
+INFO_VLK_3_DIELAGE_03_01#2	Sam zobaczysz. W nocy pilnuj się podwójnie, bo kieszeń śpi mocniej niż właściciel.
+INFO_VLK_3_DIELAGE_03_02	Nie spałem porządnie od kilku dni. Kto tu nie śpi, tego pytają, czy nie chce drugiej zmiany.
+INFO_VLK_3_DIELAGE_03_02#2	Oczy mi się kleją. A zamknę je na chwilę, to ktoś mi wciśnie kilof w rękę.
+SVM_3_SMALLTALK01	Chleb mu leczy złamane nogi. Mnie po chlebie zostają tylko okruszki.
+SVM_3_SMALLTALK02	Przysięgam, on wie, co powiem, zanim to powiem. Jakby już raz to słyszał.
+SVM_3_SMALLTALK03	Mordrag prowadził go do Nowego Obozu. Doszli tylko dlatego, że Bezi raz się nie zatrzymał.
+SVM_3_SMALLTALK04	Bezi uczy się wszystkiego. Wczoraj umiał tylko umierać, a dziś już otwiera zamki.
+SVM_3_SMALLTALK05	Podobno umie czytać. Czyta każdą książkę, stojąc, i zawsze jedną stronę.
+SVM_3_SMALLTALK06	Jak on ma właściwie na imię? Zaczął mówić, ale ktoś mu przerwał.
+SVM_3_SMALLTALK07	Bezi rozmawiał z orkiem i przeżył. Ork też był zdziwiony.
+SVM_3_SMALLTALK08	Diego mówi, że będą z niego ludzie. Tylko nie mówi, ilu.
+SVM_3_SMALLTALK09	Milten się go boi. Milten boi się wszystkich, ale jego grzecznie.
+SVM_3_SMALLTALK10	Znalazł w beczce dwadzieścia bryłek. Teraz zagląda do każdej. Do Muda też zaglądał.
+SVM_3_SMALLTALK11	Bezi wlazł na dach zamku. Nikt nie wie po co. On też nie.
+SVM_3_SMALLTALK12	Wbiegł na arenę, pomachał i spadł z trybuny.
+SVM_3_SMALLTALK13	Bezi zapukał. Pierwszy raz w życiu. Tak się przestraszyłem, że nie otworzyłem.
+SVM_3_SMALLTALK14	Podobno przyszedł do Cor Kaloma bez pukania. Kalom krzyczał, aż mu drabina odpadła.
+SVM_3_SMALLTALK15	Bezi obszedł cały las i powiedział, że jest pusty. Teraz jest.
+SVM_3_SMALLTALK16	Lewus kazał mu nosić wodę. Zaniósł. Potem wrócił i oddał Lewusowi w zęby.

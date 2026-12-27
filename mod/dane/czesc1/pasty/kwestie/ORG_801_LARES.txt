@@ -1,0 +1,41 @@
+# Lares (ORG_801_LARES)
+ORG_801_Lares_400Ore_11_01	Dobrze! Świetnie! Wreszcie ktoś oddaje, zamiast opowiadać! Wystarczy.
+ORG_801_Lares_400Ore_NOORE_11_00	Policz jeszcze raz, bo brakuje. Mam nadzieję, że nie przepiłeś! Od przepijania są wyznaczone dni.
+ORG_801_Lares_BringList_11_01	O niech mnie... Albo jesteś bardzo odważny, albo bardzo głupi. Każdy mi obiecuje głowę Gomeza, a ty masz listę!
+ORG_801_Lares_BringList_11_02	Pokaż!
+ORG_801_Lares_BringList_11_04	Prawdziwa! Wiesz, co zrobimy? Dopiszemy parę rzeczy, a ty zaniesiesz ją do Starego Obozu! Piwa. Dopiszemy piwa.
+ORG_801_Lares_BringList_11_05	A jak dostarczą wszystko do kopalni, to im wszystko zabierzemy! Raz w miesiącu praca, dwadzieścia dziewięć dni wolnego! Masz listę. Wiesz, co robić.
+ORG_801_Lares_BringListAnteil_11_01	Pogadaj z Gornem, on ci coś da. Raport ustny wystarczy.
+ORG_801_Lares_BringListAnteil_11_03	Zgadza się.
+ORG_801_Lares_BringListAnteil_11_05	Czasem lepiej za dużo nie wiedzieć. Tego jednego nie musisz mi wpisywać do raportu. Idź po swoje.
+ORG_801_Lares_BringListBack_11_01	Świetnie! Moi ludzie już stoją na drodze do Starej Kopalni. Strażnicy Thorusa pewnie leżą. Spóźniło się tylko dwóch, będą mieli rozmowę.
+ORG_801_Lares_GetKraut_11_01	Jest taki z Sekty, Baal Isidro. Ma ziele warte co najmniej czterysta bryłek. Masz mi je przynieść. Jak, to już twój wydział.
+ORG_801_Lares_GetKraut_11_03	O, sprytny! Wykonane przed zleceniem! Muszę na to wymyślić druczek.
+ORG_801_Lares_GetKraut_11_04	Skoro masz ziele, to je sprzedaj. I przynieś mi czterysta bryłek rudy.
+ORG_801_Lares_GetKraut_11_05	Potem wrócimy do rozmowy o przyjęciu do bandy.
+ORG_801_Lares_GotoKalom_11_01	Jesteś w bandzie. Rób, co chcesz. Serio, nie mam na ciebie grafiku.
+ORG_801_Lares_GotoKalom_11_02	A jak chcesz się przydać, to idź do Mordraga i pomóż mu w sprawie Sekty.
+ORG_801_Lares_GotoKalom_11_03	Mordrag, nasz człowiek w Starym Obozie, nie żyje. Zdążył przysłać wiadomość. Jedyny, który składał raporty, i proszę. W obozie Sekty dzieje się coś dużego.
+ORG_801_Lares_GotoKalom_11_04	Idź na bagno i powęsz. Tylko nie wdychaj głęboko, bo wrócisz za rok.
+ORG_801_Lares_GotoKalom_11_05	Wrócił Mordrag, nasz człowiek ze Starego Obozu.
+ORG_801_Lares_GotoKalom_11_06	Pogadaj z nim. Powiedz, że potrzebuję kogoś w obozie Sekty. Bractwo coś szykuje, a ja chcę wiedzieć co, i to przed nimi.
+ORG_801_Lares_GotoKalom_11_07	Masz mu pomóc.
+ORG_801_Lares_MordragSentMe_11_01	Ładna rzecz. Taki u nas zwyczaj, część łupu idzie do szefa. Najporządniejszy podatek w kolonii.
+ORG_801_Lares_MordragSentMe_11_02	Skoro dał ci go do ręki, to ci ufa. Albo sprawdzał, czy ukradniesz. Tak czy tak, gratuluję.
+ORG_801_Lares_MordragSentMe_11_03	Pójdziesz do niego z wiadomością ode mnie.
+ORG_801_Lares_MordragSentMe_11_04	Potrzebuję kogoś w obozie na bagnie. Bractwo planuje coś dużego, a ja chcę wiedzieć, co tam będzie.
+ORG_801_Lares_Reicht_AUFNAHME_11_00	Myślę, że tak!
+ORG_801_Lares_Reicht_AUFNAHME_11_01	I mam prezent! Lepszy pancerz. Szczyt marzeń to nie jest, ale i Szkodnik to nie król. Zasłużyłeś.
+ORG_801_Lares_Reicht_11_02	Mordrag się za tobą wstawił. On się nigdy za nikim nie wstawia, on ludzi sprzedaje.
+ORG_801_Lares_Reicht_11_03	Od tej listy mówią o tobie wszyscy. Dwóch cię nawet udaje w karczmie.
+ORG_801_Lares_Reicht_11_04	Ale jeszcze nie jesteś gotów. Poćwicz. Kradzież to praca.
+ORG_801_Lares_Vorbeigemogelt_11_01	Fakt. Za to należy im się nagana. Ale to za mało.
+ORG_801_Lares_WannaJoin_11_01	Tak? A co przyniosłeś? Bo że zabijesz Gomeza, to słyszałem dziś dwa razy, raz przy piwie, a raz przez piwo.
+ORG_801_Lares_WhereLearn_Info_11_02	Choćby u mnie. Siła i zręczność. Jest też metoda na gospodarza: wróci, to kładziesz się w jego łóżku i śpisz. Śpiącego nikt nie ruszy.
+ORG_801_Lares_YouHere_11_00	Jak tu wszedłeś? Co z Roscoe? On jest od niewpuszczania, to całe jego stanowisko!
+ORG_801_Lares_YouHere_11_02	Czego chcesz? Zlecenie, skarga czy raport?
+ORG_801_Lares_400Ore_11_01#2	No i to rozumiem! Oddałeś! Aż mi głupio, nie wiem, gdzie to zapisać!
+ORG_801_Lares_400Ore_NOORE_11_00#2	Czegoś tu brakuje. Liczyłem dwa razy i raz wyszło dobrze, ale nie wierzę temu razowi.
+ORG_801_Lares_Reicht_11_04#2	Jeszcze nie. Potrenuj trochę. Dobry złodziej jest wtedy, kiedy nikt nie wie, że był.
+ORG_801_Lares_YouHere_11_00#2	Którędy wszedłeś? Drzwiami?! A Roscoe co, znowu podpisuje listę?
+ORG_801_Lares_YouHere_11_02#2	Mów. Jak skarga, to do skrzynki. Skrzynkę ukradli, więc słucham.

@@ -1,0 +1,82 @@
+# Xardas (KDF_404_XARDAS)
+Info_Xardas_ACCEPT_14_02	Mój sługa dał ci runę do pentagramu piętro niżej. Szkielet się nie pomylił, sprawdziłem dwa razy.
+Info_Xardas_ACCEPT_14_03	Wrócisz do mnie od razu po wykonaniu zadania. Bez schodów. Schody są dla gości nieproszonych.
+Info_Xardas_ALTRUNE_14_02	Jest na to sposób. Zawsze jest. Najczęściej mój.
+Info_Xardas_ALTRUNE_14_03	Najpierw naładuj miecz magiczną energią. I wracaj szybko! To znaczy, kiedy chcesz. Mnie to obojętne.
+Info_Xardas_BARRIER_14_02	Jedno jest pewne: odpowiedź leży głęboko pod miastem orków. Oczywiście, że pod. Nigdy nic ważnego nie leży na stole.
+Info_Xardas_BARRIER_14_04	Orkowie to nie zwierzęta, choć ludzie tak myślą. Ludzie w ogóle myślą rzadko i nie w porę. Kultura orków jest tak stara jak nasza, a mniej się nią chwalą.
+Info_Xardas_BARRIER_14_05	Wiele stuleci temu pięciu orkowych szamanów przywołało potężnego demona, żeby pomógł im pokonać inne klany. Bez próby na mniejszym demonie. Amatorzy.
+Info_Xardas_BARRIER_14_07	To imię dali mu później. Skąd się wzięło i czemu tak się go dziś boją, tego ci nie powiem. Lubię mieć coś na następny wykład.
+Info_Xardas_BETTERARMOR_14_05	Zajrzyj do mojej starej wieży.
+Info_Xardas_BETTERARMOR_14_07	W trzęsieniu ziemi wpadła do jednego ze wschodnich jezior. Czubek pewnie dalej wystaje. Widok miała ładny, teraz ma go od spodu.
+Info_Xardas_BETTERARMOR_14_08	W środku zostało parę cennych rzeczy. Nie chciało mi się po nie wracać. Stażysta poszedł i rdzewieje.
+Info_Xardas_BETTERARMOR_14_10	Nie byłem tam od trzęsienia, więc wejścia szukaj sam. Podpowiem: jest mokro.
+Info_Xardas_BETTERARMOR_14_11	Weź klucz. Do skrzyni z najcenniejszymi rzeczami. Otwiera się od przodu. Mówię, bo jeden szkielet od trzech dni próbuje od strony zawiasów.
+Info_Xardas_DANGER_14_02	Zapomnij o tym kopcu! Za słaby na Barierę. Saturas chce wysadzić dom, żeby wyjść z pokoju.
+Info_Xardas_DANGER_14_03	Gdyby Corristo z Saturasem nie marnowali lat na dziecinne kłótnie, wiedzieliby, co robić. Kelner z różdżką i hydraulik. Dwunastu ich było i ani jednej myśli.
+Info_Xardas_DANGER_14_05	Żaden z tych dwunastu nie sprawdził, czemu Bariera wyrwała się spod kontroli i zrobiła taka wielka. Projekt był bez zarzutu. Wykonanie, cóż.
+Info_Xardas_DISTURB_14_01	KTO ŚMIE PRZESZKADZAĆ MI W STUDIACH? I kto przywołał golema w kuchni?!
+Info_Xardas_DISTURB_14_03	Twoje imię mnie nie interesuje. I tak go zapomnę, a potem będzie niezręcznie.
+Info_Xardas_DISTURB_14_04	Liczy się to, że od lat nikt nie rozwiązał zagadki moich golemów. Poprzedni próbowali je przeprosić.
+Info_Xardas_EVENT_14_02	Możliwe, że to ty jesteś... NIE. Najpierw jeszcze jedno zadanie. Moja teoria jest bezbłędna, tylko fakty trzeba sprawdzić.
+Info_Xardas_EVENT_14_04	Słuchaj uważnie, drugi raz będę mówił dłużej. Orkowie wygnali z miasta jednego ze swoich szamanów.
+Info_Xardas_EVENTHOW_14_02	On opowie ci resztę historii o Śniącym.
+Info_Xardas_EVENTHOW_14_04	Chcesz mojej pomocy, czy nie?
+Info_Xardas_EVENTHOW_14_06	To nie podważaj tego, co mówię! Od tego mam szkielety.
+Info_Xardas_EVENTHOW_14_07	Znajdź go. Swoich braci z miasta nie kocha, więc może cię wysłucha, zanim zrobi z ciebie pochodnię. Ja bym zaczął od dzień dobry.
+Info_Xardas_EVENTWHERE_14_02	Idź do starej cytadeli na wschodzie. Stoi na szczycie wysokiej góry, widać ją z daleka. Nawet ty trafisz.
+Info_Xardas_EVENTWHERE_14_04	Mówią na to cytadela, ale to kupa kamieni. Od dziesiątek lat nikt tam nie zagląda. Zazdroszczę, do mnie ciągle ktoś.
+Info_Xardas_EVENTWHY_14_02	Kazałem demonom zapytać umierającego orka. Nie zdążył odpowiedzieć. Demony są dobre w pytaniach, gorzej z cierpliwością.
+Info_Xardas_FORMULA_14_02	Tak, gotowe. Genialne, nie ma za co. Ale sam jej nie użyjesz.
+Info_Xardas_FORMULA_14_04	Dotkniesz mieczem źródła mocy, a w tej samej chwili jakiś mag musi odczytać formułę. W tej samej. Nie po obiedzie.
+Info_Xardas_FORMULA_14_06	Weź formułę i przywróć URIZIEL do dawnej świetności. Będzie ci potrzebny, i to szybciej, niż byś chciał.
+Info_Xardas_FOUNDTEMPLE_14_02	ZNALAZŁEŚ... Niesamowite! To znaczy, dokładnie tak, jak przewidziałem.
+Info_Xardas_FOUNDTEMPLE_14_03	Zrobiłeś się potężny. Potężniejszy niż ktokolwiek pod Barierą. Nie licząc obecnych.
+Info_Xardas_FOUNDTEMPLE_14_04	Może naprawdę jesteś tym człowiekiem z proroctwa orków. Wyobrażałem go sobie wyższego.
+Info_Xardas_KDW_14_03	Nie jestem zaskoczony. Barbarzyńcom z zamku nigdy nie można było ufać, a Gomezowi najmniej. Zaskoczony nie jestem. Zły tak.
+Info_Xardas_KDW_14_04	Corristo i reszta sami pomogli mu dojść do władzy. Kopali sobie grób, i to srebrną łyżeczką. Ostrzegałem. Potem wyszedłem.
+Info_Xardas_LOADSWORD_14_02	Pokaż.
+Info_Xardas_LOADSWORD_14_03	Hmm, ciekawe. Wyryto na nim słowo URIZIEL. Bez błędu ortograficznego, więc to nie robota orków.
+Info_Xardas_LOADSWORD_14_04	Słyszałem o nim. To broń z czasów, kiedy ludzie byli bardzo młodzi i jeszcze bardziej uciążliwi.
+Info_Xardas_LOADSWORD_14_05	Nie wiem, z czego go zrobiono, ani KTO go zrobił. Zapisz sobie datę, rzadko to mówię.
+Info_Xardas_LOADSWORD_14_06	Legenda daje mu niezwykłą moc, a ja nie czuję w nim żadnej magii. Albo legenda kłamie, albo mam katar.
+Info_Xardas_LOADSWORD01_14_02	Pisano, że przebija najgrubszy pancerz i łamie najsilniejsze zaklęcia. Pisano też, że Corristo jest mądry, więc ostrożnie ze źródłami.
+Info_Xardas_LOADSWORD01_14_04	Orkowie zabrali go podobno potężnemu rycerzowi. Nie wiedzieli, co z nim zrobić, więc go schowali. Bardzo ludzkie.
+Info_Xardas_LOADSWORD02_14_02	Bez odpowiednio silnego źródła magii się nie obejdzie.
+Info_Xardas_LOADSWORD02_14_04	Coś w tym rodzaju... Coś dokładnie w tym rodzaju. Leży na kupie u Saturasa. Ja nic nie sugeruję.
+Info_Xardas_LOADSWORD02_14_05	Do tego specjalna formuła, która przeleje całą energię w miecz.
+Info_Xardas_LOADSWORD02_14_06	Daj mi trochę czasu na formułę! I kufel. Myślę lepiej, kiedy popijam.
+Info_Xardas_LOADSWORD09_14_02	Wprowadzę cię w Szósty Krąg. Siadaj. Nie na tym, to stażysta.
+Info_Xardas_LOADSWORD09_14_03	To przywilej najbieglejszych magów, tych, których całe życie jest znakiem.
+Info_Xardas_LOADSWORD09_14_04	Twoim znakiem jest połączenie żywiołów. No i kucyk.
+Info_Xardas_LOADSWORD09_14_05	Szósty Krąg pozwala używać każdej runy.
+Info_Xardas_LOADSWORD09_14_06	I pamiętaj: masz magii służyć, a nie ją wykorzystywać. Od wykorzystywania jestem ja.
+Info_Xardas_LOADSWORD09_14_07	Jeszcze nie. Zdolny jesteś, tylko zielony. Niech Saturas nad tobą popracuje, może przy okazji czegoś się nauczy. Potem zobaczymy.
+Info_Xardas_MAKERUNE_14_02	Przyjrzyj się. Widzisz ten duży niebieski klejnot w ostrzu? Szkielet go dziś polizał, dlatego błyszczy.
+Info_Xardas_MAKERUNE_14_03	Tam siedzi cała magia tego miecza.
+Info_Xardas_MAKERUNE_14_04	Jeśli wyjmę klejnot, zrobię z niego runę, która umie wszystko to, co URIZIEL.
+Info_Xardas_MAKERUNE_14_06	W bitwie będzie równie groźna jak sam miecz. A lżejsza. Nie dziękuj.
+Info_Xardas_MAKERUNE_14_07	Tylko pamiętaj, że utrzyma ją jedynie mag Szóstego Kręgu. Kto inny będzie krótko zdziwiony.
+Info_Xardas_MAKERUNEDOIT_14_02	Ale ty nie znasz jeszcze Szóstego Kręgu! Cierpliwości nie uczą, a szkoda.
+Info_Xardas_MAKERUNEDOIT_14_03	Tego się nie cofnie. Na pewno mam wyjąć klejnot? Pytam raz, bo ręka mi już drży z ciekawości.
+Info_Xardas_MAKERUNEDOIT_14_05	Jak chcesz... Proszę, miecz i runa! Dzieło sztuki. Możesz klaskać.
+Info_Xardas_MAKERUNEDOIT_14_07	Jak wolisz. Ostrze zachowa moc. A ja zachowam żal, bo już miałem młotek.
+Info_Xardas_OREARMOR_14_01	O, nosisz pancerz runiczny z magicznej rudy! Pasuje. Trochę pije w pasie, ale pasuje.
+Info_Xardas_OREARMOR_14_02	O, znalazłeś pancerz runiczny z magicznej rudy! Moja wieża jednak coś warta, nawet na mokro!
+Info_Xardas_OREARMOR_14_04	Należał do tego samego generała, który walczył z orkami URIZIELEM. Generał nie żyje, pancerz jak nowy. Wyciągnij wnioski.
+Info_Xardas_OTHERS_14_02	Bardzo rzadko. Szybko mnie irytowali i coś na nich nasyłałem. Teraz mam kolekcję pustych butów.
+Info_Xardas_PROPHECY_14_02	Stare pisma orków, z czasów zamknięcia świątyni, mówią o Świętym Nieprzyjacielu.
+Info_Xardas_PROPHECY_14_04	O kimś, kto raz na zawsze wypędzi Śniącego z naszego świata! Od lat zapowiadam koniec świata i wreszcie ktoś przyszedł na czas!
+Info_Xardas_PROPHECY_14_06	Może tak, a może nie! Ja się nie mylę, najwyżej fakty się spóźniają.
+Info_Xardas_RETURN_14_02	Świetnie! Czego się dowiedziałeś? Mów, stażysta notuje. Trzyma kartkę do góry nogami, ale notuje.
+Info_Xardas_RETURN_14_04	Zgadza się! Punkt dla ciebie!
+Info_Xardas_RETURN_14_06	Doskonale, doskonale! Czytaj: tak jak myślałem!
+Info_Xardas_RETURN_14_08	Znalazłeś sposób, żeby wejść do świątyni?
+Info_Xardas_RETURN_14_10	Bez szczegółów! Idź do podziemnej świątyni. Tylko tam znajdziesz sposób na zniszczenie Bariery!
+Info_Xardas_RETURN_14_12	Prosiłeś mnie o pomoc w zniszczeniu Bariery, tak czy nie?!
+Info_Xardas_RETURN_14_14	WIĘC IDŹ! Dość zmarnowanego czasu, a bimber stygnie! W podziemnej świątyni znajdziesz odpowiedź!
+Info_Xardas_SATURAS_14_03	Wysadzenie wielkiej kupy rudy to żadne rozwiązanie! To hałas!
+Info_Xardas_SATURAS_14_05	NIE!
+Info_Xardas_SLEEPER_14_04	Grozi nam coś gorszego, niż ktokolwiek pod Barierą umie sobie wyobrazić... A mikstury mam w schowku na miotły. Liczone na jednego.
+Info_Xardas_SWORDLOADED_14_02	Niesamowite! Miecz odzyskał dawną moc! Masz teraz w ręku prawdziwą broń! A Saturas ma pusty plac. Piękny dzień!
+Info_Xardas_LOADSWORD09_14_07#2	Za wcześnie. Potencjał masz, ale na razie leży. Idź do Saturasa, niech cię podlewa. Potem zobaczymy.

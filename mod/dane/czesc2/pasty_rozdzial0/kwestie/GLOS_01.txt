@@ -1,0 +1,8 @@
+# Khorinis w rozdziale 0, glos 01
+DIA_Lothar_FirstEXIT_01_05	Porządku pilnują tu królewscy paladyni! Przypłynęli po rudę, ale skoro Bariera stoi, to pilnują czegokolwiek.
+DIA_VLK_1_LOCATION_01_02	Ale tanio nie jest. Drożej jest tylko za Barierą, tam podobno i za spacer się płaci dziesięć bryłek.
+DIA_VLK_1_STANDARD_01_01	Bariera stoi, a rudy coraz mniej. Podobno wysłali po nią czterdziestu strażników i wszyscy utknęli przy liczeniu.
+DIA_VLK_1_STANDARD_01_02	Onar nie śle nam zboża. A za Barierą, mówią, mają zupę z ryżu i chrząszcza w potrawce. Kto tu jest skazany, ja się pytam?
+DIA_VLK_1_STANDARD_01_03	Chodzi po mieście czarny mag. Spytałem o drogę do piekarza. Syknął, ale wskazał dobrze.
+DIA_BAU_1_PEOPLE_01_03	Najgorszy jest Sylvio. A porządnego dowódcy nie mają. Podobno jeden generał by się nadał, ale siedzi za Barierą i pilnuje ryżu.
+DIA_OUT_1_STANDARD_01_00	Bariera stoi, a bandytów i tak pełno! To po co ją stawiali? Ładnie świeci, ale owcy mi nie przypilnuje.

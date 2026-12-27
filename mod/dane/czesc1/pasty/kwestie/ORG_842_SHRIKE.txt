@@ -1,0 +1,3 @@
+# Krzykacz (ORG_842_SHRIKE)
+DIA_Shrike_GetLost_07_01	Innym razem pogadamy! Głośniej!
+DIA_Shrike_Hello_07_01	Spadaj! Z MOJEJ chaty!

@@ -1,0 +1,4 @@
+# Senyan (SFB_1000_SENYAN)
+DIA_Senyan_Hello_01_01	Tak. A skąd wiesz? Po kolanach?
+DIA_Senyan_JustTalk_01_01	Nie przyszedłem tu gadać. Przyszedłem usiąść.
+DIA_Senyan_JustTalk_01_01#2	Siedzę. To zajęcie na cały dzień, nie rozpraszaj mnie.

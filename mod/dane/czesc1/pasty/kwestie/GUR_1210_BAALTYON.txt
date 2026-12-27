@@ -1,0 +1,10 @@
+# Baal Tyon (GUR_1210_BAALTYON)
+DIA_BaalTyon_SpecialJoint_11_01	Mmmmmmm... Dobry rocznik...
+DIA_BaalTyon_NoTalk_Imp_11_01	(Wzdycha.)
+DIA_BaalTyon_NoTalk_Sleeper_11_01	(Wzdycha. Nie na twój temat.)
+DIA_BaalTyon_NoTalk_Hi_11_01	(Wzdycha i zamyka jedno oko.)
+DIA_BaalTyon_Vision_11_00	Na Śniącego! Miałem wizję!
+DIA_BaalTyon_Vision_11_01	Niesamowite! Widziałem, że przyjdzie do nas nowy brat, inny niż wszyscy przed nim! Miał kucyk!
+DIA_BaalTyon_Vision_11_02	To było jakoś związane ze mną. W ręce błyszczał mu miecz, a on zbiegał po szerokich schodach. Niósł chyba pół chaty. I tu się urwało.
+DIA_BaalTyon_Vision_11_03	Wyglądał zupełnie jak TY! Kim jesteś? Czego tu szukasz? Czemu wszystko zabierałeś?
+DIA_BaalTyon_Vision_11_05	Idź do Cor Kaloma. On się tobą zajmie. A ja spróbuję wrócić na końcówkę.

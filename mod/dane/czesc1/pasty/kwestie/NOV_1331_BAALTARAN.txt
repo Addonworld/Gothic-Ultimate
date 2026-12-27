@@ -1,0 +1,36 @@
+# Baal Taran (NOV_1331_BAALTARAN)
+DIA_BaalTaran_Beweis_05_01	Mówi do nas przez wizje. Kto raz usłyszy jego głos, ten już nie zbłądzi. Najwyżej do domu.
+DIA_BaalTaran_Beweis_05_02	Zapal ziele z bagna, a zbliżysz się do Śniącego i usłyszysz jego słowa. Niektórzy go nawet widzieli! Opisy się trochę różnią!
+DIA_BaalTaran_Bruderschaft_05_01	Jesteśmy wspólnotą nowej wiary. Mamy dach, zupę i sens.
+DIA_BaalTaran_Bruderschaft_05_02	Nasz obóz jest na wschód stąd, na bagnie. Przyszedłem głosić słowa Śniącego takim niewiernym jak ty. Najpierw słowa, próbki potem.
+DIA_BaalTaran_Freiheit_05_01	Szykujemy wielkie przyzwanie. Wszyscy Nowicjusze połączą siły ducha.
+DIA_BaalTaran_Freiheit_05_02	W trakcie rytuału Śniący pokaże nam świętą drogę do wolności. Buty już mam.
+DIA_BaalTaran_Greet_05_01	Jestem Baal Taran z Bractwa Śniącego.
+DIA_BaalTaran_IntoCastle_05_01	Obawiam się, że nie. Do zamku wchodzą tylko Bracia, którzy noszą ziele Gomezowi. Dla nich brama otwiera się z uśmiechem.
+DIA_BaalTaran_IntoCastle_05_02	Zbieramy ziele na bagnie i część sprzedajemy do Starego Obozu za towary z zewnątrz. Zbawienie zbawieniem, ale mydło skądś trzeba mieć.
+DIA_BaalTaran_IntoCastle_05_03	Gdybyś był kurierem Cor Kaloma, mógłbyś wejść do zamku. Tylko najpierw musiałbyś wstąpić do Bractwa.
+DIA_BaalTaran_IntoCastle_05_04	A czego, jeśli wolno spytać, szukasz w zamku?
+DIA_BaalTaran_IntoCastle_MeetSomeone_05_01	Naprawdę? A z kim? Nie może po prostu do ciebie wyjść?
+DIA_BaalTaran_IntoCastle_ForgetIt_05_01	Dobrze, jak chcesz. Śniący i tak mi powie.
+DIA_BaalTaran_IntoCastle_Mage_05_01	No tak, oni nigdy nie wychodzą z zamku. Rzeczywiście musiałbyś wejść.
+DIA_BaalTaran_IntoCastle_Mage_05_02	A czego od nich chcesz? Run? Napojów?
+DIA_BaalTaran_IntoCastle_Exactly_05_01	Wiedziałem! Czego innego taki jak ty mógłby chcieć od maga.
+DIA_BaalTaran_IntoCastle_Exactly_05_02	Dobra rada: daruj sobie magów. Liczą sobie jak za zbawienie, a dają najwyżej poparzenie.
+DIA_BaalTaran_IntoCastle_Exactly_05_03	Runy i napoje dostaniesz też u nas, za pół ceny!
+DIA_BaalTaran_IntoCastle_Letter_05_01	Tak? A skąd go masz? Od jakiegoś maga, zanim cię tu wrzucili?
+DIA_BaalTaran_IntoCastle_Letter_05_02	Głupio robisz, że wszystkim o tym mówisz. Ale nie bój się, nikomu nie powiem. Zaraz i tak zapomnę.
+DIA_BaalTaran_IntoCastle_Letter_05_03	Na twoim miejscu trzymałbym język za zębami. Większość ludzi poderżnęłaby ci za to gardło bez mrugnięcia okiem.
+DIA_BaalTaran_IntoCastle_Letter_05_04	Posłaniec z wiadomością z zewnątrz dostaje bardzo cenną nagrodę.
+DIA_BaalTaran_Lehre_05_01	Śniący jest potężny, może nawet potężniejszy od Innosa, boga światła. I mniej krzyczy.
+DIA_BaalTaran_Lehre_05_02	Połączył się z nami duchem, ale jego moc jest jeszcze ograniczona. Spał tysiące lat, a teraz jest bliski przebudzenia! Każdy z nas rano ma podobnie.
+DIA_BaalTaran_Lehre_05_03	Wybrał nas na świadków swojego przyjścia i kazał głosić jego słowa w całej kolonii.
+DIA_BaalTaran_Lehre_05_04	Więc słuchaj: kto stanie po jego stronie, będzie zbawiony, a kto przeciw niemu, tego czeka surowa kara.
+DIA_BaalTaran_Lehre_05_05	Ale Śniący jest miłosierny i wszystkim niedowiarkom zsyła znak swojej potęgi.
+DIA_BaalTaran_Sleeper_05_01	Śniący nas wyzwoli. Pięć lat temu objawił się Y'Berionowi, naszemu wielkiemu mistrzowi. Leżał akurat.
+DIA_BaalTaran_Sleeper_05_02	Od tamtej chwili wyrzekliśmy się trzech bogów. Tobie też radzę, od razu lżej w głowie.
+DIA_BaalTaran_Sleeper_05_03	Bogowie patrzyli bezczynnie, jak skazują nas na dożywocie w tej dziurze. Śniący wskaże nam drogę do wolności.
+DIA_BaalTaran_WayToST_05_01	Teraz jestem zajęty, ale Baal Parvez powinien być jeszcze w obozie.
+DIA_BaalTaran_WayToST_05_02	Szukaj go przy targu, po drugiej stronie zamku. Ma tam chyba nawet chatę! Poznasz po kolejce.
+DIA_BaalTaran_IntoCastle_05_02#2	Ziele rośnie u nas, a u nich rośnie kolejka po ziele. Wymieniamy się na towary i wszyscy są zbawieni, każdy po swojemu.
+DIA_BaalTaran_IntoCastle_05_01#2	Niestety. Do zamku wpuszczają tylko naszych kurierów z zielem. Ich witają tam częściej niż własnych Strażników.
+DIA_BaalTaran_IntoCastle_05_03#2	Kurier Cor Kaloma wchodzi do zamku jak do siebie. Tylko że nim zostaje Brat, a ty na razie jesteś kuzyn.

@@ -1,0 +1,93 @@
+# Cor Kalom (GUR_1201_CORKALOM)
+GUR_1201_CorKalom_BRINGWEED_10_01	To ma być WSZYSTKO? Sto sztuk. Powiedziałem: sto. To liczba, występuje po dziewięćdziesięciu dziewięciu.
+GUR_1201_CorKalom_BRINGWEED_10_02	Oddaj mi to i zejdź mi z oczu. Drabina jest tam, gdzie była.
+GUR_1201_CorKalom_CRAWLER_Info_10_02	W kopalni są nasi Strażnicy, polują na pełzacze dla wydzieliny. Znajdź Gor Na Vida. On ci to wytłumaczy, mnie szkoda na to języka.
+GUR_1201_CorKalom_Crawlerzangen_10_01	Wspaniale. Weź za to jeden z moich najlepszych wywarów. Nie wąchaj, nie wstrząsaj, nie dziękuj.
+GUR_1201_CorKalom_Crawlerzangen_10_02	Świetnie. Weź kilka wywarów. Działają, w przeciwieństwie do większości ludzi w tym obozie.
+GUR_1201_CorKalom_Crawlerzangen_10_03	Tylko tyle? Masz tu napój many i idź. Szybciej.
+GUR_1201_CorKalom_Exit_10_02	Niech Śniący wskaże ci drogę. W dół.
+GUR_1201_CorKalom_Experimente_10_01	Moje badania dotyczą spraw, o których nie masz pojęcia. Tłumaczyłbym ci to, ale szkoda nam obu czasu. Głównie mojego.
+GUR_1201_CorKalom_FIND_Info_10_02	To najtrudniejsza część. Nie wiem, gdzie masz szukać, ani czego. Śniący wskaże ci drogę, kiedy uzna, że warto. Ja bym się nie spieszył z ocenami.
+GUR_1201_CorKalom_FIRST_10_00	Czego? Wejdź. Albo spadnij, wtedy będzie cisza.
+GUR_1201_CorKalom_JoinPSI_10_02	Mów dalej. Bez przymiotników.
+GUR_1201_CorKalom_JoinPSI_10_06	I?
+GUR_1201_CorKalom_JoinPSI_10_08	Dobrze. Jeśli Baalowie za tobą przemawiają, to mi wystarczy. Oni mają czas na poznawanie ludzi.
+GUR_1201_CorKalom_JoinPSI_10_09	Masz, załóż to. I idź się na coś przydać. Najlepiej daleko.
+GUR_1201_CorKalom_JoinPSI_NOT_10_00	I?
+GUR_1201_CorKalom_JoinPSI_NOT_10_02	Marnujesz mój czas, a on w tym obozie jako jedyny ma wartość. Wróć, kiedy przekonasz przynajmniej czterech Baalów. Czterech. Policz na palcach.
+GUR_1201_CorKalom_JoinPSI_10_11	Witamy.
+GUR_1201_CorKalom_JoinPSI_10_13	Nie kręć się tu. Zanieś to ziele do Starego Obozu i daj Gomezowi. Całe. Znam jego wagę.
+GUR_1201_CorKalom_JoinPSI_10_14	Jeśli jego osiłki będą robić trudności, powiedz, że przysyła cię Cor Kalom. Zwykle milkną.
+GUR_1201_CorKalom_JoinPSI_10_15	Jeszcze tu jesteś?! Mebel jakiś?
+GUR_1201_CorKalom_NEST_Info_10_02	Zbadaliśmy kilka martwych pełzaczy. Wydzielina jest tylko w gruczołach. Sprawdziłem to osobiście, więc nie sprawdzaj po mnie.
+GUR_1201_CorKalom_NEST_Info_10_03	To musi być coś innego. Znajdź gniazdo, a będziesz miał odpowiedź. Wtedy mi ją przyniesiesz, a ja ją zrozumiem.
+GUR_1201_CorKalom_RAT_Info_10_02	Weź te wywary.
+GUR_1201_CorKalom_RAT_Info_10_03	Nie dlatego, że zależy mi na twoim życiu. Zależy mi na zadaniu, a nie mam drugiego nosiciela pod ręką.
+GUR_1201_CorKalom_Recipe_10_01	Moje receptury nie są na sprzedaż! Ani dla kupców, ani dla przeorów, ani dla nikogo!
+GUR_1201_CorKalom_RUN_Info_10_02	W Starej Kopalni.
+GUR_1201_CorKalom_RUN_Info_10_04	Weź mapę. Zaznaczono na niej wszystko, co ważne. Ty nie jesteś zaznaczony.
+GUR_1201_CorKalom_SACHE_Info_10_02	Tak. Przygotowuję wywary, które pozwolą nam nawiązać kontakt ze Śniącym. Potrzebuję do tego dużo wydzieliny z gruczołów pełzaczy. Zbiera ją za mało ludzi i za wolno.
+GUR_1201_CorKalom_SACHE_Info_10_03	Wiesz, co to są pełzacze?
+GUR_1201_CorKalom_SACHE_NEIN_10_02	Groźne stworzenia z ciemnych korytarzy kopalni. Często atakują górników. Górnicy często na to narzekają, choć krótko.
+GUR_1201_CorKalom_SACHE_NEIN_10_03	W środku mają szczególną wydzielinę.
+GUR_1201_CorKalom_SACHE_NEIN_10_04	Robię z niej napój, który otwiera drogę do Śniącego. Kto wypije go bez pozwolenia, temu otworzy się droga gdzie indziej.
+GUR_1201_CorKalom_SACHE_JA_10_02	Doskonale. Jedno zdanie mniej.
+GUR_1201_CorKalom_VISION_Info_10_02	Jakiś czas temu Śniący przemówił do mnie. Osobiście. Do mnie, nie do Y'Beriona. Uważam to za naturalne.
+GUR_1201_CorKalom_VISION_Info_10_03	Dał mi do zrozumienia, że jest inny sposób niż wydzielina z gruczołów.
+GUR_1201_CorKalom_VISION_Info_10_04	I wybrał mnie, żebym przekazał jego wolę komuś, kto umie chodzić. To nie jest zadanie ode mnie. To rozkaz samego Śniącego!
+GUR_1201_CorKalom_VISION_Info_10_06	Milcz, głupcze!
+GUR_1201_CorKalom_VISION_Info_10_07	Droga jest dobra, ale środki za słabe. Podejrzewałem to od dawna. Przeor też nie chciał mnie słuchać.
+GUR_1201_CorKalom_VISION_Info_10_08	Czyli WŁAŚCIWY środek jest u pełzaczy, tylko to nie sama wydzielina z gruczołów.
+GUR_1201_CorKalom_VISION_Info_10_09	Musi być coś jeszcze.
+GUR_1201_CorKalom_WannaJoin_10_02	Nie mam czasu! Moje eksperymenty są za ważne, żebym się rozglądał, kto akurat wszedł po drabinie!
+GUR_1201_CorKalom_WannaJoin_10_03	Zdam się na Baalów. Jeśli uznają, że się nadajesz, przyjdź jeszcze raz. Jeśli nie, zaoszczędzimy sobie nawzajem widoku.
+GUR_1201_CorKalom_WEG_Info_10_02	Weź te zwoje, są na nich zaklęcia Światła. W szybach jest ciemno, a po twojej głowie nie spodziewam się blasku.
+GUR_1201_CorKalom_WEG_Info_10_03	Świątynni Strażnicy w kopalni ci pomogą. Mają taki rozkaz. Ode mnie, więc go pamiętają.
+GUR_1201_CorKalom_WEG_Info_10_04	Niech Śniący doda ci sił i oświetli ci drogę. To formuła. Nie bierz jej do siebie.
+Info_CorKalom_Belohnung_10_01	A czego chcesz?
+Info_CorKalom_Belohnung_SCROLL_10_01	Używaj ich mądrze. Wiem, o co proszę.
+Info_CorKalom_Belohnung_ORE_10_01	Masz. Chciwość to najprostszy z odczynników, zawsze reaguje tak samo.
+Info_CorKalom_Belohnung_MANA_10_01	Niech te napoje dodadzą ci sił. Jeden naraz. Poprzedni wypił trzy i świecił do środy.
+Sit_2_PSI_Yberion_BLUFF_Info3_10_02	Tak powiedział? Oczywiście, że tak powiedział, on jest hojny z mojej szafki. Pięćdziesiąt bryłek wystarczy.
+Info_CorKalom_BringBook_Info_10_02	Nie! Nie wiem jeszcze, jak naładować kamień ogniskujący.
+Info_CorKalom_BringBook_Info_10_03	Brakuje nam starożytnej wiedzy o tych artefaktach. Mnie również, co zdarza się rzadko.
+Info_CorKalom_BringBook_Info_10_05	Nie. Słuchaj uważnie. Istnieje prastary almanach, w którym jest wszystko, czego nam trzeba.
+Info_CorKalom_BringBook_Info_10_06	Odkupiliśmy go od Corristo, Maga Ognia ze Starego Obozu. Targował się dwa dni i ani razu nie podniósł głosu. Obrzydliwe.
+Info_CorKalom_BringBook_Info_10_07	A potem skradziono go w drodze.
+Info_CorKalom_BringBook_Info_10_08	Niósł go Talas, Nowicjusz. Dałem temu głupcowi jedną rzecz do niesienia. Jedną.
+Info_CorKalom_BringBook_Info_10_09	Zawiódł mnie, ale dostał drugą szansę. Ma odzyskać almanach. Trzeciej szansy nie przewiduję w budżecie.
+Info_CorKalom_BringBook_Info_10_10	Porozmawiaj z nim. Jemu przyda się każda pomoc, w tym twoja.
+Info_CorKalom_BringBook_Earn_10_02	Czy nie dowiodłem już swojej hojności? Dostaniesz nagrodę godną zadania. Nie ciebie. Zadania.
+Info_CorKalom_BringBook_Who_10_02	Talas mówi, że obrabowały go Czarne Gobliny. Brzmi nieprawdopodobnie, ale w starciu Talasa z goblinem stawiałbym na goblina.
+Info_CorKalom_BringBook_Where_10_02	Powinien być pod świątynią. Szuka kogoś, kto za niego pójdzie.
+Info_CorKalom_BringBook_Success_10_02	Dobra robota. Teraz mamy wszystkie składniki. Zaskakujące, przez czyje ręce chodzi historia.
+Info_CorKalom_BringBook_Success_10_03	Zajmę się przygotowaniami. Sam. Caine może patrzeć.
+Info_CorKalom_BringBook_Success_10_05	Przyjdź wieczorem na dziedziniec świątyni. Zbierzemy się tam i wezwiemy Śniącego. Nie kaszl w trakcie.
+Sit_2_PSI_Yberion_BringFocus_Info3_10_02	Ach, kamień ogniskujący... Nareszcie coś w tym obozie, co jest warte zbadania.
+Sit_2_PSI_Yberion_BringFocus_Info3_10_03	Gdybym miał dość wydzieliny! Niech to piekło pochłonie! Otoczony jestem ludźmi, a wydzieliny ani kropli!
+Mis_2_PSI_Kalom_BringMCQEggs_Success_10_02	Wiedziałem! Moja wizja była znakiem od Śniącego! W tych jajach musi być bardzo mocna wydzielina! Nie ściskaj!
+Mis_2_PSI_Kalom_BringMCQEggs_Success_10_03	Doskonale. Zrobię z nich napój, który połączy nas ze Śniącym. Odsuń się od stołu. Dalej. Jeszcze dalej.
+Mis_2_PSI_Kalom_BringMCQEggs_Success_10_05	A, tak... Dziękuję. Bolało mniej, niż sądziłem.
+Mis_2_PSI_Kalom_BringMCQEggs_Success_10_07	Dobrze już! Czego chcesz?
+Mis_2_PSI_Kalom_BringMCQEggs_Success_RUNE_10_02	Niech ta runa oświetli ci drogę. Do wyjścia też działa.
+Mis_2_PSI_Kalom_BringMCQEggs_Success_WAFFE_10_02	Niech ta broń sieje śmierć wśród twoich wrogów. Nie w laboratorium.
+Mis_2_PSI_Kalom_BringMCQEggs_Success_HEAL_10_02	Niech ten napój przedłuży ci życie. O ile, to zależy od ciebie.
+Mis_2_PSI_Kalom_BringMCQEggs_Success_ORE_10_02	Weź tę rudę, z wyrazami wdzięczności całego Bractwa. Bractwo nic o tym nie wie.
+Mis_2_PSI_Kalom_BringMCQEggs_Success_MANA_10_02	Niech ten napój wzmocni drzemiącą w tobie magię. Bardzo mocno drzemiącą.
+Mis_1_Psi_Kalom_DrugMonopol_10_01	W Nowym Obozie kilku ludzi zaczęło robić ziele na własną rękę. Po swojemu. Bez wagi!
+Mis_1_Psi_Kalom_DrugMonopol_10_03	Położysz temu kres.
+Mis_1_Psi_Kalom_DrugMonopol_10_05	To już nie moja sprawa!
+Mis_1_Psi_Kalom_DrugMonopol_10_06	Muszą siedzieć gdzieś blisko Nowego Obozu. Wiesz, co masz zrobić. Mam nadzieję, bo powtarzać nie zamierzam.
+Mis_1_Psi_Kalom_KrautboteBACK_10_01	Dobrze. Teraz znajdź sobie zajęcie, które nie wymaga mojego widoku.
+Mis_1_Psi_Kalom_KrautboteBACK_10_02	A gdzie pięćset bryłek rudy, chłopcze? Pospiesz się. Czekanie wychodzi mi źle. Innym na zdrowie.
+Mis_1_Psi_Kalom_Success_10_01	Tak?
+Mis_1_Psi_Kalom_Success_10_03	Spodziewałem się tego. Rzadko się mylę co do rozczarowań.
+Mis_1_Psi_Kalom_Success_10_05	Zaskakujesz mnie. Chyba cię nie doceniałem. Troszeczkę. Może jednak będzie z ciebie pożytek.
+GUR_1201_CorKalom_Exit_10_02#2	Śniący z tobą. Drzwi są za tobą.
+GUR_1201_CorKalom_Experimente_10_01#2	To, co badam, przekracza twoje pojęcie. Większość rzeczy je przekracza, ale to szczególnie.
+GUR_1201_CorKalom_FIRST_10_00#2	Znowu ktoś. Mów, co masz powiedzieć, i weź to potem ze sobą.
+GUR_1201_CorKalom_JoinPSI_10_02#2	Dalej. Krócej.
+GUR_1201_CorKalom_JoinPSI_NOT_10_02#2	Bez poparcia czterech Baalów nie mamy o czym rozmawiać. Z poparciem też niechętnie.
+Mis_1_Psi_Kalom_KrautboteBACK_10_01#2	Dobrze. A teraz odejdź tak, żebym nie słyszał kroków.
+Mis_1_Psi_Kalom_KrautboteBACK_10_02#2	Pięćset bryłek. Nie widzę ich. Widzę ciebie, a to nie to samo.
+Mis_1_Psi_Kalom_Success_10_03#2	Oczywiście, że nie. Założyłem to, gdy wszedłeś.

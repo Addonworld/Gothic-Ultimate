@@ -1,0 +1,44 @@
+# Wilk (ORG_855_WOLF)
+DIA_Wolf_GreetORG_09_00	Hej, jesteś teraz jednym z nas! Zostaw tylko innym trochę wilków.
+DIA_Wolf_Hello_09_01	Robię pancerze. Mówią na mnie Wilk. Tak, zauważyłem, że ich ubywa. Liczę.
+DIA_Wolf_SellArmor_09_01	Skoro jesteś nasz, to mogę ci coś sprzedać.
+DIA_Wolf_SellArmor_WRONGGUILD_09_00	Nic ci nie sprzedam. Lares by mnie zabił, a potem kazał o tym napisać raport.
+Info_Wolf_ARMORFINISHED_09_02	Udało się! Wiem, jak połączyć te płytki! Tyle lat i nikt inny na to nie wpadł!
+Info_Wolf_ARMORFINISHED_09_04	Dokładnie! Patrz! Twardsza niż wszystko, co w życiu widziałem! Ta tutaj to z największego, poznaję po rysie!
+Info_Wolf_ARMORFINISHED_09_06	Nie ma o czym mówić! Ja na tym nie stracę! Co to, to nie! Ha, ha!
+Info_Wolf_ARMORINWORK_09_02	To potrwa dłużej, niż myślałem! Płytki są tak twarde, że złamałem dwie igły i słowo dane żonie. Nie wiem, jak je połączyć!
+Info_Wolf_ARMORINWORK_09_03	Daj mi trochę czasu! Dam radę, zaufaj mi!
+Info_Wolf_GOOD_09_02	Dobrze, że zajrzałeś, zanim wyruszycie!
+Info_Wolf_GOOD_09_04	No, do Już-Nie-Tak-Wolnej-Kopalni.
+Info_Wolf_MCPLATESENOUGH_09_02	Fantastycznie! Natychmiast siadam do roboty! Ile ty ich zabiłeś? Nie, nie mów. Policzę.
+Info_Wolf_MCPLATESENOUGH_09_04	Nie wiem. To zupełnie nowa rzecz. Nikt tego jeszcze nie robił!
+Info_Wolf_MCPLATESENOUGH_09_05	Musisz do mnie zaglądać co jakiś czas.
+Info_Wolf_MCPLATESFEW_09_02	Za mało! Na całą zbroję nie starczy! Najwyżej na kapelusz!
+Info_Wolf_MCPLATESFEW_09_03	Przynieś więcej płytek!
+Info_Wolf_PROFIT_09_02	No, niezupełnie... Jeśli wyjdzie z tego porządna zbroja, to będę... bardzo szybko... bardzo dużo... Ech, nieważne!
+Info_Wolf_SKIN_09_02	Prosto. Płytki na grzbiecie trzymają się tylko na brzegach.
+Info_Wolf_SKIN_09_03	Bierzesz ostry nóż i tniesz tam, gdzie natura narysowała kreskę.
+Info_Wolf_SPEAK_09_02	Mam pomysł na zupełnie nowy pancerz.
+Info_Wolf_SPEAK_09_04	Skorupy pełzaczy są niesamowicie twarde. Twardsze niż stal.
+Info_Wolf_SPEAK_09_05	Oczywiście nie takich chudzielców, co łaziły po zawalonej kopalni Gomeza...
+Info_Wolf_SPEAK_09_06	...O nie. W NASZEJ kopalni są PRAWDZIWE PEŁZACZE. Większe, silniejsze i dużo bardziej obrażone.
+Info_Wolf_SPEAK_09_07	Ich pancerza prawie nie da się przebić!
+Info_Wolf_SPEAK_09_08	Przynieś mi parę płytek, a złożę z nich taką zbroję, że sam bym jej nie sprzedał! Ale sprzedam!
+Org_855_Wolf_SELLBOW_Info_09_02	Dobrze trafiłeś. Mam dobry towar i uczciwe ceny.
+ORG_855_Wolf_Teach_09_01	Na polowaniu najważniejsza jest zręczność. I żeby coś jeszcze zostało do polowania.
+Org_855_Wolf_TRADE_09_01	Skupuję od myśliwych skóry i futra. Masz coś na zbyciu, to przychodź. Byle nie czterysta naraz.
+ORG_855_Wolf_TRAIN_Info_09_02	Celność to przede wszystkim zręczność. Im płynniejszy ruch, tym pewniej trafisz.
+ORG_855_Wolf_TRAIN_Info_09_03	A umiejętności mówią, z jak daleka. Chcesz być dobrym strzelcem, to ćwicz jedno i drugie. Zawsze.
+ORG_855_Wolf_TRAINAGAIN_Info_09_02	Niezły już z ciebie myśliwy. Pora na resztę.
+ORG_855_Wolf_TRAINAGAIN_Info_09_03	Dobry łucznik zwraca uwagę na wszystko naraz, ale o tym nie myśli. Wiatr, światło, odległość. Jak drzewo.
+ORG_855_Wolf_TRAINAGAIN_Info_09_04	Poznaj swoje oko, czuj naciąg i zobacz lot strzały, zanim ją puścisz. I bądź czujny! Zawsze!
+ORG_855_Wolf_TRAINAGAIN_Info_09_05	Umiesz już prawie wszystko. Reszty nauczy cię las. Jeśli coś w nim zostawisz.
+ORG_855_Wolf_TRAINOFFER_Info_09_02	Mógłbym cię nauczyć, ale to kosztuje. Też muszę jeść, nie?
+ORG_855_Wolf_TRAINOFFER_Info_09_04	Pięćdziesiąt bryłek. Bez targowania.
+Org_855_Wolf_WhereHunter_09_01	Przy drodze do Nowego Obozu kręci się Aidan. On pokaże ci, jak zdejmować skórę.
+Org_855_Wolf_WhereHunter_09_02	Ratford i Drax polują zwykle na północ od Starego Obozu, przy drodze na plac wymiany. Pozdrów. Niech zostawią coś na jutro.
+DIA_Wolf_SellArmor_09_01#2	Teraz jesteś nasz, więc ci sprzedam. Obcemu też bym sprzedał, tylko drożej i cudze.
+DIA_Wolf_SellArmor_WRONGGUILD_09_00#2	Obcym nie sprzedaję. Lares pilnuje. To znaczy mówi, że pilnuje, i to już boli.
+Info_Wolf_ARMORINWORK_09_02#2	To trochę potrwa! Igła pękła, druga pękła, a pancerz się śmieje! Muszę wymyślić, jak to spiąć!
+Info_Wolf_ARMORINWORK_09_03#2	Daj mi czas! Myślę o tym nawet we śnie i we śnie już pasuje!
+Org_855_Wolf_TRADE_09_01#2	Skóry, futra, wszystko wezmę. Tylko niech najpierw przestaną się ruszać.

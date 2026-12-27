@@ -1,0 +1,50 @@
+# Baal Lukor (GUR_1211_BAALLUKOR)
+Info_BaalLukor_ALTAR_13_01	NIE! To nie może być prawda! Tu nic nie ma... Tylko kurz i... i kości.
+Info_BaalLukor_ALTAR_13_02	NIE!
+Info_BaalLukor_ALTAR_13_03	PANIE, PRZEMÓW DO MNIE!!!
+Info_BaalLukor_ALTAR_13_04	ŚNIĄCY, UKAŻ SIĘ SWOJEMU SŁUDZE!
+Info_BaalLukor_ALTAR_13_05	NIEEE!!!
+Info_BaalLukor_ALTAR_13_07	To wszystko twoja wina. Twoja bluźniercza obecność rozgniewała Śniącego! Przed tobą milczał, ale inaczej!
+Info_BaalLukor_ALTAR_13_08	Teraz ja poniosę karę za twoje grzechy!
+Info_BaalLukor_ALTAR_13_09	Muszę złożyć ofiarę, żeby przebłagać mojego pana. OFIARĘ Z CZŁOWIEKA!!!
+Info_BaalLukor_ALTAR_13_10	Wtedy Śniący znowu spojrzy na mnie łaskawie i uczyni mnie swoim sługą.
+Info_BaalLukor_ALTAR_13_11	GIŃ, NIEWIERNY PSIE!!!
+Info_BaalLukor_ALTAR_13_12	AIIIEEEEHHHHHH!!!!!!
+Info_BaalLukor_BOTHSCROLLS_13_02	To dwie połowy tego samego zwoju. Ale nie umiem odczytać tego pisma. Ktoś, kto to pisał, bardzo się spieszył albo miał pazury.
+Info_BaalLukor_DEAD_13_02	Mistrz Cor Angar wysłał nas, żebyśmy przeszukali jaskinie. Sercem miał być z nami.
+Info_BaalLukor_DEAD_13_03	Myśleliśmy, że będą tu tylko stare groby i rozpadające się mumie.
+Info_BaalLukor_DEAD_13_04	Nagle coś ruszyło się w ciemności i wszędzie byli orkowie. Nie wiem, czego tu szukali, ale to bardzo zły znak!
+Info_BaalLukor_DEAD_13_06	Nie żyją! Nieświadomie zaprowadziłem ich na śmierć! Niech Śniący zlituje się nad moją duszą!
+Info_BaalLukor_DOOR_13_01	Za tą ścianą... To musi być tutaj!
+Info_BaalLukor_DOOR_13_02	Moja magia jest wciąż bardzo słaba.
+Info_BaalLukor_DOOR_13_03	Użyj orkowego zaklęcia teleportacji! Dokładnie tutaj, przed tą ścianą.
+Info_BaalLukor_FIRSTSCROLL_13_02	Wspaniale! To druga połowa zwoju z zaklęciem orków!
+Info_BaalLukor_FIRSTSCROLL_13_03	Wygląda na zwój z zaklęciem orków. Niestety przedarty na pół. Śniący nas sprawdza.
+Info_BaalLukor_FIRSTSCROLL_13_04	Gdzieś musi być druga połowa!
+Info_BaalLukor_FIRSTWAIT_13_01	Dalej nie pójdziemy. Może w tych niszach jest jakaś wskazówka.
+Info_BaalLukor_FOUNDNONE_13_02	Musimy przeszukać wszystkie trzy tunele. Ty pierwszy, ja błogosławię z tyłu.
+Info_BaalLukor_FOUNDONE_13_02	Druga połowa musi być gdzieś blisko! Przeszukajmy pozostałe tunele!
+Info_BaalLukor_HALLWITH_13_01	To miejsce ma szczególną aurę. Aurę tajemnicy. I lekko stęchłą.
+Info_BaalLukor_HALLWITH_13_03	Wizja... Jesteśmy już bardzo blisko...
+Info_BaalLukor_HALLWITHOUT_13_01	To miejsce... Nie umiem tego wyjaśnić, ale to miejsce...
+Info_BaalLukor_HALLWITHOUT_13_02	Ech, nieważne. Pewnie mi się wydaje.
+Info_BaalLukor_HELP_13_02	Wspaniale. Z tego pomieszczenia wychodzą trzy korytarze. Przeszukajmy każdy.
+Info_BaalLukor_HELP_13_03	Prowadź. Pójdę za tobą! W bezpiecznej odległości od kary boskiej.
+Info_BaalLukor_MEET_13_01	Dziękuję za pomoc. Zjawiłeś się w ostatniej chwili. Śniący cię posłał, choć pewnie o tym nie wiesz.
+Info_BaalLukor_RUNES_13_01	Czekaj! To ciekawe...
+Info_BaalLukor_RUNES_13_03	Cicho! Przyjrzyj się ornamentom w tej jaskini.
+Info_BaalLukor_RUNES_13_04	Tak, to mi wystarczy, żeby przetłumaczyć nasz pergamin.
+Info_BaalLukor_RUNES_13_06	Już wiem! To zaklęcie teleportacji! Ale chyba działa tylko w jednym, konkretnym miejscu!
+Info_BaalLukor_RUNES_13_07	Dziwne!
+Info_BaalLukor_SECONDSCROLL_13_02	Wspaniale! To druga połowa zwoju z zaklęciem orków!
+Info_BaalLukor_SECONDSCROLL_13_03	Wygląda na zwój z zaklęciem orków. Niestety przedarty na pół.
+Info_BaalLukor_SECONDSCROLL_13_04	Gdzieś musi być druga połowa!
+Info_BaalLukor_SECONDWAIT_13_01	Hmmm... Ślepy zaułek. Może chociaż znajdziemy tu coś, co pomoże nam dalej.
+Info_BaalLukor_SUMMONING_13_02	Jeszcze nie. A co z Y'Berionem? Doszedł do siebie?
+Info_BaalLukor_SUMMONING_13_04	Musimy zbadać te jaskinie. Po tym wszystkim nie mogę wrócić do obozu z pustymi rękami.
+Info_BaalLukor_SUMMONING_13_05	Ale walczę słabo, a orkowie nie reagują na moją magię tak jak ci głupcy ze Starego Obozu. Mówię "śpij", a oni patrzą.
+Info_BaalLukor_SUMMONING_13_06	Skoro przysyła cię Bractwo, to może pomożesz mi zbadać to cmentarzysko.
+Info_BaalLukor_TELEPORT_13_01	Znalazłeś ukrytą komorę! Czułem to! Od dawna czułem!
+Info_BaalLukor_TELEPORT_13_04	Musimy iść dalej.
+Info_BaalLukor_WHATNOW_13_02	Ta wielka komora, przez którą szliśmy, wydała mi się... niezwykła. Wracajmy tam, szybko!
+Info_BaalLukor_FOUNDNONE_13_02#2	Są trzy tunele i trzeba zajrzeć do wszystkich. Ty zajrzyj, a ja się pomodlę, żebyś wyjrzał.

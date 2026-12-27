@@ -1,0 +1,7 @@
+# Strażnik bramy (ORG_830_ORGANISATOR)
+Info_ORG_830_Aufhalten_13_01	A po cholerę mam sobie zawracać głowę? Taki jak ty wielkich szkód nie zrobi. Małe robimy sami.
+Info_ORG_830_Hello_13_01	No i co?
+Info_ORG_830_Perm_13_01	To co zwykle: spokój, a od czasu do czasu ktoś wyleci przez okno karczmy.
+Info_ORG_830_What_13_01	A na co to wygląda? Palę!
+Info_ORG_830_What_13_02	A jak myślisz, że dam ci się zaciągnąć, to się grubo mylisz!
+Info_ORG_830_Perm_13_01#2	Cisza, potem krzyk, potem plusk. Czyli normalnie.

@@ -1,0 +1,64 @@
+# Nefarius (KDW_603_NEFARIUS)
+DIA_Addon_Nefarius_ADWHello_05_00	Cieszę się, że dotarłeś bezpiecznie. Obliczenia mówiły co innego. Ale obliczenia nie znają ciebie.
+DIA_Addon_Nefarius_ADWHello_05_02	Szliśmy przez dziwny wymiar. Kto wie, w którą odnogę skręciłeś. Pewnie w tę ze skrzynią.
+DIA_Addon_Nefarius_ADWHello_05_04	Trafiliśmy dokładnie na miejsce. Działa świetnie. Policzyłem palce, swoje i Cronosa. Zgadza się.
+DIA_Addon_Nefarius_ADWHello_05_05	Gdybym zaczął mieć wątpliwości, dam ci znać. Najlepiej, zanim wejdziesz.
+DIA_Addon_Nefarius_Hallo_05_01	TY? Tutaj? Co za niespodzianka. Schowam tylko to, co świeci.
+DIA_Addon_Nefarius_Hallo_05_02	Myślałem, że cię zabili. Zrobiliśmy nawet minutę ciszy. Saturas skrócił ją do pół.
+DIA_Addon_Nefarius_Hallo_05_04	Wiesz, jaki przez ciebie jest bałagan? Saturasa ledwo poznałem. Najpierw poczerwieniał, potem zsiniał, a potem zaczął mówić SZEPTEM. Wtedy wyszliśmy.
+DIA_Addon_Nefarius_MissingOrnaments_05_01	Tak?
+DIA_Addon_Nefarius_MissingOrnaments_05_04	Wspaniale! Naprawdę wspaniale! Czekaj, usiądę.
+DIA_Addon_Nefarius_MissingOrnaments_05_05	Brakuje jeszcze dwóch fragmentów. Może je też znajdziesz.
+DIA_Addon_Nefarius_MissingOrnaments_05_06	Do kompletu brakuje jednego. Zawsze brakuje jednego.
+DIA_Addon_Nefarius_MissingOrnaments_05_07	Mamy wszystkie! Teraz trzeba je tylko połączyć. „Tylko”. Ostatnio jak mówiliśmy „tylko”, wyszła Bariera.
+DIA_Addon_Nefarius_MissingOrnaments_05_08	Musimy połączyć siły, żeby z ornamentów znowu powstał pierścień. I proszę, niech dziś nikt nie kicha.
+DIA_Addon_Nefarius_MissingOrnaments_05_09	Proszę, trochę złota za twoją pracę. Zebraliśmy się. Saturas dał jedną monetę i patrzył na nią do końca.
+DIA_Addon_Nefarius_MissingOrnaments_05_10	Za mną!
+DIA_Addon_Nefarius_MissingOrnaments_05_12	Razem cztery...
+DIA_Addon_Nefarius_MissingOrnaments_05_13	Resztę znajdziesz tam, gdzie zaznaczyłem na mapie. Krzyżyki to miejsca. Plamy to zupa.
+DIA_Addon_Nefarius_Neues_05_01	Badam historię budowniczych i próbuję zrozumieć, czemu zamknęli portal. Mądrzy ludzie rzadko zamykają coś bez powodu.
+DIA_Addon_Nefarius_Neues_05_02	Wygląda na to, że chcieli ukryć miasto przed resztą świata.
+DIA_Addon_Nefarius_Neues_05_03	Dawno temu działy się tu straszne rzeczy. Opętała ich jakaś potworna moc.
+DIA_Addon_Nefarius_Neues_05_04	Jeśli wierzyć zapiskom, przed zagładą była tu straszna wojna domowa. Jak Stary Obóz i Nowy, tylko bez przerw na ryżówkę.
+DIA_Addon_Nefarius_Neues_05_05	Ulice stanęły w ogniu, a na końcu przyszła powódź i było po budowniczych.
+DIA_Addon_Nefarius_Neues_05_06	Kto przeżył, ten odciął tę część wyspy. Mieli nadzieję, że zamkną tu cały ten chaos.
+DIA_Addon_Nefarius_Neues_auf_05_01	Mnie się to też nie podoba. Mówiłem „najpierw i potem”, a oni od razu „teraz”.
+DIA_Addon_Nefarius_Neues_auf_05_02	Ale jaki mieliśmy wybór?
+DIA_Addon_Nefarius_Neues_auf_05_03	Jeśli tego nie zatrzymamy, Khorinis może spotkać to samo, co to stare miasto. A tam mam jeszcze pranie u Vatrasa.
+DIA_Addon_Nefarius_Neues_find_05_01	Mogę tylko zgadywać. Porozmawiaj lepiej z Saturasem.
+DIA_Addon_Nefarius_Neues_find_05_02	On ma pomysł. Kiedy ostatnio miał pomysł, zbieraliśmy rudę dziesięć lat. Ale słuchamy.
+DIA_Addon_Nefarius_Neues_flut_05_01	Sam Adanos stanął przed nimi, żeby skończyć to szaleństwo.
+DIA_Addon_Nefarius_Neues_flut_05_02	I zrównał miasto z ziemią. Krótkie zebranie, jeden punkt.
+DIA_Addon_Nefarius_Neues_was_05_01	Jeden z nich oddał się złu. Wielki dowódca, nazywał się Quarhodron.
+DIA_Addon_Nefarius_Neues_was_05_02	Wygrał bitwę za murami i wrócił do domu. A ze sobą przyniósł samo zło. Z wojny się przywozi różne pamiątki, ale żeby coś takiego!
+DIA_Addon_Nefarius_Neues_was_05_03	Jego towarzysze szybko oszaleli i zaczęli bić się ze zwykłymi ludźmi.
+DIA_Addon_Nefarius_Neues_was_05_04	Zaczęła się wojna domowa i wszystko przepadło.
+DIA_Addon_Nefarius_OpenedPortal_05_01	Na co czekasz? Idź i oczyść drogę. My będziemy zaraz za tobą. No, niedługo.
+DIA_Addon_Nefarius_PermADW_05_01	Na razie nie mam wątpliwości. Wczoraj też nie miałem, a potem Cronos przeszedł i wrócił w cudzym bucie.
+DIA_Addon_Nefarius_PreTeach_05_01	Mogę cię nauczyć tworzenia run, a instrukcje sprzeda ci Cronos.
+DIA_Addon_Nefarius_PreTeach_05_02	Zawsze nosi przy sobie księgi o runach. Mówi, że nie jego. On o wszystkim tak mówi.
+DIA_Addon_Nefarius_RingRitualEnds_05_00	Ornament złożony! I nic nie wybuchło! Zapisz datę!
+DIA_Addon_Nefarius_RingRitualEnds_05_01	To ty przyniosłeś wszystkie fragmenty, więc ty powinieneś włożyć go do portalu. My staniemy trochę dalej.
+DIA_Addon_Nefarius_RingRitualEnds_05_02	Idź do Saturasa po złożony pierścień. Odda ci go. Będzie to dla niego trudna chwila, nie komentuj.
+DIA_Addon_Nefarius_RingRitualEnds_05_03	A wtedy portal się otworzy. Mam nadzieję.
+DIA_Addon_Nefarius_Ringritual_05_00	A teraz się odsuń. Dalej. Jeszcze dalej. Pamiętamy kopiec.
+DIA_Addon_Nefarius_SCbringOrnaments_05_01	Naprawdę? Wspaniale! I PRZYNIOSŁEŚ go? Nie zużyłeś?
+DIA_Addon_Nefarius_SCbringOrnaments_05_03	Z napisów wynika, że ornament rozbito na cztery części.
+DIA_Addon_Nefarius_SCbringOrnaments_05_04	Chyba dalej są gdzieś na wyspie.
+DIA_Addon_Nefarius_SCbringOrnaments_05_05	Merdarion pomógł mi przetłumaczyć część napisów. Pokłóciliśmy się tylko o przecinek.
+DIA_Addon_Nefarius_SCbringOrnaments_05_06	Są tam wskazówki, gdzie ukryto fragmenty.
+DIA_Addon_Nefarius_SCbringOrnaments_05_07	Masz. Zaznaczyłem na tej mapie parę miejsc.
+DIA_Addon_Nefarius_SCbringOrnaments_05_08	Rozejrzyj się tam.
+DIA_Addon_Nefarius_SCbringOrnaments_05_09	Patrz na stare budowle. Mogły się już całkiem rozsypać i trudno będzie je poznać. Jak niektórych z nas po Kolonii.
+DIA_Addon_Nefarius_SCbringOrnaments_05_10	To może być wszystko: wielki głaz, kamienny krąg, grobowiec albo coś podobnego.
+DIA_Addon_Nefarius_SCbringOrnaments_05_11	Zresztą po co ja ci to mówię! Znajdowanie rzeczy, które nie są twoje, masz we krwi. Powodzenia.
+DIA_Addon_Nefarius_WhyPortalClosed_05_01	Kto to zrobił, chciał, żeby nikt więcej nie otworzył portalu.
+DIA_Addon_Nefarius_WhyPortalClosed_05_02	Im dłużej patrzę na te napisy, tym lepiej myślę o tamtejszych kapłanach. Wcale nie byli głupi.
+DIA_Addon_Nefarius_WhyPortalClosed_05_03	Mieli powody, żeby odciąć wszystko po drugiej stronie.
+DIA_Addon_Nefarius_WhyPortalClosed_05_04	Nie wiemy, co tam jest. Ale na pewno nic dobrego... Dlatego oczywiście tam idziemy.
+DIA_Addon_Nefarius_WieMechanik_05_01	Jeden z zaginionych ornamentów to chyba coś w rodzaju KLUCZA.
+DIA_Addon_Nefarius_WieMechanik_05_02	Powinien pasować do okrągłego wgłębienia obok portalu. Ser nie pasował. Cronos próbował.
+DIA_Addon_Nefarius_WieMechanik_05_03	Bez niego nie ruszymy dalej.
+DIA_Addon_Nefarius_keineahnung_05_01	Myślimy, że prowadzi do zaginionej doliny. Stara cywilizacja zbudowała tam swoje miasto.
+DIA_Addon_Nefarius_keineahnung_05_02	Ale za portalem jest lita skała. Merdarion sprawdził. Czołem.
+DIA_Addon_Nefarius_keineahnung_05_03	Nie ma żadnych śladów zaklęć teleportacyjnych. Zagadka...

@@ -1,0 +1,74 @@
+INFO_GRD_13_EINERVONEUCHWERDEN_13_01	Strażnikiem? Ty? To długa droga, chłopcze, a pierwszy schodek już zajęty, stoję na nim.
+INFO_GRD_13_EINERVONEUCHWERDEN_13_01#2	Daleko ci do nas, chłopcze. Zacznij od stania prosto, resztę załatwią lata.
+INFO_GRD_13_WICHTIGEPERSONEN_13_01	Tutaj? Ja. Do tamtego kamienia. Za kamieniem kolega. Uważaj, co mówisz, bo słyszymy obaj.
+INFO_GRD_13_WICHTIGEPERSONEN_13_01#2	Ważne osoby? Stoisz przed jedną. Drugiej nie widzę, więc uważaj na słowa.
+INFO_GRD_13_DASLAGER_13_01	Do zamku wchodzą ludzie Gomeza. Ty jesteś człowiekiem niczyim, a dla takich mamy zewnętrzną stronę muru.
+INFO_GRD_13_DASLAGER_13_01#2	Nie ma wstępu. Zamek jest do oglądania z zewnątrz i to też nie za długo.
+INFO_GRD_13_DIELAGE_13_01	Spokojnie. Czasem Nowy Obóz się potłucze z naszymi, czasem ktoś z Sekty przytuli bramę. Nuda.
+INFO_GRD_13_DIELAGE_13_01#2	Cicho. Ostatnio największą rozróbą była kolejka po zupę u Snafa.
+INFO_GRD_13_DIELAGE_13_02	Nowy to może z każdym pogadać. Ale jak wybierzesz obóz, to siedzisz w tym po szyję, a szyja to u nas delikatna sprawa.
+INFO_GRD_13_DIELAGE_13_02#2	Na razie wszystko ci jedno. Potem wybierzesz obóz i połowa kolonii przestanie ci odpowiadać na dzień dobry.
+INFO_MINE_GRD_13_MINE_13_01	Kopalnia to serce obozu. Bez niej nie ma rudy, bez rudy nie ma piwa od króla, a bez piwa jest Snaf. Kapujesz?
+INFO_MINE_GRD_13_MINE_13_01#2	Tu się wszystko zaczyna. Ruda idzie w górę, towary spadają w dół, a my stoimy w środku i jest dobrze.
+INFO_MINE_GRD_13_WICHTIGEPERSONEN_13_01	Szefem jest Asghan, ale jemu głowy nie zawracaj, ma tylko jedną. Od takich jak ty jest Ian.
+INFO_MINE_GRD_13_WICHTIGEPERSONEN_13_01#2	Asghan rządzi, Ian załatwia. Idź do Iana. Asghan pilnuje bramy i ona go bardziej interesuje.
+INFO_MINE_GRD_13_DASLAGER_13_01	Sekta daje nam ziele, a my im pozwalamy ganiać pełzacze. Oni się boją mniej, my śmiejemy się więcej.
+INFO_MINE_GRD_13_DASLAGER_13_01#2	Układ jest prosty: Bractwo poluje na robale i płaci zielem. Każdy myśli, że oszukał drugiego.
+INFO_MINE_GRD_13_DIELAGE_13_01	Nudno... Wieki nikomu nie przyłożyłem. Ręka mi rdzewieje.
+INFO_MINE_GRD_13_DIELAGE_13_01#2	Cisza. Ostatnia rozróba była tak dawno, że wspominamy ją przy ognisku.
+INFO_MINE_ORG_13_MINE_13_01	Ta dziura to nasze wyjście. Nazbieramy rudy, zrobi się wielkie bum i Stary Obóz będzie mógł sobie popatrzeć.
+INFO_MINE_ORG_13_MINE_13_01#2	Kopiemy w dół, żeby wyjść górą. Nie pytaj mnie, to magowie liczyli.
+INFO_MINE_ORG_13_WICHTIGEPERSONEN_13_01	Szefem jest Okyl. Lepiej, żeby on o tym nie musiał przypominać.
+INFO_MINE_ORG_13_WICHTIGEPERSONEN_13_01#2	Okyl. On tu decyduje, kto kopie, a kto leci.
+INFO_MINE_ORG_13_WICHTIGEPERSONEN_13_02	Szkodników raczej nie rusza. My go też nie, i tak się lubimy z daleka.
+INFO_MINE_ORG_13_WICHTIGEPERSONEN_13_02#2	Nam daje spokój. Udaje, że nas nie widzi, a my udajemy, że nas nie ma.
+INFO_MINE_ORG_13_DIELAGE_13_01	Jak wczoraj. A wczoraj było jak przedwczoraj, tylko z zupą.
+INFO_MINE_ORG_13_DIELAGE_13_01#2	Nie gorzej niż wczoraj. Lepiej też nie, sprawdzałem.
+INFO_ORG_13_EINERVONEUCHWERDEN_13_01	Chcesz pomóc? Pole jest tam, ryż stoi w wodzie i czeka. Ja popatrzę z brzegu.
+INFO_ORG_13_EINERVONEUCHWERDEN_13_01#2	Idź zbierać ryż. Każdy od tego zaczyna, a potem mądrzeje i zaczyna kraść.
+INFO_ORG_13_WICHTIGEPERSONEN_13_01	Najemnikami rządzi Lee. Ale ja jestem Szkodnik i jak mi ktoś rozkazuje, to dostaję wysypki.
+INFO_ORG_13_WICHTIGEPERSONEN_13_01#2	Lee, jeśli pytasz o tych sztywnych. Mną nie rządzi nikt, nawet ja, i to widać.
+INFO_ORG_13_DASLAGER_13_01	Wejdź i się rozejrzyj. Nie jesteś od Gomeza, to nikt cię nie zaczepi. No, może dla sportu.
+INFO_ORG_13_DASLAGER_13_01#2	Właź śmiało. Zaczepiamy tylko ludzi Gomeza i tych, co mają ładne buty. Pokaż buty.
+INFO_ORG_13_DIELAGE_13_01	Czego? Wyglądam na punkt informacyjny?
+INFO_ORG_13_DIELAGE_13_01#2	Leci. A ty czego chcesz, że pytasz?
+INFO_ORG_13_KRAUTPROBE_13_01	Ziele? Pokaż! Dam dziesięć bryłek i nawet nie zapytam, komu zabrałeś!
+INFO_ORG_13_KRAUTPROBE_13_01#2	Masz przy sobie? To dawaj, dziesięć bryłek! Szybko, zanim kolega poczuje!
+INFO_ORG_13_KRAUTPROBE_13_02	Wpadaj częściej, Bracie! Z zielem bracie, bez ziela to się zobaczy.
+INFO_ORG_13_KRAUTPROBE_13_02#2	Od dziś jesteś moim ulubionym człowiekiem! Do jutra na pewno.
+INFO_ORG_13_KRAUTPROBE_NO_JOINT_13_00	Nic nie masz! Człowiek się cieszy, a tu puste ręce! Tak się robi wrogów!
+INFO_ORG_13_KRAUTPROBE_NO_JOINT_13_00#2	Gdzie to ziele? W duszy? Nie wkurzaj mnie!
+INFO_TPL_13_EINERVONEUCHWERDEN_13_01	Wiesz, ile wyrzeczeń kosztowała mnie służba w Straży? Śniadania! Głównie śniadania!
+INFO_TPL_13_EINERVONEUCHWERDEN_13_01#2	Czy ty pojmujesz, ile poświęciłem, by strzec wybrańców Śniącego? Miałem kiedyś włosy!
+INFO_TPL_13_EINERVONEUCHWERDEN_13_02	A ty wchodzisz i chcesz od razu największy zaszczyt? Bez jednego przysiadu?!
+INFO_TPL_13_EINERVONEUCHWERDEN_13_02#2	Myślisz, że przyjdziesz i dostaniesz zbroję, bo ładnie prosisz?! Ja prosiłem brzydko i trzy lata!
+INFO_TPL_13_EINERVONEUCHWERDEN_13_03	Najpierw poznaj nauki Śniącego. Jest ich dużo, a najważniejszą wszyscy przespali.
+INFO_TPL_13_EINERVONEUCHWERDEN_13_03#2	Zacznij od nauk Śniącego. Kto je pozna, ten zrozumie, że trzeba je poznać jeszcze raz.
+INFO_TPL_13_EINERVONEUCHWERDEN_13_04	Trochę ci to zajmie i może rozum wróci. Mój wracał powoli, ale poznał drogę.
+INFO_TPL_13_EINERVONEUCHWERDEN_13_04#2	Posiedzisz, pomyślisz, zmądrzejesz. W razie czego chociaż posiedzisz.
+INFO_TPL_13_WICHTIGEPERSONEN_13_01	Guru! Wybrańcy Śniącego! On rządzi naszym życiem, a oni nam tłumaczą, co mruczał.
+INFO_TPL_13_WICHTIGEPERSONEN_13_01#2	Najważniejsi są nasi Guru! Śniący przemawia przez nich, dlatego czasem przerywają w pół zdania.
+INFO_TPL_13_DASLAGER_13_01	Niewierny w świątyni?! Niedoczekanie! Przysięgnij służyć Śniącemu, wytrzyj buty i dopiero wtedy pogadamy o progu!
+INFO_TPL_13_DASLAGER_13_01#2	Nie wejdziesz! To dom modlitwy! Najpierw przysięga Śniącemu, potem wejście, a na końcu cisza, bo on śpi!
+INFO_TPL_13_DIELAGE_13_01	Odkąd jestem wybranym obrońcą wiary, czuję się wspaniale! Plecy bolą, ale bolą wspaniale!
+INFO_TPL_13_DIELAGE_13_01#2	Nigdy nie było mi lepiej! Mam halabardę, mam cel i mam wolne w co drugi czwartek!
+INFO_TPL_13_DIELAGE_13_03	Niewierny tego nie pojmie... Wierny też nie, ale wierny nie pyta.
+INFO_TPL_13_DIELAGE_13_03#2	Nie zrozumiesz tego. Nie szkodzi. Ja zrozumiałem dopiero po trzecim wtajemniczeniu i zaraz zapomniałem.
+ORG_861_KILLIAN_GETLOST_INFO_13_00	Zmiataj stąd!
+ORG_861_KILLIAN_GETLOST_INFO_13_00#2	Zniknij mi z oczu!
+SVM_13_SMALLTALK01	Bezi kupił u Fiska miecz, a potem sprzedał mu ten sam miecz. Fisk do dziś liczy.
+SVM_13_SMALLTALK02	Podobno przyszedł do Cor Kaloma bez pukania. Kalom krzyczał, aż mu drabina odpadła.
+SVM_13_SMALLTALK03	Wlazł do jaskini z jednym łukiem, a wyszedł z trzema. I bez spodni.
+SVM_13_SMALLTALK04	Bezi stanął na stole u Gomeza. Kruk to zapisał.
+SVM_13_SMALLTALK05	Podszedł do mnie, powiedział: jak leci, i odszedł w połowie odpowiedzi.
+SVM_13_SMALLTALK06	Grał u nas ktoś na lutni. Bezi wyłączył go jednym ciosem.
+SVM_13_SMALLTALK07	Bezi spał wczoraj w moim łóżku. Ja też w nim spałem.
+SVM_13_SMALLTALK08	Ktoś przesunął mi wszystkie beczki. Bezi szukał przycisku.
+SVM_13_SMALLTALK09	Zabrał pochodnię w biały dzień i chodził z nią po targu.
+SVM_13_SMALLTALK10	Miał mi przynieść piwo. To było w zeszłym rozdziale. Co ja mówię, w zeszłym miesiącu.
+SVM_13_SMALLTALK11	Zapytał mnie, kto tu rządzi. Wczoraj też mnie pytał. I przedwczoraj.
+SVM_13_SMALLTALK12	Oddał Strażnikowi dziesięć bryłek, a potem wyjął mu z kieszeni dwadzieścia.
+SVM_13_SMALLTALK13	Bezi szukał skarbu za każdą skałą. Za moją znalazł mnie. Akurat byłem zajęty.
+SVM_13_SMALLTALK14	Bezi zeskoczył z mostu, bo było szybciej. Było.
+SVM_13_SMALLTALK15	On nie chodzi, on skacze. Schodów to on chyba nigdy nie widział.
+SVM_13_SMALLTALK16	Bezi obszedł cały las i powiedział, że jest pusty. Teraz jest.

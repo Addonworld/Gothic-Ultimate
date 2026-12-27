@@ -1,0 +1,34 @@
+# Stone (GRD_219_STONE)
+DIA_GRD_219_Stone_06_01	Czego? Nie wyglądasz na zbira Gomeza. Tamci pukają gorzej.
+DIA_GRD_219_Stone1_06_02	To jak tu wszedłeś? Klucz do lochów ma tylko Gomez...
+DIA_GRD_219_Stone1_06_04	Chcesz powiedzieć, że załatwiłeś Gomeza? TY?
+DIA_GRD_219_Stone1_06_06	Stary, nie wiedziałem, że cię na to stać. Ale dobrze, że ten bandzior wreszcie dostał, co mu się należało.
+DIA_GRD_219_Stone1_06_07	Tylko czemu mnie wypuściłeś?
+DIA_GRD_219_Stone1_06_09	No, wielkie dzięki...
+DIA_GRD_219_Stone1_06_10	...Naprawdę. Wpadnij kiedyś do kuźni, to pogadamy. Tylko nic nie klep bez pytania.
+DIA_GRD_219_Stone2_06_02	Uroił sobie, że spiskuję z Magami Ognia. Nie zabił mnie tylko dlatego, że lepszego kowala tu nie ma. Gorszego zresztą też nie ma.
+DIA_GRD_219_Stone2_06_03	Wrzucił mnie do tej zapchlonej celi i wypuszczał tylko do roboty. Kazał kuć, to przestałem kuć. Tyle mojego spisku.
+DIA_GRD_219_Stone3_06_01	A, jesteś. Wiszę ci przysługę za ten loch!
+DIA_GRD_219_Stone3_06_02	Tak sobie myślę. Nic cennego nie mam, więc wykuję ci coś specjalnego. Od początku do końca. Pierwszy raz od lat ktoś dostanie skończone.
+DIA_GRD_219_Stone3_06_03	Może pierścień albo coś takiego...
+DIA_GRD_219_Stone4_06_02	Jasne! Dawaj i zaczekaj chwilę.
+DIA_GRD_219_Stone4_06_03	Proszę, wzmocniona. Jedyna taka. Teraz jesteśmy kwita.
+DIA_GRD_219_Stone5_06_02	To nie będzie trudne. Zaczekaj.
+DIA_GRD_219_Stone5_06_03	Ten pierścień da ci więcej sił życiowych. Po takim prezencie jesteśmy kwita.
+DIA_GRD_219_Stone6_06_02	Pierścień ochronny? Nie ma sprawy! Już się biorę. Zaczekaj chwilę.
+DIA_GRD_219_Stone6_06_03	Chciałeś pierścień ochronny? Proszę! Teraz jesteśmy kwita.
+DIA_GRD_219_Stone7_06_02	...Żeby zwiększał magię, mówisz? Może amulet! Tak, zrobię ci magiczny amulet. To chwila.
+DIA_GRD_219_Stone7_06_03	Gotowy. Muszę przyznać, że wyszedł nieźle. Nawet prosty. Proszę, jesteśmy kwita.
+Info_EXIT_06_02	Na razie.
+Info_EXIT_06_03	Na razie.
+DIA_Stone_Hello_06_01	Nie, piekarzem. No jasne, że kowalem.
+DIA_Stone_NotSelling_06_01	Bronią handluje Skip. Ja robię tylko pancerze.
+DIA_Stone_NotSelling_06_03	Tylko pancerze dla Strażników, a ty nim nie jesteś. Szukaj gdzie indziej.
+GRD_219_Stone_BETTERARMOR_Info_06_02	Dostaniesz, jak przyjdzie czas i będziesz miał dość rudy...
+GRD_219_Stone_BETTERARMOR_Info_BACK_06_02	Jak chcesz. Wiesz, gdzie mnie szukać! Ja się stąd nie ruszam. Jeszcze sprawdzą czemu.
+GRD_219_Stone_GETSTUFF_Info_06_02	Czyli Thorus cię jednak przyjął? Gratuluję! Policzył cię dwa razy?
+GRD_219_Stone_GETSTUFF_Info_06_03	Kolejny, co się spieszy umierać za Gomeza. Zresztą, co mnie to.
+GRD_219_Stone_GETSTUFF_Info_06_04	Masz broń i pancerz. Witaj w Straży. Zagnieceń nie klepię.
+DIA_Stone_NotSelling_06_01#2	Po broń idź do Skipa. U mnie są pancerze. On rani, ja chronię, i tak się znamy.
+DIA_Stone_NotSelling_06_03#2	Pancerze robię Strażnikom. Na ciebie nawet nie mam miary. I nie chcę mieć.
+GRD_219_Stone_BETTERARMOR_Info_06_02#2	Dostaniesz, spokojnie. Najpierw czas, potem ruda, potem pancerz. Kolejność żelazna.

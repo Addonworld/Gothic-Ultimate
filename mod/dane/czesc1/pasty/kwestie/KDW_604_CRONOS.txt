@@ -1,0 +1,37 @@
+# Cronos (KDW_604_CRONOS)
+Info_Cronos_KALOM_08_03	Nigdy mu nie ufałem. Guru czy nie Guru, próżny i nieszczery człowiek. Zdolny do wszystkiego. I pewnie też powiedzą, że to przeze mnie.
+Info_Cronos_KALOM_08_04	Bractwo poradzi sobie bez niego!
+Info_Cronos_KALOM_08_05	Powtórzę to Saturasowi, jak będzie w humorze. Czyli kiedyś. Możesz odejść!
+Info_Cronos_NEWS_08_02	Ważną? Każdy ma ważną. A co jest tak ważne, żeby przerywać naszemu przywódcy badania? Nie. To znaczy, zapytam. Nie.
+Info_Cronos_PAROLE_08_02	Moja świętej pamięci babcia miała lepszą pamięć. Hasło brzmi TETRIANDOCH. Znają je wszyscy. Krety mówią tak do kota.
+Info_Cronos_REWARD_08_02	Jako strażnik rudy daję ci część naszego urobku, za zasługi dla Nowego Obozu. Proszę pokwitować. Żebym nie był znowu ja.
+Info_Cronos_REWARD_08_03	Mam nadzieję, że zrobisz z niej tak dobry użytek jak my! My na niej siedzimy.
+Info_Cronos_SLEEPER_08_02	Nagle doszli do wniosku, że to demon? Po ilu skrętach?
+Info_Cronos_SLEEPER_08_03	Brzmi jak kolejny szalony pomysł z bagna, ale...
+Info_Cronos_SLEEPER_08_04	...jeśli mają rację, cała kolonia jest w śmiertelnym niebezpieczeństwie. I dowiedziałem się o tym na mojej zmianie. Oczywiście.
+Info_Cronos_SLEEPER_08_05	Powtórz to samemu Saturasowi, on zdecyduje. I powiedz mu, że to nie ja.
+Info_Cronos_SLEEPER_08_07	Wejdź na wyższy poziom. Strażnikom powiedz, że pozwoliłem. Tak, pozwoliłem. Sam się dziwię.
+Info_Cronos_SLEEPER_08_08	Hasło brzmi TETRIANDOCH. Nie krzycz go. Właśnie dlatego wszyscy znają.
+Info_Cronos_SLEEPER_08_09	Saturas jest przy wielkim pentagramie. Jeśli coś ci spadnie na głowę, powie, że to Cronos.
+Info_Cronos_SLEEPER_08_10	On się stamtąd prawie nie rusza. Cały czas myśli, jak wysadzić kopiec. Ten, którego ja pilnuję. Stojąc obok.
+Info_Cronos_YBERION_08_02	CO?! Jak to się stało?!
+Info_Cronos_YBERION_08_05	Smutna wiadomość. Na Y'Berionie można było polegać. Zawsze odpisywał, chociaż dziury w listach były wypalone.
+Info_Cronos_YBERION_08_06	Ale to jeszcze nie powód, żeby przeszkadzać Saturasowi.
+DIA_Cronos_Bandit_08_01	Mam list, zgadza się. Ale bez znaku kuriera ludzie Gomeza nie wpuszczą cię do zamku.
+DIA_Cronos_Bandit_08_02	Masz list i znak. Pospiesz się! I nie zgub, bo wiesz, na kogo będzie.
+DIA_Cronos_Barrier_08_01	Zbieramy w jednym miejscu tyle magicznej rudy, ile się da. Stąd kopiec. Stąd krata. Stąd ja.
+DIA_Cronos_Barrier_08_02	W wielkim rytuale uwolnimy całą energię i Bariera pęknie jak bańka! Tak mówi Saturas. Kiedy pytam, gdzie mamy wtedy stać, zmienia temat.
+DIA_Cronos_Barrier_08_03	Taka góra rudy przyciąga oczywiście wszelkich włóczęgów i bandytów! Jeden Kret próbował mi nawet sprzedać fałszywą. Mówił, że magia jeszcze się nie włączyła.
+DIA_Cronos_Barrier_08_04	Dlatego potrzebujemy wielu ludzi do pilnowania.
+DIA_Cronos_Brief_08_01	My jesteśmy Magami Wody. Magowie Ognia są w Starym Obozie. Proszę mi to pomylić jeszcze raz, będzie równo dziesięć dzisiaj.
+DIA_Cronos_Brief_08_03	Czasem wysyłamy kurierów do braci w Starym Obozie...
+DIA_Cronos_Brief_08_04	Ale listy powierzamy tylko ludziom Laresa. Od lat dbają, żeby przesyłki dochodziły całe. Sakiewki dochodzą gorzej.
+DIA_Cronos_BriefBack_08_01	O, dobrze! Doszedł! Proszę, drobny prezent za trudy...
+KDW_604_Cronos_GREET_Info_08_02	Niech błogosławieństwo Adanosa będzie z tobą. Mogę zwiększyć twoją moc albo sprzedać ci parę pożytecznych rzeczy.
+KDW_604_Cronos_GREET_Info_08_03	Co mogę dla ciebie zrobić? Poza podaniem godziny. Godziny już nie podaję.
+KDW_604_Cronos_MANA_Info_08_02	Mogę ci pokazać, jak zwiększyć moc. Co z nią zrobisz, to twoja sprawa. Naprawdę twoja, zapiszę to sobie.
+DIA_Cronos_WannaJoin_08_01	Jeśli chcesz do nas, idź do Lee albo Laresa. Ja jestem od kraty.
+DIA_Cronos_WannaMage_08_01	Nie dzielimy się wiedzą z przeciwnikiem! Nawet jak grzecznie prosi!
+DIA_Cronos_WannaMage_08_02	Dopóki nie udowodnisz lojalności, nie ma mowy o nauce. Nie. I nie, nie zapytam.
+KDW_604_Cronos_WELCOME_Info_08_01	Mądrze zrobiłeś, że wybrałeś Wodę. Witaj, bracie! Od dziś winą dzielimy się po połowie!
+KDW_604_Cronos_MANA_Info_08_02#2	Mogę wzmocnić twoją moc. Tylko niczego nie próbuj w tym budynku, Saturas liczy szyby.

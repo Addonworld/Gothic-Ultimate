@@ -1,0 +1,28 @@
+INFO_STT_12_EINERVONEUCHWERDEN_12_01	To musisz wiedzieć, że Gomez błędów nie lubi. Za Gomezem idzie się w ogień, a on idzie z tyłu i mówi, że ciepło.
+INFO_STT_12_EINERVONEUCHWERDEN_12_01#2	Chcesz być nasz? Gomez nie wybacza pomyłek. Każe skoczyć w ogień, to pytasz tylko, z której strony.
+INFO_STT_12_EINERVONEUCHWERDEN_12_02	Przyjęli mniej niż połowę chętnych. Druga połowa też próbowała, ale krócej.
+INFO_STT_12_EINERVONEUCHWERDEN_12_02#2	Większość odpadła. Niektórzy dosłownie, z muru.
+INFO_STT_12_EINERVONEUCHWERDEN_12_04	Siedzą pewnie w Nowym Obozie i jedzą ryż. He he he. Z ryżem.
+INFO_STT_12_EINERVONEUCHWERDEN_12_04#2	Reszta żuje teraz ryż w Nowym Obozie. He he he. Podobno na słodko też jest ryż.
+INFO_STT_12_WICHTIGEPERSONEN_12_01	Diego jest jakby szefem Cieni, ale do Gomeza wpuszcza Thorus. Jeden cię chwali, drugi cię mierzy.
+INFO_STT_12_WICHTIGEPERSONEN_12_01#2	U Cieni rządzi Diego. Tylko że bramę do Gomeza trzyma Thorus i liczy, kto wchodzi. Długo liczy.
+INFO_STT_12_DASLAGER_12_01	O to pytaj Kopaczy. Mają czas, bo nikt im nie powiedział, że go nie mają.
+INFO_STT_12_DASLAGER_12_01#2	Kopacze ci opowiedzą. Im się usta nie zamykają, bo od kilofa bolą tylko ręce.
+INFO_STT_12_DIELAGE_12_01	Czego? Stoję, opieram się, jestem zajęty.
+INFO_STT_12_DIELAGE_12_01#2	No? Mów szybko, bo stygnie mi miejsce pod ścianą.
+SVM_12_SMALLTALK01	Ja mu opowiadam o żonie, a on przewija palcem. Dziwny gest.
+SVM_12_SMALLTALK02	Wszedł w ogień i stał. Potem zjadł jabłko i było mu lepiej.
+SVM_12_SMALLTALK03	Kyle mówi, że Bezi przeszedł mu przez chatę osiem razy. Tam i z powrotem.
+SVM_12_SMALLTALK04	Bił się z cieniem. Nie z Cieniem, z cieniem. Swoim.
+SVM_12_SMALLTALK05	Znalazł w beczce dwadzieścia bryłek. Teraz zagląda do każdej. Do Muda też zaglądał.
+SVM_12_SMALLTALK06	Widziałeś te jego spodnie? Kopacz by w nich do kopalni nie wyszedł.
+SVM_12_SMALLTALK07	Pomógł mi, a potem wyciągnął rękę. I tak stał, dopóki mu nie zapłaciłem.
+SVM_12_SMALLTALK08	Bezi goni mnie, żeby coś mi oddać. Uciekam, bo może to rachunek.
+SVM_12_SMALLTALK09	Wypił dwanaście mikstur naraz. Brzuch mu świecił jak Bariera.
+SVM_12_SMALLTALK10	Wczoraj Bezi pobił Kirgo i od razu go przeszukał. Potem zapytał, jak leci.
+SVM_12_SMALLTALK11	Bezi klęczał w lesie i zrywał coś niebieskiego. Zjadł. Pobiegł bardzo szybko.
+SVM_12_SMALLTALK12	Gorn go poklepał po plecach. Trzeci dzień chodzi krzywo.
+SVM_12_SMALLTALK13	Bezi zapytał mnie o drogę, a potem poszedł w drugą stronę.
+SVM_12_SMALLTALK14	Zapytał Baala, jak się czuje. Baal nie odpowiedział, więc zapytał jeszcze pięć razy.
+SVM_12_SMALLTALK15	Jak on ma właściwie na imię? Zaczął mówić, ale ktoś mu przerwał.
+SVM_12_SMALLTALK16	Bezi sprzedał Fiskowi czterysta skór. Z czego? Tylu wilków tu nie ma.

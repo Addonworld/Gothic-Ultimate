@@ -1,0 +1,5 @@
+# Khorinis w rozdziale 0, glos 03
+DIA_Gaan_HALLO_03_01	Ładnie, prawda? Po tamtej stronie przełęczy podobno też było ładnie. Łąka, kwiatki. A potem ktoś poczęstował wszystkich żelkami.
+DIA_Addon_Gaan_AufgabeBeimRing_03_02	Bariera stoi, brama zamknięta, dwóch paladynów. Ruch jest taki, że zacząłem zapisywać motyle.
+DIA_Gaan_JAGD_03_04	Jest coraz gorzej. Przyłażą tu całe tuziny. Podobno za Barierą ktoś biega i wybija wszystko przy drogach, to się wynoszą do nas.
+DIA_NOV_3_STANDARD_03_03	Niedługo któryś z nas zostanie magiem. Podobno za Barierą magowie spadają z wież, to i miejsca się zwalniają.

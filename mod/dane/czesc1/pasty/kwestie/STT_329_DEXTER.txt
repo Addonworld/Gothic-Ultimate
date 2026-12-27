@@ -1,0 +1,27 @@
+# Dexter (STT_329_DEXTER)
+DIA_Dexter_IAmNew_10_00	Hej, ty! Ziele z bagna, wywary, wszystko świeże! Leczy każdy ból oprócz rozumu! Jadłeś u Snafa? To i tak do mnie wrócisz.
+DIA_Dexter_JoinOC_10_01	Cieniem! I szukasz okazji, żeby się wykazać, tak? Mam już dwóch takich na głowie, dorosłe chłopy.
+DIA_Dexter_JoinOC_10_02	Dobra, zrób coś dla mnie. Jak się spiszesz, szepnę słowo Diego. Jak się nie spiszesz, też szepnę.
+DIA_Dexter_JoinOC_10_04	W obozie Sekty siedzi niejaki Kalom. Wielka szycha, jeden z ich Guru. Wystawili mi mandat na sto bryłek. Za postój. Na bagnie!
+DIA_Dexter_JoinOC_10_05	Kalom jest alchemikiem i ma przepis na bardzo dobry napój leczniczy.
+DIA_Dexter_JoinOC_10_06	Gdybym go miał, robiłbym go sam. Snaf gotuje, ja leczę. Rodzinny interes.
+DIA_Dexter_JoinOC_10_07	Tylko że do Kaloma trudno się dostać, zwłaszcza obcym.
+DIA_Dexter_JoinOC_10_09	Te świry ciągle szukają nowych. Ciebie nikt nie zna. Udawaj, że chcesz się zapisać. Kiwaj głową i nie jedz niczego.
+DIA_Dexter_JoinOC_10_10	Kalom sprawdza kandydatów, więc go zobaczysz. Wtedy zdobądź dla mnie tę recepturę.
+DIA_Dexter_JoinOC_10_11	Kupisz ją czy ukradniesz, to już nie moja sprawa. Ja o niczym nie wiem, ja mam dzieci. To znaczy Rączkę i Złego.
+DIA_Dexter_JoinOC_HowMuch_10_01	Prędzej czy później Diego zapyta, co o tobie sądzę. Zgadnij, od czego to będzie zależało. Od zaufania. A zaufanie od receptury.
+DIA_Dexter_JoinOC_Advance_10_01	Nie ma mowy. Zaufanie to podstawa, ale nie moja.
+DIA_Dexter_JoinOC_Threat_10_01	No dobra! Ale o rudzie pogadamy, jak będę miał przepis w ręku. Obdzierasz starego człowieka. O dwa lata starszego!
+DIA_Dexter_JoinOC_OreNowOrElse_10_01	Żółtodziobów tu na pęczki. Poproszę kogoś, kto mniej liczy.
+DIA_Dexter_KalomsRecipeSuccess_10_01	Świetnie! Pokaż! Nie zalana? Nie zjedzona?
+DIA_Dexter_KalomsRecipeSuccess_10_02	Znakomicie! Teraz sam będę robił ten napój. Kalom się wścieknie, a ja sobie na to popatrzę z daleka.
+DIA_Dexter_KalomsRecipeSuccess_10_03	Porządny z ciebie chłop! Szepnę Diego dobre słowo. Moi dwaj by to po drodze zgubili razem ze spodniami. O spodniach nie rozmawiamy.
+DIA_Dexter_KalomsRecipeSuccess_10_04	Masz, w nagrodę. Tylko nie wszystko naraz.
+DIA_Dexter_Kraut_10_01	Nowy, co? To się pali i jest spokój. U mnie w domu przy tych dwóch schodzi więcej niż w sklepie.
+DIA_Dexter_Trade_10_01	Sam najlepszy towar. Ruda z góry.
+DIA_Dexter_WhereST_10_01	Wyjdź z Zewnętrznego Pierścienia południową bramą i idź na wschód. Lepiej weź mapę. Bez mapy trafiłem kiedyś do jaskini cieniostwora. Nie pytaj.
+DIA_Dexter_WhereST_10_02	Mam tu jedną. Pięćdziesiąt bryłek. Za cenę jednego błądzenia.
+DIA_Dexter_WhereST_10_03	Dokładnie. Ta, co się wali. Nie opieraj się.
+DIA_Dexter_Trade_10_01#2	Towar pierwsza klasa! Druga klasa zjadła po drodze trzecią. Płatne z góry.
+DIA_Dexter_WhereST_10_02#2	Mapa? Mam. Pięćdziesiąt bryłek. Zgubisz się bez niej, a z nią zgubisz się dokładnie.
+DIA_Dexter_WhereST_10_03#2	Ta sama. Trzyma się na jednym gwoździu i dobrej woli.

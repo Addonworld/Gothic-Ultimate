@@ -1,0 +1,8 @@
+# Ghorim (NOV_1310_GHORIM)
+DIA_Ghorim_MissingHarlok_02_01	Ledwo stoję. Pracuję od dwóch dni bez przerwy. Ziele zaczęło mi mówić po imieniu.
+DIA_Ghorim_MissingHarlok_02_02	Harlok dawno miał mnie zmienić. On się nigdy nie zmieni. I mnie też nie.
+DIA_Ghorim_MissingHarlok_02_03	Na pewno śpi teraz w swojej chacie jak kamień! Za mnie śpi, kradziej!
+DIA_Ghorim_MissingHarlok_02_05	Nie mogę odejść, bo Baal Orun wszystkiego pilnuje. Zresztą robota musi być zrobiona!
+DIA_Ghorim_MissingHarlok_02_06	Ale ty mógłbyś pójść. Jego chata jest zaraz pod laboratorium Cor Kaloma, koło Fortuno.
+DIA_Ghorim_MissingHarlok_02_07	Powiedz mu, żeby ruszył tu swój leniwy tyłek.
+DIA_Ghorim_SUCCESS_02_01	Tak, wreszcie się wyśpię. Dzięki, stary! Dobranoc! Jest dzień? Nic nie szkodzi!

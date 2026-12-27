@@ -1,0 +1,129 @@
+# Milten (PC_MAGE)
+DIA_Milten_ComesBack_02_00	Mistrz Corristo nie był zachwycony tonem. To znaczy krzyczał. Na mnie, bo stałem najbliżej.
+DIA_Milten_ComesBack_02_01	Ale nagroda posłańca się należy, więc proszę iść do Torreza. Ja bym poszedł z panem, ale drzwi zostałyby same.
+DIA_Milten_ComesBack_02_02	Mistrz się ucieszył! Naprawdę, poruszył brwią. Proszę iść do Torreza i wybrać sobie nagrodę.
+DIA_Milten_EXIT_02_00	Ruszamy. Idę blisko. Nie ze strachu, tylko pilnuję odstępu.
+DIA_Milten_EXIT_02_01	Do zobaczenia. Proszę uważać na siebie, bo ktoś musi.
+DIA_Milten_First_02_00	Proszę nie wchodzić. Bez zgody mistrza Corristo nie wolno. To znaczy, można, tylko niech potem pan powie, że mówiłem.
+DIA_Milten_Hello_02_01	Do mistrza Corristo? A pan w jakiej sprawie? Muszę zapytać, to jest odpowiedzialne stanowisko.
+DIA_Milten_Letter_02_03	Poproszę o to pismo. Obejrzę kopertę. Tylko kopertę, resztę mi zabronili.
+Info_Milten_SHSEAL_02_05	Nie, nie trzeba. Raz przyjąłem list nie do tego adresata i zjechałem po schodach. Całych.
+DIA_Milten_GotoCorristo_02_01	Słyszeliśmy, co pan zrobił w Starej Kopalni! Górnicy nie boją się już pełzaczy. Ja też bym poszedł, ale akurat miałem wartę.
+DIA_Milten_GotoCorristo_02_02	Nawet mistrz Corristo o panu mówił. Chce rozmawiać. Od razu. Mnie od roku mówi, że później, więc proszę to docenić.
+DIA_Milten_Letter_02_01	Pan jest posłańcem? Z zewnątrz? A nie widział pan tam przypadkiem kogoś, kto by chciał postać za mnie?
+DIA_Milten_Letter_NO_02_01	Torrez wypłaci nagrodę, jak tylko mistrz obejrzy list. Taka procedura. Nie ja ją wymyśliłem, ja przy niej stoję.
+DIA_Milten_Letter_NO_02_02	Jestem sługą Innosa, nie kłamię. Czasem tylko inaczej ujmuję. Poproszę ten list.
+DIA_Milten_Letter_NO_AGAIN_02_01	Nie da się pana przekonać, prawda? Mnie wszyscy zawsze przekonują.
+DIA_Milten_Letter_NO_AGAIN_02_03	Dobrze, jak pan chce. Proszę tu poczekać. I gdyby ktoś pytał, to ja nie zszedłem ze stanowiska, tylko je poszerzyłem.
+DIA_Milten_Letter_Give_02_03	Zaraz, przecież ten list jest do Xardasa! O nie. Znowu schody.
+DIA_Milten_Letter_Give_02_05	Xardas dawno nie służy Innosowi. Odszedł od nas i zajął się czarną magią. Przy mistrzu lepiej o tym nie mówić, bo potem długo pachnie dymem.
+DIA_Milten_Letter_Give_02_06	Mieszka w wieży, w środku ziem orków. Bada coś. Odwiedzić go? Bardzo chętnie. Kiedyś.
+DIA_Milten_Letter_Give_02_07	Próbuje sam dojść do tego, co poszło nie tak z Barierą. Kopacze mówią, że była źle wymyślona. Ja to słyszę codziennie. Codziennie.
+DIA_Milten_Letter_Give_02_08	Proszę zaczekać, zaraz wracam. I proszę popatrzeć na drzwi. Dosłownie, wystarczy patrzeć.
+DIA_Milten_NochEinBrief_02_01	List od Magów Wody? Świetnie! Zaniosę. A do kogo jest zaadresowany? Pokazałby mi pan? Dziękuję, wolę sprawdzić.
+DIA_Milten_NochEinBrief_02_02	Nagrodę na pewno dadzą panu Magowie Wody, w Nowym Obozie. Oni mają gest. Podobno bywa mokry.
+DIA_Milten_PERM_02_01	Krąg Ognia czerpie moc z łaski Innosa, boga światła, prawdy i sprawiedliwości. Wykułem na pamięć. Przy drzwiach jest na to dużo czasu.
+DIA_Milten_PERM_02_02	Magowie to jego wybrańcy i tak traktują resztę ludzi. Mnie też tak traktują, chociaż jestem w środku. To znaczy, na zewnątrz.
+DIA_Milten_PERM_02_03	Przyjęcie do Kręgu to był najpiękniejszy dzień w moim życiu. Mistrz powiedział, że wnoszę powiew świeżości. Potem kazał mi stanąć w przeciągu.
+DIA_Milten_PERM_02_04	Teraz cały czas ćwiczę. Jedno zaklęcie umiem bardzo dobrze, lodową lancę. W Kręgu Ognia, wiem. Mam na to wytłumaczenie.
+DIA_Milten_WannaMage_02_01	Wybrano mnie, bo oddałem przysługę Magnatom. W sprawie dostaw z bagna. Ziołowych. Mogłem wybrać straż albo magów i wybrałem magów, żeby już nie stać na warcie.
+DIA_Milten_WannaMage_02_02	Żeby zostać uczniem, trzeba się czymś wyróżnić. Czymś dobrym, najlepiej. To drugie zgłaszają przy bramie.
+DIA_Milten_WannaMage_02_03	No i trzeba najpierw należeć do Starego Obozu. Mistrz nie przepada za ludźmi z innych obozów. Za naszymi też nie, ale jednak trochę mniej.
+DIA_Milten_WoTorrez_02_01	W dzień Torrez stoi przed świątynią. Też stoi, ale on dobrowolnie.
+DIA_Milten_WoTorrez_02_02	Nocą jest w środku, jak wszyscy, a do środka wolno tylko magom. Więc proszę przyjść za dnia. W nocy jestem tu tylko ja i komary.
+Info_Milten_LOADSWORD_02_01	Przyjacielu! Jak dobrze widzieć kogoś znajomego! I tylko jednego, i bez broni w ręku!
+Info_Milten_LOADSWORD1_02_02	Co się stało? Pomogę! Czy to jest niebezpieczne? Pytam, żeby się dobrze przygotować.
+Info_Milten_LOADSWORD1_02_04	Dobrze. Proszę za mną. Znam ustronne miejsca, wszystkie sprawdzone pod kątem odwrotu.
+Info_Milten_LOADSWORD4_02_03	Hmm. Tylko przeczytać? Na głos? Czytać umiem. To już połowa sukcesu.
+Info_Milten_LOADSWORD4_02_04	Ale Saturas i jego magowie nam tego nie darują! To jest ich ruda! Zbierali ją latami, po grudce!
+Info_Milten_LSAWAY_02_01	No to jesteśmy sami. Co się stało? Proszę powoli, zostawię sobie miejsce na przestraszenie się.
+Info_Milten_LSAWAY_02_03	Pan żartuje. Proszę powiedzieć, że pan żartuje.
+Info_Milten_LSAWAY_02_07	XARDAS?! Ten XARDAS?! Nie uciekam. Zmieniam linię obrony. Dobrze, już wróciłem.
+Info_Milten_LSAWAY_02_08	Nikt z nim nie rozmawiał, odkąd odszedł ze Starego Obozu. Mistrz zabraniał nawet głośno kichać na X.
+Info_Milten_LSAWAY_02_10	A po co panu moc całego kopca? Całego? Nie wystarczy troszkę z brzegu?
+Info_Milten_LSAWAY_02_12	Co za miecz! Mogę dotknąć? Nie, lepiej nie. Znając mnie, zgaśnie.
+Info_Milten_LSDONE_02_01	Zrobione! Ja to zrobiłem! To znaczy my! Ale czytałem ja!
+Info_Milten_LSDONE_02_03	To dobry znak! Cała moc przeszła z kopca do miecza! Kopiec trochę zszarzał. Bardzo zszarzał. O matko.
+Info_Milten_LSDONE_02_04	Straż idzie! I ktoś krzyczy głosem Saturasa! Chyba opadły mu rękawy!
+Info_Milten_LSDONE_02_05	Proszę się teleportować! Natychmiast!
+Info_Milten_LSDONE_02_07	O mnie proszę się nie martwić. W znikaniu z miejsca zdarzenia nie mam sobie równych! No już!
+Info_Milten_LSNOW_02_03	Nie jestem. Ale nigdy nie jestem, więc to niczego nie zmienia. Teraz albo nigdy!
+Info_Milten_LSOREHEAP_02_01	Ma pan miecz i zaklęcie? Proszę sprawdzić dwa razy, ja sprawdziłem trzy razy, gdzie jest wyjście.
+Info_Milten_LSRISK_02_04	Nic z tego nie rozumiem. Ale tym razem nie udaję.
+Info_Milten_LSRISK_02_06	Dobrze. Po tym wszystkim, co pan dla nas zrobił, zaufam. Pan zawsze wchodził tam, gdzie ja zabezpieczałem tyły.
+Info_Milten_LSRISK_02_07	No i skoro nawet Xardas panu ufa, to nie wypada mi być gorszym od nekromanty.
+Info_Milten_LSRISK_02_08	Spotkamy się przy kopcu. Nikomu ani słowa! Ja też nic nie powiem, nawet jak zapytają grzecznie.
+Info_Milten_OCDIEGO_02_02	Diego ukrywa się po drugiej stronie obozu, koło tylnej bramy. Stoi tam. Wszyscy w końcu stoimy.
+Info_Milten_OCDIEGO_02_03	Musi pan z nim porozmawiać. Koniecznie. On wie więcej.
+Info_Milten_OCKDW_02_02	Wiem tylko, że Magnaci zabili wszystkich, zaraz po tym, jak zawaliła się kopalnia. Wszystkich.
+Info_Milten_OCKDW_02_03	Wróciłem spod kamiennego kręgu, a straż przy bramie od razu się na mnie rzuciła. Znali mnie. Codziennie mówiłem im dzień dobry.
+Info_Milten_OCKDW_02_04	Krzyczeli: zdrajca, spiskowiec. Ledwo uciekłem. Tak, uciekłem. Tym razem tego inaczej nie nazwę.
+Info_Milten_OCMINE_02_02	Nie wiem. Kopacze przy wejściu mówili o wstrząsie i o chmurze pyłu z tunelu.
+Info_Milten_OCMINE_02_04	Byłem tam. Stałem na zewnątrz. Stąd wiem.
+Info_Milten_OCWARN_02_01	Oni... nie żyją. Wszyscy. Nie mogłem pomóc. Byłem na dworze. Zawsze stałem na dworze.
+Info_Milten_OCWARN_02_03	Czyli pan już wie. Co mówił Diego?
+Info_Milten_OCWARN_02_05	Powodzenia. I proszę na siebie uważać. Naprawdę proszę.
+Info_Milten_OCWARN_02_07	Wymordowali Magów Ognia. Wszystkich oprócz mnie. Mnie też próbowali.
+Info_Milten_OCWARN_02_09	Już dobrze. Już spokojnie. To ja mówię do siebie, przepraszam.
+Info_Milten_OCWARN_02_10	Zaczęło się od zawalenia Starej Kopalni, tak?
+Info_Milten_OCWARN_02_12	Tak. Poszło tak szybko. Nikt nie zdążył wyjść.
+Info_Milten_OCWARN_02_13	A potem straż zamknęła wejście. Na zawsze.
+Info_Milten_OCWHY_02_02	Wiem, że bez sensu. Nie zdążyłem o to zapytać. Rzucili się od razu.
+Info_Milten_OCWHY_02_03	Może Diego wie więcej. On był w obozie, kiedy to się działo.
+Info_Milten_OCYOU_02_02	Nie. Diego kazał mi pilnować drugiego wejścia i ostrzegać przyjaciół. Więc pilnuję. To akurat umiem. I tym razem nikogo nie zostawię.
+Info_Milten_OCYOU_02_03	Proszę porozmawiać z Diego. Proszę.
+Info_Milten_SHACCEPT_02_02	Ha! Miałem cichą nadzieję, że pan to powie. Bardzo cichą, żeby nie zapeszyć.
+Info_Milten_SHACCEPT_02_03	Mam niestety tylko jeden zwój. Proszę go użyć na Strażniku. Na nikim innym. Zapisałem to panu na zwoju, z tyłu.
+Info_Milten_SHACCEPT_02_04	Na resztę ożywieńców wystarczy zwykłe żelazo. Pana żelazo. Ja będę świecił.
+Info_Milten_SHACCEPT_02_06	Proszę za mną! Do wejścia prowadzę ja, od wejścia pan.
+Info_Milten_SHARRIVED_02_01	I jesteśmy. Ten tunel idzie prosto do grobowca. Ładny tunel. Z zewnątrz.
+Info_Milten_SHCONTINUE_02_02	Jestem gotów. Proszę iść pierwszy, a ja zabezpieczę tyły. To kluczowa pozycja.
+Info_Milten_SHFOCUS_02_02	Dokładnie! To pan zna historię pięciu kamieni? A ja miałem przygotowaną całą opowieść, z podziałem na role.
+Info_Milten_SHFOCUS_02_04	Nie, kamień mnie nie interesuje. Szukam talizmanu. Orkowego. W celach naukowych i trochę obronnych.
+Info_Milten_SHGORN_02_02	Naprawdę? Gdzie? Wszystko z nim dobrze? A z tym, co stało obok niego?
+Info_Milten_SHGORN_02_04	Czyli przy następnym spotkaniu usłyszę o tym cztery razy, za każdym głośniej. I coś mi wypomni. Zawsze coś wypomni.
+Info_Milten_SHHEAL_02_02	Proszę, napój leczniczy. Miałem dla siebie, ale panu się dziś bardziej przyda.
+Info_Milten_SHHEAL_02_03	Nie mam już napojów. Przepraszam. Dużo dziś zabezpieczałem.
+Info_Milten_SHLEAVE_02_01	Grobowiec już pana nie interesuje? Rozumiem. Szczerze mówiąc, ulżyło mi. To znaczy, szkoda!
+Info_Milten_SHLEAVE_02_02	Gdyby pan zmienił zdanie, będę tam, gdzie się spotkaliśmy. Stoję tam z wyboru.
+Info_Milten_SHLESTER_02_02	Słyszałem. Lester opowiadał, tylko w jego wersji forteca latała. Chyba można panu ufać.
+Info_Milten_SHLESTER_02_04	A, tu i tam. Różnie. Nie mogę powiedzieć, bo Diego wtedy tak na mnie patrzy.
+Info_Milten_SHME_02_02	Wygląda na to, że szukamy w tym samym miejscu. To świetnie! Znaczy, że nie muszę tam wchodzić sam! Ani w ogóle!
+Info_Milten_SHNEWSCROLL_02_02	Wspaniale! Możemy znowu odwiedzić Strażnika! Tak się cieszę, że aż drżą mi ręce. Z radości.
+Info_Milten_SHNEWSCROLL_02_03	Proszę iść pierwszy. Ja idę za panem. Tak, tym razem naprawdę.
+Info_Milten_SHOFFER_02_02	Dobrze, ale jest pewien drobny problem. Dwa metry drobnego problemu.
+Info_Milten_SHOFFER_02_04	Strażnik krypty. Stoi na dole. Wiem, jak to jest, i nawet bym mu współczuł, gdyby nie ten miecz.
+Info_Milten_SHOFFER_02_06	To nie takie proste. Ten ożywieniec prawie nie czuje zwykłej broni. Sprawdziłem. Z odległości.
+Info_Milten_SHOFFER_02_08	Plan? Mam plan! Mam nawet trzy, jeśli ma pan czas. Tylko w każdym wchodzi ktoś inny niż ja.
+Info_Milten_SHOFFER2_02_02	Mam zwój z bardzo potężnym zaklęciem. Trzymam go od miesiąca i boję się rozwinąć.
+Info_Milten_SHOFFER2_02_03	Niszczy od razu wszystkich ożywieńców w okolicy. Mnie nie. Sprawdziłem drobny druk.
+Info_Milten_SHOFFER2_02_05	Niezupełnie. Obawiam się, że ten strażnik nie jest już sam. Ma towarzystwo. Też chłodne.
+Info_Milten_SHOFFER2_02_06	Rabusie, którzy przyszli po nim, mieli tyle szczęścia co on. Teraz stoją tam razem. Zmianę warty mają nigdy.
+Info_Milten_SHOFFER2_02_07	Raz zszedłem na dół i mało nie zginąłem. To był odwrót taktyczny, w bardzo dobrym czasie. Jeden człowiek nie da im rady.
+Info_Milten_SHPROBLEM_02_02	To długa historia. O dawnych czasach. Zwykle ludzie odchodzą w połowie.
+Info_Milten_SHPROBLEM_02_04	Pan zostaje? Naprawdę? No dobrze! A więc: kiedy powstała Bariera, nasze wspólne więzienie. Tylko bez komentarzy o drzwiach, proszę.
+Info_Milten_SHPROBLEM_02_05	Jeden z magów ukrył pod ziemią potężny artefakt.
+Info_Milten_SHRUNNING_02_02	No to proszę użyć na nim zwoju! Zwoju! Ten papier w pana ręce!
+Info_Milten_SHSCROLL_02_02	Zużył pan zwój? Na kogo? Nie, proszę nie mówić. Jesteśmy zgubieni! Chyba że wymyśli pan inny sposób.
+Info_Milten_SHSCROLL_02_03	Może w którymś obozie kupi pan następny zwój albo runę. Ja bym poszedł, ale ktoś musi pilnować dziury w ziemi.
+Info_Milten_SHSCROLL_02_04	Poczekam tam, gdzie się spotkaliśmy. W czekaniu mam doświadczenie.
+Info_Milten_SHSEAL_02_02	Tak, strzeże go zaklęcie. Pierwszy rabuś, który spróbuje go zabrać...
+Info_Milten_SHSEAL_02_03	...zostanie przeklęty i jako ożywieniec będzie pilnował kamienia, który chciał ukraść. Na zawsze. Wieczna warta! Rozumie pan, czemu tam nie wchodzę?
+Info_Milten_SHSEAL_02_06	Parę lat temu jeden z Magnatów polował na orków dla rozrywki. I dla rozrywki zszedł do grobowca.
+Info_Milten_SHSEAL_02_07	Teraz to ON pilnuje skarbów. Magnat na warcie. Jest w tym jakaś sprawiedliwość, tylko straszna.
+Info_Milten_SHSUCCESS_02_01	Dobrze! Znalazł pan talizman! A ja cały czas osłaniałem wejście. Nikt nie wszedł.
+Info_Milten_SHSUCCESS_02_03	Dziękuję, przyjacielu. Nie zapominam, kto mi pomógł. Prowadzę listę, jest krótka.
+Info_Milten_SHSUCCESS_02_04	Wracam do Starego Obozu, drzwi czekają. Może się tam jeszcze spotkamy. Będę na dworze.
+Info_Milten_SHTALISMAN_02_02	Jestem pewien, że poprzedni właściciel bronił się nim przed wściekłymi orkami. Poprzedni właściciel nie żyje, ale to pewnie z innego powodu.
+Info_Milten_SHTALISMAN_02_03	Jeśli mam rację, ten talizman bardzo się przyda. Jeśli nie mam, to proszę mi o tym nie opowiadać.
+Info_Milten_SHWAIT_02_01	Dzień dobry! Lester z bagna opowiadał mi o panu! Część na pewno była prawdą!
+Info_Milten_SHWAIT_02_02	Jestem pod wrażeniem. Umie pan już więcej ode mnie. Cieszę się. Naprawdę się cieszę.
+Info_Milten_SHWAIT_02_04	I jeszcze skromny! Mnie mówią, że mam z czego.
+Info_Milten_SHYOU_02_02	Niedaleko jest stary kamienny krąg, a w środku wejście pod ziemię. Obserwuję je. Od trzech dni.
+Info_Milten_SHYOU_02_04	Coś w tym rodzaju. Wolę mówić: chłodne pomieszczenie.
+Info_Milten_SHYOU_02_05	Jest tam przedmiot, na którym mi zależy. A ja zatrzymałem się przed wejściem, żeby zabezpieczyć tyły.
+DIA_Milten_EXIT_02_00#2	Możemy iść. Jestem tuż za panem. Gdyby coś wyskoczyło, to proszę mi od razu powiedzieć.
+DIA_Milten_EXIT_02_01#2	Do widzenia. Gdyby pan nie wrócił, to komu mam to zgłosić?
+Info_Milten_SHCONTINUE_02_02#2	Idziemy. Pan z przodu, ja z tyłu. Podzieliliśmy się sprawiedliwie, ja tak uważam.
+Info_Milten_SHLEAVE_02_01#2	Czyli do grobowca nie idziemy? Wielka szkoda. Już się nastawiałem. Na niepójście, ale jednak.
+Info_Milten_SHLEAVE_02_02#2	Znajdzie mnie pan tam, gdzie wcześniej. Nikt mnie stamtąd nie zabierze, sprawdzałem.

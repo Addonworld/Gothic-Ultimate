@@ -1,0 +1,16 @@
+# Strażnik bramy (GRD_212_TORWACHE)
+Info_Grd_212_Abblitzen_13_01	Ciekawe! Bo ja MUSZĘ wyjść z tej przeklętej kolonii! I widzisz, obaj stoimy!
+Info_Grd_212_Abblitzen_13_02	Mam ciekawsze rzeczy do roboty niż pilnowanie, żeby tacy jak ty nie łazili, gdzie nie trzeba. Tylko nikt mi ich nie daje.
+Info_Grd_212_Abblitzen_13_04	Nie mógłbym. To sprawa Thorusa. On od wniosków, ja od halabardy.
+Info_Grd_212_FirstIn_13_00	STÓJ!
+Info_Grd_212_FirstIn_13_02	Zapamiętam twoją gębę, koleś. Jak zaczniesz rozrabiać, szybko z tobą skończę.
+Info_Grd_212_FirstWarn_Info_13_01	STÓJ!
+Info_Grd_212_FirstWarn_Info_13_03	Bez pozwolenia nie wejdziesz do zamku. Wynocha!
+Info_Grd_212_LastWarn_13_01	Ogłuchłeś? Jeszcze krok i nakarmię tobą robaki! Snaf dopłaci!
+Info_Grd_212_Passgate_13_01	Pod warunkiem, że przestaniesz zadawać głupie pytania.
+Info_Grd_212_Abblitzen_13_01#2	Co ty powiesz! A ja muszę do domu, na Khorinis, na obiad! I co? I stoję!
+Info_Grd_212_Abblitzen_13_02#2	Mógłbym robić mnóstwo rzeczy. Grać w kości, spać, być szczęśliwym. A pilnuję ciebie.
+Info_Grd_212_Abblitzen_13_04#2	Nie ja decyduję, tylko Thorus. Ja decyduję, którą ręką cię odepchnę.
+Info_Grd_212_FirstWarn_Info_13_03#2	Pozwolenie masz? Nie masz? To masz szczęście, że jeszcze cię proszę słowami!
+Info_Grd_212_LastWarn_13_01#2	Słuch masz słaby, a szyję dobrą! Jeszcze krok i zamienię je miejscami!
+Info_Grd_212_Passgate_13_01#2	Możesz, tylko nic już nie mów. Każde twoje pytanie boli mnie w hełm.

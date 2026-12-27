@@ -1,0 +1,4 @@
+# Khorinis w rozdziale 0, glos 05
+DIA_Vino_HALLO_05_01	Jak zwykle: roboty więcej, pieniędzy mniej. Kiedyś chociaż do Kolonii szło wino wozami. Teraz ktoś tam przerzucił się na ryż.
+DIA_Vatras_GREET_05_02	Jestem Vatras, sługa Adanosa i strażnik równowagi. Moi bracia siedzą za Barierą i pilnują kopca. Twierdzą, że równo ułożony.
+DIA_Addon_Vatras_TellMe_Konkret_05_01	Bariera stoi, a i tak przybywa zagrożeń. Boję się myśleć, co będzie, kiedy moi bracia wreszcie ten swój kopiec podpalą.

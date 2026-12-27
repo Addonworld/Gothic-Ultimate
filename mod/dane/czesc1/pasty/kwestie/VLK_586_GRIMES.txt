@@ -1,0 +1,13 @@
+# Grimes (VLK_586_GRIMES)
+VLK_586_Grimes_Exit_Info_04_02	Nawzajem, chłopcze. Nawzajem.
+VLK_586_Grimes_FIRST_Info_04_02	Oho! Nowa twarz! Robiłeś kiedyś w kopalni, chłopcze? Bo ja już nie pamiętam, żebym robił gdzie indziej.
+VLK_586_Grimes_KNOW_Info_04_02	Posłuchaj, chłopcze. Wiem, że chciałbyś się stąd wydostać, ale zapomnij.
+VLK_586_Grimes_KNOW_Info_04_03	Stąd nie ma ucieczki! Widziałem twarze tych, co próbowali przejść przez Barierę.
+VLK_586_Grimes_KNOW_Info_04_04	Nie rób tego samego błędu. Bariera zatrzyma każdego.
+VLK_586_Grimes_KNOW_Info_04_06	Nie musisz. Może zostaniesz wielką szychą, kto wie? Jeden taki zaczynał tu ze mną. Teraz ma krzesło.
+VLK_586_Grimes_KNOW_Info_04_07	Możesz iść w górę, ile chcesz, a na końcu i tak zatrzyma cię Bariera. Ładnie świeci, trzeba jej to przyznać.
+VLK_586_Grimes_STORY_Info_04_02	Całe dziesięć lat. Widziałem tu już wszystko, chłopcze. Niektóre rzeczy dwa razy.
+VLK_586_Grimes_STORY_Info_04_03	Nieraz było ze mną źle, ale jakoś zawsze z tego wyszedłem.
+VLK_586_Grimes_STORY_Info_04_04	Pamiętam, jak robiliśmy jeszcze w pierwszej kopalni, tej, co teraz stoi pusta. Pewnego dnia puściły podpory...
+VLK_586_Grimes_STORY_Info_04_05	Ale to stare dzieje...
+VLK_586_Grimes_Exit_Info_04_02#2	Tobie też, chłopcze. Tobie bardziej, bo młodszy.

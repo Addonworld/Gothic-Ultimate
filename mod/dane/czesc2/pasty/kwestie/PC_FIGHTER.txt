@@ -1,0 +1,71 @@
+# Gorn (PC_FIGHTER)
+DIA_GornDJG_BISHIERHIN_12_00	HA! Już?! Dopiero się rozpędziłem! Resztę zrób sam, tylko porządnie, żeby było słychać. Ja wracam pilnować orków, bo jeszcze sobie pójdą.
+DIA_GornDJG_BISHIERHIN_12_02	No ja myślę! Klepnąłbym cię na szczęście, ale jesteś jeszcze potrzebny.
+DIA_GornDJG_DRAGONDEAD_12_01	Coś cicho się zrobiło. Nikt nie ryczy. Byłeś w fortecy?
+DIA_GornDJG_DRAGONDEAD_12_03	HA, HA! Wiedziałem! Kamienny smok, a rozsypał się jak skała, co mnie kiedyś zaczepiła!
+DIA_GornDJG_DRAGONDEAD_12_05	Postoję tu jeszcze i wracam do Lee. Wpadnij, będzie ryżówka! Albo coś, co udaje ryżówkę!
+DIA_GornDJG_DRAGONDEAD_12_06	Nudno tu bez smoka. Zbieram manatki. Manatki to topór.
+DIA_GornDJG_HALLO_12_01	TY ŻYJESZ! To dobrze, bo już ci zacząłem kopać pomnik. Głęboki wyszedł.
+DIA_GornDJG_HELPKILLDRACONIANS_12_01	Bo ja wiem? Jak spuszczę orków z oka, to mi się pochowają. A ja je lubię mieć policzone.
+DIA_GornDJG_HELPKILLDRACONIANS_12_03	Może i przesadzam. Ale jak przylezą, a ja nie ostrzegę chłopaków, to sobie nie daruję. Chociaż...
+DIA_GornDJG_HELPKILLDRACONIANS_12_04	A CO TAM! Po to mam topór, żeby go nosić? Dobra, przebijemy się do tej fortecy. Drzwiami, jak są. Jak nie ma, to będą.
+DIA_GornDJG_HELPKILLDRACONIANS_12_05	Ruch mi się przyda. A i te bestie chcę obejrzeć z bliska. Takiej łuskowatej jeszcze nie jadłem.
+DIA_GornDJG_HELPKILLDRACONIANS_12_06	Powiedz kiedy! Teraz? Teraz też może być!
+DIA_GornDJG_LOSGEHTS_12_01	JAK ZA DAWNYCH CZASÓW! Tylko umawiamy się: to MOJA bitwa. Ja idę przodem. W Wolnej Kopalni właziłeś mi pod topór i do dziś mnie boli głowa!
+DIA_GornDJG_STARTCAMP_12_01	Poszedłem z Sylviem, bo nikt nie zna doliny tak jak ja. Większość tutejszych dziur sam zrobiłem.
+DIA_GornDJG_STARTCAMP_12_02	I wiesz co? Coś się szykuje. Tylu orków naraz jeszcze nie widziałem. Zacząłem liczyć na palcach i musiałem zdjąć buty.
+DIA_GornDJG_STARTCAMP_12_03	Garonda i jego paladynów mogło już całkiem wybić. Szkoda by było. Kuchnię mieli słabą, ale loch suchy.
+DIA_GornDJG_STARTCAMP_By_12_01	Uważaj na siebie. A jak nie, to krzycz. Usłyszę.
+DIA_GornDJG_STARTCAMP_Wohin_12_01	Pójdę z chłopakami do Górniczej Doliny, a potem się urwę. Sylvio gada, zamiast bić. Od gadania mnie swędzi topór.
+DIA_GornDJG_STARTCAMP_Wohin_12_02	Chcę wiedzieć, co orkowie kombinują. Bo że kombinują, to widać. Stoją i myślą. Ork nie powinien.
+DIA_GornDJG_WAHTABOUTORCS_12_01	Patrzę na nich od dawna. Za tą palisadą coś trzymają. Myślę, że resztę orków.
+DIA_GornDJG_WAHTABOUTORCS_12_03	Któregoś dnia przewrócą ten płot i wyleją się na nas jak ryżówka z beczki. A tego nikt nie zlizuje. Nie podoba mi się to.
+DIA_GornDJG_WAHTABOUTORCS_12_04	Jak ruszą, lecę ostrzec Lee. On i tak chce się wynieść z tej wyspy. Zawsze mówił, że wódz musi wiedzieć, kiedy iść. Teraz.
+DIA_GornDJG_WHATMONSTERS_12_01	Z bliska jeszcze ich nie obejrzałem. Chodzą prosto, mają łuski i skaczą po skałach jak zębacze za Miltenem.
+DIA_GornDJG_WHATMONSTERS_12_02	Słyszałem, jak węszą. Chyba zajęły całą górę. I nikt ich nie zameldował.
+DIA_GornDJG_WHATSUP_12_01	Szukam! W starych ruinach w górach coś jest. W nocy świeci i wrzeszczy. Albo potwory, albo ktoś ma imieniny.
+DIA_GornDJG_WHATSUP_A_Dragon_12_01	Może być smok. Tamta góra jest pilnowana lepiej niż spiżarnia, odkąd raz ją odwiedziłem. A do fortecy jest tylko jedna droga.
+DIA_GornDJG_WHATSUP_A_Dragon_12_02	I nie tylko smoki. Reszty paskudztwa też tam pełno. Rozumiesz? Dla każdego starczy!
+DIA_GornDJG_WHATSUP_Lester_12_01	Nie. Lester już tam nie mieszka. Zresztą on by świecił, ale nie wrzeszczał. Jemu bez różnicy.
+DIA_GornNW_Add_12_01	URATOWAŁEŚ MI TYŁEK! Chodź, uściskam! Co się cofasz?
+DIA_GornNW_Add_12_02	Nie zapomnę ci tego. A ja pamiętam rzeczy, jak ich mało.
+DIA_GornNW_Add_12_03	Milten mnie wyciągnął. MILTEN! Gadaniem! Mówił do Garonda tak długo, aż tamten oddał klucz.
+DIA_GornNW_Add_12_04	Nie zapomnę mu tego. Już się z jego odwrotów nie śmieję. Dziś.
+DIA_GornNW_Add_12_06	Teraz będę jadł. Wszystko. Pokaż mi, gdzie jest wszystko.
+DIA_GornNW_Add_12_08	A potem? Może wrócę do Kolonii. Człowiek tęskni za głupotami.
+DIA_GornNW_Add_12_09	Ktoś musi patrzeć na orków. Oni nie pukają. A jak pukają, to potem nie ma drzwi.
+DIA_GornNW_nach_DJG_AllDragonsDead_12_01	JASNE! Smoki leżą, piwo stoi! Tak powinno być, a nie na odwrót!
+DIA_GornNW_nach_DJG_AllDragonsDead_12_03	Znowu coś? U ciebie to zawsze jest jakieś „bardziej skomplikowane”. Jak będziesz to upraszczał, wołaj mnie. Upraszczam toporem.
+DIA_GornNW_nach_DJG_KnowWhereEnemy_12_01	POMOCY? No nareszcie! Kogo?
+DIA_GornNW_nach_DJG_KnowWhereEnemy_12_03	WYSPA I TYŁKI! Ty to umiesz człowieka zaprosić! Co mam brać? Topór już mam.
+DIA_GornNW_nach_DJG_KnowWhereEnemy_12_05	Jak nie ma miejsca, wyrzuć najsłabszego. Delikatnie. Do wody jest miękko, sprawdzałem na tamie u Silasa.
+DIA_GornNW_nach_DJG_KnowWhereEnemy_12_06	Na taką wyprawę trzeba ludzi, którzy lubią się bić. A nie takich, co „zabezpieczają tyły”. Milten, cześć, jak to słyszysz.
+DIA_GornNW_nach_DJG_KnowWhereEnemy_No_12_01	W porządku. Posiedzę. Nie umiem, ale posiedzę.
+DIA_GornNW_nach_DJG_KnowWhereEnemy_Yes_12_01	TY MASZ STATEK?! Swój?! Z tobą to się człowiek nigdy nie nudzi! Idę! Która to woda?
+DIA_GornNW_nach_DJG_LeaveMyShip_12_01	Sam? Beze mnie? Kto będzie chodził przodem? No... twoja wojna. Jak zmądrzejesz, to wiesz, gdzie jem.
+DIA_GornNW_nach_DJG_StillNeedYou_12_01	WIEDZIAŁEM! Już myślałem, że umrę tu z nudów, a ty będziesz miał całą bitkę dla siebie! Lecę!
+DIA_GornOW_Add_12_00	CZEKAJ! Mam coś dla ciebie. Nie, to nie uścisk.
+DIA_GornOW_Add_12_01	Zbroja! Jakiś więzień schował ją w celi. Znalazłem, jak ćwiczyłem na ścianie.
+DIA_GornOW_Add_12_02	Na mnie za mała. Weszła jedna ręka i pół pomysłu. Ale na ciebie, chudziaku, w sam raz.
+DIA_GornOW_Hello_12_01	NARESZCIE! Drzwi już trzy razy prosiłem, żeby się otworzyły. Jeszcze dzień i prosiłbym po swojemu.
+DIA_GornOW_Hello_12_02	TO TY?! Cała Bariera spadła, świat się wali, a ty dalej mnie skądś wyciągasz! Chodź tu, niech cię klepnę!
+DIA_GornOW_Hello_12_04	JA dużo jem?! Dostawałem jedną miskę! Miskę też zjadłem! Chodźmy na piwo, bo ta cela mi się nie podoba. Za cicha i nie oddaje.
+DIA_GornOW_Hello_12_06	JASNE! Milten! Ciekawe, przy których drzwiach teraz stoi!
+DIA_GornOW_MetMilten_12_00	Słuchaj, wysiedziałem się. Trzy skały w celi ćwiczyłem, dwie pękły. Chcę zobaczyć coś za doliną.
+DIA_GornOW_MetMilten_12_01	Jak ty przeszedłeś przez przełęcz? Przecież tam orkowie! Mnie nie zawołałeś?
+DIA_GornOW_MetMilten_12_03	Przez starą kopalnię? DOBRE! Poczekam na właściwą chwilę i wieję. Właściwa chwila to będzie po obiedzie.
+DIA_GornOW_MetMilten_12_05	Podobno Lee żyje. Chcę do niego wrócić. On jeden nigdy nie kazał mi mówić ciszej.
+DIA_GornOW_MetMilten_12_07	Do Onara! Na farmę! Tam mają JEDZENIE! Dzięki, przyjacielu, nie mogłeś tak od razu?
+DIA_GornOW_SeeYou_12_01	MOŻESZ NA TO LICZYĆ! Tylko nie daj się wcześniej zabić, bo się obrażę.
+DIA_Gorn_DI_Hallo_12_01	Na razie nudy. Ale coś czuję w toporze, że zaraz będzie rozróba!
+DIA_Gorn_DI_Hallo_12_02	Jak spotkasz jeszcze jakichś orków, PRZYŚLIJ ICH DO MNIE! Tamci się skończyli, a ja ledwo zdjąłem koszulę.
+DIA_Gorn_DI_Teach_12_01	Oj, przyda ci się. Widziałem, jak machasz. Myślałem, że mucha.
+DIA_Gorn_DI_Teach_2H_1_12_00	W Kolonii biłeś lepiej. Tam się ruszałeś! A teraz co? Za dużo rozmów z paladynami.
+DIA_Gorn_DI_Teach_2H_5_12_00	WYŻEJ ten miecz! Wyżej! Tak to nie odbijesz nawet laski ślepego dziadka. A dziadek by wygrał.
+DIA_Gorn_DI_UndeadDragonDead_12_01	JASNE! Ktoś musiał pilnować. Wracasz, a tu nie ma statku, i co? Płyniesz? W tej zbroi?
+DIA_Gorn_DI_UndeadDragonDead_12_02	I co teraz? Kogo bijemy?
+DIA_Gorn_DI_UndeadDragonDead_12_04	DO DOMU? A ty masz dom? Nigdy nie mówiłeś! Ja myślałem, że ty mieszkasz w krzakach!
+DIA_Gorn_DI_UndeadDragonDead_12_05	Mam lepszy pomysł. Znajdziemy tawernę i napijemy się tak, żeby Diego płakał nad rachunkiem!
+DIA_Gorn_DI_UndeadDragonDead_12_07	No chłopie! Uśmiechnij się! Świat uratowany! Po wszystkim się PIJE, a nie patrzy w morze!
+DIA_Gorn_DI_UndeadDragonDead_12_08	I ktoś musi powiedzieć Biffowi, że odpływamy, bo chłop tu zgnije. A miał mi oddać za piwo.
+DIA_Gorn_DI_UndeadDragonDead_12_10	Nic tu po nas, wszystko już leży! Każ kapitanowi podnieść kotwicę! Albo sam podniosę, gdzie on ją ma?

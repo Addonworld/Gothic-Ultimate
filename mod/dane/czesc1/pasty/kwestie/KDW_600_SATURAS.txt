@@ -1,0 +1,153 @@
+# Saturas (KDW_600_SATURAS)
+Info_Saturas_ACCEPT_14_03	Musisz chociaż spróbować. Jeśli się nie uda, zostaje już tylko jeden...
+Info_Saturas_ACCEPT_14_04	Tylko jeden...
+Info_Saturas_ACCEPT_14_06	Nieważne! MUSI się udać! Nie wymówię tego imienia na trzeźwo.
+Info_Saturas_ACCEPT_14_07	Weź tę runę na znak naszego zaufania. Pokaż ją Corristo. I nie mów, że się wzruszyłem, bo się nie wzruszyłem.
+Info_Saturas_ACCEPT_14_08	Z nią przeniesie się prosto do tej komnaty, bez przepychania się przez straże. Jego kolana już nie te. Moje też, ale o moich nie mów.
+Info_Saturas_ACCEPT_14_09	Mam nadzieję, że to przekona dawnych przyjaciół o naszych czystych intencjach. A jak nie, to powiedz, że mamy wino z Archolos. Nie mamy.
+Info_Saturas_ALLFOCI_14_02	Tak, mamy już wszystkie artefakty potrzebne do planu.
+Info_Saturas_ALLFOCI_14_03	Tylko że Barierę postawiło dwunastu magów. Pomysł był Corristo, zapamiętaj.
+Info_Saturas_ALLFOCI_14_04	W Kręgu Wody jest nas za mało, żeby utrzymać tyle energii, a co dopiero w coś nią trafić! Raz chciałem trafić w świecę. Nie mamy już tego skrzydła.
+Info_Saturas_ALLFOCI_14_06	Wiem, ile dla nas zrobiłeś. Wszyscy jesteśmy twoimi dłużnikami...
+Info_Saturas_ALLFOCI_14_07	...ale równowaga wymaga ofiar. Dlatego proszę cię o jeszcze jedną przysługę. Drobną. Prawie bez ognia.
+Info_Saturas_AMBUSH_14_01	Dobrze, że wróciłeś. Stało się coś strasznego! I tym razem to nie Cronos!
+Info_Saturas_AMBUSH_14_03	Zaraz... Skąd... A, oczywiście! W Starym Obozie już o tym gadają!
+Info_Saturas_AMBUSH_14_04	Gorn przyszedł tuż przed tobą. Krzyczał. Potem okazało się, że mówił szeptem.
+Info_Saturas_AMBUSH_14_05	Co popchnęło Gomeza do takiego szaleństwa?
+Info_Saturas_AMBUSH_14_06	Przecież musiał wiedzieć, że to oznacza wojnę. Nawet on. Nawet po obiedzie.
+Info_Saturas_BOOK_14_03	Świetnie. Z tą księgą naładujemy pięć pierwotnych kamieni ogniskujących. Oby tym razem prawdziwych. Nieważne. Nic nie mówiłem.
+Info_Saturas_BOOK_14_04	Dawaj ten almanach! Czyste masz ręce?
+Info_Saturas_BRINGFOCUS_14_01	Hmm, na dobry początek wystarczy. Wróciłeś, nie spodziewałem się. To znaczy, bardzo na to liczyłem.
+Info_Saturas_BRINGFOCUS_14_02	Zostały jeszcze trzy kamienie.
+Info_Saturas_BRINGFOCUS_14_03	No, ruszaj! Czasu mało, a ja nie młodnieję.
+Info_Saturas_BRINGFOCUS_14_04	Świetnie. Drugi kamień! Wygrałem zakład z Riordianem.
+Info_Saturas_BRINGFOCUS_14_05	Jesteśmy dużo bliżej celu.
+Info_Saturas_BRINGFOCUS_14_06	Nie ustawaj. Potrzebujemy jeszcze dwóch.
+Info_Saturas_BRINGFOCUS_14_07	Niesamowite! Cztery kamienie! Cronos stawiał, że zginiesz przy drugim!
+Info_Saturas_BRINGFOCUS_14_08	Brakuje już tylko jednego!
+Info_Saturas_BRINGFOCUS_14_09	Oddałeś nam nieocenione usługi. Znajdź ostatni, a wkrótce będziemy wolni! Albo rozrzuceni. Ale raczej wolni.
+Info_Saturas_BRINGFOCUS_14_10	Wspaniale! Mamy wszystkie pięć!
+Info_Saturas_BRINGFOCUS_14_11	Nie wiem, jak ci się odwdzięczyć! Mówię serio, liczyłem i nas nie stać. Jestem twoim dłużnikiem do śmierci.
+Info_Saturas_BRINGFOCUS_14_12	Idź do Riordiana. Da ci namiastkę nagrody. Skromną, bo mokrą.
+Info_Saturas_BRINGFOCUS_14_13	I do Cronosa, strażnika rudy. On też ma coś dla ciebie. Jak powie, że nic nie wie, to udaje.
+Info_Saturas_BRINGFOCUS_14_14	Zużyłeś zwój teleportacyjny. Masz następny. Nie dziękuj, pobrałem z półki Cronosa.
+Info_Saturas_COLLAPSE_14_02	Zalana? Zalana... Naturalnie. Woda zawsze wygrywa, mówiłem to Corristo od lat. Teraz rozumiem...
+Info_Saturas_COLLAPSE_14_03	Gomez jest przyparty do muru, a to najgorsze miejsce dla człowieka, który ma mur. Nie ma nic do stracenia, więc zrobi wszystko.
+Info_Saturas_EXIT_14_01	Wróć w jednym kawałku. Dwa też zszyjemy, ale Riordian narzeka.
+Info_Saturas_FAVOR_14_02	Tak. Idź do Starego Obozu i przekonaj do nas kilku Magów Ognia.
+Info_Saturas_FAVOR_14_05	Właśnie dlatego musisz iść TY. Znasz ludzi we wszystkich obozach, a mnie Corristo wypomni bójkę z trzeciego roku.
+Info_Saturas_FAVOR_14_06	Przypomnij im stare czasy, kiedy razem studiowaliśmy magię. Pomiń te części z karczmą.
+Info_Saturas_FOCUS_14_02	Trzymasz w ręku klucz do naszej wolności. Nie, nie dosłownie klucz. Nie próbuj tym nic otwierać.
+Info_Saturas_FOCUS_14_03	To jeden z pięciu kamieni ogniskujących, których użyto do stworzenia Bariery.
+Info_Saturas_FOCUS_14_04	A my tą samą siłą Barierę rozwalimy. Skąd wiem, że mur, a nie nas? Jestem magiem wody.
+Info_Saturas_FOCUS_14_06	Prawda. Dlatego latami zbieraliśmy rudę, zamiast wymieniać ją na kiełbasę. Ludzie mają o to żal. O kiełbasę.
+Info_Saturas_FOCUS_14_07	W każdej grudce rudy siedzi trochę magii. Uwolnimy wszystko naraz, z całego kopca, i Bariera powinna pęknąć. Prób nie było, bo nie mamy mniejszej bariery.
+Info_Saturas_FOCUS_14_09	Taki wybuch niszczy tylko to, co stworzono magią. Ludziom nic nie grozi. Tak przynajmniej wyszło mi w rachunkach. Za drugim razem.
+Info_Saturas_Intruder_14_00	Co ty tu robisz? Nikt cię nie wzywał! Precz! I powiedz Cronosowi, że ma przestać wpuszczać ludzi na hasło.
+Info_Saturas_MURDER_14_02	WYMORDOWAŁ?! Corristo też?! Na Beliara, dlaczego?!
+Info_Saturas_MURDER_14_04	Czyli jesteśmy zgubieni. Bez tamtych sześciu nie zapanujemy nad energią kopca. A Corristo... Tyle lat mu mówiłem, żeby się stamtąd wyniósł.
+Info_Saturas_MURDER_14_05	Dziękuję, że mi powiedziałeś. Drugi raz nas nie zaskoczą.
+Info_Saturas_NEWS_14_02	Skoro Cronos cię wpuścił, to albo coś ważnego, albo zapytałeś go o godzinę!
+Info_Saturas_NOWSLD_14_02	Dobrze. Bardzo dobrze. Teraz jesteś nasz oficjalnie. Wcześniej tylko z przyzwyczajenia.
+Info_Saturas_NOWSLD_14_03	Witaj wśród nas!
+Info_Saturas_OFFER_14_03	Uczciwie ostrzegam: szukanie tych kamieni jest trudne i niebezpieczne. Dlatego nie idę.
+Info_Saturas_OFFER_14_04	Ze Starym Obozem jest coraz gorzej. Nie mogę ci dać nawet eskorty Najemników. Pytałem, śpią.
+Info_Saturas_OFFER_14_05	Będziesz zdany na siebie.
+Info_Saturas_OFFER_14_07	Twoja pewność siebie robi wrażenie. Zdrowy rozsądek też by zrobił, ale weź chociaż parę rzeczy...
+Info_Saturas_OFFER_14_08	Mapa. Stara, ale zaznaczono na niej, gdzie leżały kamienie, kiedy powstawała Bariera. Ta plama to wino, nie jezioro.
+Info_Saturas_OFFER_14_09	Ten zwój przeniesie cię prosto do naszego obozu. Nie czytaj go na głos z ciekawości. Riordian tak zrobił w wannie.
+Info_Saturas_OFFER_14_10	I pogadaj jeszcze z Riordianem. Robi nam wywary. Na wszystko. Czasem pomagają.
+Info_Saturas_OFFER_14_11	Jest w swojej chacie, tu, na najwyższym poziomie.
+Info_Saturas_WHATNOW_14_03	Nic. Najpierw trzeba znaleźć pozostałe cztery. Do tego czasu nikt tego nie dotyka. Zwłaszcza ja, bo mnie kusi.
+Info_Saturas_WHATNOW_14_04	Niestety nie mamy śladu żadnego z nich. Mieliśmy ślad, ale to był ślad Gorna.
+Info_Saturas_XARDAS_14_02	Cóż. Miałem nadzieję, że obejdzie się bez niego, ale po tym, co się stało...
+Info_Saturas_XARDAS_14_04	No dobrze już, dobrze.
+Info_Saturas_XARDAS_14_05	Wiele lat temu...
+Info_Saturas_XARDAS_14_07	Cierpliwości, ćwiczyłem to. Kiedy tworzyliśmy Barierę, pilnował nas jeszcze jeden mag. Trzynasty.
+Info_Saturas_XARDAS_14_09	Mało kto to pamięta. A my woleliśmy nie przypominać, bo wtedy padają pytania, czyj to był projekt.
+Info_Saturas_XARDAS_14_10	Ten trzynasty był naszym zwierzchnikiem. Jeszcze przed podziałem na Wodę i Ogień, kiedy z Corristo biliśmy się w jednym zespole.
+Info_Saturas_XARDAS_14_11	Zaraz po założeniu Starego Obozu, a był wtedy jedyny, więc po prostu Obozu, postanowił zamieszkać sam. Zabrał krzesło.
+Info_Saturas_XARDASGO_14_02	Niestety, nie mam pojęcia...
+Info_Saturas_XARDASGO_14_03	Ale zajrzyj do naszej biblioteki. Tylko nie zaginaj rogów.
+Info_Saturas_XARDASGO_14_04	Może w starych księgach coś jest o mocnych i słabych stronach istot przywołanych magią. Cronos je układał, więc szukaj wszędzie.
+Info_Saturas_XARDASHELP_14_02	Tylko on może nas teraz uratować. Boli mnie to zdanie. Fizycznie.
+Info_Saturas_XARDASHELP_14_03	A jeśli nawet on nie wie, jak stąd wyjść, albo nie zechce pomóc...
+Info_Saturas_XARDASHELP_14_05	Jest jeszcze jeden kłopot...
+Info_Saturas_XARDASPROBLEM_14_02	Przez te lata parę razy próbowaliśmy się z nim skontaktować.
+Info_Saturas_XARDASPROBLEM_14_03	Wygląda na to, że nie życzy sobie gości.
+Info_Saturas_XARDASPROBLEM_14_05	Żaden z posłańców nie wrócił z jego wieży. Ostatni zostawił nam śniadanie. Trzymaliśmy je tydzień.
+Info_Saturas_XARDASPROBLEM_14_06	Musisz jakoś przejść obok jego strażników.
+Info_Saturas_XARDASWHERE_14_02	Mieszka sam, w wieży, gdzieś na ziemiach orków. Każdy ją widzi i każdy zaraz sobie przypomina, że miał coś do zrobienia.
+Info_Saturas_XARDASWHERE_14_03	To chyba najdalszy punkt na południu całej kolonii. Specjalnie tak wybrał.
+Info_Saturas_XARDASWHO_14_02	Xardas. Mało kto pamięta, że w ogóle istnieje. Zazdroszczę im.
+Info_Saturas_XARDASWHO_14_03	A ci, co go znali, mówili na niego po prostu NEKROMANTA! I ściszali głos, bo zawsze słyszał.
+Info_Saturas_XARDASWHY_14_02	Chciał dalej badać przyzywanie ożywieńców i istot z innych wymiarów. W tym samym budynku, w którym my jedliśmy.
+Info_Saturas_XARDASWHY_14_03	Niepokoił się nie tylko Gomez. My też patrzyliśmy krzywo. Szkielet w kuchni to jednak szkielet w kuchni.
+Info_Saturas_XARDASWHY_14_05	Rzeźnikiem nie był i kłótni nie lubił. Któregoś dnia po prostu wyszedł. Corristo powiedział nam o tym dopiero, gdy ktoś zapytał o puste krzesło.
+Info_Saturas_YBERION_14_02	Y'Berion martwy? To złe wieści... Bardzo złe.
+Info_Saturas_YBERION_14_03	I kto tam teraz rządzi? Tylko mi nie mów, że ten jadowity wąż Cor Kalom?
+Info_Saturas_YBERION_14_05	Jak to? Przecież był drugi po Y'Berionie!
+Info_Saturas_YBERION_14_09	Rozumiem! No, chociaż tu mamy szczęście. Cor Angar to porządny człowiek. Twardy i uczciwy, nawet jak go boli głowa.
+Info_Saturas_YBERION_14_10	Jeśli ktoś utrzyma Bractwo w kupie, to tylko on.
+KDW_600_Saturas_GOTOLEE_Info_14_02	Idź do Lee, on się tobą zajmie. Ale potem wróć do mnie! Mam jeszcze jedną prośbę, a ty masz jeszcze nogi.
+KDW_600_Saturas_HEAVYARMOR_Info_14_02	Szata Arcymaga? Tobie? Jeszcze nie jesteś godzien.
+KDW_600_Saturas_HEAVYARMOR_Info_14_03	Te twoje parę bryłek nie starczy nawet na guziki! Równowaga wymaga ofiar. Zacznij od kieszeni.
+KDW_600_Saturas_HEAVYARMOR_Info_14_04	Nadszedł twój czas. Od dziś możesz nosić szatę Arcymaga Wody. Nie prać z czerwonym.
+KDW_600_Saturas_NOMOREOC_Info_14_03	Zatem witaj w naszej wspólnocie! Śniadanie o świcie, narzekanie do południa.
+KDW_600_Saturas_OATH_Info_14_02	Jeszcze nie. Najpierw złożysz śluby Wody.
+KDW_600_Saturas_KDWAUFNAHME_Info_14_03	Powtarzaj za mną. Poważnie, bo sprawdzę:
+KDW_600_Saturas_KDWAUFNAHME_Info_14_14	Noś tę szatę na znak przymierza ze świętą Wodą i wszechmocnym Adanosem. I uważaj na rękawy, opadają w emocjach.
+KDW_600_Saturas_KDWAUFNAHME_Info_14_02	Sługo Ognia, a teraz dostaniesz błogosławieństwo Wody! Może trochę zasyczeć!
+KDW_600_Saturas_KDWAUFNAHME_Info_14_12	Ta przysięga łączy w tobie potęgę Ognia i błogosławieństwo Wody. Corristo by się wściekł. Dobrze.
+KDW_600_Saturas_KDWAUFNAHME_Info_14_13	Połączyłeś to, co kiedyś rozdzielono. Bez jednej bójki. Nam się to nie udało ani razu.
+KDW_600_Saturas_KREIS1_Info_14_02	Pierwszy Krąg to początek magii run.
+KDW_600_Saturas_KREIS1_Info_14_03	W każdej runie siedzi jedno zaklęcie. Siedzi i czeka. Jak Najemnik na wypłatę.
+KDW_600_Saturas_KREIS1_Info_14_04	Dzięki swojej mocy będziesz umiał je wypuścić.
+KDW_600_Saturas_KREIS1_Info_14_05	Zwój czytasz raz i po zwoju. Runa zostaje na zawsze.
+KDW_600_Saturas_KREIS1_Info_14_06	Na runę możesz liczyć zawsze. Tego o ludziach nie powiem, patrząc przez okno.
+KDW_600_Saturas_KREIS1_Info_14_07	Runa zjada twoją własną magię, tak samo jak zwój. Nic nie ma za darmo, zapytaj Thorusa.
+KDW_600_Saturas_KREIS1_Info_14_08	Z każdym kolejnym Kręgiem poznasz nowe runy.
+KDW_600_Saturas_KREIS1_Info_14_09	Używaj ich mocy, żeby poznać samego siebie. Tak, wiem, jak to brzmi. Mnie też tak uczyli.
+KDW_600_Saturas_KREIS2_Info_14_02	Znasz już runy. Teraz dowiesz się, dlaczego działają. Większość magów wolała nie pytać.
+KDW_600_Saturas_KREIS2_Info_14_03	Drugi Krąg to mocniejsze zaklęcia bojowe i leczenie. W tej kolejności, bo zwykle tak wychodzi.
+KDW_600_Saturas_KREIS2_Info_14_04	Dużo jeszcze nauki przed tobą, zanim zobaczysz prawdziwe oblicze magii. Ostrzegam, bywa bez brwi.
+KDW_600_Saturas_KREIS2_Info_14_05	Wiesz już, że runy działają, dopóki starcza ci własnej mocy.
+KDW_600_Saturas_KREIS2_Info_14_06	Ale zanim machniesz ręką, pomyśl, po co machasz. Ta moc może nieść śmierć i zniszczenie. I sprzątanie.
+KDW_600_Saturas_KREIS2_Info_14_07	Prawdziwy mag używa jej tylko wtedy, kiedy naprawdę musi. Z wyjątkiem kawałów, ale to nie ja, to Cronos.
+KDW_600_Saturas_KREIS2_Info_14_08	Jak to w pełni zrozumiesz, zrozumiesz magię run.
+KDW_600_Saturas_KREIS3_Info_14_02	Trzeci Krąg to ważna chwila w życiu maga. Od niej nie jesteś już uczniem i nie możesz zwalać winy na nauczyciela.
+KDW_600_Saturas_KREIS3_Info_14_03	Daleko zaszedłeś. Umiesz posługiwać się runami i masz obie ręce.
+KDW_600_Saturas_KREIS3_Info_14_04	Na tym zbudujesz całą resztę. Używaj magii świadomie i z rozwagą.
+KDW_600_Saturas_KREIS3_Info_14_05	Czy jej użyjesz, zależy tylko od ciebie.
+KDW_600_Saturas_KREIS3_Info_14_06	Ale jak już wybierzesz, to bez wahania. Kto się waha z kulą ognia w dłoni, ten ma krótką dłoń.
+KDW_600_Saturas_KREIS3_Info_14_07	Wyobraź sobie wyraźnie drogę, którą chcesz iść, i ponieś wszystkie skutki. Ja za Barierę ponoszę do dziś.
+KDW_600_Saturas_KREIS4_Info_14_02	Masz za sobą trzy Kręgi. Pora poznać prawdziwą naturę magii.
+KDW_600_Saturas_KREIS4_Info_14_03	Magia run jest zaklęta w kamieniu. Runy to przecież kawałki magicznej rudy.
+KDW_600_Saturas_KREIS4_Info_14_04	Tej samej, którą kopią Krety. Bogowie i świątynie robią z niej narzędzia naszej potęgi, a Krety robią z niej zakłady.
+KDW_600_Saturas_KREIS4_Info_14_05	Z tym, co umiesz, stoi przed tobą otworem wiedza wszystkich świątyń w królestwie. Tylko buty wycieraj.
+KDW_600_Saturas_KREIS4_Info_14_07	Pamiętaj: kto zna naturę magii, zna naturę władzy. A kto zna naturę Cronosa, ten zamyka szafkę.
+KDW_600_Saturas_KREIS5_Info_14_02	Dobrze. Wprowadzę cię w Piąty Krąg. Odsuń się od kopca.
+KDW_600_Saturas_KREIS5_Info_14_03	Od teraz możesz używać run Burzy Ognistej i Lodowej Fali, a także niszczyć Ożywieńców. W środku budynku żadnej z nich. Zakaz wisi na ścianie. To, co zostało ze ściany.
+KDW_600_Saturas_KREIS5_Info_14_04	Najpotężniejsze w Piątym Kręgu jest Tchnienie Śmierci. Gdybyś znalazł tę runę, miałbyś moc, jakiej sobie nie wyobrażasz.
+KDW_600_Saturas_KREIS5_Info_14_05	Nie używaj takiej magii bez potrzeby. To dar boga ciemności, a on pamięta o prezentach.
+KDW_600_Saturas_KREIS4_Info_14_06	Nauczyłem cię wszystkiego, co umiem. Oprócz kawałów.
+KDW_600_Saturas_KREIS5_Info_14_06	Poznaj granice swoich możliwości, a poznasz siebie. Ja swoje poznałem przy Barierze.
+KDW_600_Saturas_LESSON_Info_14_02	Dużo jeszcze przed tobą. Zaczniemy, kiedy będziesz gotów.
+KDW_600_Saturas_LESSON_Info_14_03	Jest jeszcze jeden Krąg, o którym nie wiesz. Powiem ci, jak dorośniesz.
+KDW_600_Saturas_LESSON_Info_14_04	Piąty Krąg masz opanowany. Więcej z siebie nie wycisnę.
+KDW_600_Saturas_LESSON_Info_14_05	Nic więcej cię nie nauczę! Szafka pusta!
+KDW_600_Saturas_NOMOREOC_Info_14_02	Nie należysz już do Starego Obozu? Moje kondolencje i gratulacje.
+KDW_600_Saturas_OATH_Info_14_04	Hmmm...
+KDW_600_Saturas_OATH_Info_14_05	Przecież nie musisz łamać przysięgi!
+KDW_600_Saturas_OATH_Info_14_07	Tylko ją poszerzysz. Będziesz służył obu żywiołom! Dwa razy więcej obowiązków i ta sama miska!
+KDW_600_Saturas_OATH_Info_14_08	Siła Ognia i mądrość Wody naraz! Gdyby nam z Corristo ktoś to kiedyś powiedział, mielibyśmy więcej zębów.
+KDW_600_Saturas_TIMESUP_Info_14_00	Rozmawiałeś z Xardasem?
+KDW_600_Saturas_TIMESUP_Info_14_02	Wiesz? CO WIESZ? Czemu ty na mnie nie patrzysz?!
+KDW_600_Saturas_TIMESUP_Info_14_06	Dlaczego?
+KDW_600_Saturas_TIMESUP_Info_14_08	Musisz go znaleźć i poprosić o pomoc! Ja mu już tyle listów nie wysłałem!
+KDW_600_Saturas_TIMESUP_Info_14_10	Jak to? Xardas ma nam pomóc wysadzić kopiec! Kopiec, na który zbieraliśmy LATAMI! Mamy plan!
+KDW_600_Saturas_TIMESUP_Info_14_12	Znajdź Xardasa! I odsuń się od okna na kopiec, zasłaniasz mi widok. Czemu on jest taki szary?
+Info_Saturas_EXIT_14_01#2	Wracaj zdrowy. Riordian ma już dwóch leżących i jedno łóżko.
+Info_Saturas_Intruder_14_00#2	Precz stąd! Ja liczę, a jak ktoś wchodzi, to zaczynam od zera! Kto dał ci hasło?!
+KDW_600_Saturas_HEAVYARMOR_Info_14_02#2	Szata Arcymaga to nie nagroda pocieszenia. Jeszcze nie teraz.
+KDW_600_Saturas_HEAVYARMOR_Info_14_03#2	Za mało bryłek. Za tyle mogę ci dać rękaw.

@@ -1,0 +1,13 @@
+# Siekacz (GRD_208_CUTTER)
+DIA_Cutter_Burg_08_01	Co tu gadać: Gomez i jego ludzie zajęli go po wielkim buncie.
+DIA_Cutter_Burg_08_02	Od początku wiedziałem, że warto stanąć po jego stronie. Stał bliżej kuchni.
+DIA_Cutter_Burg_08_03	Wielu z nas już w lochach i w kopalni uważało Gomeza za szefa. On też tak uważał, więc poszło gładko.
+DIA_Cutter_Burg_08_05	Tak, ale teraz są puste. Od wielkiego buntu nikt tam nie schodził.
+DIA_Cutter_Hello_08_01	Chyba cię tu jeszcze nie widziałem. Kim jesteś?
+DIA_Cutter_PERM_08_01	Spokojne. Jesteśmy największym i najsilniejszym obozem w kolonii. Nikt nas nie zaczepia, bo wszyscy zapłacili.
+GRD_208_Cutter_WELCOME_Info_08_01	Dobrze wybrałeś. Spodoba ci się w Straży! Najgorsze jest liczenie, ale to robi Bloodwyn.
+DIA_Cutter_Burg_08_01#2	Co tu opowiadać. Był bunt, było głośno, a potem zamek był Gomeza.
+DIA_Cutter_Burg_08_02#2	Ja stanąłem po jego stronie od razu. Akurat stałem tam, gdzie on przechodził.
+DIA_Cutter_Burg_08_03#2	W lochach już wszyscy wiedzieli, że Gomez to szef. Kto nie wiedział, temu tłumaczono.
+DIA_Cutter_Burg_08_05#2	Są, ale puste. Nikt tam nie zagląda, bo podobno puste za głośno chodzi.
+DIA_Cutter_PERM_08_01#2	Cicho i dobrze. Mamy mur, mamy ludzi i mamy Thorusa, a kto by chciał z tym zaczynać.

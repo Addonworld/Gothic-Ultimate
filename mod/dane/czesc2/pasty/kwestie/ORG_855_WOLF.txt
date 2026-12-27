@@ -1,0 +1,64 @@
+# Wolf (ORG_855_WOLF)
+DIA_Wolf_AboutCrawler_08_01	Tak, to prawda. Skąd wiesz?
+DIA_Wolf_AboutCrawler_08_04	Jasne. Przynieś mi tylko 10 pancerzy pełzaczy. Pomysł był twój, pamiętasz? Dziesięć lat Kolonii i żaden z nas na to nie wpadł.
+DIA_Wolf_AboutCrawler_08_06	Daj spokój. Od starego kumpla pieniędzy nie wezmę.
+DIA_Wolf_ArmorReady_08_01	Spokojnie, zrobię ją. Jutro będzie gotowa.
+DIA_Wolf_ArmorReady_08_02	Już skończona. Proszę.
+DIA_Wolf_ArmorReady_08_03	Moim zdaniem całkiem niezła. Bennet takiej nie umie. Nie, żebym patrzył.
+DIA_Wolf_ArmorReady_08_05	Nie ma sprawy.
+DIA_Wolf_ArmorReady_08_06	Żartujesz? A gdzie pancerze pełzaczy? Z powietrza to może Bennet robi.
+DIA_Wolf_BENGAR_08_01	Słucham.
+DIA_Wolf_BENGAR_08_04	To brzmi nieźle! Nie musiałbym tu siedzieć i patrzeć na kuźnię. Na moją... To znaczy na kuźnię.
+DIA_Wolf_BENGAR_08_05	W porządku. Jesteś jednym z nas, więc dam ci dobrą cenę. 300 sztuk złota i idę.
+DIA_Wolf_BENGAR_08_06	W porządku. To będzie kosztować... 800 sztuk złota.
+DIA_Wolf_BENGAR_08_08	No cóż, swojemu policzyłbym mniej niż połowę. Ale tobie...
+DIA_Wolf_BENGAR_geld_08_01	Świetnie. Zanim pójdę do Bengara, pomyślę, kogo wziąć ze sobą. Byle nie kowala.
+DIA_Wolf_BENGAR_geld_08_02	Do zobaczenia!
+DIA_Wolf_BENGAR_geld_08_03	Gdybyś miał pieniądze, mógłbym iść od razu.
+DIA_Wolf_BENGAR_nochnicht_08_01	Jak chcesz. Tylko mnie nie zawiedź!
+DIA_Wolf_BringPlates_08_01	Świetnie! Pokaż. Ładne sztuki. Zostało coś dla innych?
+DIA_Wolf_DI_HALLO_08_01	Cholera! Musiałeś brać Benneta?!
+DIA_Wolf_DI_HALLO_08_03	Ech... nie, żaden. Żaden problem. Statek jest długi. Zrób swoje i wynośmy się stąd, dobra?
+DIA_Wolf_DI_HALLO_08_04	Kuźnia tu jest marna, ale zrobię, co się da. I nie pytaj Benneta o zdanie.
+DIA_Wolf_DI_HALLO_08_06	Przykro mi, ale nie tymi narzędziami. Poczekaj, aż dopłyniemy na kontynent.
+DIA_Wolf_DI_Training_08_01	A czego dokładnie?
+DIA_Wolf_DI_Training_BOW_1_08_00	Łuk to nie kusza, potrzebuje miejsca. Trzymaj się z daleka od tego, do kogo strzelasz. To też zdrowsze.
+DIA_Wolf_DI_Training_BOW_5_08_00	Cięciwa ma ci się prześlizgnąć między palcami. Jak zaciśniesz je kurczowo, strzała poleci, gdzie sama chce.
+DIA_Wolf_DI_Training_CROSSBOW_1_08_00	Z kuszą musisz stać zupełnie nieruchomo. Dlatego spust naciskaj powoli.
+DIA_Wolf_DI_Training_CROSSBOW_5_08_00	Dobry strzelec patrzy, skąd wieje, i nie strzela pod wiatr. Z innymi rzeczami pod wiatr też tak jest.
+DIA_Wolf_DI_UndeadDragonDead_08_01	U mnie tak, a u ciebie? Ciężko było, co?
+DIA_Wolf_DI_UndeadDragonDead_08_03	Gdziekolwiek, byle nie z powrotem. Khorinis mam po dziurki w nosie.
+DIA_Wolf_DI_UndeadDragonDead_08_04	Wszystko mi jedno dokąd, byle daleko stąd. I niech tam nie mają kowala.
+DIA_Wolf_Hallo_08_01	Hej, ja cię znam! Byłeś w Kolonii! Dolina po tobie była pusta. Zębacze liczyłem na palcach, a potem nie było po co wyjmować ręki.
+DIA_Wolf_Hallo_08_02	Czego tu szukasz?
+DIA_Wolf_KnowWhereEnemy_08_01	To na co czekamy? Po drodze poduczę cię jeszcze strzelać z łuku i z kuszy.
+DIA_Wolf_KnowWhereEnemy_08_03	A więc tak?! Najpierw obiecujesz złote góry, a potem mam spadać?
+DIA_Wolf_KnowWhereEnemy_08_04	Spływaj! Oby ta twoja balia zatonęła w pół drogi.
+DIA_Wolf_KnowWhereEnemy_No_08_01	Wiesz co? Nie wierzę ci już w ani jedno słowo. Zejdź mi z oczu.
+DIA_Wolf_KnowWhereEnemy_Yes_08_02	Już idę.
+DIA_Wolf_LeaveMyShip_08_01	Najpierw robisz mi nadzieję, a potem mam spadać? Taki drań jak ty to rzadkość. Zapłacisz mi za to.
+DIA_Wolf_PERM_08_01	Jeszcze nie. Jakbyś miał dla mnie robotę, to mów. Wczoraj z nudów uszyłem pancerz dla psa.
+DIA_Wolf_PERMKAP3_08_01	Bengar nie żyje. I co teraz? No, zawsze chciałem mieć własną farmę. Tylko nie tak.
+DIA_Wolf_PERMKAP3_08_02	Tak, cisza i spokój. Nikt nie kuje.
+DIA_Wolf_SHIP_08_01	Nie, już nie. Znalazłem swoje miejsce. Może innym razem.
+DIA_Wolf_SHIP_08_02	Jasne, czemu nie. Chętnie się stąd wyniosę. Mogę pilnować statku zamiast rzepy. Dokąd płyniemy?
+DIA_Wolf_SHIPOFF_08_01	Odwal się, sukinsynu.
+DIA_Wolf_Stadt_08_01	W mieście? Końmi musiałbyś mnie tam ciągnąć.
+DIA_Wolf_Stadt_08_02	A co, może mam iść do straży? Taaa... Już to widzę: ja w mundurze! Kto by mi go uszył? Bo ja nie!
+DIA_Wolf_Stadt_08_03	I ciągle ktoś by mi rozkazywał. Nie ma mowy. Na farmie roboty jest mało, ale przynajmniej nikt mną nie pomiata.
+DIA_Wolf_TEACH_08_01	Czego mam cię nauczyć?
+DIA_Wolf_TeachCrawlerPlates_08_01	To proste. Pancerz trzyma się ciała tylko na brzegach. Bierzesz ostry nóż i wycinasz dookoła.
+DIA_Wolf_TeachCrawlerPlates_08_02	Zapamiętałeś?
+DIA_Wolf_TeachCrawlerPlates_08_04	No właśnie. Wszyscy to teraz mówią. A dziesięć lat chodziliśmy obok.
+DIA_Wolf_Teach_BACK_08_00	No proszę. Od razu lepiej trafiasz.
+DIA_Wolf_WannaBuy_08_01	Nawet nie pytaj.
+DIA_Wolf_WannaBuy_08_02	Bronią i pancerzami zajmuje się tu teraz jeden z nowych, Bennet.
+DIA_Wolf_WannaBuy_08_03	W Kolonii miałem całą zbrojownię Lee! A tu zjawia się zawodowy kowal i rach-ciach, nie mam roboty. Zawodowy. Słyszysz, jak to brzmi?
+DIA_Wolf_WannaBuy_08_04	Potrzebuję jakiejś porządnej roboty, mogę nawet pilnować farmy.
+DIA_Wolf_WannaBuy_08_05	Byle nie siedzieć tu z założonymi rękami i nie słuchać, jak on kuje. Równo kuje, drań.
+DIA_Wolf_WannaJoin_08_01	Czemu nie. Nic do ciebie nie mam. Pomogłeś nam wtedy odbić kopalnię strażnikom.
+DIA_Wolf_WannaJoin_08_02	Tylko nie myśl, że z innymi pójdzie tak łatwo.
+DIA_Wolf_WannaJoin_08_03	Jest wielu nowych, a część starych może cię już nie pamiętać.
+DIA_Wolf_WannaJoin_08_04	Nawet ja ledwo cię poznałem. Cały w kurzu, kucyk w gruzie, tylko bary te same. Coś ty robił?
+DIA_Wolf_WannaJoin_08_06	To i tak miałeś szczęście.
+DIA_Wolf_WannaLearn_08_01	Jak chcesz, pokażę ci, jak lepiej strzelać z łuku. I tak nie mam nic do roboty. Pytałem. Kilka razy.

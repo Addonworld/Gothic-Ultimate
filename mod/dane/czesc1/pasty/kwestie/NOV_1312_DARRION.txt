@@ -1,0 +1,4 @@
+# Darrion (NOV_1312_DARRION)
+DIA_Darrion_Hello_11_01	To źle trafiłeś. Odkąd Straż Świątynna szykuje się do walki, pracujemy dzień i noc.
+DIA_Darrion_Hello_11_02	Nie mam czasu na gadanie, więc jak nic nie kupujesz, to nie zawracaj mi głowy. Mam trzydzieści mieczy dla ludzi, którzy trzymają je za zły koniec.
+DIA_Darrion_Trade_11_01	Świetnie! Taką broń mam teraz na składzie.

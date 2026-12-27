@@ -1,0 +1,22 @@
+# Ratford (ORG_818_RATFORD)
+Org_818_Ratford_MoreLocations_07_01	Jak chcesz chodzić między obozami, przyda ci się mapa. Z drogami i ze ślepymi zaułkami. Tych drugich jest więcej.
+Org_818_Ratford_MoreLocations_07_02	Niektóre ścieżki wchodzą w kaniony, gdzie siedzą takie rzeczy, że... lepiej, żeby siedziały.
+Org_818_Ratford_MoreLocations_07_03	I nie kręć się przy starych ruinach. Większość pamięta jeszcze pierwszą wojnę z orkami. Część to ich dawne domy.
+Org_818_Ratford_MoreLocations_07_04	Często są tam orkowie albo coś gorszego. Omijaj z daleka. Zwłaszcza w nocy.
+Org_818_Ratford_MoreLocations_07_05	I jeszcze jedno: nie wchodź do lasu! Wiem, że wejdziesz. Mówię, żeby potem było na mnie.
+Org_818_Ratford_Thanks_07_01	Tylko nie myśl, że wszyscy tu są tacy mili! My akurat czekamy na piwo.
+Org_818_Ratford_Thanks_07_02	Nowy ma w kieszeniach niewiele, ale są tacy, co rozbiją ci głowę za stary kilof. A potem zapytają, czy masz drugi.
+Org_818_Ratford_WhatGame_07_01	Głównie na ścierwojady. Da się je zjeść i nietrudno zabić... jak się wie, od której strony.
+Org_818_Ratford_WhatGame_07_03	Zapytaj Draxa. Nikt nie wie o ścierwojadach więcej. Jeden go kiedyś dziobnął i od tej pory to sprawa osobista.
+Org_818_Ratford_WhyDangerous_07_01	Nowy, co? W kolonii pełno jest miejsc niebezpiecznych. Reszta jest tylko nieprzyjemna.
+Org_818_Ratford_WhyDangerous_07_02	Ścieżki między obozami są dość spokojne, ale i tam trafi się stado wilków, które zaprosi cię na kolację. Jako kolację.
+Org_818_Ratford_WhyDangerous_07_03	Dlatego nie chodź nigdzie bez porządnej broni i zbroi.
+Org_818_Ratford_WoEquipment_07_01	Najbliżej masz Stary Obóz. Idź dalej tą ścieżką, nie da się nie trafić. Dym, krzyk i ktoś, kto liczy.
+Org_818_Ratford_WoEquipment_07_02	Ale lepsze ceny są u nas, w Nowym Obozie. O ile znasz właściwych ludzi.
+Org_818_Ratford_WoEquipment_07_03	W Starym Obozie szukaj Mordraga. To nasz. Za parę bryłek kupisz u niego dużo dobrych rzeczy. Niektóre nawet jeszcze ciepłe.
+Org_818_Ratford_WoKarte_07_01	Popytaj w Starym Obozie. Mieszka tam kartograf.
+Org_818_Ratford_WoKarte_07_02	Może uda ci się gwizdnąć mu jakąś mapę. I od razu drugą dla mnie! Ja patrzę, ty niesiesz.
+Org_818_Ratford_WoKarte_Stehlen_07_01	Porządny z ciebie gość! Pomyśl o Nowym Obozie. Jak trafisz, pytaj o Laresa, on przyjmuje nowych. Znajdzie ci zajęcie, a potem o nim zapomni.
+Org_818_Ratford_WoKarte_Kaufen_07_01	Są, jak kogoś stać na taki wydatek...
+Org_818_Ratford_WrongWay_07_00	Hej, ty!
+Org_818_Ratford_WrongWay_07_02	Chcę cię ostrzec. Dalej są nasze tereny łowieckie. Zwierzęta o tym wiedzą, ty nie wiedziałeś.

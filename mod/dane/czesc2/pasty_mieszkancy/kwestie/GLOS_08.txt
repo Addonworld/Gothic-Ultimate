@@ -1,0 +1,59 @@
+# Mieszkancy Khorinis, glos 08
+DIA_Maleth_Hallo_08_01	Widziałem, jak wyszedłeś spomiędzy gór. Odkąd padła Bariera, wychodzą stamtąd różni. Ale żaden nie skakał przez całą drogę.
+DIA_Maleth_Hallo_08_03	Wzięlibyśmy cię za skazańca z Kolonii i oddali straży! Oni za skazańca nic nie płacą, ale mówią dziękuję.
+DIA_Jora_Sperre_08_00	Ty jesteś z Kolonii! Nic ci nie sprzedam! Poprzedni taki oglądał towar kwadrans, a potem nie było ani jego, ani stołu!
+DIA_Andre_Add_08_06	Większość bandytów to dawni więźniowie z Kolonii. Bariera ich pilnowała za darmo, a teraz muszę ja.
+DIA_VLK_8_LOCATION_08_02	Na pokład cię nie wpuszczą. Próbował już jeden przebrany za beczkę. Wydało się, bo zapytał o kolację.
+DIA_VLK_8_STANDARD_08_03	Mówią, że chcą tylko rudy na wojnę. To mogli przyjechać, póki było komu kopać!
+DIA_Malak_WASMACHSTDU_08_02	Ale przy przełęczy trzeba uważać. Owce to czują. Idą tam zawsze gęsiego i najgrubszą puszczają przodem.
+DIA_Malak_PASS_08_01	Prowadzi do Górniczej Doliny. Jeszcze niedawno stała tam Bariera. A potem huknęło, błysnęło i owce przez tydzień dawały kwaśne mleko.
+DIA_Malak_PASS_08_02	Kiedyś raz w miesiącu szła tędy karawana dla Kolonii i to było całe zmartwienie. Woźnica machał, owca odmachiwała.
+DIA_Malak_WARSTDUSCHONDA_08_02	Wygląda to tak, jakby pilnowali, żeby nic stamtąd nie wyszło. Spóźnili się. Wyszło już wszystko, co miało nogi.
+DIA_Malak_WARSTDUSCHONDA_08_03	Kiedyś to było więzienie, kto wszedł, ten nie wracał. A teraz wrócili wszyscy naraz i każdy chce pracować jako strażnik.
+DIA_Malak_PALADINE_08_02	Jakiś czas temu przeszedł tamtędy cały oddział paladynów. W tamtą stronę. O powrocie chyba nikt im nie wspomniał.
+DIA_Malak_FLEEFROMPASS_08_01	Uciekłem od Bengara. Z przełęczy wychodzi co wieczór coś większego. Mam teorię, że rosną, bo jedzą moje owce.
+DIA_NOV_8_STANDARD_08_01	Można tak powiedzieć! Od stu lat nikt nie został magiem tak szybko. Ostatniego też nikt nie pytał, skąd wziął owcę.
+DIA_NOV_8_STANDARD_08_02	Może i mnie to kiedyś spotka. Mam już wybrany kolor szaty. Czerwony, bo innych nie ma.
+DIA_NOV_3_STANDARD_08_04	Nie wierzę, że jeden z nas ukradł Oko Innosa! Mnie za ukradzioną gruszkę kazali klęczeć tydzień.
+DIA_NOV_3_STANDARD_08_05	Mieliśmy być wspólnotą, a Beliar wyciągnął nam odźwiernego. Teraz brama stoi, a drzwi nie wiedzą, komu wierzyć.
+DIA_NOV_3_STANDARD_08_06	Tylko czysta wiara odzyska Oko. Czysta wiara i ktoś, kto szybko biega. O ciebie pytali.
+DIA_NOV_3_STANDARD_08_07	Twoja odwaga dodaje nam ducha! Wczoraj jeden brat wszedł do piwnicy bez świecy i powiedział, że to dla ciebie.
+DIA_NOV_8_STANDARD_08_08	Słyszałem o smokach i armii Zła. Niech Innos nas chroni. A gdyby był zajęty, to mur mamy gruby.
+DIA_NOV_8_STANDARD_08_09	Rada martwi się o paladynów w Dolinie. Od wielu dni żadnych wieści. Modlimy się o list, choćby krótki.
+DIA_NOV_8_STANDARD_08_10	Dzięki niech będą Innosowi! Z Okiem pokonamy smoki! My tu, duchem. Ty tam, osobiście.
+DIA_NOV_8_STANDARD_08_11	Tak, pokonaliśmy smoki! Mówię „my”, bo tego dnia zamiatałem szczególnie żarliwie.
+DIA_NOV_8_STANDARD_08_12	Ale świat dalej tonie w cieniu, a my niesiemy światło. Dwie świece na osobę, taki mamy przydział.
+DIA_VLK_8_STANDARD_08_06	Orkowie lecą tu na smokach wielkich jak pół miasta! Już raz słyszałem coś takiego, tylko było trzydziestu i cieniostwory. Teraz wierzę.
+DIA_VLK_8_STANDARD_08_07	Mówią, że smoki pokonane. To prawda? Bo ja już spakowałem beczkę i nie wiem, czy wychodzić.
+DIA_Maleth_Hallo_08_00	Hej, wędrowcze! Tak, ty, ten z kucykiem!
+DIA_Maleth_Hallo_08_02	Dobrze, że dziś mam dobry dzień. Trzy tygodnie temu straż kazała nam łapać każdego, kto stamtąd idzie.
+DIA_Maleth_Hallo_08_04	Wyglądasz, jakby cię goniło stado kretoszczurów i dogoniło.
+DIA_Maleth_Hallo_08_05	Jak przyszedłeś, wyglądałeś, jakby cię ktoś wrzucił do wody i powitał pięścią.
+DIA_Maleth_Hallo_08_06	Teraz to już prawie człowiek! Jeszcze buty i nikt nie zapyta.
+DIA_Maleth_Hallo_08_07	To czego tu szukasz? Tylko nie mów, że roboty, bo ci ją Lobart da.
+DIA_Maleth_BANDITS_08_01	Przeklęte śmiecie! To pewnie ci sami, co w nocy wynieśli nam owcę! Szła z nimi dobrowolnie, to boli najbardziej.
+DIA_Maleth_BANDITS_08_02	Miałeś szczęście. Od nich mało kto wraca cały. Częściami wraca już więcej osób.
+DIA_Andre_Paladine_08_01	Nasze zadanie jest tajne. Wie o nim tylko Lord Hagen, ja i cała dzielnica portowa.
+DIA_Andre_Paladine_08_02	Miastu nic nie grozi. Sprawdziliśmy listę zagrożeń i skreśliliśmy, co się dało.
+DIA_Andre_Paladine_08_03	Nie martw się. Od martwienia się mamy osobny wydział.
+DIA_Andre_Message_Dragons_08_01	WIEM, że orków przybywa. Codziennie dostaję raport, codziennie ten sam, tylko liczba większa.
+DIA_Andre_Message_Dragons_08_03	Hagen urwałby ci głowę za marnowanie czasu. Potem spisałby protokół, a protokół marnuje go jeszcze więcej.
+DIA_VLK_8_PEOPLE_08_01	Po paladynach najważniejsi są rzemieślnicy z dolnego miasta. Bez podpisu mistrza nie wolno tu nawet kichnąć porządnie.
+DIA_VLK_8_LOCATION_08_01	W porcie stoi statek paladynów. Ogromny! Idź zobaczyć, za patrzenie jeszcze nie biorą.
+DIA_VLK_8_LOCATION_08_03	I nic dziwnego, to jedyny statek w okolicy. Reszta to deski, które się jeszcze nie dowiedziały.
+DIA_VLK_8_STANDARD_08_01	Wszyscy czekają, aż paladyni ogłoszą, po co są. Mój sąsiad czeka od tygodnia, już mu żona przyniosła krzesło.
+DIA_VLK_8_STANDARD_08_02	Może i Innos ich prowadzi, ale jak ruszą orkowie, to nie wiem, czy zdążą znaleźć właściwy formularz.
+DIA_VLK_8_STANDARD_08_04	Wiesz, co to znaczy? Król pamięta o kamieniach, a o nas zapomniał. Trzeba było się urodzić bryłką.
+DIA_VLK_8_STANDARD_08_05	Jak ten statek będzie odpływał, będę na nim! Choćby jako beczka! Ćwiczę już toczenie.
+DIA_Malak_HALLO_08_01	Kolejny, co nie wie, gdzie się podziać? Pogadaj z Bengarem. On też nie wie, ale da ci grabie.
+DIA_Malak_WASMACHSTDU_08_01	Jestem pasterzem. Owce chodzą, ja patrzę. Czasem się zamieniamy.
+DIA_Malak_PASS_08_03	Raz karawana spóźniła się całą noc, bo komuś rozwiązał się but. Potem gadali o trzydziestu najemnikach na dwóch cieniostworach. Dobra historia, sam ją opowiadam.
+DIA_Malak_WARSTDUSCHONDA_08_01	W dolinie? Zwariowałeś? Czasem przechodzę koło przełęczy. Zawsze stoi tam dwóch paladynów i żaden nie wie, który ma drugą zmianę.
+DIA_Malak_PALADINE_08_01	Tydzień albo dwa. Nie wiem dokładnie, liczę w owcach.
+DIA_Jora_GREET_08_00	Niech Innos będzie z tobą! Mam wszystko dla podróżnika. Oprócz celu podróży, ten musisz mieć swój.
+DIA_Jora_GREET_08_01	Ale ostrzegam: weźmiesz coś bez płacenia, to zawołam straż. Mam ładny, donośny głos, ćwiczę go co wtorek.
+DIA_NOV_8_PEOPLE_08_01	Najwyższa Rada, trzech najpotężniejszych magów. Siedzą, myślą i mają najwygodniejsze krzesła w całym klasztorze.
+DIA_NOV_8_PEOPLE_08_02	Wybrańcy Innosa są magami. W każdego Innos tchnął cząstkę siebie. We mnie tchnął na razie zapach stajni.
+DIA_NOV_8_LOCATION_08_01	Ta budowla jest sprzed czasów Rhobara Pierwszego. Kurz w bibliotece też, i nie wolno go ruszać.
+DIA_NOV_8_LOCATION_08_02	Pod klasztorem są katakumby, ciągną się w głąb góry. Wysłali tam raz nowicjusza po ser. Pewnie nadal szuka.
+DIA_NOV_8_STANDARD_08_03	Do Khorinis przypłynęli paladyni. Jeden modli się u nas. Tak długo, że podlewamy go razem z kwiatami.

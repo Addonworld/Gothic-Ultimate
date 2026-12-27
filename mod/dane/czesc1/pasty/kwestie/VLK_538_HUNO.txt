@@ -1,0 +1,21 @@
+# Huno (VLK_538_HUNO)
+DIA_Huno_HowLong_09_01	Zależy. Najprostszą klingę zrobię w parę minut. Ten tu na kowadle klepiemy od lat i dalej jest niewykończony.
+DIA_Huno_HowLong_09_02	Pod warunkiem, że mam odpowiedni nastrój... Nastrój liczę w bryłkach.
+DIA_Huno_HowLong_09_03	Tacy jak Świstak oczywiście czekają na swoje cacka dłużej.
+DIA_Huno_HowLong_09_05	Odwrotnie. Za ostatni miecz dał sto pięćdziesiąt bryłek.
+DIA_Huno_HowLong_09_06	Ale lubi zdobienia, listki, zawijasy. Zawijas kosztuje. Listek osobno.
+DIA_Huno_HowLong_09_07	Hej, ciekawski jesteś, kolego! Kowadło mniej pyta i więcej wytrzymuje!
+DIA_Huno_HowsYourBusiness_09_01	A co cię to?
+DIA_Huno_HowsYourBusiness_09_03	Tak? A jakież to, jeśli wolno?
+DIA_Huno_HowsYourBusiness_09_05	Wróć, jak będziesz czegoś naprawdę potrzebował. Teraz nie stój mi w iskrach.
+DIA_Huno_LEARNSMITH_09_01	Tylko nie myśl, że to tak łatwo! Jeden kopacz próbuje od lat i dalej wini kowadło.
+DIA_Huno_LEARNSMITH_09_03	Dobra, weź stal i rozgrzej ją nad ogniem.
+DIA_Huno_LEARNSMITH_09_04	Potem klep na kowadle. Kowadło jest dobre. To ty jesteś krzywy.
+DIA_Huno_LEARNSMITH_09_05	Rozgrzaną klingę do wody, żeby się zahartowała.
+DIA_Huno_LEARNSMITH_09_06	Na koniec naostrz na szlifierce. I masz miecz. Jedyny taki. Drugi jedyny za godzinę.
+DIA_Huno_LEARNSMITH_09_08	Do tego trzeba sprzętu. Mogę ci sprzedać. Znam jednego, co z pręta robi miecz, sprzedaje i kupuje dwa pręty. Nie wygląda na szczęśliwego.
+DIA_Huno_YouKnowYourJob_09_01	Jeszcze nikt się nie skarżył.
+DIA_Huno_YouKnowYourJob_09_02	I lepiej, żeby nie zaczynał! Każdy dureń potrzebuje miecza i każdy dostaje go ode mnie!
+DIA_Huno_HowsYourBusiness_09_03#2	Doprawdy? No to słucham, tylko nie zasłaniaj ognia.
+DIA_Huno_HowsYourBusiness_09_05#2	Przyjdź z prawdziwą sprawą. Żelazo stygnie, a ty nie pomagasz.
+DIA_Huno_LEARNSMITH_09_01#2	To wygląda na łatwe, dopóki nie weźmiesz młota! Potem łatwe jest tylko trafić w palec!

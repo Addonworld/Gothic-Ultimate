@@ -1,0 +1,137 @@
+# Gorn (PC_FIGHTER)
+DIA_Gorn_BecomeSLD_09_01	Musisz umieć się bić! Lee nie przyjmie nikogo, kto nie umie. Czym się bijesz, wszystko jedno. Ja raz stołem.
+DIA_Gorn_BecomeSLD_09_02	I masz wiedzieć, kto z kim w kolonii się lubi. Mnie to tłumaczyli dwa dni. Wyszło, że nikt z nikim.
+DIA_Gorn_BecomeSLD_09_03	Jak nie ciągnie cię do innych obozów, to zacznij od Szkodników. Najemnikiem zostaniesz później. Najpierw dorośnij.
+DIA_Gorn_DuHehler_09_01	A kto mówi, że brałem? Kto? Powiedz mu, że nic nie bolało!
+DIA_Gorn_DuHehler_09_03	Myślisz, że to z JEDNEGO napadu? Z jednego to ja wracam z samym chlebem. I to nadgryzionym.
+DIA_Gorn_DuHehler_09_05	Nawet jakby, to nie powiem. Lee mnie wtedy prosi na rozmowę, a on mówi tak cicho, że aż strach. Więc nie powiem, że co tydzień.
+DIA_Gorn_First_09_00	WITAJ! Nowy jesteś! Kamień spadł, nie przejmuj się, one tak mają.
+DIA_Gorn_First_09_02	Gorn jestem! Najemnik, pilnuję magów. Nie bolało? To dobrze, ledwo cię klepnąłem.
+DIA_Gorn_Hut_09_01	Wykop kogoś, tu się tak robi! Zacznij od Krzykacza. Drzwi zostaw, przydadzą się.
+DIA_Gorn_Hut_09_02	Zajął chatę przy samym wejściu do jaskini. Pusta była, ale nasza. Pusta, bo ja tam ćwiczyłem.
+DIA_Gorn_Hut_09_04	Nasza, Najemników! My tu, Szkodniki tam, i nikt nikomu nie wchodzi w drogę. Ludzie Laresa tu nie mają wstępu.
+DIA_Gorn_Hut_09_05	Drobiazg, ale mógł zapytać! Dałbym mu tę chatę. Najpierw w ucho, a potem chatę. Szkodnikom raz pozwolisz, to ci potem w misce siedzą.
+DIA_Gorn_HutFree_09_01	Świetnie! Torlof mówił, że zaraz mu pokaże, gdzie jego miejsce. Ty byłeś szybszy, Torlofowi będzie smutno.
+DIA_Gorn_Leben_09_01	Lee dogadał się z magami. Zbiera najlepszych wojowników w kolonii. Czyli nas! Ja się tylko przewróciłem na próbie i już byłem przyjęty.
+DIA_Gorn_Leben_09_02	Pilnujemy, żeby Kretom nikt nie przeszkadzał kopać i żeby magom nikt nic nie zrobił. Magom czasem przeszkadza, jak chodzę. Ale chodzić muszę.
+DIA_Gorn_Leben_09_03	A magowie wymyślają, jak nas stąd wyciągnąć. Dostajemy za to rudę. Ja bym Barierę uderzył głową, skała pękła, to i ona pęknie. Nie pozwalają.
+DIA_Gorn_TRADE_09_01	Pełno! Bierz, kupuj! Dorzucę ser. Sam go nie jadłem, tylko połowę.
+Info_Gorn_AFTERFM_09_01	Ale było bicie! Najlepsze od miesiąca! Nie trafiłem cię? Bo raz chyba trafiłem kogoś od nas.
+Info_Gorn_AFTERFM_09_02	Nie wiedziałem, że Strażnicy Gomeza potrafią tak długo stać na nogach! Szacunek. Teraz leżą.
+Info_Gorn_AFTERFM_09_04	Zostaję tu! Teraz ta kopalnia jest nasza, a jak ktoś ma inne zdanie, to niech przyjdzie. Proszę, niech ktoś przyjdzie.
+Info_Gorn_CRONOS_09_01a	Idź stąd do wielkiej jaskini z chatami, niedaleko tamy. Jak ci mokro w buty, to za daleko.
+Info_Gorn_CRONOS_09_02	Cronos stoi przy kracie nad kopcem rudy. Zawsze stoi. Raz oparłem się o tę kratę. Naprawili.
+Info_Gorn_CRONOS_09_03	On nosi nos wysoko. Musisz go przekonać, że sprawa jest ważna. Ja kiedyś krzyknąłem i uciekł, więc nie krzycz.
+Info_Gorn_DIEGOMILTEN_09_02	DOBRA WIADOMOŚĆ! Żyją! Wiedziałem, Diego za dużo ma do odebrania, żeby umierać!
+Info_Gorn_DIEGOMILTEN_09_04	Dzięki. Wiesz co? Ruda się kończy, ryżówka się kończy. A tamci trzej są zawsze. To jest najlepsze, co mam.
+Info_Gorn_DIEGOMILTEN_09_05	Jesteś już prawie nasz! Tylko nie skacz tyle, bo mi się w oczach miesza. Ale polegać na tobie można!
+Info_Gorn_EXIT_09_01	NO TO W NICH!
+Info_Gorn_EXIT_09_02	Trzymaj się! Nie klepię, bo masz iść dalej.
+Info_Gorn_FMCENTRANCE_09_01	Stój! Widzisz? Tyle naszych leży. Znałem ich.
+Info_Gorn_FMCENTRANCE_09_02	Ty idź do wejścia do kopalni. Ja stanę tutaj i popilnuję, żeby nam nic nie wlazło od tyłu. Od przodu mi się znudziło.
+Info_Gorn_FMCENTRANCE_09_03	Jak zejdziesz na dół, to idę za tobą. Usłyszysz mnie. Wszyscy usłyszą.
+Info_Gorn_FMGATE_09_01	Słyszałem, że się bijecie beze mnie! BEZE MNIE! Biegłem, ile sił!
+Info_Gorn_FMGATE_09_03	Dobra, otwieraj bramę! Ja tu stanę. Nikt nie przejdzie, a jak ktoś przejdzie, to się zdziwię.
+Info_Gorn_FMWATCH_09_02	Cicho. Za cicho. Nic się w kopalni nie rusza. Już dwa razy krzyknąłem, żeby było raźniej.
+Info_Gorn_FMWATCH_09_03	Lee ma przysłać ludzi. Poprosiłem, żeby przysłał też kucharza.
+Info_Gorn_FMWATCH_09_04	Na razie się urządzam. Mam pień, kamień i widok. Pień jest do siedzenia, kamień też.
+Info_Gorn_FOUNDULUMULU_09_01	Ładne masz to! Orkowe? Pachnie orkiem.
+Info_Gorn_FOUNDULUMULU_09_02	To od tego orka z kopalni? Dobry chłop. Nic nie mówił, ale ja też nie zawsze.
+Info_Gorn_FOUNDULUMULU_09_04	Oby orki wiedziały, że to znaczy przyjaźń! Bo jak nie, to machaj. Albo zawołaj mnie, ja pomacham.
+Info_Gorn_FREEMINE_09_02	Po klasztorze poszedłem do Okyla, szefa Wolnej Kopalni. Miał być obiad.
+Info_Gorn_FREEMINE_09_03	Przyszedłem, a tam wszyscy leżą. Zimni już. Nawet się nie odezwałem.
+Info_Gorn_FREEMINE_09_04	Paru Strażników okopało się przy wejściu. Paru! Ale Lee mówi, że samemu nie wolno. No to nie poszedłem. Trudno było.
+Info_Gorn_FREEMINE_09_06	To była zasadzka! Od strony gór przyszli! Kto chodzi przez góry? Przez góry to ja nawet nie rzucam.
+Info_Gorn_FREEMINE_09_07	Jak ktoś cię zaskoczy, to jest dwa razy silniejszy. Mnie raz zaskoczył chrząszcz. Do dziś nie lubię.
+Info_Gorn_GUARDNC_09_02	Trzeba obronę poukładać od nowa. Lee rysuje kreski na mapie. Ja jestem ta gruba.
+Info_Gorn_GUARDNC_09_03	Zanim Lee wszystkich poustawia, idę do Corda, na straż. Cord mówi, że mam nie krzyczeć. Zobaczymy.
+Info_Gorn_GUARDNC_09_05	Jeszcze nie! Ale zaraz! Ja jestem gotowy od wtorku.
+Info_Gorn_GUARDNC_09_06	Jak będę ci potrzebny, to idź stąd w stronę kopalni. Stoję na straży. Trudno mnie przeoczyć.
+Info_Gorn_GUARDNCRUNNING_09_02	Cicho. W Wolnej Kopalni nic nie drgnie. Nuda taka, że policzyłem palce. Wszystkie są.
+Info_Gorn_GUARDNCRUNNING_09_03	Lee dalej układa obronę. Mówi, że myśli. Ja mu nie przeszkadzam, stoję i nie myślę.
+Info_Gorn_KICKBUTT_09_02	WIEDZIAŁEM! Na ciebie zawsze można liczyć! Lepiej niż na mnie, ja liczę do dziesięciu.
+Info_Gorn_KICKBUTT_09_03	Masz klucz. Do stróżówki przy wejściu. Można i bez klucza, ale Lee chce, żeby drzwi zostały.
+Info_Gorn_LEAVEFORPOST_09_01	To co, nie gadasz z Wilkiem? Dobra! Gadanie jest na potem!
+Info_Gorn_LEAVEFORPOST_09_02	EJ! Nie tędy! Kopalnia jest tam! Prosto! Nawet ja wiem!
+Info_Gorn_LEAVEFORPOST_09_03	Czekam na ciebie przy tej straży, co ją Cord sklecił! Nie opieraj się o nią, ja się oparłem!
+Info_Gorn_MAGES_09_02	To do Saturasa! Najważniejszy mag tutaj. Siedzi pewnie nad księgą i się na nią złości.
+Info_Gorn_MAGES_09_03	Tylko że strażnicy z górnego poziomu cię nie puszczą. Choćby się paliło. Raz się paliło i też nie puścili.
+Info_Gorn_MAGES_09_05	Ja nie mogę, ja tam mam zakaz, bo kichnąłem i spadła półka. Ale Cronos, strażnik rudy, może ci dać pozwolenie.
+Info_Gorn_MYWAY_09_02	Nieważne, dlaczego! Ważne, że idziesz! We dwóch raźniej, a trupów tyle samo!
+Info_Gorn_MYWAY_09_03	Łap klucz. Stróżówka przy wejściu. Jak zgubisz, to zawołaj, jestem zapasowy klucz.
+Info_Gorn_NCWAIT_09_01	O, TO TY! Lester mi o tobie opowiadał! Mówił długo i nie wszystko było o tobie, ale zrozumiałem!
+Info_Gorn_NCWAIT_09_02	Krótko tu siedzisz, a tyle już narobiłeś! Ja przez pierwszy miesiąc tylko jadłem.
+Info_Gorn_POST_09_01	W SAMĄ PORĘ! Zaraz im oddamy!
+Info_Gorn_POST_09_02	Najpierw odbijamy Wolną Kopalnię. We dwóch. No to po co ty? Żartuję, chodź!
+Info_Gorn_RAZOR_09_01	UWAGA! BRZYTWY!
+Info_Gorn_RAZOR_09_02	Chodzą w stadach jak zębacze, tylko gryzą mocniej! Jedna mi kiedyś ugryzła topór! Topór!
+Info_Gorn_RAZOR_09_03	Najpierw one, potem reszta. Znasz mnie, lubię wiedzieć, co mam za plecami. Bo jak nie wiem, to walę, a tam czasem stoi Milten.
+Info_Gorn_REJOINFORFM_09_02	Wykurzymy ludzi Gomeza! Grzecznie! Toporem!
+Info_Gorn_REJOINFORFM_09_03	Idź pierwszy, ja za tobą. Jak zacznę krzyczeć, to się schyl.
+Info_Gorn_RUINABYSS_09_01	ALE FART! Skrzynki! Ktoś tu trzymał rzeczy. Jest coś do jedzenia? Sprawdź pod spodem.
+Info_Gorn_RUINABYSS_09_02	To teraz prowadź do klasztoru. Wolałem tu zajrzeć, żeby nic nas nie zjadło w drodze powrotnej. Ani w tamtą.
+Info_Gorn_RUINFOCUS_09_03	Czegoś takiego szukaj w starym klasztorze, za kanionem. Tam wszystko jest stare i się świeci. Albo gryzie.
+Info_Gorn_RUINGATE_09_01	OTWORZYŁEŚ! Czarem! A ja już brałem rozbieg! Sprytnie, sprytnie. Głowa mi dziękuje.
+Info_Gorn_RUINJOIN_09_02	DOBRY POMYSŁ! Tam jest tyle zębaczy, że samemu nie wypada wszystkich brać.
+Info_Gorn_RUINJOIN_09_03	Jeden zębacz to nic, zjesz i zapomnisz. Ale one chodzą całą rodziną.
+Info_Gorn_RUINJOIN_09_04	A taka rodzina rozszarpie nawet dobrego wojownika. Milten mówi, że sprawdzał. To znaczy, widział z daleka. Z bardzo daleka.
+Info_Gorn_RUINJOIN_09_06	Dobra, ale zanim wejdziemy na ten pień, zajrzyjmy do kanionu. Lubię wiedzieć, co za plecami. No i ten pień mnie nie lubi, patrzy na mnie.
+Info_Gorn_RUINJOIN_09_07	Chodź! Znalazłem ścieżkę! Sam znalazłem! Spadłem na nią.
+Info_Gorn_RUINLEAVE_09_01	Klasztor ci się znudził? Szkoda. Fajne miał mury.
+Info_Gorn_RUINLEAVE_09_02	No to idę sam!
+Info_Gorn_RUINLEAVE_09_03	Jak zmienisz zdanie, to mnie dogoń. Idź za hałasem!
+Info_Gorn_RUINLEAVEINSIDE_09_01	Co, już nie chcesz do klasztoru? A tak ładnie szło.
+Info_Gorn_RUINLEAVEINSIDE_09_02	To dalej idę sam!
+Info_Gorn_RUINLEAVEINSIDE_09_03	Zmienisz zdanie, to doganiaj! Zostawię ci jednego zębacza!
+Info_Gorn_RUINLEDGE_09_01	Tam na górze jest chyba jakaś platforma. Mógłbym cię rzucić. Nie? No to nie wejdziemy.
+Info_Gorn_RUINLEDGE_09_02	To szukamy innej drogi. Szkoda, dobrze rzucam.
+Info_Gorn_RUINPLATFORM_09_01	O, taki kamienny stół! Milten mówi na to piedestał. Mnie by się na nim dobrze jadło.
+Info_Gorn_RUINPLATFORM_09_02	Może tu leżało to twoje świecidełko, a ktoś wziął. Ja nie, ja bym wziął stół.
+Info_Gorn_RUINSUCCESS_09_01	MASZ JE! Świeci się! Ładne! Nie da się tego zjeść?
+Info_Gorn_RUINSUCCESS_09_03	Odprowadzę cię kawałek. Tylko się nie skradaj, ja nie umiem.
+Info_Gorn_RUINTROLL_09_01	O JASNA CHOLERA! CO TO JEST?! WITAJ!
+Info_Gorn_RUINTROLL_09_03	To chyba troll. Tych się podobno nie da ubić. Ale ten jest mały! No, mniejszy!
+Info_Gorn_RUINTROLL_09_04	Stoi nam na drodze. Musimy jakoś obok. Albo przez niego. Wolę przez niego!
+Info_Gorn_RUINVICTORY_09_01	UFF! Tego sobie zapiszę! Niech mi ktoś zapisze!
+Info_Gorn_RUINVICTORY_09_03	To był dzieciak? To jego tata jest... większy? Nie chcesz go poznać? Bo ja trochę chcę.
+Info_Gorn_RUINVICTORY_09_05	Tu się żegnamy. Zostanę jeszcze, pochodzę, popatrzę. Może ktoś mnie zaatakuje!
+Info_Gorn_RUINVICTORY_09_06	Jeszcze się spotkamy, przyjacielu! Nie klepię! Dobra, raz klepnę!
+Info_Gorn_RUINWAIT_09_01	WITAJ, żółtodziobie! Ta kolonia to jest taka mała, że jak zamachnę się toporem, to zawsze kogoś znam.
+Info_Gorn_RUINWAIT_09_02	Ciągle te same gęby! I dobrze, nowych nie zapamiętuję.
+Info_Gorn_RUINWALL_09_01	Głupia brama! Nikt jej nie otworzył. Ja próbowałem głową. Raz. No, cztery razy.
+Info_Gorn_RUINWALL_09_02	Te zwierzaki po drugiej stronie jakoś weszły. A nie mają rąk. Trochę mi głupio.
+Info_Gorn_RUINWALLWHAT_09_02	Ty coś wymyśl, żeby wejść na drugą stronę! Ja mogę pilnować myślenia.
+Info_Gorn_RUINWHAT_09_02	A, chodzę za taką starą legendą.
+Info_Gorn_RUINWHAT_09_04	Milten mi opowiadał, kumpel ze Starego Obozu. Że tu kiedyś mnisi mieszkali. Milten dużo czyta, bo jak stoi pod drzwiami, to nie ma co robić.
+Info_Gorn_RUINWHAT_09_05	To było dawno, przed Barierą. Zanim mnie zrzucili i skała pękła.
+Info_Gorn_RUINWHAT_09_06	Mieli takiego boga, co ich zamieniał w zwierzęta! Rozumiesz? Mógłbym być dzikiem! Dzik nie płaci za jedzenie!
+Info_Gorn_RUINWHAT_09_07	Na pewno zostały po nich skarby! Albo chociaż spiżarnia.
+Info_Gorn_RUINWHAT_09_08	A ty czego tu szukasz? Też spiżarni?
+Info_Gorn_SECOND_09_02	Jak odbijemy kopalnię, to znajdziemy tę ścieżkę, którą przeleźli ludzie Gomeza!
+Info_Gorn_SECOND_09_03	Postawimy tam straż i będzie spokój. Najlepiej mnie. Ja jestem jak brama, tylko mówię.
+Info_Gorn_TAKEBACK_09_02	Od frontu się nie da. Za dobrze się okopali. Mówiłem, że się da, ale Lee powiedział: nie, Gorn.
+Info_Gorn_TAKEBACK_09_03	Wejdziemy po cichu i po jednym. Ja po cichu! Lee się śmiał. Pierwszy raz od roku.
+Info_Gorn_TAKEBACK_09_04	Lee kazał ci coś powtórzyć. Uczyłem się na pamięć, więc nie przerywaj.
+Info_Gorn_TAKEBACK_09_05	Jesteś jednym z najlepszych Najemników i dlatego wybrali ciebie. Dobrze powiedziałem?
+Info_Gorn_TAKEBACK_09_06	Jesteś magiem wody i umiesz się bić, więc wybrali ciebie. Miltena nie wybrali. On by czekał na dworze.
+Info_Gorn_TAKEBACK_09_07	Jesteś jednym z najlepszych Szkodników i dlatego wybrali ciebie. Szkodnika! Ale ciebie to ja lubię.
+Info_Gorn_TAKEBACK_09_08	Nie jesteś nasz, ale tyle razy nam pomogłeś, że mi się pomyliło i myślałem, że jesteś.
+Info_Gorn_TAKEBACK_09_09	Dlatego prosimy, żebyś z nami poszedł. Lee mówił, że mam powiedzieć: prosimy. No to prosimy!
+Info_Gorn_TAKEBACK_09_10	Ja idę z tobą! Lee wysłał dwóch na całą kopalnię. No to będzie po równo!
+Info_Gorn_WHYME_09_02	Bo jesteś silny! I sprytny! Ja jestem silny. Razem to jest wszystko.
+Info_Gorn_WHYME_09_03	I znasz Stary Obóz, i tych strażników. Wiesz, który gdzie ma miękko.
+Info_Gorn_WHYME_09_04	Lepszego nie ma! Pytałem! No, zapytałem raz.
+Info_Gorn_WOLF_09_01	AAA! Zapomniałem! Wiedziałem, że coś miałem w głowie!
+Info_Gorn_WOLF_09_02	Wilk chce z tobą gadać. Zanim pójdziemy. Mówił, że to ważne, trzy razy mówił, więc zapamiętałem raz.
+Info_Gorn_WOLF_09_05	Jak chcesz! Wilk się obrazi, ale on tak ładnie się obraża.
+Info_Gorn_WOLF_09_07	Dobra! Czekam tu! Stoję, nie ruszam się i niczego nie dotykam!
+DIA_Gorn_TRADE_09_01#2	Mam wszystko! Miecze, topory, kawałek szynki! Szynka nie na sprzedaż!
+Info_Gorn_EXIT_09_02#2	To leć! I wróć cały! Pół Bezimiennego do niczego mi się nie przyda!
+Info_Gorn_FMWATCH_09_02#2	Cisza w kopalni. Aż słyszę własny brzuch i on też mówi, że cicho.
+Info_Gorn_FMWATCH_09_03#2	Lee przyśle ludzi. Ja prosiłem o ludzi i o gulasz. Zobaczymy, co dojdzie pierwsze.
+Info_Gorn_FMWATCH_09_04#2	Mieszkam sobie. Tu śpię, tu stoję, a tu bym jadł, gdyby było co.
+Info_Gorn_GUARDNCRUNNING_09_02#2	W Wolnej Kopalni spokój. Z nudów siłowałem się ze ścianą. Remis.
+Info_Gorn_GUARDNCRUNNING_09_03#2	Lee planuje. Rysuje kreski na ziemi, a ja po nich niechcący chodzę.
+Info_Gorn_LEAVEFORPOST_09_03#2	Będę przy straży Corda! Poznasz mnie, bo ja jestem ten duży, a straż ta krzywa!
+Info_Gorn_REJOINFORFM_09_03#2	Prowadź! Ja robię hałas, ty robisz resztę!
+Info_Gorn_RUINWALLWHAT_09_02#2	Trzeba tam jakoś wejść! Ja znam jeden sposób i on się właśnie nie otworzył!

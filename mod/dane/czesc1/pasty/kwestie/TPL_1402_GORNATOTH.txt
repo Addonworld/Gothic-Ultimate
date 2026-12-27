@@ -1,0 +1,26 @@
+# Gor Na Toth (TPL_1402_GORNATOTH)
+DIA_GorNaToth_AngarTalked_11_01	Zejdź mi z oczu, niegodny robaku! Uczę tylko Strażników Świątyni Śniącego!
+DIA_GorNaToth_AngarTalked_11_00	Rozmawiałeś z Cor Angarem? I co mówił? Mówił coś o mnie?
+DIA_GorNaToth_AngarTalked_Unworthy_11_01	Nigdy! Nie mógł tak powiedzieć! Nie o mnie! Ja mu buty czyściłem!
+DIA_GorNaToth_AngarTalked_Shark_11_01	Co...? (wyprężony) Mam świętą misję!
+DIA_GorNaToth_AngarTalked_Shark_11_02	Życzenie mistrza jest dla mnie rozkazem! Nawet jeśli to nie było życzenie!
+DIA_GorNaToth_AngarTalked_Normal_11_01	Widać bardzo cię ceni. Inaczej by się nie odezwał.
+DIA_GorNaToth_AngarTalked_Normal_11_02	To wielki zaszczyt, że w ogóle cię zauważył. Do mnie ostatni raz odezwał się dwa miesiące temu! Powiedział: "Przesuń się". Przesunąłem się.
+Info_GorNaToth_ARMOR_11_02	Mógłbym ci dać lepszą zbroję, ale najpierw musiałbyś złożyć hojny datek na Bractwo.
+Info_GorNaToth_ARMOR_BACK_11_02	Jak chcesz. Wiesz, gdzie mnie szukać. Nikt mnie stąd nie odwołał.
+TPL_1402_GorNaToth_GETSTUFF_Info_11_02	To prawdziwy zaszczyt wręczyć zbroję człowiekowi, który zdobył dla nas jaja pełzaczy!
+TPL_1402_GorNaToth_GETSTUFF_Info_11_03	Niech chroni cię tak dobrze, jak Śniący chroni Bractwo! I zapinaj ją, czego nasi nie robią!
+TPL_1402_GorNaToth_Teach_11_01	Siła i zręczność są tak samo ważne jak potęga umysłu.
+TPL_1402_GorNaToth_TRAIN_11_01	Mądra decyzja! Ale zanim poznasz trudniejsze rzeczy, naucz się porządnie trzymać miecz.
+TPL_1402_GorNaToth_TRAIN_11_02	Początkujący łapią zwykły miecz obiema rękami. Nie przyzwyczajaj się, to fatalny nawyk! Mistrz raz to zobaczył i wyszedł!
+TPL_1402_GorNaToth_TRAIN_11_03	Trzymaj broń w jednej ręce, ostrzem do góry, i zacznij nią machać. Na zewnątrz! Na zewnątrz!
+TPL_1402_GorNaToth_TRAIN_11_04	Zgraj ruch z rozpędem miecza. Wtedy będziesz szybszy i bardziej zaskakujący.
+TPL_1402_GorNaToth_TRAIN_11_05	Zapamiętaj to, a będziesz walczył ładniej i skuteczniej. Mistrz lubi, jak ładnie!
+TPL_1402_GorNaToth_TRAIN_11_06	I jeszcze coś! Niektóre ciosy ranią dużo mocniej. Początkujący rzadko tak trafia.
+TPL_1402_GorNaToth_TRAIN_11_07	Ale to się zmieni, jak nabierzesz wprawy.
+TPL_1402_GorNaToth_TRAINAGAIN_Info_11_02	Dobrze, podstawy znasz. Trzymaj broń trochę niżej, a pierwszy cios będzie mocniejszy.
+TPL_1402_GorNaToth_TRAINAGAIN_Info_11_03	Rozpęd, pamiętasz? Świetnie. Teraz praca ciałem. Po dwóch ciosach zrób obrót. Przeciwnik się pogubi, a ty dobrze staniesz do następnego.
+TPL_1402_GorNaToth_TRAINAGAIN_Info_11_04	Wtedy tnij z prawej...
+TPL_1402_GorNaToth_TRAINAGAIN_Info_11_05	I znowu do przodu! Trening czyni mistrza, więc zaczynaj od razu! Mistrz może patrzeć! Raczej nie patrzy, ale może!
+DIA_GorNaToth_AngarTalked_11_01#2	Precz, robaku! Moje nauki są dla Strażników Świątyni! Mistrz nawet na mnie rzadko patrzy, a co dopiero na ciebie!
+Info_GorNaToth_ARMOR_11_02#2	Lepsza zbroja? Najpierw datek! Bractwo przyjmuje rudę, a wdzięczność rozdaje!

@@ -1,0 +1,9 @@
+# Szalony Cor Kalom (GUR_1212_MADCORKALOM)
+GUR_1212_MadCorKalom_Talk2SC_10_01	Nareszcie znów się spotykamy! Spóźniłeś się. Zapisałem to.
+GUR_1212_MadCorKalom_Talk2SC_10_02	Mój pan uprzedził mnie, że przyjdziesz!
+GUR_1212_MadCorKalom_Talk2SC_10_03	On czuje, że jesteś blisko!
+GUR_1212_MadCorKalom_Talk2SC_10_05	Nie pozwolimy, żebyś zniszczył nasze plany. Mam je rozpisane na kwartały.
+GUR_1212_MadCorKalom_Talk2SC_10_06	Świat wkrótce zobaczy przebudzenie wielkiego Odkupiciela i nikt temu nie zapobiegnie.
+GUR_1212_MadCorKalom_Talk2SC_10_07	Wszyscy niewierni słono zapłacą.
+GUR_1212_MadCorKalom_Talk2SC_10_08	A ty będziesz miał zaszczyt być pierwszy. Ostatnia próba, najważniejszy uczestnik.
+GUR_1212_MadCorKalom_Talk2SC_10_09	ŚNIĄCY, ZBUDŹ SIĘ!!!

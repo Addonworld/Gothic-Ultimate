@@ -1,0 +1,8 @@
+# Mieszkancy Khorinis, glos 10
+DIA_Bengar_PALADINE_10_03	Jedyni paladyni, jakich znam, to ci dwaj przy przełęczy. Potwory przechodzą, a oni notują ile.
+DIA_Bengar_PASS_10_01	Ano, przełęcz do Górniczej Doliny, koło wodospadów za pastwiskami. Kiedyś stała tam Bariera i był spokój. Buczało, ale spokojnie.
+DIA_Bengar_PASS_10_02	Pogadaj z Malakiem, on tam pasie owce. Wracał kiedyś z pięcioma mniej i mówił, że to przez widoki.
+DIA_Bengar_ALLEIN_10_04	Codziennie coś z tej przełęczy wyłazi i łazi mi po płaskowyżu. Skazańcy, zębacze, raz jeden z garnkiem. Garnka nie oddał.
+DIA_Bengar_PALADINE_10_01	Wszystko źle! Odkąd przyszli paladyni, nic się nie poprawiło, za to ładniej błyszczy.
+DIA_Bengar_PALADINE_10_02	Straż przychodzi coraz częściej i zabiera, co widzi. A paladyni widzą, że straż widzi, i też nic.
+DIA_Bengar_PALADINE_10_04	Nie ruszyliby się, choćby nas tu straż oskubała do skarpet. Pytałem. O skarpety też.

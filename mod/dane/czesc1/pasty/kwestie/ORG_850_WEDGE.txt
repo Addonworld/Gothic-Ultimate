@@ -1,0 +1,9 @@
+# Klin (ORG_850_WEDGE)
+DIA_Wedge_Hello_05_01	Nowy, co? Od razu zauważyłem. Masz jeszcze obie sakiewki.
+DIA_Wedge_Hello_05_02	Dużo musisz się nauczyć. Mógłbym ci pokazać, co i jak.
+DIA_Wedge_Hello_05_03	Przede wszystkim uważaj, z kim gadasz. Widzisz tamtego przy ognisku? To Butch. Strzeż się go!
+DIA_Wedge_Lehrer_05_01	To zależy... A co chcesz umieć?
+DIA_Wedge_Psst_05_00	Ciiii... Hej, ty!
+DIA_Wedge_Psst_05_02	Tak... Chodź no tu! Ciszej chodź!
+DIA_Wedge_WarnsOfButch_05_01	Ma paskudny zwyczaj. Napada na nowych. Omijałbym go z daleka. Ja nowych tylko odciążam, to co innego.
+DIA_Wedge_Lehrer_05_01#2	Zależy. Kraść, otwierać czy uciekać? Uciekanie jest w pakiecie.

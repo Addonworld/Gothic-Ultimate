@@ -1,0 +1,15 @@
+# Swiney (SFB_1037_SWINEY)
+Info_Swiney_Hello_09_01	Najlepszy inżynier, jakiego widziała ta przeklęta kolonia, chłopcze. Wszystko, co postawiłem, jeszcze się waha.
+Info_Swiney_Hello_09_02	Pilnuję, żeby chłopaki nie ściągnęli sobie na głowę góry, bo kopnęli nie tam, gdzie trzeba.
+Info_Swiney_PERM_09_01	Magowie mówią, że mamy prawie wszystko. Jak będziesz w Nowym Obozie, popatrz na kopiec. Tylko nie dłub.
+Info_Swiney_Schuerfer_09_01	Tak? To nie licz na wiele. Trzy porcje ryżu dziennie. Reszta to twoja sprawa. Reszta to też ryż.
+Info_Swiney_Schuerfer_09_02	Wiesz, czemu robimy tę brudną robotę? Żeby któregoś dnia wyjść na wolność z tego przeklętego więzienia.
+Info_Swiney_Schuerfer_09_03	Wszystko, co wykopiemy, idzie na wielki kopiec. Raz w miesiącu każdy dostaje pięćdziesiąt bryłek, żeby porządnie się upić. Kultura pracy.
+Info_Swiney_Schuerfer_09_04	To najważniejsze.
+Info_Swiney_Schuerfer_09_05	Robiłeś już coś takiego?
+Info_Swiney_Schuerfer_Nein_09_01	No jasne! Czemu zawsze ja muszę wam wszystko mówić! Słuchaj uważnie: bierz te ciuchy i zakładaj. Tutaj. Nikt nie patrzy, wszyscy widzieli gorsze.
+Info_Swiney_Schuerfer_Nein_09_02	Jak ci ruda spadnie na bosą nogę, będziesz kulał do końca życia. A kulawy Kret kopie w kółko.
+Info_Swiney_Schuerfer_Nein_09_03	Gdzieś tu powinien leżeć kilof.
+Info_Swiney_Schuerfer_Nein_09_04	Wiele nim oczywiście nie zdziałasz... Trudno...
+Info_Swiney_Schuerfer_Ja_09_01	Świetnie! To wiesz, na co uważać. Masz ubranie robocze. Kilof znajdź sobie sam. Miłej zabawy.
+Info_Swiney_PERM_09_01#2	Mamy już prawie dość rudy. Zajrzyj do Nowego Obozu i zobacz kopiec. Ręce trzymaj z tyłu.

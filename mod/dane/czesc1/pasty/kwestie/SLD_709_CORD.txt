@@ -1,0 +1,15 @@
+# Cord (SLD_709_CORD)
+SLD_709_Cord_TRAIN_14_01	Mądra decyzja. Ale zanim poznasz trudniejsze rzeczy, naucz się porządnie trzymać miecz. Za ten koniec, co nie boli.
+SLD_709_Cord_TRAIN_14_02	Początkujący łapią zwykły miecz obiema rękami. Nie przyzwyczajaj się, to fatalny nawyk.
+SLD_709_Cord_TRAIN_14_03	Trzymaj broń w jednej ręce, ostrzem do góry, i zacznij nią machać. Nie we mnie. Mówię to każdemu i każdy się dziwi.
+SLD_709_Cord_TRAIN_14_04	Zgraj ruch z rozpędem miecza. Będziesz szybszy i bardziej zaskakujący. Dla wroga, nie dla siebie.
+SLD_709_Cord_TRAIN_14_05	Zapamiętaj to, a będziesz walczył ładniej i skuteczniej.
+SLD_709_Cord_TRAIN_14_06	I jeszcze coś! Niektóre ciosy ranią dużo mocniej. Początkujący rzadko tak trafia.
+SLD_709_Cord_TRAIN_14_07	Ale to się zmieni, jak nabierzesz wprawy.
+KDF_402_Corristo_HEAVYARMOR_Info_14_03	Masz za mało rudy!
+SLD_709_Cord_TRAINAGAIN_Info_14_02	Dobrze, podstawy znasz. Trzymaj broń trochę niżej, a pierwszy cios będzie mocniejszy.
+SLD_709_Cord_TRAINAGAIN_Info_14_03	Rozpęd, pamiętasz? Świetnie. Teraz praca ciałem. Po dwóch ciosach zrób obrót. Przeciwnik się pogubi, a ty dobrze staniesz do następnego. Jeden obrót. Po trzech zbiera się publiczność.
+SLD_709_Cord_TRAINAGAIN_Info_14_04	Wtedy tnij z prawej...
+SLD_709_Cord_TRAINAGAIN_Info_14_05	I znowu do przodu. Trening czyni mistrza, więc zaczynaj od razu! Zanim wytrzeźwieją i zaczną doradzać.
+SLD_709_Cord_TRAINOFFER_Info_14_02	Nie ma sprawy. Ale to kosztuje trzydzieści bryłek. Pasuje?
+KDF_402_Corristo_HEAVYARMOR_Info_14_03#2	Rudy brakuje! Miecz jest ostry, ale rozmowa o cenie też!

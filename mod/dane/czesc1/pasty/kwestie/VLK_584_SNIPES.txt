@@ -1,0 +1,10 @@
+# Snipes (VLK_584_SNIPES)
+VLK_584_Snipes_DEAL_Info_07_02	Mam dla ciebie propozycję.
+VLK_584_Snipes_DEAL_Info_07_03	Odciągnij Aarona od tej skrzyni, a dostaniesz dziesięć bryłek. Mów mu, co chcesz. Ja mu już powiedziałem wszystko.
+VLK_584_Snipes_DEAL_2_Info_07_02	Trafiła ci się wielka okazja. Skrzynia ma w środku różne rzeczy. Raz miała w środku Złego.
+VLK_584_Snipes_DEAL_2_Info_07_04	Zawsze miło pstryknąć strażnika w nos. A jakby znaleźli przy mnie te rzeczy, byłbym martwy. Ty najwyżej byłbyś zdziwiony.
+VLK_584_Snipes_DEAL_2_Info_07_05	Miało być trzydzieści bryłek! Dawaj rudę, dostaniesz klucz.
+VLK_584_Snipes_DEAL_RUN_Info_07_02	Proszę, zasłużyłeś. Piękne kłamstwo. Aż sam chciałem iść.
+VLK_584_Snipes_DEAL_RUN_Info_07_03	Aha, i jeszcze jedno: mam klucz do tej skrzyni. Dla ciebie trzydzieści bryłek.
+Info_Exit_Info_07_02	Jasne!
+VLK_584_Snipes_DEAL_2_Info_07_05#2	Trzydzieści bryłek, taka była umowa! Klucz za rudę! Klucz za dobre słowo był wczoraj!

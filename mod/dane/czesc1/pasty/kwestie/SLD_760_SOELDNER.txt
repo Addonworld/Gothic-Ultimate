@@ -1,0 +1,10 @@
+# Najemnik (SLD_760_SOELDNER)
+DIA_SLD_760_Soeldner_EXIT_1_INFO_13_02	Mam nadzieję, że się rozumiemy.
+DIA_SLD_760_Soeldner_EXIT_2_INFO_13_02	No to idź!
+DIA_SLD_760_Soeldner_INMINE_INFO_13_02	Do kopalni? Bez zgody Okyla nikogo nie wpuszczę. Siebie też bym nie wpuścił.
+DIA_SLD_760_Soeldner_INMINE_INFO_13_04	Uważaj, co mówisz o naszym szefie!
+DIA_SLD_760_Soeldner_INMINE_INFO_13_05	Powiem ci coś o Okylu: to największy twardziel w całym obozie. Kiedyś wkradł się nawet do zamku w Starym Obozie i zabrał Magnatom spory ładunek rudy. Co wieczór nam to opowiada.
+DIA_SLD_760_Soeldner_INMINE_INFO_13_06	Więc na przyszłość trochę więcej szacunku.
+DIA_SLD_760_Soeldner_INMINE_INFO_13_07	Nie wiem, gdzie teraz jest, ale jak go spotkasz, pamiętaj, co ci powiedziałem.
+DIA_SLD_760_Soeldner_INTRO_INFO_13_01	Co się tak kręcisz? Dobra rada: łapy z dala od tych drzwi!
+DIA_SLD_760_Soeldner_UMSEHEN_INFO_13_02	Tylko trzymaj łapy przy sobie, bo ci je odrąbię. Sztuk dwie, wpiszemy do rejestru.

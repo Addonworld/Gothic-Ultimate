@@ -1,0 +1,38 @@
+# Drax (ORG_819_DRAX)
+Org_819_Drax_Creatures_06_01	Dużo, ale za jedno piwo to najwyżej, z której strony zwierzę ma głowę.
+Org_819_Drax_Creatures_06_02	Dobry łowca bierze kły, pazury i skórę. Niełatwe, ale się opłaca.
+Org_819_Drax_Creatures_06_03	Każdy kupiec to od ciebie weźmie. Fisk będzie najpierw potrząsał workiem.
+Org_819_Drax_Creatures_TaughtAll_06_00	Powiedziałem ci już wszystko, co wiem. Teraz siedzimy cicho i jest dobrze.
+Org_819_Drax_Creatures_PrettyMuch_06_01	Może i dużo, ale ta wiedza szybko ci się zwróci.
+Org_819_Drax_Creatures_PrettyMuch_06_02	Jak nie umiesz oprawić zwierza, to on po prostu zgnije.
+Org_819_Drax_Creatures_PrettyMuch_06_03	A to marnotrawstwo. Za skórę miałbyś rudę. Za smród nic nie płacą.
+Org_819_Drax_Creatures_PrettyMuch_06_04	Na twoim miejscu nauczyłbym się tego szybko.
+Org_819_Drax_Creatures_Zahn_06_01	Uważaj, żeby kieł nie pękł. Wbij nóż przy środku zęba i podważaj delikatnie. Jak drzwi w cudzej chacie.
+Org_819_Drax_Creatures_Zahn_06_02	Bierz kły wilków, cieniostworów i zębaczy.
+Org_819_Drax_Creatures_KEINE_LP_06_00	Za mało jeszcze umiesz. Na razie to by była wiedza w dziurawym worku.
+Org_819_Drax_Creatures_KEIN_ERZ_06_00	Najpierw ruda. W tej kolonii nic nie ma za darmo! Nawet echo oddaje połowę.
+Org_819_Drax_Creatures_Fell_06_01	Zaczynaj od zadu i idź w stronę głowy. Odwrotnie się na ciebie patrzy. Parę prób i umiesz, a futra bywają bardzo cenne!
+Org_819_Drax_Creatures_Fell_06_02	Z wilka i cieniostwora szyje się ubrania. Popatrz na futro i od razu wiesz, czy się nada.
+Org_819_Drax_Creatures_KEINE_LP_06_01	Za mało jeszcze umiesz. Pobiegaj, daj się pogryźć i wróć.
+Org_819_Drax_Creatures_KEIN_ERZ_06_01	Najpierw ruda. W tej kolonii nic nie ma za darmo!
+Org_819_Drax_Creatures_Kralle_06_01	Dziecinnie proste, tylko trzeba znać sposób. Pazur wyginasz do przodu, nigdy do tyłu! I pod żadnym pozorem nie ciągnij!
+Org_819_Drax_Creatures_Kralle_06_02	Najlepsze są z jaszczurów. Teraz już wiesz, komu patrzeć na ręce.
+Org_819_Drax_Creatures_KEINE_LP_06_02	Za mało jeszcze umiesz. Najpierw naucz się wracać z lasu.
+Org_819_Drax_Creatures_KEIN_ERZ_06_02	Najpierw ruda. W tej kolonii nic nie ma za darmo!
+Org_819_Drax_Creatures_Haut_06_01	Najwięcej warte są skóry topielców i błotnych węży.
+Org_819_Drax_Creatures_Haut_06_02	Natnij po bokach i sama odejdzie od mięsa. Dalej już sobie poradzisz. Gad się nie obrazi.
+Org_819_Drax_Creatures_KEINE_LP_06_03	Za mało jeszcze umiesz. Topielec by cię uczył szybciej, ale tylko raz.
+Org_819_Drax_Creatures_KEIN_ERZ_06_03	Najpierw ruda. W tej kolonii nic nie ma za darmo!
+Org_819_Drax_HuntHere_06_01	Na to wygląda. Łuk, mina, cisza... Miała być cisza. Czego chcesz?
+Org_819_Drax_HuntHere_06_03	Parę sztuczek pokażę, ale to kosztuje.
+Org_819_Drax_HuntHere_06_05	Na początek łyk dobrego piwa. Potem zobaczymy, ile pamiętam.
+Org_819_Drax_Scavenger_06_01	Ścierwojady, te wielkie ptaszyska, bierz po jednym. Jeden zawsze odejdzie od stada. Zawsze myśli, że jest mądrzejszy.
+Org_819_Drax_Scavenger_06_02	Podejdziesz za blisko, to się zdenerwują i pobiegną na ciebie. Broń lepiej mieć wtedy w ręce, a nie w planach.
+Org_819_Drax_Scavenger_06_03	Trafisz, zanim dziobnie, to bij od razu drugi raz. Przy odrobinie szczęścia nawet cię nie draśnie.
+Org_819_Drax_Scavenger_06_04	A jak ON dziobnie pierwszy... No, lepiej, żeby nie dziobnął. Ratford ma na to minę.
+Org_819_Drax_Scavenger_KEIN_BIER_06_01	To poszukaj! Za darmo lepszej rady nie dostaniesz. I jak już szukasz, to weź też trochę rudy.
+Org_819_Drax_Scavenger_KEIN_BIER_06_02	O zwierzakach mogę gadać długo, ale to kosztuje. Za milczenie nie biorę.
+Org_819_Drax_Creatures_06_01#2	Sporo wiem, ale za jedno piwo powiem ci tylko, że zwierz ma dwa końce i oba bolą.
+Org_819_Drax_Creatures_TaughtAll_06_00#2	Wiesz już tyle co ja. Reszty uczy zwierzę, ale ono uczy raz.
+Org_819_Drax_Scavenger_KEIN_BIER_06_01#2	To szukaj! Rada za darmo: patrz pod nogi. I jeszcze jedna, już płatna.
+Org_819_Drax_Scavenger_KEIN_BIER_06_02#2	O zwierzętach mogę do rana. O pieniądzach krócej: poproszę.

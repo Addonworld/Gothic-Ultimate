@@ -1,0 +1,15 @@
+# Aaron (GRD_262_AARON)
+GRD_262_Aaron_BLUFF_IAN_09_02	A czego on ode mnie chce?
+GRD_262_Aaron_BLUFF_UGLY_09_02	No trudno. Zajrzę do niego. Skrzynio, zostań.
+GRD_262_Aaron_BLUFF_BAD_09_02	Phi, też mi nowina. Spadaj!
+GRD_262_Aaron_BLUFF_GOOD_09_02	Tak? Wiesz co? Lepiej już idź. Nagrody w tej kopalni nie widział nikt od dziesięciu lat.
+GRD_262_Aaron_BLUFF_BANDIT_09_02	Masz mnie za głupka? Nie odważyliby się!
+GRD_262_Aaron_BLUFF_ORE_09_02	No i co?
+GRD_262_Aaron_BLUFF_ORE_09_04	Nie ma mowy. Ja jestem przy skrzyni.
+GRD_262_Aaron_CHEST_Info_09_02	Pilnuję, żeby kopacze, na przykład nasz drogi Snipes, trzymali łapy z dala od mojej skrzyni. Ona dużo przeszła. Mówiła mi.
+Info_Aaron_PISSED_09_01	HEJ, TY! Jeszcze raz zrobisz ze mnie głupka, to pogadamy inaczej! Jasne?!
+Info_Aaron_SELL_09_02	Zgubiłem. Nie chcę nawet wiedzieć, skąd o nim wiesz. Skrzynia ci powiedziała?
+Info_Aaron_SELL_09_03	Ale dam ci dwadzieścia bryłek, jak mi go oddasz.
+Info_Aaron_SELLNOW_09_02	Tak, to on. Masz dwadzieścia bryłek, jak mówiłem. Kiedyś przez miesiąc ze mną rozmawiała, wiesz? Teraz milczy.
+Info_Aaron_SELLNOW_09_03	Ale na przyszłość uważaj! Mam cię na oku! Oboje mamy!
+GRD_262_Aaron_CHEST_Info_09_02#2	Pilnuję skrzyni. Snipes się na nią patrzy, ja się patrzę na Snipesa, a skrzynia na nas obu.

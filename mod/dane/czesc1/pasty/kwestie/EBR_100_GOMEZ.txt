@@ -1,0 +1,27 @@
+# Gomez (EBR_100_GOMEZ)
+DIA_EBR_100_Gomez_Wait4SC_11_01	Jak tu wszedłeś? Kto cię wpuścił? I ile na tym zarobił?
+DIA_EBR_100_Gomez_Wait4SC_11_02	Zaraz. To ty biłeś się z naszymi ludźmi w Wolnej Kopalni. Mam pamięć do twarzy, które kosztują.
+DIA_EBR_100_Gomez_Wait4SC_11_04	Tak do mnie mówić, to trzeba odwagi. Przyjść tu samemu, to już trzeba być głupim. Podziwiam, że masz jedno i drugie.
+DIA_EBR_100_Gomez_Wait4SC_11_05	Osobiście dopilnuję, żebyś mi więcej nie wszedł w drogę. To konieczne. Wszystko, co robię, jest konieczne.
+DIA_Gomez_Dabei_11_01	Tak. Witaj w drużynie, chłopcze. Za Gomeza! No, powtórz. Bractwo ma swoje hasło, to my też mamy.
+DIA_Gomez_Dabei_11_02	Kruk powie ci resztę. Dłużej i ładniej, bo on był na studiach.
+DIA_Gomez_Fault_11_01	Wchodzisz tu jak do siebie i zawracasz mi głowę? Ty gnido! STRAŻ!
+DIA_Gomez_Hello_11_01	A po co mi twoje usługi? I ile na tym zarobimy?
+DIA_Gomez_Hello_KopfAb_11_01	Między odwagą a głupotą jest cienka linia. Widzisz ją? Bo właśnie na niej stoisz i się kołyszesz.
+DIA_Gomez_Hello_Spinner_11_01	Prawda. Paru jest dobrych, reszta to leniwe bałwany. Ale skoro mam ich czterdziestu, to po co mi czterdziesty pierwszy?
+DIA_Gomez_Hello_Kontakte_11_01	No, wreszcie coś, co ma cenę! Kogo znasz? Wymień znajomych. Tylko uważaj, na kim skończysz.
+DIA_Gomez_Hello_Kontakte_ThatsAll_11_01	Nieźle, jak na żółtodzioba.
+DIA_Gomez_Hello_Kontakte_ThatsAll_11_02	Dostaniesz szansę. To była trudna decyzja. Podjąłem ją sam.
+DIA_Gomez_Hello_Kontakte_ThatsAll_INSUFF_11_00	I to wszystko? Mam być pod wrażeniem? Mam Kopaczy, którzy znają więcej ludzi, a oni od roku nie wyszli z dziury!
+DIA_Gomez_Hello_Kontakte_NLHehler_11_01	I?
+DIA_Gomez_Hello_Kontakte_Lares_11_01	Laresa. Tego, co żyje z moich konwojów. I?
+DIA_Gomez_Hello_Kontakte_Baals_11_01	I?
+DIA_Gomez_Hello_Kontakte_Kalom_11_01	Kaloma. Miły człowiek. I?
+DIA_Gomez_Hello_Kontakte_YBerion_11_01	Nie wymawiaj przy mnie tego imienia! Y'Berion nie gada z byle kim! I nie, nic się nie stało, i nie było żadnych drzew!
+DIA_Gomez_Hello_Kontakte_YBerion_11_02	Kłamiesz mi w oczy, czyli masz mnie za idiotę.
+DIA_Gomez_Hello_Kontakte_YBerion_11_03	Przykro mi. Naprawdę. Człowiek buduje wszystko od zera, a potem słyszy coś takiego.
+DIA_Gomez_Hello_Kontakte_YBerion_11_04	A ja nie lubię, jak mi jest przykro. Innym się wtedy robi bardziej przykro.
+DIA_Gomez_Hello_ThorusSays_11_01	Gdyby Thorus tak nie uważał, wnieśliby cię tu w częściach. Mam nadzieję, że masz coś jeszcze. Oko mi mruga, nie zwracaj uwagi.
+DIA_Gomez_NurSo_11_00	Raporty przyjmuje Kruk. Do mnie odzywasz się, kiedy cię zapytam. Nie pytałem. Widzisz, jakie to proste?
+DIA_Gomez_Hello_11_01#2	Usługi? Ja mam usługi. Pokaż mi, gdzie w tym jest moja działka.
+DIA_Gomez_NurSo_11_00#2	Od gadania jest Kruk. Ja jestem od siedzenia wyżej. Rozumiesz różnicę, czy narysować?

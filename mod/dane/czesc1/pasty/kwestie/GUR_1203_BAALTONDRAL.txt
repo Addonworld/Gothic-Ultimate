@@ -1,0 +1,26 @@
+# Baal Tondral (GUR_1203_BAALTONDRAL)
+DIA_BaalTondral_DustySuccess_13_01	Kogóż mi tu przyprowadziłeś? Czy jest godzien? Czy umie siedzieć prosto?
+DIA_BaalTondral_DustySuccess_13_03	Dobrze. Od dziś ten człowiek jest moim uczniem. Usiądź. Najpierw posłuchasz.
+DIA_BaalTondral_FanaticTeacher_13_00	Nie wyglądasz mi na kogoś, kto chce nosić jarzmo Magnatów. Ono obciera.
+DIA_BaalTondral_FanaticTeacher_13_01	Myślę, że szukasz prawdziwej wiary. Czujesz w nocy ogień w całym ciele? Jeśli jadłeś u Snafa, to nie to.
+DIA_BaalTondral_FanaticTeacher_13_02	Widzę, że powątpiewasz w to, co mówią sługusi Magnatów. Wiesz, czemu nie można im ufać, prawda? To kłamcy!
+DIA_BaalTondral_FanaticTeacher_13_03	Ich kłamstwa oślepiają słabych. Ale twój duch jest silniejszy! Czuję go stąd!
+DIA_BaalTondral_FanaticTeacher_13_04	Czy nie pragniesz wolności każdego dnia? Czy to pragnienie nie rośnie z każdą godziną? Niech prowadzi twojego ducha! Mój już poszedł przodem!
+DIA_BaalTondral_FanaticTeacher_13_05	A wiesz, co robisz, kiedy je uciszasz? Wyrzekasz się własnej duszy! Wyrzekasz się siebie! Nie daj się prowadzić strachowi.
+DIA_BaalTondral_FanaticTeacher_13_06	Uwolnij się! Przejrzyj! Śniący pewnego dnia się zbudzi, wyzwoli swoich i strąci niewiernych w najczarniejszą otchłań!
+DIA_BaalTondral_FanaticTeacher_13_07	Znikną z tego świata jak brud po deszczu. Będą prosić o litość, ale będzie za późno. Trzeba było przyjść wcześniej, mieliśmy zapisy!
+DIA_BaalTondral_FanaticTeacher_13_08	I wtedy zapłacą. Własną krwią... i własnym życiem. A teraz chwila ciszy. Dziękuję.
+DIA_BaalTondral_Loyality_13_01	Przede wszystkim potrzebujemy nowych dusz, które zechcą do nas dołączyć.
+DIA_BaalTondral_Loyality_13_02	Chcesz mi pokazać, że się obozowi przydasz, to przyprowadź mi jeszcze jednego człowieka, który chce wstąpić do Bractwa. On potem dwóch, a ci dwaj czterech. Śniący to policzył.
+DIA_BaalTondral_NewMember_13_01	Zacznij od Starego Obozu. Wielu ma tam dość strachu i kłamstw. Trzeba im tylko podać rękę. I wskazać południową bramę.
+DIA_BaalTondral_NewMember_13_02	W Nowym Obozie niewiele zwojujesz. Sami barbarzyńcy. Nasz ostatni kaznodzieja siedzi u nich w karczmie.
+DIA_BaalTondral_NewMember2_13_01	Śniący przemówił do naszego mistrza i powiedział, że ma bardzo ważną wiadomość.
+DIA_BaalTondral_NewMember2_13_02	Ale nie zebrał jeszcze wszystkich sił. Dlatego potrzebuje NASZEJ siły, żeby dokończyć zdanie.
+DIA_BaalTondral_NewMember2_13_03	Dlatego szykujemy wielkie przyzwanie. Im więcej ludzi, tym większa szansa.
+DIA_BaalTondral_NewMember2_13_04	Chcesz wiedzieć więcej, idź na dziedziniec świątyni. Tylko nie przeszkadzaj naszemu mistrzowi w medytacji! On bardzo nie lubi, jak mu gaśnie.
+DIA_BaalTondral_SendToKalom_13_01	Pokazałeś, że jesteś prawym człowiekiem. Cor Kalom powinien cię przyjąć.
+DIA_BaalTondral_YouTalked_13_01	Widzę, że znasz już nasze zasady. To dobrze. Najtrudniejsza jest ta z milczeniem. Zwłaszcza dla mnie.
+DIA_BaalTondral_YouTalked_13_02	Czuję w tobie wielką siłę ducha. Niedługo będziesz gotów do nas dołączyć.
+DIA_BaalTondral_YouTalked_13_03	Odezwałem się do ciebie, bo chcę dać ci szansę, żebyś dowiódł swojej wierności.
+DIA_BaalTondral_NewMember_13_01#2	Idź do Starego Obozu. Ludzie są tam smutni i przepłacają. Podaj im skręta i dobre słowo.
+DIA_BaalTondral_NewMember_13_02#2	Nowy Obóz odpuść. Posłaliśmy tam kaznodzieję i teraz to on słucha ich.

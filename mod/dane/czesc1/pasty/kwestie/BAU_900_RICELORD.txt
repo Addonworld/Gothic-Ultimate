@@ -1,0 +1,14 @@
+# Ryżowy Książe (BAU_900_RICELORD)
+DIA_Ricelord_Arbeit_12_01	Pogadaj z Lewusem. Kręci się zwykle na prawo od szopy. Ja nie rozdaję zajęć, ja mam pola.
+DIA_Ricelord_GetWater_12_01	Dobra. Masz tu tuzin butelek. Moja woda, moje butelki, moja cierpliwość.
+DIA_Ricelord_GetWater_12_02	To dwa razy więcej, niż jest zbieraczy, więc podziel sprawiedliwie. Oni mnie kochają, ale liczą.
+DIA_Ricelord_GetWater_TooLate_12_00	To było wczoraj, chłopcze. Zajrzyj lepiej do Lewusa. Chyba ma ci coś do powiedzenia. Ręką.
+DIA_Ricelord_GetWater_TooLate_12_01	To było parę dni temu, chłopcze. Zajrzyj lepiej do Lewusa. Chyba ma ci coś do powiedzenia. Obiema rękami.
+DIA_Ricelord_Hello_12_01	A co? Szukasz pracy? Na dworze zawsze jest miejsce. Dwór to ta szopa.
+DIA_Ricelord_LeftySentMe_12_01	Tak? I co mówił?
+DIA_Ricelord_TRADE_12_01	A co ty możesz dać mnie? Ja mam ryż po horyzont!
+DIA_Ricelord_GetWater_12_02#2	To dwa razy więcej, niż ich tam jest. Rozdaj po równo i nie mów, że to ode mnie, bo zaczną prosić.
+DIA_Ricelord_GetWater_TooLate_12_00#2	To było wczoraj, chłopcze. Dziś jest dziś. Idź do Lewusa, on ci to wytłumaczy na palcach. Twoich.
+DIA_Ricelord_GetWater_TooLate_12_01#2	Parę dni temu, chłopcze! Zajrzyj do Lewusa. Stęsknił się i już rozgrzewa rękę.
+DIA_Ricelord_LeftySentMe_12_01#2	Tak? I co, płakał?
+DIA_Ricelord_TRADE_12_01#2	Ty mnie? Chłopcze, spójrz za okno. To wszystko ryż, i cały mój!

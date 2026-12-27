@@ -1,0 +1,16 @@
+# Thorus (GRD_200_THORUS)
+DIA_Addon_Thorus_Add_12_01	Coś ci wytłumaczę. Wiesz, czemu ja wciąż żyję? Bo na pewno nie dlatego, że umiem liczyć.
+DIA_Addon_Thorus_Add_12_02	Bo zawsze byłem lojalny wobec swoich ludzi. Nawet wobec tych, co liczyli tysiąc bryłek trzy dni.
+DIA_Addon_Thorus_Add_12_03	To, co robi Kruk, nie musi mi się podobać. Ale zasad będę pilnował. Mam nową bramę. Lepszej się nie dorobiłem.
+DIA_Addon_Thorus_Add_12_04	I ty też będziesz!
+DIA_Addon_Thorus_Add_12_05	Nie! Nawet za tysiąc. Tak, wiem, sam jestem zaskoczony.
+DIA_Addon_Thorus_Speech_12_00	Co zamierzasz zrobić?
+DIA_Addon_Thorus_Speech_12_02	Bloodwyn już ci nie stoi na drodze. Ciekaw jestem, kto następny. Kruk? A może ja?
+DIA_Addon_Thorus_Speech_12_04	Walki się nie boję. Boję się tego, co po tobie zostaje. Raz już przez ciebie zamykałem bramę.
+DIA_Addon_Thorus_Speech_12_05	Ten obóz to wszystko, co mamy.
+DIA_Addon_Thorus_Speech_12_06	Nie wszystkim jest tu dobrze, ale to DZIAŁA. Bez wniosków, bez opłat, a działa.
+DIA_Addon_Thorus_Speech_12_07	A z każdym trupem coraz bardziej się dzielimy.
+DIA_Addon_Thorus_Speech_12_08	Jesteśmy bandytami. Nikt nas nigdzie nie chce i każdy nami gardzi.
+DIA_Addon_Thorus_Speech_12_09	Gdziekolwiek pójdziemy, będą nas ścigać, zamykać i zabijać.
+DIA_Addon_Thorus_Speech_12_10	Nie ma dla nas lepszego miejsca. I nie będzie.
+DIA_Addon_Thorus_Speech_12_12	Ci ludzie potrzebują kogoś, kto ich poprowadzi. I kto to ma być? Ty? Taki, co nie usiedzi na miejscu dłużej, niż trwa jedno zadanie?

@@ -1,0 +1,70 @@
+INFO_MINE_SLD_8_EINERVONEUCHWERDEN_08_01	Do Kotła wchodzi się przez znajomości. Zrób je w Nowym Obozie, najlepiej na trzeźwo, bo inaczej się zapomina.
+INFO_MINE_SLD_8_EINERVONEUCHWERDEN_08_01#2	Najpierw muszą cię znać w Nowym Obozie. Znać z dobrej strony, bo z każdej innej mamy komplet.
+INFO_MINE_SLD_8_EINERVONEUCHWERDEN_08_02	Idź i pogadaj z ludźmi. Usta są od tego, a pięści od reszty.
+INFO_MINE_SLD_8_EINERVONEUCHWERDEN_08_02#2	Zwyczajnie: idź, zagadaj, postaw kolejkę. Tak się u nas robi karierę.
+INFO_MINE_SLD_8_WICHTIGEPERSONEN_08_01	W Kotle Okyl, w Obozie Lee. Jak się spotkają, to każdy udaje, że słucha drugiego.
+INFO_MINE_SLD_8_WICHTIGEPERSONEN_08_01#2	Okyl rządzi dziurą, Lee całą resztą. Podział uczciwy, bo dziura jest głośniejsza.
+INFO_MINE_SLD_8_WICHTIGEPERSONEN_08_02	Pogadaj z jednym i z drugim. Byle nie naraz, bo utkniesz w środku.
+INFO_MINE_SLD_8_WICHTIGEPERSONEN_08_02#2	Zapytaj obu. Jak powiedzą to samo, to znaczy, że święto.
+INFO_MINE_SLD_8_DASLAGER_08_01	Pilnujemy wejścia. Wejście na razie współpracuje.
+INFO_MINE_SLD_8_DASLAGER_08_01#2	Stoimy przy kopalni i patrzymy, czy nadal tu jest.
+INFO_MINE_SLD_8_DASLAGER_08_02	Do środka wchodzą tylko nasi. Ty jesteś nie nasz, więc jesteś na zewnątrz. Widzisz, już umiesz.
+INFO_MINE_SLD_8_DASLAGER_08_02#2	Wejście tylko dla swoich. Swoich poznaję po tym, że nie pytają.
+INFO_MINE_SLD_8_DIELAGE_08_01	Głupie pytanie. Wszystko pod kontrolą. To, co nie jest, też mamy na oku.
+INFO_MINE_SLD_8_DIELAGE_08_01#2	Pod kontrolą. Nic się nie rusza, a jak się rusza, to my to ruszamy z powrotem.
+INFO_SLD_8_EINERVONEUCHWERDEN_08_01	Lee bierze takich, co siedzą tu latami i już wszystko widzieli. Ty jeszcze mrugasz.
+INFO_SLD_8_EINERVONEUCHWERDEN_08_01#2	Do Lee trzeba lat i blizn. Masz jakąś? Ta od golenia się nie liczy.
+INFO_SLD_8_EINERVONEUCHWERDEN_08_02	Chcesz tu zostać, to postaw się Szkodnikom. Raz a dobrze, potem pożyczają już grzeczniej.
+INFO_SLD_8_EINERVONEUCHWERDEN_08_02#2	Najpierw niech Szkodniki zobaczą, że nie dajesz sobą pomiatać. Inaczej skończysz z wiadrem na polu.
+INFO_SLD_8_WICHTIGEPERSONEN_08_01	Najemnicy słuchają Lee. On dogadał się z magami: my ich chronimy, a oni nas stąd wypuszczą. Na razie chronimy.
+INFO_SLD_8_WICHTIGEPERSONEN_08_01#2	Szefem jest Lee. Układ z magami jest taki: my miecz, oni bum, i wszyscy do domu.
+INFO_SLD_8_WICHTIGEPERSONEN_08_03	Całym obozem nie rządzi NIKT. To po prostu ludzie, których Stary Obóz nie chciał, albo oni jego.
+INFO_SLD_8_WICHTIGEPERSONEN_08_03#2	Nie ma jednego pana. Jest tysiąc ludzi, którym u Gomeza nie smakowało.
+INFO_SLD_8_WICHTIGEPERSONEN_08_04	Każdy pilnuje swego. Zgadzamy się w jednym: lepiej wysadzić tę górę rudy, niż dać z niej królowi choćby kamyk.
+INFO_SLD_8_WICHTIGEPERSONEN_08_04#2	Kłócimy się o wszystko oprócz kopca. Kopiec ma wybuchnąć, a król niech patrzy i płacze.
+INFO_SLD_8_DASLAGER_08_01	Uważaj! Tu na metr kwadratowy przypada morderca i pół złodzieja!
+INFO_SLD_8_DASLAGER_08_01#2	Miej oczy z tyłu głowy! U nas to normalne, że ktoś idzie za tobą i nic nie mówi!
+INFO_SLD_8_DASLAGER_08_02	Są zasady, niepisane, bo mało kto czyta. Pierwsza: do magów wchodzą tylko Najemnicy.
+INFO_SLD_8_DASLAGER_08_02#2	Prawa mamy trzy i żadnego papieru. Pierwsze: strefa magów jest dla nas, nie dla ciebie.
+INFO_SLD_8_DASLAGER_08_03	Drugie: chcesz podejść do kopca, to najpierw wykop sobie dołek. Trzecie: karczma na jeziorze nie jest dla ciebie.
+INFO_SLD_8_DASLAGER_08_03#2	Drugie: od kopca trzymaj się z daleka, będziesz żył dłużej. Trzecie: do karczmy na jeziorze nie zaglądaj.
+INFO_SLD_8_DASLAGER_08_04	Tam piją Szkodniki, a świeży wychodzi stamtąd oknem. Drzwi są dla stałych klientów.
+INFO_SLD_8_DASLAGER_08_04#2	To knajpa Szkodników. Nowego poznają od progu, a potem on poznaje jezioro.
+INFO_SLD_8_DIELAGE_08_01	Jak zawsze. Pilnujemy magów i rudy. Ruda jest grzeczniejsza.
+INFO_SLD_8_DIELAGE_08_01#2	Po staremu. Nikt nie podchodzi do magów, nikt nie podchodzi do kopca, a ja nie podchodzę do kolacji.
+INFO_SLD_8_KRAUTPROBE_08_01	A czemu nie? Dziesięć bryłek i tej rozmowy nie było.
+INFO_SLD_8_KRAUTPROBE_08_01#2	Dawaj, dam dziesięć bryłek. Lee nie musi wiedzieć, on i tak stoi daleko.
+INFO_SLD_8_KRAUTPROBE_08_02	Popytaj jeszcze chłopaków. Stoją cały dzień, to i chętnie by polatali.
+INFO_SLD_8_KRAUTPROBE_08_02#2	Reszta też weźmie. Każdy powie, że to dla kolegi.
+INFO_SLD_8_KRAUTPROBE_NO_JOINT_08_00	Hola! Najpierw ziele. Co, nie ma? Tak myślałem, za szeroko się uśmiechałeś!
+INFO_SLD_8_KRAUTPROBE_NO_JOINT_08_00#2	Spokojnie, pokaż towar! Aha. Nic. No to ja też nic!
+INFO_TPL_8_EINERVONEUCHWERDEN_08_01	Nowi zawsze są mile widziani, ale droga długa. Strażnikiem zostaje najlepszy Nowicjusz. Najlepszy, czyli ten, co nie zasnął.
+INFO_TPL_8_EINERVONEUCHWERDEN_08_01#2	Chętnie bierzemy ludzi. Tylko że do Straży trafiają najlepsi, a do zbierania ziela wszyscy.
+INFO_TPL_8_EINERVONEUCHWERDEN_08_02	Większego zaszczytu w Bractwie nie ma. Jest jeszcze większa miska, ale tę ma Y'Berion.
+INFO_TPL_8_EINERVONEUCHWERDEN_08_02#2	To najwyższe wyróżnienie, jakie zna Bractwo. Dają zbroję i już nigdy nie dają usiąść.
+INFO_TPL_8_WICHTIGEPERSONEN_08_01	Naszym świętym obowiązkiem jest słuchać Guru. Jak milczą, to słuchamy, jak milczą.
+INFO_TPL_8_WICHTIGEPERSONEN_08_01#2	Spełniamy wolę Guru. Wczoraj wolą było, żeby ktoś zabił komara. Zabiliśmy go we czterech.
+INFO_TPL_8_WICHTIGEPERSONEN_08_03	Najwyższy jest jaśnie oświecony Y'Berion. Potem Cor Kalom, Cor Angar i jeszcze kilku, co siedzą i jaśnieją słabiej.
+INFO_TPL_8_WICHTIGEPERSONEN_08_03#2	Na czele Y'Berion, przy nim Cor Kalom i Cor Angar. Resztę Guru poznasz po tym, że cię nie zauważą.
+INFO_TPL_8_DASLAGER_08_01	Chodź sobie po obozie, gdzie chcesz. Tylko nie do świątyni. Tam Śniący ma ciszę nocną cały dzień.
+INFO_TPL_8_DASLAGER_08_01#2	Wszędzie wolno, chociaż jesteś nowy. Do świątyni nie. Próg jest święty, a ja stoję na nim.
+INFO_TPL_8_DASLAGER_08_02	Nie łaź tam, gdzie nie wolno, i nie budź mistrzów z medytacji. Budzą się źli i oświeceni naraz.
+INFO_TPL_8_DASLAGER_08_02#2	Nie przeszkadzaj Guru w medytacji. Jak chrapią, to znaczy, że weszli głęboko.
+INFO_TPL_8_DIELAGE_08_01	Ostrzegam! Więcej szacunku! Mówisz do obrońcy świętych proroków, a nie do kolegi z bagna!
+INFO_TPL_8_DIELAGE_08_01#2	Jak leci?! Do obrońcy proroków mówi się z pokłonem! Niżej! No, teraz leci dobrze.
+SVM_8_SMALLTALK01	Smok? Jaki smok? Smoków nie ma. Bezi pytał.
+SVM_8_SMALLTALK02	Spał przy ognisku na siedząco i chrapał w rytm Bariery.
+SVM_8_SMALLTALK03	O wilku mowa. Tylko wilk by najpierw zawył.
+SVM_8_SMALLTALK04	Podobno walczył ze ścierwojadem i uciekł na kamień. Siedział tam do zmroku.
+SVM_8_SMALLTALK05	Mud chodzi za Bezim trzeci dzień. Obu mi szkoda.
+SVM_8_SMALLTALK06	Zapytałem, po co mu tyle serów. Powiedział, że na później. Później trwa od wiosny.
+SVM_8_SMALLTALK07	Raz stał i nic nie robił przez cały dzień. Mówią, że poszedł na obiad, a ciało zostawił.
+SVM_8_SMALLTALK08	Przyszedł w nocy, stanął nade mną i zapytał, co słychać. Teraz ja nie śpię.
+SVM_8_SMALLTALK09	Kruk pyta, kto rysuje wąsy na obrazie Gomeza. Bezi pytał o farbę.
+SVM_8_SMALLTALK10	Wszedł mi do chaty, otworzył skrzynię, popatrzył i wyszedł. Nawet dzień dobry nie powiedział.
+SVM_8_SMALLTALK11	Obiecał pomóc dwunastu ludziom naraz. Dwunastu ludzi czeka.
+SVM_8_SMALLTALK12	Bezi uczył się wytrychów na mojej skrzyni. Czternaście złamał. Skrzynia była otwarta.
+SVM_8_SMALLTALK13	Uśpił Strażnika czarem i poszedł spać obok niego.
+SVM_8_SMALLTALK14	Lares mówi, że Bezi jest już na liście. Na której, nie powie.
+SVM_8_SMALLTALK15	Dał żebrakowi bryłkę, a potem wrócił i zabrał dwie.
+SVM_8_SMALLTALK16	Kucnął za mną i myśli, że go nie widzę. Od pół godziny tak idzie.

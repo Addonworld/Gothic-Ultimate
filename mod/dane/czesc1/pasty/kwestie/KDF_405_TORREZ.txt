@@ -1,0 +1,21 @@
+# Torrez (KDF_405_TORREZ)
+DIA_Torrez_Belohnung_04_01	Oddałeś nam wielką przysługę. Dostaniesz nagrodę, jaką wybierzesz. Paragonu nie będzie.
+DIA_Torrez_Belohnung_ManaMax_04_01	Mądra decyzja! To najcenniejsza rzecz z całej półki. Wypij, a będziesz dużo silniejszy! Nie pytaj, z czego. Uczyłem się z tymi, którzy to wymyślili.
+DIA_Torrez_Belohnung_Scrolls_04_01	Używaj z głową! Każdy zwój działa tylko raz! Jak znajomości mojego ojca.
+DIA_Torrez_Belohnung_Dex_04_01	Zwinność powinna iść przed siłą. Dobry wybór. Silnego i tak ktoś wynajmie.
+DIA_Torrez_Belohnung_Str_04_01	Tak myślałem. Proszę, oto on. Ojciec też by wziął siłę, ale do tego miał ludzi.
+DIA_Torrez_BriefTausch_04_01	A czemu nie pogadasz z Miltenem? On stoi, ja siedzę.
+DIA_Torrez_BriefTausch_04_03	Rozumiem. Mam nagrodę. Pokaż list. Teraz!
+DIA_Torrez_BriefTausch_04_05	Dostaniesz pierścień siły. Bardzo rzadki. Przyda ci się. Mnie wystarczają służący.
+DIA_Torrez_BriefTausch_04_06	A teraz idź stąd!
+DIA_Torrez_BriefTausch_04_07	Pieczęć jest złamana. Hm. Za to się dopłaca.
+DIA_Torrez_BriefTausch_04_09	Zamiast tego dostaniesz napój leczniczy. Ciesz się, bo za otwarty list posłaniec zwykle nie dostaje nic!
+DIA_Torrez_Hello_04_01	Zgłoś się do Miltena. A teraz zmykaj, liczę!
+DIA_Torrez_PERM_04_01	Nie twój interes! A jeśli twój, to ile dajesz?
+KDF_405_Torrez_BOOK_Info_04_01	Każdy Krąg ma swoją księgę. Czytaj uważnie. Wiedza to potęga! I niezły obrót.
+KDF_405_Torrez_BOOK_Info_04_02	Weź księgę Pierwszego Kręgu i przeczytaj uważnie. Zrozumiesz naturę Ognia. My powtarzaliśmy ją cztery razy, zawsze wszyscy razem.
+KDF_405_Torrez_GREET_Info_04_02	Niech Innos ma cię w opiece! Sprzedaję magiczne przedmioty i mogę zwiększyć twoją moc. Złoto przyjmuję, rudę przyjmuję, obietnic nie.
+KDF_405_Torrez_MANA_Info_04_02	Pokażę ci, jak zwiększyć moc. Co z nią zrobisz, to już twoja sprawa. Reklamacje kieruj do Innosa.
+KDF_405_Torrez_WANNABEMAGE_Info_04_02	Porozmawiaj z Mistrzem Corristo, jeśli znajdzie czas. Poznasz go po westchnieniu.
+DIA_Torrez_PERM_04_01#2	Nie interesuj się! Chyba że płacisz, wtedy interesuj się, ile chcesz!
+KDF_405_Torrez_MANA_Info_04_02#2	Powiększę ci moc. Co wysadzisz, to twoje. Zwrotów nie przyjmuję, zwłaszcza w kawałkach.

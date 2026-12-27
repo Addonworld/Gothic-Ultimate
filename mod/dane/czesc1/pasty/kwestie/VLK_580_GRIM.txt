@@ -1,0 +1,32 @@
+# Grim (VLK_580_GRIM)
+DIA_Grim_AtOCdraussen_06_00	No i jesteśmy, daleko od twojego kumpla Diego.
+DIA_Grim_AtOCdraussen_06_01	Mamy cię pozdrowić od Bloodwyna! Tak dokładnie powiedział, "pozdrówcie"!
+DIA_Grim_AtOCdraussen_06_02	Mam cię pozdrowić od Bloodwyna!
+DIA_Grim_Aufnahme_06_01	Najpierw musisz zostać Cieniem. Znajdź sobie kogoś ważnego, kto ci powie, co i jak, i pokaże drogę.
+DIA_Grim_Aufnahme_06_02	Na twoim miejscu trzymałbym się Diego. Ja tak zrobiłem i nie żałuję! Dużo mówi o truflach.
+DIA_Grim_Aufnahme_06_03	On da ci test zaufania, każdemu trochę inny. A oprócz tego robisz zadania dla Cieni.
+DIA_Grim_Aufnahme_06_04	Jak ci się uda, jesteś jednym z nas.
+DIA_Grim_Falle_06_00	Hej, ty! To ty chcesz do naszego obozu?
+DIA_Grim_Falle_06_02	Mógłbym ci pomóc... Tak po przyjacielsku. Nie patrz mi tak na ręce.
+DIA_Grim_Falle_06_04	Za obozem siedzi dwóch gości. Jeden ukradł Magnatom coś cennego. Amulet, miał przyjść ostatnim transportem z zewnątrz.
+DIA_Grim_Falle_06_05	Któryś z nich ma go przy sobie. We dwóch damy im radę, sam raczej nie. Co ty na to?
+DIA_Grim_Falle_Deny_06_01	Z takim podejściem długo tu nie pobędziesz. Daj znać, jak zmienisz zdanie!
+DIA_Grim_Falle_HowShare_06_01	Proste. Oddam go Magnatom i dostanę nagrodę. Przy okazji powiem, że mi pomogłeś. Gomez na pewno o tym usłyszy! Na pewno! Tak mi powiedziano, żebym mówił!
+DIA_Grim_Falle_HalfHalf_06_01	Niech będzie, po połowie! Starczy dla nas obu! To jak, idziesz?
+DIA_Grim_Falle_Accepr_06_01	Świetnie, daj znać, jak będziesz gotowy. Jest tam ładnie. Cicho. Nikogo.
+DIA_Grim_Hallo_06_01	Żółtodziób, co? Ja Grim, też nowy. Wrzucili mnie niedługo przed tobą. Gębę mam jeszcze ciepłą po powitaniu.
+DIA_Grim_HowFarAreYou_06_01	Gadałem już z Dexterem, Złym i Rączką. To jedni z ważniejszych ludzi w Zewnętrznym Pierścieniu. Zły pytał mnie o wilka.
+DIA_Grim_INEXTREMO_06_01	Hej, słyszałeś już?
+DIA_Grim_INEXTREMO_06_02	In Extremo tu są! Właśnie wychodzą na scenę!
+DIA_Grim_INEXTREMO_06_03	Szybko, bo przegapisz koncert! Scatty już sprzedaje miejsca na płocie!
+DIA_Grim_INEXTREMOAWAY_06_02	Pojechali dalej. Szkoda. Przyzwyczaiłem się do imprez pod sceną. I jak oni wyjechali, skoro nikt nie wyjeżdża?
+DIA_Grim_Leben_06_01	Nie jest źle, jeśli płacisz strażnikom za ochronę. Jest źle, ale płatnie.
+DIA_Grim_NACHFalle_06_02	Hej, stary! Jedziemy na jednym wozie! Ja też nie chcę do śmierci grzebać w ziemi!
+DIA_Grim_NACHFalle_06_03	Dlatego robię, co mówią strażnicy. Też chcę do obozu!
+DIA_Grim_NACHFalle_06_04	Zresztą sam sobie narobiłeś. Po co zaczynałeś ze strażnikami?
+DIA_Grim_NACHFalle_06_05	Osobiście nic do ciebie nie mam. To jak: wojna czy pokój? Polecam pokój.
+DIA_Grim_NACHFalle_Weiterpruegeln_06_01	Stary, mam już tego dość...
+DIA_Grim_NACHFalle_Frieden_06_01	Dobrze, że to sobie wyjaśniliśmy. Zapomnijmy o tym. Od teraz jestem po twojej stronie. Naprawdę, tym razem bez pozdrowień.
+DIA_Grim_NACHFalle_Frieden_06_02	Jak kiedyś będziesz miał kłopoty, licz na mnie. W końcu coś ci jestem winien.
+DIA_Grim_ReadyToGo_06_01	No to do roboty!
+DIA_Grim_YourPDV_06_01	Tego nie mogę ci powiedzieć. O takich rzeczach się głośno nie mówi! Powiem tylko tyle, że śmierdziałem trzy dni.

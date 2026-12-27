@@ -1,0 +1,16 @@
+# Kharim (SLD_729_KHARIM)
+Info_Kharim_Charge_09_01	TY?! Takich jak ty jadam na śniadanie! Na obiad jadam Kirgo!
+Info_Kharim_Charge_09_02	Dobra rada, chłoptasiu: SPADAJ STĄD!
+Info_Kharim_Charge_Insult_09_01	Na nic lepszego cię nie stać, chłopcze? Lewus obraża lepiej, a on ma trzy słowa!
+Info_Kharim_Charge_Insult_GomezAss_09_01	CO!?! Ty gnido! Nie wiesz, co mówisz! Nowy Obóz ma was gdzieś!
+Info_Kharim_Charge_Insult_GomezAss_09_02	I przyszedłem tu tylko po jedno: upokorzyć publicznie każdego mięczaka, który odważy się ze mną walczyć! I po ogórki, ale głównie po to!
+Info_Kharim_Charge_Insult_GomezAss_09_03	Ale ciebie załatwię z wyjątkową przyjemnością! Czekam na arenie!
+Info_Kharim_Charge_Insult_Goats_09_01	No, krążyły takie plotki...
+Info_Kharim_Charge_Insult_Stupid_09_01	Spróbuj. Dam ci chwilę. Myśl.
+Info_Kharim_Charge_Insult_Face_09_01	To ostatnia szansa, żebyś odszedł stąd na własnych nogach!
+Info_Kharim_InArena_09_00	Ból to tylko kwestia woli! Twój ból, mojej woli!
+SVM_9_LetsForgetOurLittleFight	Zapomnijmy o tej naszej sprzeczce... Ładnie bijesz. Kto by pomyślał.
+Info_Kharim_What_09_01	Kharim! Widać, że dopiero cię zrzucili, inaczej byś o mnie słyszał!
+Info_Kharim_What_09_02	Jestem najlepszym wojownikiem, jakiego widział ten zawszony obóz. Zapytaj zawszonych.
+Info_Kharim_Charge_09_01#2	Znowu ty?! Jesteś tak mały, że nie wiem, czy cię uderzyć, czy kichnąć!
+Info_Kharim_Charge_09_02#2	Zjeżdżaj, chłoptasiu, póki masz na czym! Nogi szybko się tu kończą!

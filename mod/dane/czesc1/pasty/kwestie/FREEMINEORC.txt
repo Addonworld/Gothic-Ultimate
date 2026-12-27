@@ -1,0 +1,47 @@
+# Ork-Niewolnik (FREEMINEORC)
+Info_FreemineOrc_CRAWLER_17_02	Duży zwierz, dużo nóg ma. Tarrok liczyć nogi i uciekać.
+Info_FreemineOrc_CRAWLER_17_03	GACH LUG groźny! Zjadać ork, zjadać człowiek! Nie wybredny!
+Info_FreemineOrc_EVERYULUMULU_17_02	Obcy być silny wojownik! Dać rzeczy! Tarrok zrobić ULU-MULU!
+Info_FreemineOrc_EVERYULUMULU_17_03	Gotowe! Obcy nosić ULU-MULU, być dumny! Tarrok teraz spać!
+Info_FreemineOrc_EXIT_17_02	Obcy wrócić znowu!
+Info_FreemineOrc_EXIT_17_04	Obcy mieć dobra podróż! Nie jeść po drodze co się rusza!
+Info_FreemineOrc_FIREWARAN_17_02	Być język ognia. Język smoka!
+Info_FreemineOrc_FIREWARAN2_17_02	Smok mieszka w domu Tarroka. Obcy musi szukać!
+Info_FreemineOrc_FIREWARAN2_17_03	Smok mieszka też na piasku, przy morzu. Smok lubi ciepło. Tarrok też.
+Info_FreemineOrc_GIVEPOTION_17_02	Obcy nie jak inny ludzie! Obcy dobry! Obcy przynieść i nie chcieć rachunek!
+Info_FreemineOrc_GIVEPOTION_17_03	Tarrok dziękować!
+Info_FreemineOrc_GIVEPOTION_17_05	Obcy pomóc Tarrok, teraz Tarrok pomóc Obcy!
+Info_FreemineOrc_GIVEPOTION_17_06	Obcy potrzebować KROTAHK, KHAZ-TAK, DWACHKARR i ORTH-ANTAK.
+Info_FreemineOrc_GIVEPOTION_17_07	Obcy przynieść, Tarrok zrobić ULU-MULU!
+Info_FreemineOrc_INTRO_17_01	Tarrok chcieć pomocy! Tarrok ranny!
+Info_FreemineOrc_LOOKINGULUMULU_17_02	Obcy szukać dalej! Tarrok tu czekać! Tarrok nie mieć dokąd iść.
+Info_FreemineOrc_OFFER_17_02	Tarrok słaby. Obcy wrócić szybko albo Tarrok umrzeć!
+Info_FreemineOrc_SEARCHPOTION_17_02	Obcy szukać więcej! Lek gdzieś tu!
+Info_FreemineOrc_SEARCHPOTION_17_03	Tarrok uciekać od GACH LUG! Tarrok chować się i uciekać! Chować się i uciekać!
+Info_FreemineOrc_SEARCHPOTION_17_04	Obcy przeszukać nisze też!
+Info_FreemineOrc_SHADOWBEAST_Info_17_02	Być róg cieniostwór. Róg ostry jak nóż, twardy jak kamień.
+Info_FreemineOrc_SHADOWBEAST2_Info_17_02	On w lesie albo w jaskini. Nie lubi słońce. Nie lubi gości.
+Info_FreemineOrc_SHADOWBEAST2_Info_17_03	Bardzo zły. Obcy uważać!
+Info_FreemineOrc_SUCHEULUMULU_17_02	Ur-Shak niewolnik, jak Tarrok. Ur-Shak uciec! Dawno, dawno temu!
+Info_FreemineOrc_SUCHEULUMULU_17_04	Ty pomóc mi, ja pomóc ty! Ork prosty. Ludzie mieć do tego papier.
+Info_FreemineOrc_SUCHEULUMULU_17_05	Tarrok bardzo słaby. Nie ma lek, Tarrok umierać.
+Info_FreemineOrc_SUCHEULUMULU_17_06	Obcy przynieść lek, wtedy Tarrok pomóc!
+Info_FreemineOrc_SWAMPSHARK_17_02	Ząb błotnego węża. Jak wąż ugryźć, nikt nie móc uciec.
+Info_FreemineOrc_SWAMPSHARK2_17_02	Dużo wąż błotny w obóz ludzi. Obóz na bagnie to jest! Ludzie tam śpiewać do dym.
+Info_FreemineOrc_TONGUE_17_02	Tarrok u ludzi długi czas. Tarrok dobrze słuchać. Ludzie dużo mówić, mało powiedzieć.
+Info_FreemineOrc_TROLL_17_02	Być ząb wielki Troll! Robić duża dziura w ofiara!
+Info_FreemineOrc_TROLL2_17_02	Troll siedzieć w góry. Troll lubi dużo miejsca!
+Info_FreemineOrc_TROLL2_17_03	Obcy szukać w górach na północ. Ale uważać na Trolla łapy!
+Info_FreemineOrc_TROLL2_17_04	Troll walnąć, Obcy spaść w dół! Długo spadać! Mieć czas pomyśleć!
+Info_FreemineOrc_WASPASSIERT_17_02	Tarrok tu złapany przez niebieski żołnierze. Nagle czerwony żołnierze wszędzie.
+Info_FreemineOrc_WASPASSIERT_17_03	Czerwony żołnierze zabijać... wszystko.
+Info_FreemineOrc_WASPASSIERT_17_04	Tarrok uciec tu. Czerwony żołnierze nie tu. Oni boją GACH LUG.
+Info_FreemineOrc_WASPASSIERT_17_05	Ty pomóc, Tarrok boli.
+Info_FreemineOrc_WASTUN_17_02	Tarrok chcieć mocny lek albo Tarrok umrzeć.
+Info_FreemineOrc_WASTUN_17_04	GACH LUG otruć Tarrok. Tarrok chcieć lek!
+Info_FreemineOrc_WASTUN_17_05	Głupi, głupi Tarrok. Zgubić lek! Nie znaleźć!
+Info_FreemineOrc_EXIT_17_02#2	O, Obcy! Obcy znowu cały! Tarrok się dziwić!
+Info_FreemineOrc_EXIT_17_04#2	Obcy iść ostrożnie! Ściana czasem mieć zęby!
+Info_FreemineOrc_LOOKINGULUMULU_17_02#2	Obcy szukać! Tarrok siedzieć i myśleć o Obcy!
+Info_FreemineOrc_SEARCHPOTION_17_02#2	Lek być blisko! Tarrok czuć! Albo to noga czuć!
+Info_FreemineOrc_SEARCHPOTION_17_04#2	Obcy zajrzeć w każda dziura! Najpierw kij, potem głowa!

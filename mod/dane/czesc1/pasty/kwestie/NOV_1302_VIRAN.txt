@@ -1,0 +1,26 @@
+# Viran (NOV_1302_VIRAN)
+DIA_Viran_Bloodflies_07_01	Drobiazg. Praca na bagnie nie jest bezpieczna i roi się tu od tych przeklętych Krwiopijców.
+DIA_Viran_Bloodflies_07_02	Bez nich byłoby nam o wiele milej. Kapujesz? Mnie zwłaszcza, bo ja stoję i nadzoruję, więc mają mnie na widoku.
+DIA_Viran_FetchWeed_07_01	I myślisz, że to takie proste?
+DIA_Viran_FetchWeed_07_02	Każdy może przyjść i powiedzieć "przysyła mnie Baal Orun". I co, mam dać całe ziele pierwszemu, kto zna nazwisko?
+DIA_Viran_FetchWeed_GotoHim_07_01	Mam lepszy pomysł. Udowodnij, że jesteś tym, za kogo się podajesz, i zrób nam małą przysługę!
+DIA_Viran_FetchWeed_Really_07_01	Jaaasne. A mnie przysyła Śniący.
+DIA_Viran_Perm_07_01	Śmiej się. Założę się, że zadania od Guru też masz takie, że wracasz po kolana.
+DIA_Viran_Perm_07_02	Ja przynajmniej nie muszę się brudzić. Od tego jest piechota, ha, ha, ha.
+DIA_Viran_RipOff_07_01	Co, znowu? On to je?
+DIA_Viran_RipOff_07_03	Dobra, dobra! Masz to cholerne ziele!
+DIA_Viran_Running_07_00	Przecież widzę kilku stąd! Dwadzieścia kroków! Jeden mi macha!
+DIA_Viran_Running_07_01	Tak łatwo się nie wykręcisz!
+DIA_Viran_Running_07_02	Ani jednego robala! Kawał porządnej roboty! Słyszysz tę ciszę? Nic nie chce mnie zjeść!
+DIA_Viran_Running_07_03	Albo jesteś po naszej stronie, albo jesteś skończonym idiotą. Nikt inny by się na to nie zgodził.
+DIA_Viran_Running_07_04	A skończony idiota nie próbowałby mnie oszukać, nie?
+DIA_Viran_Running_07_05	Masz, to wszystko, co zebraliśmy. Zanieś Cor Kalomowi.
+DIA_Viran_Running_07_06	A jak będzie marudził, że mało, to niech tu sam ruszy tyłek i zobaczy, jak harujemy. Powiedz mu to innymi słowami. Moimi byłby zły.
+DIA_Viran_What_07_01	Zbieramy bagienne ziele. Bracia je potem przerabiają, żeby dało się palić.
+DIA_Viran_What_07_02	Praca niebezpieczna, ale ziele rośnie tylko tutaj. Ma to też swoje zalety.
+DIA_Viran_What_07_04	Inne obozy go nie mają. Jesteśmy jedyni w całej kolonii.
+DIA_Viran_What_07_05	Więc sprzedajemy je, za ile chcemy! A oni płacą i jeszcze dziękują. Po paru wdechach dziękują wszystkim.
+DIA_Viran_Perm_07_01#2	Śmiej się, śmiej. Guru i tak wyślą cię tam, gdzie mokro. Mokro jest wszędzie.
+DIA_Viran_Perm_07_02#2	Ja tu tylko kieruję. Buty mam czyste od wiosny, ha, ha, ha.
+DIA_Viran_Running_07_00#2	Skąd, stąd widzę ze trzech! Jeden właśnie je mojego człowieka! A nie, kapelusz!
+DIA_Viran_Running_07_01#2	Ho, ho, nie tak prędko! Wymówki to ja tu rozdaję!

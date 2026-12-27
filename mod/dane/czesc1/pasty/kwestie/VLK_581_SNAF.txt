@@ -1,0 +1,20 @@
+# Snaf (VLK_581_SNAF)
+DIA_Snaf_AfterSuccess_01_01	Słowo mistrza kuchni! Proszę, trzy porcje. Jedz powoli i żuj z szacunkiem.
+DIA_Snaf_AfterSuccess_01_02	Oczywiście! Ale dziś garnek pusty. Wielkie dzieło wymaga nocy. Wróć jutro!
+DIA_Snaf_Hello_01_01	Wyśmienicie! Kto umie gotować, ten ma przyjaciół. Kto umie gotować jak ja, ten ma ich jeszcze przez chwilę po obiedzie.
+DIA_Snaf_Hello_01_02	Może trochę mojej ryżowej zupy? Taki jesteś mizerny, aż mi się chochla kraje.
+DIA_Snaf_Hello_01_04	Mógłbyś coś dla mnie zrobić. Dla mnie i dla sztuki.
+DIA_Snaf_WhereMeatbugs_01_01	Wszędzie, gdzie leżą odpadki. Zajrzyj do opuszczonych chat przy murze zamku. Tam dojrzewają.
+DIA_Snaf_WhereMeatbugs_01_02	Niech cię wygląd nie zniechęca. Ugotowany chrząszcz nie chrupie, on się wita z podniebieniem.
+DIA_Snaf_WhereMushrooms_01_01	Wyjdź południową bramą, tą pod zawaloną wieżą. Na łące rosną grzyby. PIEKIELNIKI. Nie jakieś tam grzyby. PIEKIELNIKI!
+DIA_Snaf_WhereNek_01_01	Nek. Chyba mu tu nie smakowało. Pewnie uciekł do Nowego Obozu, tam jedzą ryż. Sam ryż! Barbarzyńcy.
+DIA_Snaf_WhereNek_01_02	Wysłałem go po grzyby i nie wrócił. Woda się dawno zagotowała.
+DIA_Snaf_Zutaten_01_01	Widzę znawcę! Mam nowy przepis: potrawka z chrząszcza a la Snaf, na ryżu, z grzybami. Pół roku siedziałem w lochu pełnym chrząszczy. Albo wariujesz, albo przyprawiasz.
+DIA_Snaf_Zutaten_01_02	Dostaniesz, ile zechcesz, tylko brakuje mi trzech chrząszczy i pięciu piekielników. Pieprz mam. Pieprzu, ile dusza zapragnie.
+DIA_Snaf_Zutaten_KOTZ_01_01	Nie musisz jeść, ale kto odmawia potrawki, ten ma coś na sumieniu! Zresztą możesz ją komuś sprzedać. Oni też powinni raz w życiu poczuć.
+DIA_Snaf_Zutaten_KOTZ_01_02	Wysłałem już kogoś po składniki i słuch o nim zaginął. Uciekł pewnie do Nowego Obozu. O poprzednich nie mówmy przy garnku.
+DIA_Snaf_Zutaten_DoIt_01_01	Podniebienie, które rozumie! Idź i przynieś mi składniki. Żywe, jeśli zdążysz.
+DIA_Snaf_Zutaten_DoIt_01_02	Ten, którego wysłałem przed tobą, nie wrócił. Pewnie uciekł do Nowego Obozu. Ty wrócisz. Masz apetyt w oczach.
+DIA_Snaf_ZutatenSuccess_01_01	Świetnie! Teraz tylko wrzucę... ten się jeszcze rusza, to dobrze, będzie świeży... Zaczekaj...
+DIA_Snaf_AfterSuccess_01_01#2	Trzy porcje, jak obiecałem! Dziś z chrupiącym! Nie pytaj, co chrupie, ciesz się, że już nie ucieka!
+DIA_Snaf_AfterSuccess_01_02#2	Garnek śpi! Sztuki się nie pogania! Jutro będzie nowa i będzie patrzeć ci w oczy!

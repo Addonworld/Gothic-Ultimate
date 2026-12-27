@@ -1,0 +1,13 @@
+# Strażnik Świątynny (TPL_1438_TEMPLER)
+Tpl_1438_Templer_EGGSEARCH_Info_13_02	Pogadaj z Gor Na Videm, Gor Na Koshem albo Gor Na Barem. Oni wiedzą o pełzaczach więcej. Ja wiem tyle, że gryzą.
+Tpl_1438_Templer_Exit_Info_13_02	Niech nadejdzie przebudzenie Śniącego.
+Tpl_1438_Templer_INFO_Info_13_02	Polujemy na pełzacze. Wracaj do obozu, tam jest bezpiecznie. Tam się tylko chrapie.
+Tpl_1438_Templer_KALOM_Info_13_02	To jeden z najpotężniejszych ludzi w Bractwie. Zna wiele tajemnic magii i umie kierować ludzkimi myślami! Po rozmowie z nim każdy nagle chce nosić pudła.
+Tpl_1438_Templer_KALOM_Info_13_03	Jest też alchemikiem. Robi napoje, które pozwolą nam połączyć się ze Śniącym. Chcesz go poznać, to przyjdź do nas. Gości lubimy!
+Tpl_1438_Templer_TEACHZANGEN_Info_13_01	Najpierw tnij głęboko. Tylko nie przetnij gruczołu z jadem, bo tryśnie ci na ręce.
+Tpl_1438_Templer_TEACHZANGEN_Info_13_03	I to jak! Znałeś Korgura Trzy Palce, łowcę pełzaczy? A nie, to było przed tobą. Najpierw był Korgur Pięć Palców. Idźmy dalej...
+Tpl_1438_Templer_TEACHZANGEN_Info_13_04	Wytnij spory kawał mięsa dookoła gruczołu. Jak będziesz uważał, wyjdzie cały. Ty i gruczoł.
+Tpl_1438_Templer_WHY_Info_13_02	Mają w sobie bardzo cenną wydzielinę.
+Tpl_1438_Templer_WHY_Info_13_04	To trucizna. Tylko nasz wielki Guru Cor Kalom umie robić z niej magiczne napoje. Pytaliśmy, ile tam jest trucizny. Zapisał, kto pytał.
+Tpl_1438_Templer_ZANGEN_Info_13_02	Niełatwo, ale mogę cię nauczyć.
+Tpl_1438_Templer_Exit_Info_13_02#2	Oby Śniący wstał za naszego życia. Mam na tę okazję odłożoną czystą zbroję.

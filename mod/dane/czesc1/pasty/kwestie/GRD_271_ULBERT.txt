@@ -1,0 +1,8 @@
+# Ulbert (GRD_271_ULBERT)
+GRD_271_ULBERT_ANGRY_Info_07_01	Hej, ty! Tam nie było żadnego pieczonego mięsa! Szukałem nawet pod Ianem!
+GRD_271_ULBERT_DRINK_Info_07_02	Dzięki.
+GRD_271_ULBERT_DRUNK_Info_07_02	Parę skrzyń z zapasami. Tylko klucz nam gdzieś wcięło.
+GRD_271_ULBERT_DRUNK_Info_07_04	Założę się, że to Aleph. Nie można mu ufać. Ma siłę tylko do cudzych kieszeni.
+GRD_271_ULBERT_KEY_Info_07_02	Nie twój interes!
+GRD_271_ULBERT_LOCK_Info_07_02	Co? Beze mnie? No nie! Już ja im pokażę! Mięso! Beze mnie!
+GRD_271_ULBERT_TRICK_Info_07_02	I to jak! Chętnie bym coś wypił. Może byś mnie poczęstował, co?

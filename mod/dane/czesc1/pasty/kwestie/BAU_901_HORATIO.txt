@@ -1,0 +1,31 @@
+# Horacy (BAU_901_HORATIO)
+DIA_Horatio_Hello_09_00	Czego tu szukasz? Kłopotów? Wdech. Wydech. No, słucham.
+DIA_Horatio_Hello_PissOff_09_01	Myślisz, że skoro robię w polu, to nie poradzę sobie z kimś takim? Ja sobie radzę. Ze sobą. To trudniejsze.
+DIA_Horatio_Hello_PissOff_09_02	Jeśli szukasz guza, to chodź! Wdech... Chodź, mówię!
+DIA_Horatio_Hello_BeCool_09_01	Hmmm... Wyglądasz w porządku. Chociaż zawsze trafi się nowy z nadmiernie rozwiniętą imaginacją.
+DIA_Horatio_HelpSTR_09_01	Dobrze! Ślubowałem, że nikogo już nie uderzę. Nie ślubowałem, że nikomu nie pokażę, jak się to robi! To jest niuans.
+DIA_Horatio_HelpSTR_LEARN_NOW_09_00	Żeby mocno uderzyć, trzeba najpierw popracować nad techniką. Pierwsza zasada kowala. Druga: nie w palec.
+DIA_Horatio_HelpSTR_LEARN_NOW_09_01	Bij całą ręką, od ramienia po nadgarstek. Kompleksowo.
+DIA_Horatio_HelpSTR_LEARN_NOW_09_02	Im lepiej ci to wyjdzie, tym mocniejszy będzie cios. Sam się przekonasz. Byle nie na mnie.
+DIA_Horatio_PleaseTeachSTR_09_01	A nawet gdybym mógł, to po co ci to? Pytam filozoficznie.
+DIA_Horatio_PleaseTeachSTR_Ricelord_09_01	Hmmm... Wielu próbowało przed tobą. Wdech.
+DIA_Horatio_PleaseTeachSTR_Defend_09_01	Do tego trzeba szybkości, nie siły. Myślisz, że łamanie kości da ci spokojne życie? Mnie dało kolonię.
+DIA_Horatio_PleaseTeachSTR_Attack_09_01	I zanim byś się obejrzał, sam byłbyś jednym z nich. Nie, drogi panie. Przemoc to abdykacja intelektu. Sprawdziłem, co to znaczy.
+DIA_Horatio_SORRY_09_01	Trzeba było pomyśleć wcześniej, chłopcze. Myślenie jest darmowe, a stoi odłogiem.
+DIA_Horatio_Story_09_01	Lee też mnie o to pytał. Nie chcę już walczyć, chyba że w obronie własnej.
+DIA_Horatio_Story_09_02	Zabiłem raz człowieka i to było o jeden raz za dużo. Dlatego tu jestem.
+DIA_Horatio_Story_09_04	Zwykła bójka w karczmie. Nie chciałem go zabić. Chyba po prostu za mocno uderzyłem.
+DIA_Horatio_Story_09_05	Byłem wtedy kowalem. Nie znałem własnej siły. Teraz znam i trzymam ją w ryżu.
+DIA_Horatio_Thanks_09_01	Używaj tego tylko w słusznej sprawie! I oddychaj!
+DIA_Horatio_ThoughtSTR_09_01	I co? Wyszła ci z tego jakaś konkluzja?
+DIA_Horatio_ThoughtSTR_NoIdea_09_01	Tak myślałem. Ja też kiedyś nie miałem konkluzji.
+DIA_Horatio_ThoughtSTR_Ricelord_09_01	Hmmm... Wielu już próbowało przed tobą.
+DIA_Horatio_WhyHere_09_01	Miałem do wyboru tych z Sekty, a nie chciałem, żeby robili mi z głowy papkę.
+DIA_Horatio_WhyHere_09_02	W Starym Obozie płaciłbym strażnikom za ochronę przed strażnikami. A tutaj Najemnicy i Szkodniki traktują mnie z respektem.
+DIA_Horatio_WhyHere_09_04	Być może. Grunt, że mam spokój. Prawie cię nie uderzyłem i widzisz, jak to działa? Radzę iść w moje ślady.
+Info_Horatio_Wasser_09_01	Dzięki, kolego. Jeszcze trochę i konsumowałbym z kałuży!
+Info_Horatio_Wasser_NOWATER_09_00	Chyba ci się skończyła! Trudno, wezmę trochę od innych. Wydech.
+DIA_Horatio_SORRY_09_01#2	Trzeba było myśleć wtedy. Teraz możesz już tylko oddychać, to też pomaga.
+DIA_Horatio_Thanks_09_01#2	Używaj tego mądrze! A jak nie umiesz mądrze, to powoli!
+Info_Horatio_Wasser_09_01#2	Dzięki, kolego. Woda spokojna, ja spokojny, świat od razu mniejszy.
+Info_Horatio_Wasser_NOWATER_09_00#2	Pusto! No nic. Przyjmuję to z godnością. Wydech.

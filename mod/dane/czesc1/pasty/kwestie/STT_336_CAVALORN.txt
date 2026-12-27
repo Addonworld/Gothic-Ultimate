@@ -1,0 +1,5 @@
+# Cavalorn (STT_336_CAVALORN)
+DIA_cavalorn_Hunter_12_01	Jestem myśliwym. Poluję na ścierwojady. Raczej na nie patrzę. Było tu cicho.
+DIA_cavalorn_Lehrer_12_01	To zależy, co chcesz umieć. Jeśli skradać się, to przysłał cię Rączka. Skradasz się jak wóz Fiska.
+STT_336_cavalorn_SELLBOW_Info_12_02	U mnie! Mam najlepsze łuki w całym Starym Obozie. Dach mam gorszy, ale łuki najlepsze.
+DIA_cavalorn_Lehrer_12_01#2	A czego chcesz się uczyć? Skradania? To najpierw przestań oddychać jak trzech ludzi.

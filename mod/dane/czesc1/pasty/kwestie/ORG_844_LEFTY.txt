@@ -1,0 +1,28 @@
+# Lewus (ORG_844_LEFTY)
+DIA_Lefty_First_07_00	Ty, nowy! Woda! To znaczy, potrzebuję kogoś, kto zaniesie wodę zbieraczom ryżu.
+DIA_Lefty_First_07_01	Od razu poznasz ludzi. Będą cię kochać. Mnie kochają. Chcesz?
+DIA_Lefty_First_Later_07_01	Innym razem mogę cię nie potrzebować. Decyduj się: pomagasz czy się śmiejesz?
+DIA_Lefty_First_Never_07_01	Tak się nie mówi do przyjaciół! Widzę, że muszę cię nauczyć manier! Lewą, prawą i jeszcze raz lewą!
+DIA_Lefty_First_Yes_07_01	Świetnie! Idź do Ryżowego Księcia. On da ci wodę i powie, co robić.
+DIA_846_Hello_07_01	Pracuję dla Ryżowego Księcia. Rozdzielam. Wodę i resztę.
+DIA_Shrike_GetLost_07_01	Innym razem!
+DIA_Lefty_NeverAgain_07_01	Tak? A masz coś lepszego do roboty? Bo ja mam, ja patrzę!
+DIA_Lefty_NeverAgain_07_02	Chyba trzeba ci przypomnieć, kto tu rządzi!
+DIA_Lefty_PERM_07_01	Człowieku! Czego chcesz?! Śmiejesz się? Nie? A czemu nie?
+DIA_Lefty_PERM_Durstig_07_01	Zajmę się tym... Spokojnie. Od wody są nowi.
+DIA_Lefty_WorkDay_07_00	Hej, ty!
+DIA_Lefty_WorkDay_NextChance_07_00	Masz ogromne szczęście! Postanowiłem dać ci drugą szansę. Pierwsza jeszcze mnie boli.
+DIA_Lefty_WorkDay_NextChance_07_01	Tylko tym razem nie schrzań! Idź do Ryżowego Księcia, potem zanieś wodę wszystkim zbieraczom, jasne?
+DIA_Lefty_WorkDay_StillRunning_07_00	Przecież mówiłem, żebyś zaniósł wodę zbieraczom!
+DIA_Lefty_WorkDay_StillRunning_07_01	Nie lubię takich, co obiecują, a potem nie robią! Tak robię tylko ja!
+DIA_Lefty_WorkDay_SUCCESS_07_00	Dobra robota! Może jeszcze będą z ciebie ludzie.
+DIA_Lefty_WorkDay_SUCCESS_07_01	Widzę, że jesteś do tego stworzony! Od dziś robisz to codziennie. Do roboty!
+DIA_Lefty_NeverAgain_07_01#2	A co, spieszysz się gdzieś? Dokąd? Tu jest sufit z piorunów!
+DIA_Lefty_NeverAgain_07_02#2	Chyba zapomniałeś, kto tu jest szefem! Moja ręka ci przypomni!
+DIA_Lefty_PERM_07_01#2	Czego?! Patrzysz na mnie! Czemu na mnie patrzysz?! A czemu już nie patrzysz?!
+DIA_Lefty_WorkDay_NextChance_07_00#2	Ciesz się, bo mam dobry dzień! Dostajesz drugą szansę! Trzeciej nie mam, przepiłem!
+DIA_Lefty_WorkDay_NextChance_07_01#2	Teraz bez wygłupów! Książę daje wodę, ty nosisz wodę, zbieracze piją wodę! Trzy rzeczy, jasne?
+DIA_Lefty_WorkDay_StillRunning_07_00#2	Miałeś zanieść wodę! Zbieraczom! Tym schylonym!
+DIA_Lefty_WorkDay_StillRunning_07_01#2	Nienawidzę, jak ktoś mówi "zrobię" i nie robi! To mój sposób, wymyśl sobie własny!
+DIA_Lefty_WorkDay_SUCCESS_07_00#2	No proszę! Woda rozniesiona! Aż nie mam o co się wściec i trochę mnie to złości!
+DIA_Lefty_WorkDay_SUCCESS_07_01#2	Urodzony nosiwoda! Jutro znowu! I pojutrze! Widzisz, jaką masz przyszłość?

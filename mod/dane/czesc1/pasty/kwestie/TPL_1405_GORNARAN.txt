@@ -1,0 +1,11 @@
+# Gor Na Ran (TPL_1405_GORNARAN)
+DIA_GorNaRan_Wache_13_01	Pilnuję, żeby błotne węże nie podpływały za blisko obozu. Tłumaczę im. Nie słuchają.
+DIA_GorNaRan_Wache_13_02	Na twoim miejscu trzymałbym się z daleka. Z takim nie masz najmniejszych szans!
+DIA_GorNaRan_Wache_13_03	A teraz idź. Muszę mieć oczy szeroko otwarte. Drugie zamykam na zmianę.
+Info_TPL_1405_GorNaRan_Info_13_01	A ty dokąd? Nikt nie ma tu wstępu!
+Info_TPL_1405_GorNaRan_Info_13_03	Co się dzieje? Padnij na kolana i błagaj Śniącego o litość! Nadeszła chwila jego wielkiego przebudzenia!
+Info_TPL_1405_GorNaRan_Info_13_05	Gnido! Tacy jak ty nie mają czego szukać przy ostatecznym triumfie Śniącego! Widzę, że trzeba ci to wbić do głowy!
+Info_TPL_1405_GorNaRan_Info_13_07	Jak chcesz, chłopcze. W imię Śniącego!
+DIA_GorNaRan_Wache_13_01#2	Pilnuję bagna przed błotnymi wężami. One pilnują bagna przede mną. Jest remis.
+DIA_GorNaRan_Wache_13_02#2	Nie podchodź do nich! Zjadłyby cię razem z pytaniem!
+DIA_GorNaRan_Wache_13_03#2	Odejdź już. Muszę patrzeć. Jak ja mrugam, to one płyną.

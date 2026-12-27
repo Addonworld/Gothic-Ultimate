@@ -1,0 +1,8 @@
+# Wąż (STT_302_VIPER)
+Stt_302_Viper_BUY_Info_11_02	Jak dasz mi coś w zamian.
+Stt_302_Viper_GREET_Info_11_02	Bystry jesteś. Poznałeś po piecu czy po brwiach?
+Stt_302_Viper_MELT_Info_11_02	Kiedyś przetapialiśmy tu wszystko, co wykopali. Ale Gomezowi i Magom to się nie spodobało.
+Stt_302_Viper_MELT_Info_11_03	Tygodniami siedzieli i badali rudę i wszystko dookoła. Mnie też zbadali.
+Stt_302_Viper_MELT_Info_11_04	Wszędzie węszyli i wtykali te szlachetne nosy w rzeczy, o których nie mieli pojęcia. Jeden wetknął do pieca.
+Stt_302_Viper_MELT_Info_11_05	W końcu przetapiamy już tylko część. I magowie więcej nie przyszli.
+Stt_302_Viper_BUY_Info_11_02#2	Najpierw coś dla mnie, potem coś dla ciebie. Przy piecu nie ma nic za chłodno.

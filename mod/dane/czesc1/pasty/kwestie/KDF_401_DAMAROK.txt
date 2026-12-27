@@ -1,0 +1,5 @@
+# Damarok (KDF_401_DAMAROK)
+KDF_401_Damarok_HEAL_Info_14_01	Jeśli jesteś ranny, uzdrowię cię. Jeśli nie, mam coś na czereśniach.
+KDF_401_Damarok_HEALINFO_Info_14_02	W zdrowym ciele zdrowy duch. W moim jest jeszcze procent.
+KDF_401_Damarok_WELCOME_Info_14_01	Niech Ogień oświetla twoje życie. Tylko nie za blisko butelki.
+KDF_401_Damarok_HEALINFO_Info_14_02#2	Zdrowie jest najważniejsze. Dlatego dezynfekuję się od środka.

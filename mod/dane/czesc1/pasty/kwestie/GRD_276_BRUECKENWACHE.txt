@@ -1,0 +1,4 @@
+# Strażnik mostu (GRD_276_BRUECKENWACHE)
+Info_GRD_276_Bla_07_01	Nie, Nowy! Stary jest pod mostem. Mokry trochę.
+Info_GRD_276_Tips_07_01	No to świetnie. Zapiszę w kronice mostu.
+Info_GRD_276_Bla_07_01#2	Nie, Nowy! Stary poszedł sprawdzić, czy głęboko. Głęboko.

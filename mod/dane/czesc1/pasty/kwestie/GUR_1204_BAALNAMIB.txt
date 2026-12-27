@@ -1,0 +1,19 @@
+# Baal Namib (GUR_1204_BAALNAMIB)
+DIA_BaalNamib_FirstTalk_02_00	(Wzdycha. Patrzy, czy patrzysz.)
+DIA_BaalNamib_FirstTalk_02_01	Śniący cię wybrał. Przyśniłeś mi się. Niosłeś coś ciężkiego. Naprawdę chcesz do nas dołączyć?
+DIA_BaalNamib_FirstTalk_Mute_02_01	Co takiego?
+DIA_BaalNamib_FirstTalk_Sleeper_02_01	Idź do Cor Kaloma. Powiedz mu, że to ja cię przysyłam, bo widzę, że wierzysz szczerze! I że oficjalnie nic nie mówiłem.
+DIA_BaalNamib_NoTalk_Imp_02_01	(Wzdycha.)
+DIA_BaalNamib_NoTalk_Sleeper_02_01	(Wzdycha znacząco.)
+DIA_BaalNamib_NoTalk_Hi_02_01	(Wzdycha i wysuwa nogę.)
+GUR_1204_BaalNamib_ARMOR_Info_02_02	Jeszcze trochę, zanim założysz ciężką szatę Nowicjusza. Ona jest naprawdę ciężka.
+GUR_1204_BaalNamib_ARMOR_Info_02_03	Wróć, gdy uzbierasz więcej rudy.
+GUR_1204_BaalNamib_ARMOR_Info_02_04	Ta szata ochroni ci ciało tak, jak Śniący chroni ci duszę! Prać osobno.
+Info_BaalNamib_BROTHERHOOD_02_02	Nasz mistrz, mądry Y'Berion, prosił o Nowicjusza. Jesteś już jednym z nas, więc idź do niego i zaproponuj pomoc.
+Info_BaalNamib_BROTHERHOOD_OK_02_02	Niech Śniący będzie z tobą!
+Info_BaalNamib_BROTHERHOOD_YBWO_02_02	Mieszka pod wzgórzem świątynnym. Trzymaj się dymu.
+Info_BaalNamib_BROTHERHOOD_YBWAS_02_02	Do wielkiego przyzwania potrzebujemy pewnego magicznego artefaktu.
+Info_BaalNamib_BROTHERHOOD_YBWAS_02_03	Y'Berion szuka śmiałka, który po niego pójdzie. Śmiałek poprzedni nie wrócił.
+Info_BaalNamib_BROTHERHOOD_YBWAS_02_05	Gdyby to było łatwe, dawno byśmy go mieli. Porozmawiaj z Y'Berionem, on ci wszystko wyjaśni. Ja tu znowu milczę.
+GUR_1204_BaalNamib_ARMOR_Info_02_02#2	Jeszcze nie pora na ciężką szatę. Najpierw niech ta lekka przestanie ci się plątać.
+GUR_1204_BaalNamib_ARMOR_Info_02_03#2	Za mało rudy. Śniący patrzy w serce, ale krawiec w sakiewkę.

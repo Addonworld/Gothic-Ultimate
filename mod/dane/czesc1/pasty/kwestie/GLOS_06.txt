@@ -1,0 +1,74 @@
+INFO_GRD_6_EINERVONEUCHWERDEN_06_01	Nowy? Chcesz szybko gdzieś należeć, to idź do Sekty. Tam pytają tylko, czy oddychasz, i czekają na odpowiedź do wieczora.
+INFO_GRD_6_EINERVONEUCHWERDEN_06_01#2	Idź do świrów z bagna. Biorą każdego. Raz przyjęli ścierwojada i trzy dni nikt nie zauważył.
+INFO_GRD_6_EINERVONEUCHWERDEN_06_02	My nie bierzemy byle kogo. Byle kogo bierze Stara Kopalnia, tam jest zawsze wolny kilof.
+INFO_GRD_6_EINERVONEUCHWERDEN_06_02#2	U nas jest selekcja. W kopalni nie ma, tam jest tylko dół.
+INFO_GRD_6_WICHTIGEPERSONEN_06_01	Porządku pilnuje Thorus. Nad Thorusem jest Gomez, a nad Gomezem sufit.
+INFO_GRD_6_WICHTIGEPERSONEN_06_01#2	Thorus. Potem długo nic, a potem Gomez. My jesteśmy tym długo nic.
+INFO_GRD_6_DASLAGER_06_01	Widzę, że patrzysz. Patrzenie jest na razie bezpłatne.
+INFO_GRD_6_DASLAGER_06_01#2	No widzę. Nowych poznaję po tym, że wszystko dotykają.
+INFO_GRD_6_DASLAGER_06_03	Będą z tobą kłopoty, to dostaniesz w ucho. Drugie ucho jest gratis.
+INFO_GRD_6_DASLAGER_06_03#2	Jedna awantura i dostajesz w ucho. Regulamin krótki, żeby każdy zapamiętał.
+INFO_GRD_6_DIELAGE_06_01	A bo co? Szukasz kłopotów? Mam akurat wolną rękę.
+INFO_GRD_6_DIELAGE_06_01#2	Dobrze leci, dopóki nikt nie pyta. Ktoś właśnie pyta.
+INFO_MINE_GRD_6_MINE_06_01	Kopacz kopie. Jak nie kopie, to dostaje baty. Potem kopie i narzeka, że go boli od batów.
+INFO_MINE_GRD_6_MINE_06_01#2	Ruda jest w ścianie, Kopacz przed ścianą, a ja za Kopaczem. Tak to działa.
+INFO_MINE_GRD_6_WICHTIGEPERSONEN_06_01	Asghan jest szefem, a Ian pamięta, gdzie co leży. Bez Iana szukalibyśmy tej kopalni.
+INFO_MINE_GRD_6_WICHTIGEPERSONEN_06_01#2	Rządzi Asghan. Rudę i ludzi liczy Ian, bo umie powyżej dziesięciu.
+INFO_MINE_GRD_6_MINECRAWLER_06_01	Z pełzaczami są kłopoty, z Kopaczami też. Tyle że pełzacz nie prosi o przerwę.
+INFO_MINE_GRD_6_MINECRAWLER_06_01#2	Nie wiem, kto daje mi więcej roboty. Robal przynajmniej nie opowiada mi o plecach.
+INFO_MINE_GRD_6_DIELAGE_06_01	A jak ma być? Ciemno, wilgotno i coś drapie.
+INFO_MINE_GRD_6_DIELAGE_06_01#2	Zgadnij. Masz trzy próby, a potem baty.
+INFO_MINE_ORG_6_MINE_06_01	W środku? Kto wszedł, ten siedzi. Kto nie wszedł, ten stoi tu i zadaje pytania.
+INFO_MINE_ORG_6_MINE_06_01#2	Kopalnia jest zamknięta. Od środka i od zewnątrz, dla pewności.
+INFO_MINE_ORG_6_MINE_06_02	Dobrze ci radzę: ciesz się, że stoisz na powietrzu.
+INFO_MINE_ORG_6_MINE_06_02#2	Bądź rad, że cię tam nie ma. Oni by się chętnie zamienili.
+INFO_MINE_ORG_6_WICHTIGEPERSONEN_06_01	Mną nikt nie rządzi. Trzeba tylko wiedzieć, kiedy wyjść.
+INFO_MINE_ORG_6_WICHTIGEPERSONEN_06_01#2	Mnie nikt nie rozkazuje. Raz ktoś próbował, ale mu się znudziło, bo i tak spałem.
+INFO_MINE_ORG_6_WICHTIGEPERSONEN_06_02	Jak to robię, to tajemnica. Podpowiem tylko, że trzeba bardzo wolno chodzić.
+INFO_MINE_ORG_6_WICHTIGEPERSONEN_06_02#2	Nie powiem ci. No dobra: mówisz, że zaraz, i odchodzisz. Szkodnik ma to we krwi.
+INFO_MINE_ORG_6_DIELAGE_06_01	Ja i praca? Gdyby mnie ciągnęło do roboty, siedziałbym dziś w Khorinis i był piekarzem!
+INFO_MINE_ORG_6_DIELAGE_06_01#2	Praca? Za to się ludzi zsyła pod Barierę! A nie, czekaj, mnie zesłali za co innego.
+INFO_ORG_6_EINERVONEUCHWERDEN_06_01	O tym decyduje Lares. Ma nosa do ludzi, a ludzie potem nie mają sakiewek.
+INFO_ORG_6_EINERVONEUCHWERDEN_06_01#2	Do bandy przyjmuje Lares. Trzeba umieć kraść albo ładnie o tym opowiadać.
+INFO_ORG_6_EINERVONEUCHWERDEN_06_02	Do Laresa nie wchodzi się ot tak. Musisz mieć powód większy od siebie.
+INFO_ORG_6_EINERVONEUCHWERDEN_06_02#2	Tylko że do niego trzeba mieć sprawę. Dzień dobry to nie jest sprawa.
+INFO_ORG_6_EINERVONEUCHWERDEN_06_04	Niech cię ktoś do niego przyśle. Wtedy winny będzie ten ktoś i wszystkim ulży.
+INFO_ORG_6_EINERVONEUCHWERDEN_06_04#2	Najlepiej, żeby cię ktoś polecił. Mnie poleciła moja własna matka, żeby mieć spokój w domu.
+INFO_ORG_6_WICHTIGEPERSONEN_06_01	Prosto ze Starego Obozu, co? Czuć zupą Snafa.
+INFO_ORG_6_WICHTIGEPERSONEN_06_01#2	Ty jesteś ze Starego, prawda? Tylko tam pytają, kto tu rządzi.
+INFO_ORG_6_WICHTIGEPERSONEN_06_02	Nie ma tu przywódcy! Lee próbuje, ale rządzić nami to jak nosić wodę w sicie, i to kradzionym.
+INFO_ORG_6_WICHTIGEPERSONEN_06_02#2	Nikt! Lee trzyma nas na smyczy, tylko drugi koniec dawno sprzedaliśmy.
+INFO_ORG_6_WICHTIGEPERSONEN_06_03	Gdyby ktoś miał być szefem, to Lares. Ale on jest za mądry, żeby się przyznać.
+INFO_ORG_6_WICHTIGEPERSONEN_06_03#2	Najbliżej szefa jest Lares. Nie wtrąca się, i dlatego go słuchamy.
+INFO_ORG_6_DASLAGER_06_01	W środku jaskini jest dziura pełna rudy. Zapomnij o niej. Ja próbuję zapomnieć od trzech lat.
+INFO_ORG_6_DASLAGER_06_01#2	Mamy kopiec rudy wielki jak dom. Patrzeć wolno. Jak się oblizujesz, to też jeszcze wolno.
+INFO_ORG_6_DASLAGER_06_02	Raz spróbowałem. Najemnicy pilnują dzień i noc, a ja mam od tego czasu krzywy nos. Wcześniej był krzywy w drugą stronę.
+INFO_ORG_6_DASLAGER_06_02#2	Podkradłem się kiedyś w nocy. Straż stała i czekała. Powiedzieli, że jestem dziś szósty.
+INFO_ORG_6_DIELAGE_06_01	A jak ma lecieć? Ryż na śniadanie, ryż na obiad i czekanie, aż ktoś zostawi rudę bez opieki!
+INFO_ORG_6_DIELAGE_06_01#2	Jem ryż i czekam na okazję. Okazja też chyba je ryż, bo nie przychodzi.
+INFO_ORG_6_DIELAGE_06_02	Jak się trafi trochę rudy, to do karczmy i ryżówka, aż człowiek zapomni, że z ryżu.
+INFO_ORG_6_DIELAGE_06_02#2	A potem bar! Pijesz ryż, żeby zapomnieć o ryżu. Tak się kręci światek.
+INFO_ORG_6_KRAUTPROBE_06_01	No pewnie! Masz dziesięć bryłek. Wczoraj były jeszcze czyjeś.
+INFO_ORG_6_KRAUTPROBE_06_01#2	Dawaj! Dziesięć bryłek, jak znalazł. Dosłownie znalazłem.
+INFO_ORG_6_KRAUTPROBE_06_02	Będziesz miał więcej, to pamiętaj o mnie. Ja o tobie nie zapomnę, póki trzyma.
+INFO_ORG_6_KRAUTPROBE_06_02#2	Zajrzyj jeszcze! Mam otwarte, nawet jak śpię!
+INFO_ORG_6_KRAUTPROBE_NO_JOINT_06_00	Jakie ziele? Widzę tylko ciebie i jest mi przykro.
+INFO_ORG_6_KRAUTPROBE_NO_JOINT_06_00#2	Puste łapy! Oferta świetna, towaru brak. Znam to, sam tak handluję.
+ORG_860_RENYU_GETLOST_INFO_06_00	Idź sobie!
+ORG_860_RENYU_GETLOST_INFO_06_00#2	Zjeżdżaj, mówię!
+SVM_6_SMALLTALK01	Cały obóz go zna, a nikt nie wie, jak go wołać. Ja wołam: ej.
+SVM_6_SMALLTALK02	Bezi zeskoczył z mostu, bo było szybciej. Było.
+SVM_6_SMALLTALK03	Bezi wypchnął kogoś z mostu i zawołał straż.
+SVM_6_SMALLTALK04	Bezi stał pół nocy pod drzewem. Potem ktoś zapalił ognisko i się ocknął.
+SVM_6_SMALLTALK05	Podobno rozmawia sam ze sobą. Mówi: tu nic nie ma. I idzie dalej.
+SVM_6_SMALLTALK06	Pokazałem mu drogę palcem. Obejrzał palec.
+SVM_6_SMALLTALK07	Uśpił Strażnika czarem i poszedł spać obok niego.
+SVM_6_SMALLTALK08	Mówię ci, on ma kieszeń bez dna. Wsadził tam patelnię i halabardę.
+SVM_6_SMALLTALK09	Wypił ryżówkę i mówił, że widzi podwójnie. Zapłacił też podwójnie.
+SVM_6_SMALLTALK10	Rzucił się z toporem na beczkę. Beczka była pusta, a on taki dumny.
+SVM_6_SMALLTALK11	Zapytał kowala, czy może pokuć. Kowal mówi, że od tej pory kuje sam.
+SVM_6_SMALLTALK12	Gorn go poklepał po plecach. Trzeci dzień chodzi krzywo.
+SVM_6_SMALLTALK13	Kucnął za mną i myśli, że go nie widzę. Od pół godziny tak idzie.
+SVM_6_SMALLTALK14	Wszedł w ogień i stał. Potem zjadł jabłko i było mu lepiej.
+SVM_6_SMALLTALK15	On nie chodzi, on skacze. Schodów to on chyba nigdy nie widział.
+SVM_6_SMALLTALK16	Bezi spał wczoraj w moim łóżku. Ja też w nim spałem.

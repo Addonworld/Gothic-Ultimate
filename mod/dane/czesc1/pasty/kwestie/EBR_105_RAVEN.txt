@@ -1,0 +1,27 @@
+# Kruk (EBR_105_RAVEN)
+DIA_Raven_Aufnahme_10_01	Dobrych ludzi zawsze brakuje. Pan mówi pełnymi zdaniami, co w tym budynku czyni pana wyjątkiem. Możemy pana wykorzystać.
+DIA_Raven_Aufnahme_10_02	Zaprowadzę cię do Gomeza. Za mną. Niczego nie dotykaj, nic nie poprawiaj i nie mów: przyszłem.
+DIA_Raven_BinDabei_10_01	Świetnie. Doceniam entuzjazm, resztę mniej. Mam dla ciebie robotę, od razu, więc się nie rozsiadaj.
+DIA_Raven_BinDabei_10_02	Nie powinna być trudna, o ile te znajomości, którymi się chwaliłeś, istnieją. Sprawdzę. Zawsze sprawdzam, bo tu nikt inny nie umie czytać.
+DIA_Raven_Equipment_10_01	Idź do Diego, da ci zbroję. Ochroni cię, a przy okazji z daleka będzie widać, że jesteś od nas, a nie z włamania.
+DIA_Raven_Equipment_10_02	W niej wejdziesz do wszystkich ważniejszych miejsc. Do mojego gabinetu nie.
+DIA_Raven_Equipment_10_03	Po broń idź do Skipa. Duża szopa, lewy tylny róg dziedzińca. Lewy to ten od serca, gdybyś się wahał.
+DIA_Raven_FirstIn_10_00	Słucham. Krótko i z orzeczeniem.
+DIA_Raven_Krautbote_10_01	Gomez nie zajmuje się takimi sprawami osobiście. To działka Bartholo.
+DIA_Raven_Krautbote_10_02	Komnata na prawo od wejścia albo kuchnia w dużej wieży. Zwykle kuchnia. Ziele zostaw jemu, nie strażnikom, bo nie dojdzie.
+DIA_Raven_Krautbote_10_03	Nocą śpi. Nie budź go. Raz go obudzono i przez tydzień jedliśmy zimne.
+DIA_Raven_PERM_10_01	Stara Kopalnia jakoś sobie radzi. Ostatni transport był bardzo duży. Mówiłem, że jeden surowiec to za mało. Proponowałem owce. Wolał drapaczkę do pleców.
+DIA_Raven_SpyBericht_10_01	Dobrze. Lubię być informowany. Jako jedyny tutaj rozumiem informacje.
+DIA_Raven_SpyBericht_10_04	Dobrze się spisałeś. Powiedziałem to i nie powtórzę, nie przywykłem.
+DIA_Raven_SpyBericht_10_03	Hmm, interesujące. Ciekawe, czy to zadziała. Zanieś jaja do świątyni, a mnie przynieś wynik na piśmie. Czytelnie.
+DIA_Raven_SpyBericht_10_06	To po co przychodzisz? Zanotowałem: nic. Proszę już wyjść.
+DIA_Raven_SpySect_10_01	Handlujemy z Bractwem na dużą skalę. To nie znaczy, że im ufamy. Nie, nie pytaj o konkurs picia. Nie było konkursu.
+DIA_Raven_SpySect_10_02	Pójdziesz na bagna.
+DIA_Raven_SpySect_10_03	W obozie Bractwa miej oczy i uszy otwarte. Każdy strzęp informacji jest cenny. Dotąd szpiedzy przynosili mi głównie skręty.
+DIA_Raven_SpySect_10_04	Im więcej się dowiesz, tym lepiej. Tylko z taktem. Takt to jest takie słowo, na studiach mieliśmy cały wykład.
+DIA_Raven_SpySect_10_06	Wiedziałem, że się zrozumiemy. Zdarza mi się to raz na rok.
+DIA_Raven_There_10_01	Gomez jest tam. Okaż mu szacunek, bo inaczej sam nauczę cię manier. A uczę dokładnie i z przypisami. Zrozumiano?
+DIA_Raven_Who_10_01	Kruk. Prawa ręka Gomeza i, między nami, także głowa. Kto chce do szefa, najpierw rozmawia ze mną. Większość na tym kończy.
+DIA_Raven_PERM_10_01#2	Kopalnia idzie, transport był spory. Oczywiście nikt nie zapytał mnie o zdanie, więc je zapisałem.
+DIA_Raven_SpyBericht_10_01#2	Słusznie, że mi to mówisz. Innym nie mów, oni by to tylko usłyszeli.
+DIA_Raven_SpyBericht_10_06#2	Czyli nic. Odnotowałem w rubryce: strata czasu. Mojego.

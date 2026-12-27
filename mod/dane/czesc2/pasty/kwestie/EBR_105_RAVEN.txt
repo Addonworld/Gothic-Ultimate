@@ -1,0 +1,14 @@
+# Raven (EBR_105_RAVEN)
+DIA_Addon_Raven_Add_10_00	Proszę, proszę, kto przyszedł. Dobrze, że „przyszedł”. Kiedyś mówiłeś „przyszłem”.
+DIA_Addon_Raven_Add_10_01	Mój pan ostrzegał, że Innos przyśle swoje sługi. On nigdy nie mruga. Mówi jasno, czego chce.
+DIA_Addon_Raven_Add_10_02	Ale nie myślałem, że zjawisz się tak szybko.
+DIA_Addon_Raven_Add_10_03	No, skoro tak ci się spieszyło, to dopilnuję, żebyś równie szybko umarł.
+DIA_Addon_Raven_Add_10_04	Nie jesteś dla mnie żadnym przeciwnikiem. Mam miecz Beliara.
+DIA_Addon_Raven_Add_10_05	Poprowadzę smoki na kontynent. Razem sprowadzimy ciemność na świat ludzi. Proponowałem kiedyś owce. Nikt nie słuchał.
+DIA_Addon_Raven_Add_10_06	To był dobry układ. Będę dowodził jego armiami. On pierwszy powiedział, że jestem POTRZEBNY.
+DIA_Addon_Raven_Add_10_07	A ty? Ile kosztuje TWOJA dusza?
+DIA_Addon_Raven_Add_10_08	Posłuchajcie go! Innos przysłał nam pokornego sługę!
+DIA_Addon_Raven_Add_10_09	Co? O czym ty mówisz? Pełnym zdaniem.
+DIA_Addon_Raven_Add_10_10	Bzdura!
+DIA_Addon_Raven_Add_10_11	W takim razie nie będziesz dla mnie godnym przeciwnikiem!
+DIA_Addon_Raven_Add_10_12	Tak ci spieszno do ziemi? Dobrze, sam tego chciałeś... Zanotowałem.

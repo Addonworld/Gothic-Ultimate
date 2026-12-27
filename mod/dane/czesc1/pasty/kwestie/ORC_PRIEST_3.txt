@@ -1,0 +1,3 @@
+# Varrag-Unhilqt (ORC_PRIEST_3)
+Info_HighPriest3_17_01	ŚMIERTELNY!
+Info_HighPriest3_17_02	TWÓJ CZAS WŁAŚNIE DOBIEGŁ KOŃCA! MÓJ TEŻ, ALE JA SIĘ NIE PRZEJMUJĘ!

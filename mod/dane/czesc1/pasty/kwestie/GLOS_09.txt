@@ -1,0 +1,38 @@
+INFO_BAU_9_WICHTIGEPERSONEN_09_01	Kto rządzi? Każdy trochę, najmniej ten, co powinien. Książę siedzi w norze i liczy worki. Wychodzi mu za każdym razem inaczej.
+INFO_BAU_9_WICHTIGEPERSONEN_09_01#2	Niby Ryżowy Książę. Ale on rządzi workami, a nami to już co popadnie.
+INFO_BAU_9_WICHTIGEPERSONEN_09_02	Zaczął to wszystko z Homerem. Homer zbudował tamę, a Książę brzuch.
+INFO_BAU_9_WICHTIGEPERSONEN_09_02#2	On i Homer byli tu pierwsi. Teraz Homer pilnuje wody, a Książę ma się dobrze.
+INFO_BAU_9_DASLAGER_09_01	Obóz? Szumowina na szumowinie. Najemnicy powinni wymieść Szkodników, ale miotłę też już ukradli.
+INFO_BAU_9_DASLAGER_09_01#2	Pełno drani po sam sufit jaskini. Dawno powinien ktoś posprzątać, byle nie ja.
+INFO_BAU_9_DASLAGER_09_02	Pożytku z nich żadnego. Nawet na stracha na wróble się nie nadają, bo wróble okradają.
+INFO_BAU_9_DASLAGER_09_02#2	Tylko kłopoty. I hałas. I moje buty na ich nogach.
+INFO_BAU_9_DIELAGE_09_01	Harujemy od świtu, żeby inni mieli co wrzucić do garnka. W podzięce wrzucają też nasze miski.
+INFO_BAU_9_DIELAGE_09_01#2	Jak leci? My robimy, oni jedzą. Uczciwy podział, tylko ktoś go źle przeczytał.
+INFO_BAU_9_WASSER_09_01	Dzięki! Już patrzyłem na tę kałużę jak na znajomą.
+INFO_BAU_9_WASSER_09_01#2	Uratowałeś mnie! Kałuża też ci dziękuje, zostawiam ją w spokoju.
+INFO_BAU_9_WASSER_NOWATER_09_00	Pusto. No nic, wezmę od innych. Oni jeszcze nie wiedzą, że się dzielą.
+INFO_BAU_9_WASSER_NOWATER_09_00#2	Skończyło się, co? Zawsze się kończy metr przede mną.
+INFO_GORNFM_EXIT_09_01	To do bitki! Tylko najpierw kanapka!
+INFO_GORNFM_EXIT_09_01#2	Naprzód! Topór już się nudzi!
+INFO_GORNFM_EXIT_09_02	Trzymaj się! I jedz coś!
+INFO_GORNFM_EXIT_09_02#2	Do następnego! Oby z obiadem!
+INFO_GORNFM_WAIT_09_02	Dobra, poczekam przy wejściu do kopalni. Nikt nam nie zajdzie tyłów, bo ja te tyły zasłonię cały!
+INFO_GORNFM_WAIT_09_02#2	Czekam przed kopalnią i pilnuję pleców! Jak będzie długo, to zjem i dalej będę pilnował!
+INFO_GORNFM_FOLLOW_09_02	No nareszcie! Idź przodem, a ja za tobą. Jak usłyszysz chrupanie, to ja!
+INFO_GORNFM_FOLLOW_09_02#2	Wreszcie jakaś robota! Prowadź! Ja biję wszystko, co nie jest tobą!
+SVM_9_SMALLTALK01	Zapalił skręta i przez godzinę oglądał własną rękę. Potem drugą.
+SVM_9_SMALLTALK02	Bezi mówi, że wyjdzie zza Bariery. Wszyscy tak mówią, ale on już trzeci raz pakował chleb.
+SVM_9_SMALLTALK03	Wbiegł na arenę, pomachał i spadł z trybuny.
+SVM_9_SMALLTALK04	Zwój rzucił w drzwi. Drzwi były otwarte.
+SVM_9_SMALLTALK05	Cały obóz go zna, a nikt nie wie, jak go wołać. Ja wołam: ej.
+SVM_9_SMALLTALK06	Zabrał jajo pełzacza i niósł jak dziecko. Pełzacz szedł za nim i płakał.
+SVM_9_SMALLTALK07	Widziałem, jak zjadł surowe mięso, trzy grzyby i kwiatek. I pobiegł dalej.
+SVM_9_SMALLTALK08	Cicho, stoi za tobą i słucha.
+SVM_9_SMALLTALK09	Ryżowy Książę dał mu butelki, a on wypił je po drodze. Zbieracze lizali kamienie.
+SVM_9_SMALLTALK10	Podobno Bezi nosi przy sobie czterdzieści mieczy. Gdzie on to trzyma?
+SVM_9_SMALLTALK11	Bezi poprosił Skipa o miecz z najwyższej półki. Skip nie dosięgnął.
+SVM_9_SMALLTALK12	Wczoraj uderzył w kowadło raz i wyszedł mu miecz. Huno płakał.
+SVM_9_SMALLTALK13	Widzieli go w Starej Kopalni. Kopał minutę, potem zapytał, gdzie wyjście.
+SVM_9_SMALLTALK14	Słyszałem, że zjadł grzyba i zmądrzał. Na dwie minuty.
+SVM_9_SMALLTALK15	Uciekał przed krwiopijcą przez pół lasu. Krwiopijca był zdechły od wczoraj.
+SVM_9_SMALLTALK16	Bezi wlazł na dach zamku. Nikt nie wie po co. On też nie.

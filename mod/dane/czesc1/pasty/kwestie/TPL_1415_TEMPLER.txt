@@ -1,0 +1,17 @@
+# Strażnik Świątynny (TPL_1415_TEMPLER)
+DIA_Tpl_1415_Torwache_First_13_00	Witaj, nieznajomy!
+DIA_Tpl_1415_Torwache_First_13_01	Stoisz na świętej ziemi. To obóz Bractwa Śniącego! Muru nie ma, ale brama jest i my jej pilnujemy!
+DIA_Tpl_1415_Torwache_First_13_02	Co cię tu sprowadza?
+DIA_Tpl_1415_Torwache_First_JustLooking_13_01	To wejdź. Jesteś mile widzianym gościem.
+DIA_Tpl_1415_Torwache_First_JustLooking_13_02	Tylko trzymaj się naszych zasad. Są miejsca, gdzie obcy nie wchodzą. Najpierw stopa, potem pytanie, to zła kolejność.
+DIA_Tpl_1415_Torwache_First_Join_13_01	Zatem witaj. Bractwo chętnie przyjmuje każdego, kto porzucił drogę zła i chce żyć według nauk Śniącego.
+DIA_Tpl_1415_Torwache_First_Join_13_02	Jeśli naprawdę chcesz do nas, spróbuj zwrócić na siebie uwagę Baal Namiba. Jest na placu, tuż za bramą.
+DIA_Tpl_1415_Torwache_First_Join_13_04	Ale nie wolno ci się do niego odezwać. Czekaj, aż sam przemówi. Niektórzy czekali tak długo, że ich podlewamy.
+DIA_Tpl_1415_Torwache_Sit_13_01	Wszystko w porządku. Możesz spokojnie wejść.
+Tpl_1415_Templer_ROCK_Info_13_02	Na taką zbroję, jak moja, musiałbyś zasłużyć. Na początek wystarczy ci szata Nowicjusza.
+Tpl_1415_Templer_ROCK_Info_13_04	Oczywiście nie za darmo! Wiara jest za darmo. Szyje człowiek.
+Tpl_1415_Torwache_IMPORTANT_Info_13_01	Słyszałem, co było w kopalni. Dobra robota. Zasłużyłeś na przyjęcie do Straży Świątynnej!
+Tpl_1415_Torwache_IMPORTANT_Info_13_02	Koniecznie porozmawiaj z Cor Angarem! Będzie na miejscu. Zawsze jest.
+DIA_Tpl_1415_Torwache_Sit_13_01#2	Droga wolna. Dziś nikt podejrzany, tylko ty.
+Tpl_1415_Templer_ROCK_Info_13_02#2	Takiej zbroi nie dostaje się od razu. Zacznij od szaty Nowicjusza. Też drapie, ale lżej.
+Tpl_1415_Templer_ROCK_Info_13_04#2	Za rudę, oczywiście! Śniący nie bierze, ale krawiec tak!

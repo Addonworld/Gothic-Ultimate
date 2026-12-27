@@ -1,0 +1,10 @@
+# Gor Na Drak (TPL_1439_GORNADRAK)
+DIA_GorNaDrak_Greet_09_01	Nosimy wydzielinę pełzaczy ze Starej Kopalni do Cor Kaloma. Ładnie dziś. Pełzacze spokojne.
+DIA_GorNaDrak_Greet_09_02	Codziennie chodzimy do kopalni po nową porcję. Lubię chodzić. Kolega od dwóch lat nic nie powiedział. Dobrze się nam układa.
+DIA_GorNaDrak_Permanent_09_01	Niestety! Nasi łowcy polują dzień i noc, a wciąż jest za mało. Jeszcze się nachodzę.
+DIA_GorNaDrak_TeachMandibles_09_01	Jasne! Zaraz po zabiciu wytnij gruczoły jadowe. Tylko pod żadnym pozorem ich nie uszkodź! Torba potem gada.
+DIA_GorNaDrak_WasSekret_09_01	Z wnętrzności pełzaczy. Jak się uważa, można im wyciąć gruczoły. Jeden strażnik spróbował tego palcem. Inny kupił jako maść.
+DIA_GorNaDrak_WhatFor_09_01	Z tego, co wiem, robi z niej napój, po którym Nowicjusze mają więcej mocy. Dokładniej nie pytam.
+DIA_GorNaDrak_WhatFor_09_02	Szykujemy wielkie przyzwanie, więc potrzebujemy jej, ile się da.
+DIA_GorNaDrak_WhatFor_09_03	Po tym napoju Nowicjusze przyzwą Śniącego. Tak mówią. Ja tylko noszę.
+DIA_GorNaDrak_Permanent_09_01#2	Ciągle za mało! Łowcy nie śpią, pełzacze nie śpią, a ja od tego chodzenia widzę podwójnie i nadal jest za mało!

@@ -1,0 +1,4 @@
+# Buster (ORG_833_BUSTER)
+DIA_ORG_833_Buster_02_01	Wiesz co, ruszasz się jak szafa. Mógłbym ci pomóc.
+DIA_ORG_833_Buster3_02_01	Pokażę ci, jak panować nad ciałem. Nauczę cię AKROBATYKI. Schody są dla kopaczy! Najpierw patrzysz, dokąd skaczesz. Albo nie.
+DIA_ORG_833_Buster3_02_01#2	Nauczę cię AKROBATYKI! Salto, przewrót, lądowanie! Z lądowaniem mam jeszcze kłopot, ale reszta wychodzi!

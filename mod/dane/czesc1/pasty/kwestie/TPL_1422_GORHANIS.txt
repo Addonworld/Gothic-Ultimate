@@ -1,0 +1,17 @@
+# Gor Hanis (TPL_1422_GORHANIS)
+Info_GorHanis_Arena_08_01	Mistrzowie wybrali mnie, żebym bronił na arenie honoru obozu na bagnie.
+Info_GorHanis_Arena_08_02	Mam więc wyższy cel. Walczę, żeby pokazać niewiernym potęgę Śniącego! Oni pokazują mi ogryzki.
+Info_GorHanis_Charge_08_01	Pokonanie kogoś takiego nie doda chwały Śniącemu.
+Info_GorHanis_Charge_08_02	Zmierzę się z tobą, kiedy będziesz godnym przeciwnikiem.
+Info_GorHanis_Charge_08_03	Ale wojownicy z Nowego Obozu na pewno nie mają takich skrupułów... Ani biletów.
+Info_GorHanis_ChargeGood_08_01	Nie! Jesteś jeszcze za słaby. Nie sprostasz mi! Śniący aż się przewrócił na drugi bok!
+Info_GorHanis_Sleeper_08_01	W naszym obozie są święci mężowie, oni odpowiedzą ci lepiej niż ja. I dłużej.
+Info_GorHanis_Sleeper_08_02	Powiem tylko tyle: Śniący będzie naszym zbawicielem. Przyprowadził nas tutaj i z jego pomocą stąd wyjdziemy.
+Info_GorHanis_Sleeper_08_04	Tak! I już niedługo! Szykujemy się do wielkiego przyzwania.
+Info_GorHanis_Summoning_08_01	Nasi prorocy przewidzieli, że wspólne przyzwanie Śniącego to jedyna droga do wolności!
+Info_GorHanis_Summoning_08_02	Chcesz wiedzieć więcej, przyjdź do naszego obozu.
+Info_GorHanis_WayToST_08_01	W Starym Obozie jest paru Nowicjuszy Bractwa, chętnie pokażą ci drogę na bagno. Znajdź któregoś i pogadaj! Poznasz po dymie i uśmiechu.
+Info_GorHanis_What_08_01	Ja? Walczę na chwałę wielkiego Śniącego! W czwartki trenuję.
+Info_GorHanis_Arena_08_01#2	Walczę na arenie za honor całego bagna. Ktoś musi, a reszta nie wstała.
+Info_GorHanis_Arena_08_02#2	Pokazuję niewiernym potęgę Śniącego! Na razie uwierzył jeden, bo spadł z ławki!
+Info_GorHanis_ChargeGood_08_01#2	Nie walczę ze słabszymi! Wróć silniejszy, to pokonam cię z czystym sumieniem!

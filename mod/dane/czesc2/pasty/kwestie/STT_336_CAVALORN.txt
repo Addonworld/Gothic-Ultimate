@@ -1,0 +1,92 @@
+# Cavalorn (STT_336_CAVALORN)
+DIA_Addon_Cavalorn_ARTEFAKT_08_01	Tak. Ogłuszyli mnie i zostawili goblinom na kolację. Gobliny popatrzyły i też nie chciały.
+DIA_Addon_Cavalorn_ARTEFAKT_08_02	To były strasznie ważne rzeczy. List i cała moja gotówka. Muszę to odzyskać.
+DIA_Addon_Cavalorn_ARTEFAKT_08_03	Ale sam tam nie pójdę. Tchórze, tylko że w kilku... W Kolonii przynajmniej było wiadomo, komu się płaci.
+DIA_Addon_Cavalorn_AUSRUESTUNG_08_01	Te świnie prawie nic mi nie zostawiły.
+DIA_Addon_Cavalorn_AUSRUESTUNG_08_02	Mogę ci dać nóż na wilki. Wystarczy? Mało używany. Nie komentuj.
+DIA_Addon_Cavalorn_AUSRUESTUNG_08_05	Mam jeszcze dwie mikstury leczące. Chcesz?
+DIA_Addon_Cavalorn_Banditen_08_01	Przespałeś cały ostatni tydzień?
+DIA_Addon_Cavalorn_Banditen_08_03	Mówię o tych szczurach z Kolonii. Rozleźli się po okolicy, łupią i mordują. A ja siedziałem za dwa chleby i kawał szynki.
+DIA_Addon_Cavalorn_Banditen_08_04	Cieszę się, że mnie nie zabili. Zagapiłem się i dostałem w głowę. Podkradli się. Do MNIE. Uczyłem pół Kolonii skradania.
+DIA_Addon_Cavalorn_Banditen_08_05	I teraz nie wiem, jak odzyskać swoje rzeczy.
+DIA_Addon_Cavalorn_Beutel_08_01	Czyli jeszcze stoi! A dach?
+DIA_Addon_Cavalorn_Beutel_08_03	I znalazłeś?
+DIA_Addon_Cavalorn_Beutel_08_05	Spryciula z ciebie, wiesz? Człowieka na sekundę zostawić z własną chatą.
+DIA_Addon_Cavalorn_Beutel_08_07	Masz ją przy sobie? Dam ci za nią 100 sztuk złota.
+DIA_Addon_Cavalorn_Beutel_ja_08_01	Świetnie.
+DIA_Addon_Cavalorn_Beutel_jaerz_08_01	Może być. Ruda to ruda.
+DIA_Addon_Cavalorn_Beutel_no_08_01	To mi ją przynieś! Inaczej sam będę musiał leźć po nią do tej przeklętej Górniczej Doliny.
+DIA_Addon_Cavalorn_Beutel_why_08_01	Kto mógł wiedzieć, że w Khorinis ruda jest tyle warta.
+DIA_Addon_Cavalorn_Beutel_why_08_02	W Kolonii za głupią bryłkę nie dostałbyś nawet miejsca do spania. A Bloodwyn i tak chciał dziesięć.
+DIA_Addon_Cavalorn_Beutel_why_08_03	W porcie za taką samą bryłkę można dostać w łeb. Świat jest większy, a ludzie ci sami.
+DIA_Addon_Cavalorn_BragoKilled_08_00	No i po sprawie. Ech. Trzeba było zostawić mnie w spokoju. Prosiłem tylko o ciszę.
+DIA_Addon_Cavalorn_BroughtLetter_08_01	Wiedziałem, że można na ciebie liczyć. Dziękuję. Uczyłem cię w końcu.
+DIA_Addon_Cavalorn_ErzGeben_08_01	Zgoda. Masz.
+DIA_Addon_Cavalorn_ErzGeben_08_02	Prawdziwy z ciebie przyjaciel. Dziękuję.
+DIA_Addon_Cavalorn_Feinde_08_01	Było, minęło. Nie ma już Starego Obozu ani Nowego. Nie ma kto się obrażać.
+DIA_Addon_Cavalorn_Feinde_08_02	Kolonii też nie ma i każdy odpowiada za siebie.
+DIA_Addon_Cavalorn_Feinde_08_03	Większości z nas, dawnych skazańców, nikt nie ułaskawił.
+DIA_Addon_Cavalorn_Feinde_08_04	Mnie Magowie Wody załatwili ułaskawienie, więc chodzę, gdzie chcę. Za szynkę. Oficjalnie, z pieczęcią.
+DIA_Addon_Cavalorn_GotOrnaFromHagen_08_01	Widzisz? Mówiłem, że mają go paladyni.
+DIA_Addon_Cavalorn_HALLO_08_01	Do diabła. Nie wiem, gdzie się chowają. Ubijesz jednego i zaraz są następni.
+DIA_Addon_Cavalorn_HALLO_08_02	Zaraz. Ja cię znam. To ty w Górniczej Dolinie ciągle brałeś ode mnie strzały! I skradałeś się jak wóz Fiska!
+DIA_Addon_Cavalorn_HALLO_Bauern_08_01	Naprawdę? Hmm. Szkoda, że nie mogę iść z tobą, ale mam tu parę spraw.
+DIA_Addon_Cavalorn_HALLO_Bauern_08_02	Jak tam dojdziesz, sprawdź, czy moja chata jeszcze stoi, dobrze? Chciałbym kiedyś wrócić. Tam było cicho.
+DIA_Addon_Cavalorn_HALLO_Ja_08_01	O, pamiętasz mnie. No tak, razem przeszliśmy tę przeklętą Kolonię.
+DIA_Addon_Cavalorn_HALLO_Ja_08_02	Dokąd idziesz?
+DIA_Addon_Cavalorn_HALLO_Stadt_08_01	O, też do miasta.
+DIA_Addon_Cavalorn_HALLO_Stadt_08_02	Straż mogłaby ci robić kłopoty. Pełno tu bandytów i nie każdego teraz wpuszczają. A ty, bez obrazy, wyglądasz.
+DIA_Addon_Cavalorn_HALLO_Stadt_08_03	Parę dni temu przechodził tędy jeden ze starych Psioników z Górniczej Doliny. Mówił, że wchodzi do Khorinis i wychodzi, kiedy chce. Uśmiechał się przy tym do drzewa.
+DIA_Addon_Cavalorn_HALLO_Stadt_08_04	Poszedł do doliny pod tą dużą wieżą. Gdzieś koło wodospadu musi być przejście.
+DIA_Addon_Cavalorn_HALLO_Stadt_08_05	Może z nim pogadaj.
+DIA_Addon_Cavalorn_HALLO_keinZiel_08_01	Nie chcesz mówić, to nie. Lubię ludzi, którzy nie gadają.
+DIA_Addon_Cavalorn_HALLO_weissNicht_08_01	Daj spokój! Uczyłem cię łucznictwa i skradania w mojej chatce koło Starego Obozu! Dach przeciekał, stałeś w kałuży. Przypominasz sobie?
+DIA_Addon_Cavalorn_HELFEN_08_01	Możesz. Wyglądasz, jakby cię trzy tygodnie suszyli pod kamieniem, ale miecz trzymasz za właściwy koniec.
+DIA_Addon_Cavalorn_HELFEN_08_02	No cóż. Chyba muszę się zgodzić. Nie mam dużo czasu.
+DIA_Addon_Cavalorn_HELFEN_08_03	Dobra, słuchaj. Tą ścieżką w dół jest jedna z tych brudnych dziur, w których siedzą bandyci.
+DIA_Addon_Cavalorn_HELFEN_08_04	To oni ukradli mi rzeczy.
+DIA_Addon_Cavalorn_HELFEN_08_05	Powiedz, jak będziesz gotów. Pójdziemy po te szczury!
+DIA_Addon_Cavalorn_JUNGS_08_01	Cieni? Odkąd padła Bariera, Cieni już nie ma. Zostały zwykłe cienie i przynajmniej nic nie chcą.
+DIA_Addon_Cavalorn_JUNGS_08_02	Kiedy można było wyjść z Górniczej Doliny, nikt nie miał po co zostawać. Ja miałem chatę, ale dach w końcu wygrał.
+DIA_Addon_Cavalorn_JUNGS_08_03	Teraz pracuję dla Magów Wody. Należę do Wodnego Kręgu.
+DIA_Addon_Cavalorn_KdWTask_08_01	Mają wielki plan. Chodzi o taką część wyspy, której nikt jeszcze nie zbadał.
+DIA_Addon_Cavalorn_KdWTask_08_03	Więcej ci nie powiem. Porozmawiaj z Vatrasem w Khorinis.
+DIA_Addon_Cavalorn_LETSKILLBANDITS_08_01	Dobra. Tylko mnie osłaniaj, jasne? Ja mam łuk, ty masz... zapał.
+DIA_Addon_Cavalorn_LETSKILLBANDITS_08_02	A teraz będą mieli paskudną niespodziankę.
+DIA_Addon_Cavalorn_MeetingIsRunning_08_00	Witaj w Kręgu, przyjacielu. Nauczyłem go wszystkiego, co umie. No, prawie. Hałasuje sam z siebie.
+DIA_Addon_Cavalorn_Ornament_08_01	Aż tak widać? Tak, Magowie Wody kazali mi szukać zaginionych ornamentów. Wreszcie coś, co nie ucieka.
+DIA_Addon_Cavalorn_Ornament_08_03	To należysz do Wodnego Kręgu?
+DIA_Addon_Cavalorn_Ornament_08_06	To dobrze. Czyli nie muszę tego robić sam.
+DIA_Addon_Cavalorn_Ornament_08_08	Znam miejsce, w którym coś powinno być.
+DIA_Addon_Cavalorn_Ornament_08_09	Ten kamienny krąg może być jedną z budowli, które opisał Nefarius.
+DIA_Addon_Cavalorn_Ornament_08_10	Trzeba tylko znaleźć mechanizm.
+DIA_Addon_Cavalorn_Ring_08_01	Nie wolno mi o tym mówić. I tak już powiedziałem za dużo.
+DIA_Addon_Cavalorn_Ring_08_02	Mogę cię tylko wysłać do Vatrasa. On zastępuje w Khorinis pozostałych Magów Wody.
+DIA_Addon_Cavalorn_Ring_08_03	Najlepiej pogadaj z nim i powiedz, że jesteś ode mnie.
+DIA_Addon_Cavalorn_Ring_08_04	Może przyjmie cię do Kręgu. Bardzo potrzebujemy dobrych ludzi... Cichych też, ale nie bądźmy wybredni.
+DIA_Addon_Cavalorn_TEACH_08_01	Pewnie. Co chcesz wiedzieć?
+DIA_Addon_Cavalorn_Teach_BACK_08_00	Od razu lepiej. Dużo już umiesz, ale zawsze jest co poprawić. Dach też poprawiałem w kółko.
+DIA_Addon_Cavalorn_Teach_Sneak_08_00	Miękko na stopach, wtedy podejdziesz blisko i nikt cię nie usłyszy. Mówiłem ci to już w Kolonii. Tupałeś i wtedy.
+DIA_Addon_Cavalorn_Triggered_08_01	Czyli wieśniacy Lobarta mówili prawdę.
+DIA_Addon_Cavalorn_Triggered_08_02	Twierdzili, że ktoś już kręcił się przy tych kamieniach.
+DIA_Addon_Cavalorn_Triggered_08_03	I nagle nie wiadomo skąd wyszedł kamienny strażnik i na nich ruszył.
+DIA_Addon_Cavalorn_Triggered_08_04	Farmerzy wezwali straż, straż wezwała paladynów, a paladyni przyszli i rozbili potwora.
+DIA_Addon_Cavalorn_Triggered_08_05	Przeszukałem już wszystko dookoła. Jeśli był tu ornament, to mają go teraz paladyni.
+DIA_Addon_Cavalorn_Triggered_OBack_08_01	Dobrze.
+DIA_Addon_Cavalorn_Triggered_Pal_08_01	Nie mam na to czasu. Musisz iść ty. Zresztą mnie w górnym mieście pytają, czyja to szynka.
+DIA_Addon_Cavalorn_Triggered_Wohin_08_00	Idę do miasta. Spotkamy się u Vatrasa.
+DIA_Addon_Cavalorn_VatrasBrief_08_00	Przynajmniej mogę zrobić, co do mnie należy. I tak straciłem już dużo czasu.
+DIA_Addon_Cavalorn_VatrasBrief_08_02	Ech. Muszę iść do miasta, a potem...
+DIA_Addon_Cavalorn_VatrasBrief_08_03	Tylko nie wiem, jak ze wszystkim zdążyć.
+DIA_Addon_Cavalorn_VatrasBrief_08_05	Hmm. Czemu nie. Możesz zanieść do miasta list.
+DIA_Addon_Cavalorn_VatrasBrief_08_06	A ja w tym czasie pozbieram sobie sprzęt.
+DIA_Addon_Cavalorn_VatrasBrief_08_07	List ma pewnie w kieszeni jeden z tych bandytów.
+DIA_Addon_Cavalorn_VatrasBrief_08_08	Zanieś go do miasta i daj Vatrasowi, Magowi Wody. Znajdziesz go w świątyni Adanosa. Całymi dniami tam naucza. Długo. Weź coś do siedzenia.
+DIA_Addon_Cavalorn_VatrasBrief_08_09	Powiedz mu, że nie zdążyłem na czas.
+DIA_Addon_Cavalorn_VatrasBrief_08_10	A jak zapyta, gdzie jestem, to powiedz, że już idę na miejsce spotkania, dobrze?
+DIA_Addon_Cavalorn_VatrasBrief_08_11	Aha, i jeszcze jedno: kup od jakiegoś wieśniaka porządne ubranie.
+DIA_Addon_Cavalorn_VatrasBrief_08_12	Inaczej wezmą cię za bandytę. Masz tu parę monet.
+DIA_Addon_Cavalorn_WASMACHSTDU_08_01	Utknąłem. Gdyby nie ci przeklęci bandyci, już dawno by mnie tu nie było. I byłoby cicho.
+DIA_Addon_Cavalorn_WannaLearn_08_01	Pewnie. Przecież wiesz. Oj chłopie, nieźle cię przeczołgali.
+DIA_Addon_Cavalorn_WannaLearn_08_02	Nic nie pamiętasz, co? A tyle strzał na ciebie poszło.
+DIA_Addon_Cavalorn_back_08_00	Mam nadzieję, że niedługo ją zobaczę. Przykryj coś, gdyby padało.

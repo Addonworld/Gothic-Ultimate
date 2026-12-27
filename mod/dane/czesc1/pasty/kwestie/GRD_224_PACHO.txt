@@ -1,0 +1,8 @@
+# Pacho (GRD_224_PACHO)
+Info_Pacho_STOP_13_01	Hej, ty!
+Info_Pacho_STOP_13_03	Nie, jaszczur... Jasne, że ty!!! Wreszcie ktoś!
+Info_Pacho_STOP_13_04	Na twoim miejscu nie szedłbym dalej!
+Info_Pacho_STOP_13_06	Widzę, że jesteś nowy, co?
+Info_Pacho_STOP_13_07	Stary, ta droga prowadzi na ziemie orków... Dalej orkowie. Tyle. To była cała moja robota.
+Info_Pacho_STOP_13_08	Zrobią z ciebie kotlety!
+Info_Pacho_STOP_13_10	Nie ma za co! Idziesz tam, prawda? Oczywiście, że idziesz. Cii. Jaszczur mrugnął.

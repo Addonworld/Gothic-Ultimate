@@ -1,0 +1,4 @@
+# Silas (ORG_841_SILAS)
+DIA_Silas_Hehler_06_01	Świetnie! Sprzedajemy ryżówkę za parę bryłek. Ja to generalnie nie piję, ja tylko sprawdzam, czy dobra. Od rana sprawdzam.
+DIA_Silas_Hehler_06_02	Da się z tego żyć. Jak mówi stare przysłowie, które właśnie przyszło mi do głowy: ciężka ruda lekko spływa.
+DIA_Silas_Trade_06_01	Za darmo jest tylko kac.

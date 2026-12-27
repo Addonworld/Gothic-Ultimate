@@ -1,0 +1,18 @@
+# Skorpion (GRD_205_SCORPIO)
+DIA_Scorpio_Hello_13_00	Kto cię tu wpuścił?
+DIA_Scorpio_Hello_13_02	I czego tu szukasz?
+DIA_Scorpio_Hello_JustLooking_13_01	Bardzo śmieszne. Zapiszę sobie i kiedyś się zaśmieję.
+DIA_Scorpio_Hello_Mages_13_01	Pracujesz dla magów? Nie chcę mieć z nimi nic wspólnego! Jeden mi kiedyś zamroził kolację!
+DIA_Scorpio_Hello_Kraut_13_01	To zanieś je do tego domu, gdzie przy wejściu stoi dwóch strażników.
+DIA_Scorpio_Hello_Join_13_01	Ty? A do czego ty się przydasz?
+DIA_Scorpio_Hello_Join_13_03	Nas Cienie nie obchodzą! To MY tu trzymamy porządek! Oni trzymają kubki!
+DIA_Scorpio_REFUSETRAIN_13_01	Szkolę tylko Strażników. Dopóki Thorus cię nie przyjmie, szukaj sobie innego nauczyciela.
+GRD_205_Scorpio_BANISHED_Info_13_02	Ukrywam się. Mam dość tego, co robi straż. Jakby pytali, jestem kuzynem Cavalorna.
+GRD_205_Scorpio_BANISHED_Info_13_03	Ale zabrałem ze zbrojowni parę ładnych rzeczy. Jak będziesz potrzebował broni, przyjdź.
+GRD_205_Scorpio_CROSSBOW_Info_13_02	Masz dość rudy, to pokażę ci kuszę. Będzie cię to kosztować dwieście bryłek.
+GRD_205_Scorpio_CROSSBOW2_Info_13_02	To będzie kosztować trzysta bryłek.
+GRD_205_Scorpio_HeyPC_Info_13_01	Nie bój się, człowieku! Chodź tu! Tylko cicho, dach cieknie i niesie się!
+GRD_205_Scorpio_WELCOME_Info_13_01	Przejście do nas było najmądrzejszą decyzją twojego życia! Sprawdzaliśmy pozostałe.
+DIA_Scorpio_REFUSETRAIN_13_01#2	Uczę Strażników, a ty nie masz nawet hełmu. Przekonaj Thorusa, wtedy pogadamy.
+GRD_205_Scorpio_CROSSBOW_Info_13_02#2	Kusza kosztuje dwieście bryłek. Bełt, który trafi, dostajesz w cenie nauki.
+GRD_205_Scorpio_CROSSBOW2_Info_13_02#2	Trzysta bryłek. Za tyle nauczę cię nawet mrużyć właściwe oko.

@@ -1,0 +1,23 @@
+# Y'Berion (GUR_1200_YBERION)
+DIA_YBerion_Kennen_12_01	Ach! Widziałem twoją twarz we śnie! Była mniej brudna.
+DIA_YBerion_Kennen_12_03	A myślałem... Zwykle to działa. No dobrze, czego chcesz? Tylko szybko, bo mi gaśnie.
+DIA_YBerion_Wache_12_00	Co tu robisz? Kto cię wpuścił? Człowiek raz na dzień chce spokojnie zapalić! Straż!
+GUR_1200_Yberion_EARN_Info_12_02	Nie należysz do Bractwa, więc dostaniesz nagrodę. Naszym mówię, że nagrodą jest służba. Taniej wychodzi.
+GUR_1200_Yberion_EARN_Info_12_03	Weź ten amulet. Decyzja boska, od takich nie ma odwołania.
+Sit_2_PSI_Yberion_BringFocus_Info_12_02	Zgadza się. Potrzebujemy magicznego kamienia ogniskującego. Pilnie, termin mamy od Śniącego.
+Sit_2_PSI_Yberion_BringFocus_Info_12_03	Miał go przynieść Nowicjusz Nyras. Nie wrócił. Mówiłem mu, że jest wybrańcem. Mówię to każdemu, a ten uwierzył.
+Sit_2_PSI_Yberion_BringFocus_Info_12_04	Dowiedz się, co się z nim dzieje. W grafiku mam go jako obecnego.
+Sit_2_PSI_Yberion_BringFocus_OK_12_02	Masz mapę. Zaznaczyłem, gdzie jest kamień. Tylko nie skręcaj z niej skręta. Z mapy najlepszy wychodzi, ale potem słyszysz głosy.
+Sit_2_PSI_Yberion_BringFocus_WO_12_02	Z obozu w prawo i na strome zbocze. Potem przez las, aż do morza. Tam jest kamień. Tak chciał Śniący, ja bym go położył bliżej.
+Sit_2_PSI_Yberion_BringFocus_FOKUS_12_02	Ten kamień zbierze siłę ducha wszystkich braci w jedno miejsce. Dotąd zbierał ich tylko obiad.
+Sit_2_PSI_Yberion_BringFocus_FOKUS_12_03	To jeden z pięciu kamieni, których magowie użyli do stworzenia Bariery.
+Sit_2_PSI_Yberion_BringFocus_FOKUS_12_04	Jedna z moich wizji pokazała mi, do czego służy.
+Sit_2_PSI_Yberion_BringFocus_FOKUS_12_06	Zesłał mi ją sam Śniący! Z kamieniem nawiążemy z nim kontakt! Wielkie Przyzwanie, cała załoga, żadnych urlopów!
+Info_YBerion_BringFocus_RUNNING_12_02	To szukaj dalej. Śniący wskaże ci drogę. A jak nie wskaże, to patrz na mapę.
+Info_YBerion_BringFocus_Success_12_02	Świetnie! Wielka przysługa dla firmy... dla Bractwa.
+Info_YBerion_BringFocus_Success_12_03	Zanieś kamień Cor Kalomowi, to nasz szef produkcji. Będzie wiedział, co z nim zrobić. Wie wszystko, zapytaj go, to ci powie.
+Info_YBerion_BringFocus_Success_12_05	Zwykle siedzi w laboratorium na górnym poziomie. Najwyższe drzewo. Trzymaj się drabiny.
+Info_YBerion_BringFocus_Success_12_06	Pogadaj z Lesterem, przy wejściu do obozu. Zaprowadzi cię. W swoim tempie, ale zaprowadzi.
+Info_YBerion_NYRAS_12_04	Potęga Śniącego jest tak wielka, że nieprzygotowany człowiek od niej wariuje. Wpiszę mu zwolnienie.
+Info_YBerion_NYRAS_12_05	Tylko my, Guru, po latach medytacji umiemy wysłuchać jego głosu. Ja zawsze słucham na leżąco. A teraz, czy reszta może poczekać jeden skręt?
+DIA_YBerion_Wache_12_00#2	Kto cię tu wpuścił? Jestem w połowie wizji! Teraz muszę ją śnić od początku! Straż!

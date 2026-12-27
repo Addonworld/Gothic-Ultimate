@@ -1,0 +1,22 @@
+# Orry (GRD_254_ORRY)
+DIA_Orry_GuardGate_06_01	Pilnuję, żeby na plac wymiany nie wlazł nikt niepowołany. Zwłaszcza ci bandyci z Nowego Obozu. Wczoraj przyszli po towar i zabrali mi krzesło.
+DIA_Orry_GuardGate_06_02	Hej, to ciebie dziś zrzucili, co? Ładny plusk był.
+DIA_Orry_GuardGate_06_04	To uważaj na ludzi z Nowego Obozu!
+DIA_Orry_GuardGate_06_05	Ja jestem ze Starego, tak jak wszyscy, których widziałeś na placu wymiany.
+DIA_Orry_GuardGate_06_06	Rozmawiałeś już z Diego?
+DIA_Orry_GuardGate_No_06_01	To porozmawiaj! Zajmuje się wszystkimi nowymi. Stoi, czeka i układa wąsy.
+DIA_Orry_GuardGate_No_06_02	Powie ci wszystko, co żółtodziób powinien wiedzieć.
+DIA_Orry_GuardGate_Yes_06_01	Dobrze. To mniej więcej wiesz, co i jak.
+DIA_Orry_NewCamp_06_01	Przy Nowym Obozie Stary to ciche i przytulne miejsce! U nas przynajmniej wiesz, kto cię okradł, bo daje pokwitowanie.
+DIA_Orry_NewCamp_06_02	Nowy Obóz nie dostaje nic z zewnątrz. Oni po prostu kradną wszystko, czego potrzebują. I krzesła.
+DIA_Orry_OldCamp_06_01	U nas rządzą Magnaci, którzy handlują rudą. Pod nimi są Strażnicy, potem Cienie, a na samym dole kopacze.
+DIA_Orry_OldCamp_06_02	Każdy zaczyna jako kopacz. Chcesz czegoś więcej, to musisz dostać się do Cieni.
+DIA_Orry_PreExit_06_00	Postaraj się dojść do Starego Obozu w jednym kawałku!
+DIA_Orry_Shore_06_01	Robią tak z każdym nowym. Nazywają to "Chrzest Wody". Raz zrzucili czterdziestu naraz i ochrzcili Bullita.
+DIA_Orry_Shore_06_03	Jest paru takich. Ale nic ci nie zrobią, jeśli zapłacisz im za ochronę. Głównie przed nimi.
+DIA_Orry_Waffe_06_01	Rozejrzyj się przy zamkniętej kopalni, w głębi kanionu. Na pewno coś tam leży.
+DIA_Orry_Waffe_06_02	Tylko nie idź się bić z głupim kilofem. Ciężkie to i nieporęczne.
+DIA_Orry_Waffe_06_03	Kto nie umie walczyć, niech go bierze tylko w ostateczności. Tobą też rzuci.
+DIA_Orry_Woman_06_01	Cóż, Magnaci dostają wszystko, czego zechcą.
+DIA_Orry_Woman_06_03	One też trafiają tu prosto z więzienia. Gdyby Gomez ich nie ściągnął, dalej siedziałyby w jakimś lochu.
+DIA_Orry_Woman_06_04	Sam już nie wiem, co jest dla nich gorsze...

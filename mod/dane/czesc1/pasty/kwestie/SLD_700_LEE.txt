@@ -1,0 +1,52 @@
+# Lee (SLD_700_LEE)
+Sld_700_Lee_ARMOR_Info_08_02	Najpierw na nią zapracuj. I przygotuj rudę. Dwa kroki w tył, dziękuję.
+Sld_700_Lee_BECOMESLDNOW_Info_08_02	Mądra decyzja. Nie pożałujesz. Tu się żałuje dopiero rano.
+Sld_700_Lee_BECOMESLDNOW_Info_08_03	Powiedz mi jedno: dlaczego my, a nie Bractwo albo Stary Obóz?
+Sld_700_Lee_BECOMESLDNOW_NOOTHER_08_02	Prawdziwą wartość ma tu tylko chęć wolności. Reszta to ruda i kac. Witaj, NAJEMNIKU!
+Sld_700_Lee_BECOMESLDNOW_FREEDOM_08_02	I z nami ją odzyskasz. Mam plan. Od dziesięciu lat. Witaj, NAJEMNIKU!
+Sld_700_Lee_BECOMESLDNOW_JUSTBECAUSE_08_02	Byle się tak nie złożyło, że kiedyś zmienisz zdanie. Witaj, NAJEMNIKU. Szczery przynajmniej.
+Sld_700_Lee_CHANGESIDE_Info_08_02	Nasz obóz dużo ci zawdzięcza. Przyda mi się ktoś, kto jest trzeźwy przed południem.
+Sld_700_Lee_CHANGESIDE_Info_08_03	Krótko: witaj w Nowym Obozie, Najemniku!
+Sld_700_Lee_CHANGESIDE_Info_08_04	Weź tę zbroję. Dobrze, że stoisz po naszej stronie. Możesz stać kawałek dalej.
+Sld_700_Lee_DAMNPAST_Info_08_01	Kiedyś żyłem inaczej.
+Sld_700_Lee_DAMNPAST_Info_08_02	Byłem jednym z najlepszych generałów królestwa. Dowodziłem armią. Teraz dowodzę tym, co widzisz.
+Sld_700_Lee_DAMNPAST_Info_08_03	Całe życie broniłem kraju przed wrogiem. Od frontu. O plecach nie pomyślałem.
+Sld_700_Lee_DAMNPAST_Info_08_04	Szlachta mnie nie lubiła, bo król słuchał moich rad. Łotry wiedziały, że psuję im plany.
+Sld_700_Lee_DAMNPAST_Info_08_05	Byłem zbyt pewny siebie i nie zauważyłem pułapki. Posłużyli się królową.
+Sld_700_Lee_DAMNPAST_Info_08_06	Oskarżyli mnie, że ją zabiłem. Rhobar nie miał wyboru. Tak mówią.
+Sld_700_Lee_DAMNPAST_Info_08_07	Od stryczka uratowały mnie lata służby. Tak tu trafiłem. Dwa zdania o tym mówię, a powiedziałem już za dużo.
+Sld_700_Lee_DAMNPAST_Info_08_08	Ale kiedyś stąd wyjdę i przyjdzie czas na rachunki...
+Sld_700_Lee_DAMNPAST_Info_08_09	Zemsta może poczekać. Ostrzenie miecza nie.
+DIA_Lee_Define_08_01	Prosta służba: pilnuje rudy i broni magów. Najczęściej przed nimi samymi.
+DIA_Lee_Define_08_02	Czasem magowie mają zadanie specjalne. Poznasz po dymie.
+DIA_Lee_FMTaken_08_01	Tym razem przesadzili. Pożałują. Spokojnie, po kolei i z planem.
+Info_CorAngar_TELEPORT_08_01	Jeszcze jedno.
+Info_CorAngar_TELEPORT_08_03	Weź tę runę. Za to, co zrobiłeś. Nie jestem dobry w przemowach.
+DIA_Lee_Greet_08_01	Zgadza się, chłopcze. Połowa to pijacy, a druga połowa to pijacy z mieczami. Widziałem gorsze armie.
+DIA_Lee_Mitmachen_08_01	Upadłeś na głowę? Nie biorę każdego włóczęgi, który przyjdzie i powie, że chce. Tak brałem kiedyś. Rozejrzyj się.
+DIA_Lee_Mitmachen_08_02	Pobądź trochę w obozie. Będę patrzył, co robisz. Z odległości. Obaj z odległości.
+Sld_700_Lee_BECOMESLD_Info_08_01	To, co zrobiłeś w Starej Kopalni, dużo o tobie mówi. Reszta mówi za ciebie, sama się wyrywa.
+Sld_700_Lee_BECOMESLD_Info_08_02	Mogę cię przyjąć do Najemników.
+Sld_700_Lee_BECOMESLD_Info_08_03	Ale jeszcze nie jesteś gotów. Nabierz doświadczenia. Cierpliwość to też broń.
+Sld_700_Lee_BECOMESLD_Info_08_04	Dam ci szansę. Co ty na to?
+DIA_Lee_NowReady_08_01	Dalej za mało umiesz. Ćwicz. Nie obrażam się na czas, ty też nie musisz.
+Sld_700_Lee_Teach_08_01	Mogę cię nauczyć siły i zręczności. Bez krzyku i bez bicia. Od tego masz Gorna.
+Sld_700_Lee_ZWEIHAND1_Info_08_02	W porządku. Najpierw podstawy.
+Sld_700_Lee_ZWEIHAND1_Info_08_03	Miecz przed siebie. Jest ciężki, więc zamach musi być większy. Dwa kroki ode mnie. Trzy.
+Sld_700_Lee_ZWEIHAND1_Info_08_04	Ręka w górę i pewnie w dół. Zwykle wystarcza. Drugi raz to już próżność.
+Sld_700_Lee_ZWEIHAND1_Info_08_05	Nie walcz z ciężarem. Niech sam wyniesie miecz do góry.
+Sld_700_Lee_ZWEIHAND1_Info_08_06	Dwuręczny najlepszy jest z boku. Trzymasz wroga na odległość. Cenię odległość.
+Sld_700_Lee_ZWEIHAND1_Info_08_07	Na początek tyle. Trenuj. Codziennie, nie wtedy, kiedy ktoś patrzy.
+Sld_700_Lee_ZWEIHAND2_Info_08_02	Naucz się płynnie przenosić ciężar. Miecz pionowo, obie dłonie mocno na rękojeści i trochę w bok.
+Sld_700_Lee_ZWEIHAND2_Info_08_03	Szybko z góry, ostrze idzie nad ramię i stamtąd tniesz w prawo.
+Sld_700_Lee_ZWEIHAND2_Info_08_04	Przeciwnik nie podejdzie bliżej. O to chodzi. W walce i w ogóle.
+Sld_700_Lee_ZWEIHAND2_Info_08_05	Albo z lewej do przodu, żeby odrzucić go w tył.
+Sld_700_Lee_ZWEIHAND2_Info_08_06	Obrót, żeby następny cios miał siłę. Przy odrobinie szczęścia ostatni.
+Sld_700_Lee_ZWEIHAND2_Info_08_07	Jeśli nie, resztą rozpędu znowu miecz do góry.
+Sld_700_Lee_ZWEIHAND2_Info_08_08	Po ataku zasłona. I szukasz luki. Każdy ją gdzieś ma, moja się nazywa król.
+Sld_700_Lee_ZWEIHAND2_Info_08_09	Sekret jest prosty: nie stój w miejscu i nie marnuj rozpędu. Resztę zrobi cierpliwość.
+Sld_700_Lee_ARMOR_Info_08_02#2	Zasłuż na nią i odłóż rudę. Z daleka też widzę, że jeszcze nie.
+Sld_700_Lee_BECOMESLD_Info_08_03#2	Jeszcze nie teraz. Wróć mocniejszy. Ja czekam na króla od lat, na ciebie też poczekam.
+DIA_Lee_NowReady_08_01#2	Za wcześnie. Trenuj, a potem pokaż. Najlepiej na kimś, nie na mnie.
+Sld_700_Lee_Teach_08_01#2	Siła i zręczność, tego mogę cię nauczyć. Spokojnie i bez świadków.
+Sld_700_Lee_ZWEIHAND1_Info_08_07#2	Dość na dziś. Ćwicz dalej. Miecz wie, kiedy go zaniedbujesz.

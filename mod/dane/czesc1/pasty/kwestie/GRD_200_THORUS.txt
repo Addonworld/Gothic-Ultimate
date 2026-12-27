@@ -1,0 +1,93 @@
+# Thorus (GRD_200_THORUS)
+GRD_200_Thorus_AUFNAHME_Info_09_02	Dobrze. Wniosek przyjęty ustnie, bo pisarza pobili. Każdemu rekrutowi mówię to samo i tylko raz, więc bez pytań i bez zasłaniania bramy.
+GRD_200_Thorus_AUFNAHME_Info_09_03	Dotąd żyłeś na własny rachunek. Od dziś rachunki prowadzę ja. Strażnicy pilnują Magnatów, rudy, obozu i kopalni. W tej kolejności, bo tak jest w papierach.
+GRD_200_Thorus_AUFNAHME_Info_09_04	Rudę kopią Kopacze, ale to my pilnujemy, żeby pełzacze nie zjadły Kopaczy. Kopacz zjedzony nie płaci za ochronę. Magnaci gadają z królem, a my stoimy obok i wyglądamy.
+GRD_200_Thorus_AUFNAHME_Info_09_05	Dniem i nocą pilnujemy korytarzy kopalni. Dniem i nocą pilnujemy bram. Brama to jest serce obozu, chłopcze. Zapamiętaj.
+GRD_200_Thorus_AUFNAHME_Info_09_06	Na początku byliśmy bandą, która nie wiedziała, z której strony jest miecz. Teraz wiemy. Większość z nas. Na tę opinię pracowaliśmy latami i mam na to listę obecności.
+GRD_200_Thorus_AUFNAHME_Info_09_07	Wymagam jednego: lojalności. No i odliczonej rudy. Ale najpierw lojalności, bo ramię w ramię obronimy, co nasze...
+GRD_200_Thorus_AUFNAHME_Info_09_08	...i przetrwamy.
+GRD_200_Thorus_AUFNAHME_Info_09_09	Reszty dowiesz się w trakcie. Pomagasz każdemu z naszych, choćby zadanie było trudne, groźne albo wymyślone przez Bullita.
+GRD_200_Thorus_AUFNAHME_Info_09_10	Idź do Stone'a po zbroję i miecz. Nie płacisz. Tak, mnie też to boli.
+GRD_200_Thorus_AUFNAHME_Info_09_11	Stone jest w kuźni, w Wewnętrznym Pierścieniu. Idź za hałasem.
+GRD_200_Thorus_GARDIST_Info_09_02	Chciałem. W kopalni pokazałeś odwagę, siłę i głowę na karku. Zameldowałem Gomezowi, że wysłanie cię tam to był mój pomysł.
+GRD_200_Thorus_GARDIST_Info_09_03	Widziałbym cię w straży. Przydałby mi się ktoś, kto umie doliczyć do dwudziestu bez zdejmowania butów.
+GRD_200_Thorus_GARDIST_Info_09_04	Tylko najpierw poćwicz. Do straży biorę najlepszych. To znaczy, od teraz zaczynam.
+GRD_200_Thorus_GARDIST_Info_09_05	Taka okazja trafia się raz i nie pobieram za nią opłaty. No, co ty na to?
+GRD_200_Thorus_NOCHWAS_Info_09_01	A, i jeszcze jedno, punkt ostatni...
+GRD_200_Thorus_NOCHWAS_Info_09_02	Witamy w Straży. Proszę nie płakać na zbroję, rdzewieje.
+GRD_200_Thorus_Teach_09_01	Mogę. Siła i zręczność, według cennika. Odliczone poproszę.
+GRD_200_Thorus_WANNABEMAGE_Info_09_02	Magia? To do Corristo, on uczył Miltena. Widziałeś Miltena, więc wiesz, że wymagania nie są wysokie. Ja przeszkód nie zgłaszam.
+GRD_200_Thorus_ZWEIHAND1_Info_09_02	Dobrze. Zaczynamy od podstaw. Punkt pierwszy: trzymamy za ten koniec, który nie jest ostry. Bullitowi mówiłem to dwa razy.
+GRD_200_Thorus_ZWEIHAND1_Info_09_03	Miecz przed siebie. Jest ciężki, więc zamach robisz szeroki. Najpierw sprawdź, czy za tobą nikt nie stoi z listą.
+GRD_200_Thorus_ZWEIHAND1_Info_09_04	Ramię w górę i zdecydowanie w dół. Zwykle wystarcza, żeby petent usiadł.
+GRD_200_Thorus_ZWEIHAND1_Info_09_05	Miecz sam cię ciągnie, więc go nie hamuj, tylko prowadź z powrotem do góry. Oszczędność siły. Oszczędność to podstawa.
+GRD_200_Thorus_ZWEIHAND1_Info_09_06	Dwuręczny najlepszy jest z boku. Trzymasz przeciwnika na odległość, jak kolejkę do okienka.
+GRD_200_Thorus_ZWEIHAND1_Info_09_07	Na początek tyle. Idź poćwicz. Byle nie przed bramą, bo zasłaniasz.
+GRD_200_Thorus_ZWEIHAND2_Info_09_02	Teraz trudniej. Ciężar ciała ma płynąć. Miecz pionowo, obie dłonie mocno na rękojeści i lekko w bok. Jakbyś przekładał bardzo ciężką teczkę.
+GRD_200_Thorus_ZWEIHAND2_Info_09_03	Szybko z góry, ostrze idzie nad ramię i od razu tniesz w prawo. Jeden ruch, dwa skutki. Tak lubię.
+GRD_200_Thorus_ZWEIHAND2_Info_09_04	Przeciwnik nie podejdzie bliżej. A jak nie podejdzie, to nie złoży skargi.
+GRD_200_Thorus_ZWEIHAND2_Info_09_05	Albo z lewej do przodu, żeby go odrzucić. Wniosek odrzucony, mówimy wtedy. Tak się u nas żartuje.
+GRD_200_Thorus_ZWEIHAND2_Info_09_06	Obrót, żeby następny cios miał wagę. Przy odrobinie szczęścia sprawa zamknięta.
+GRD_200_Thorus_ZWEIHAND2_Info_09_07	A jeśli się odwoła, to resztą rozpędu znowu miecz do góry.
+GRD_200_Thorus_ZWEIHAND2_Info_09_08	Po ataku zasłona i szukasz luki w obronie. Każdy ma lukę. U mnie jest to liczenie, ale tego nie słyszałeś.
+GRD_200_Thorus_ZWEIHAND2_Info_09_09	Cała tajemnica: ciągle zmieniaj pozycję i niech miecz pracuje za ciebie. Tak samo prowadzę straż.
+Info_Thorus_BribeGuard_09_01	Za odpowiednią sumę... Ciszej, bo Bullit też będzie chciał procent.
+Info_Thorus_BribeGuard_09_02	Widzisz, rudę trzeba przeliczyć. To trwa. Ja liczę, chłopcy liczą, nikt nie patrzy na drzwi. Ktoś mógłby wtedy przejść. Czysto teoretycznie.
+Info_Thorus_BribeGuard_09_03	Przy tysiącu bryłek zajęci jesteśmy porządnie. Ostatnio trzy dni. Czterdziestu ludzi. W połowie ktoś kichnął i od nowa.
+Info_Thorus_BribeGuard_09_04	A gdybyś był człowiekiem Gomeza, wchodziłbyś za darmo. Za darmo! Do dziś nie wiem, kto to podpisał.
+Info_Thorus_DiegoSentMe_09_01	Diego tak mówi? Jak cię tak lubi, to czemu SAM się tobą nie zajmie? Bo stoi. Wiem, że stoi. Ja też stoję, ale służbowo.
+Info_Thorus_DiegoSentMe_09_02	Słuchaj, procedura jest taka. Diego robi ci próbę. ON mówi, że się nadajesz. Wtedy ja otwieram i idziesz do Gomeza.
+Info_Thorus_DiegoSentMe_09_03	Co dalej, to już twoja sprawa i nie moja odpowiedzialność. Jasne? Na wszelki wypadek pokiwaj głową.
+Info_EnterCastle_09_01	Wchodzą tylko ludzie Gomeza. Bez wniosku nie ma rozmowy, a bez tysiąca nie ma wniosku.
+Info_Thorus_Give1000Ore_09_01	Wierzę na słowo, przeliczymy później. Wchodź. I nie zrób tam niczego głupiego, bo z tego pisze się raport, a ja nienawidzę raportów.
+Info_Thorus_Give1000Ore_09_02	Mnie chcesz oszukać? Nie umiem... to znaczy, umiem liczyć, i to nie jest tysiąc! Widać z daleka, że za cicho dzwoni!
+Info_Thorus_KdWSiegel_09_01	Amulet kuriera, zgadza się. Straż cię przepuści. Kurierzy nie płacą. Kolejna rzecz, której nikt ze mną nie ustalił.
+Info_Thorus_KdWSiegel_09_02	Z magami nie chcę mieć nic wspólnego. Żadnych listów, żadnych gońców, żadnego dymu. Zejdź mi z widoku na bramę.
+Info_Thorus_KdWSiegel_09_03	No jaaasne. Kurier bez amuletu. Zgubiłeś? Ukradli? Pies zjadł? Mam na to osobną szufladę.
+Info_Thorus_Krautbote_09_01	Pokaż. Procent od ziela pobieram w naturze. Żartuję. Pokaż.
+Info_Thorus_Krautbote_09_02	Hmmmmm... No tak. Ładnie pachnie. Urzędowo ładnie.
+Info_Thorus_Krautbote_09_03	W porządku, wchodź. Prosto do siedziby Magnatów i gadaj z Bartholo. Po drodze nie częstuj, bo nic nie dojdzie. Już tak bywało.
+Info_Thorus_Krautbote_09_04	Coś mało tego ziela jak na dostawę. Mam nadzieję, że go nikomu nie opchnąłeś. Wróć z całością. Tyle akurat umiem ocenić, bo na oko.
+Info_Thorus_LetterForMages_09_01	I ja mam cię tak po prostu wpuścić, żebyś oddał list i zgarnął nagrodę? Bez opłaty? Bez niczego?
+Info_Thorus_LetterForMages_09_03	Dobra, pokaż ten list. Obejrzę, ostempluję... no, obejrzę.
+Info_Thorus_LetterForMages_09_05	W porządku. Nie było listu, nie było rozmowy, nie było kłopotu. Najlepszy dzień w tym tygodniu.
+Info_Thorus_MordragFailed_09_00	Ty ofiaro! Mówiłem: MORDA W KUBEŁ! To był cały regulamin! Jeden punkt!
+Info_Thorus_MordragFailed_09_01	Spartaczyłeś. Zapomnij o wszystkim, co mówiłem, i niczego już nie naprawiaj. Teraz ja będę to miesiącami tłumaczył na schodach.
+Info_Thorus_MordragKo_Where_09_01	Przy południowej bramie, po drugiej stronie zamku, tuż za wejściem. Bliżej środka nie podchodzi, bo wie, że ja też mam nerwy.
+Info_Thorus_MordragKo_MordragDead_09_01	Pokonałeś go? Sam? I nikt nie widział? No, no. Nieźle, chłopcze. Ja oczywiście o niczym nie wiem.
+Info_Thorus_MordragKo_MordragGone_09_01	Wolałbym, żebyś go zabił. Trup nie wraca z reklamacją.
+Info_Thorus_MordragKo_Offer_09_01	Co teraz powiem, zostaje między nami. Bez protokołu. Protokolanta i tak pobił Bullit. Rozumiemy się?
+Info_Thorus_MordragKo_Offer_09_03	Jest taki jeden z Nowego Obozu, Mordrag. Wziął sobie parę rzeczy, które należą do Magnatów. Bez pokwitowania.
+Info_Thorus_MordragKo_Offer_09_04	U nich każdy kradnie, niech będzie. Ale ten przychodzi do NASZEGO obozu i sprzedaje NASZE rzeczy NASZYM chłopcom! A oni kupują! Taniej niż u nas!
+Info_Thorus_MordragKo_Offer_09_05	I ani bryłki opłaty targowej. A cwaniak wie, że ja go nie mogę ruszyć.
+Info_Thorus_MordragKo_Offer_09_07	Bo jest pod opieką magów.
+Info_Thorus_MordragKo_KillHim_09_01	Chcę, żeby się tu więcej nie pokazał. Jak to załatwisz, nie wpisuj nigdzie. Szukałem kogoś, kto ruszy go przypadkiem, a ty wyglądasz na chodzący przypadek.
+Info_Thorus_MordragKo_MagesProtect_09_01	Nosi im listy. Nasi magowie piszą do tamtych z Nowego Obozu, tamci odpisują i tak się kłócą na odległość. Za to też nikt nie płaci.
+Info_Thorus_MordragKo_MagesProtect_09_02	Podejrzewam, że będą wściekli, jak się kurierowi coś stanie. A wściekły mag to nie skarga, to pożar.
+Info_Thorus_MordragKo_MagesProtect_09_04	Tobie nic, jesteś nowy, z nowych nikt się nie rozlicza. Ale ja odpowiadam za swoich ludzi. Dlatego język za zębami.
+Info_Thorus_MordragKo_MageProblem_09_01	Tak. I nie da się ich załatwić opłatą. Parę lat temu jeden z Cieni chciał we śnie zadźgać najwyższego Maga Ognia.
+Info_Thorus_MordragKo_MageProblem_09_02	Znaleźliśmy go potem w Zewnętrznym Pierścieniu. Ściślej: w CAŁYM Zewnętrznym Pierścieniu. Zbieraliśmy tydzień i do dziś nie jestem pewien rachunku.
+Info_Thorus_PERM2_09_01	Z Nowym Obozem spokój, kradną, ale wiadomo kiedy. Bardziej martwią mnie ci łysi z bagna. Uśmiechają się. Człowiek, który nic nie wiezie, a się uśmiecha, coś wiezie.
+Info_Thorus_ReadyForGomez_09_01	O tym decyduję JA. Diego może najwyżej wnioskować.
+Info_Thorus_ReadyForGomez_09_03	Hmmm... Czekaj. Sprawdzam. Bramy pilnuję, rudę mam, świadków brak...
+Info_Thorus_ReadyForGomez_09_04	Muszę przyznać, że nieźle ci poszło. Straty w ludziach w normie.
+Info_Thorus_ReadyForGomez_09_05	Niech będzie! Możesz stanąć przed Gomezem, to on przybija pieczęć. I nie patrz mu na to oko, co mruga.
+Info_Thorus_ReadyForGomez_09_06	Dalej radzisz sobie sam, chłopcze. Ja tu mam bramę.
+Info_Thorus_SttGeschafft_09_01	Gratuluję, chłopcze. Trzymaj się blisko Diego. On zawsze stoi tam, gdzie nic nie spada.
+Info_Thorus_SttGeschafft_09_02	A do Gomeza i Kruka chodź tylko z czymś NAPRAWDĘ ważnym. Kruk poprawia ludziom gramatykę, a potem się wraca z płaczem.
+Info_Thorus_TryMe_09_01	To nie takie proste, chłopcze. Nowy musi mieć opiekuna. Taki przepis. Sam go wymyśliłem, więc jest dobry.
+Info_Thorus_TryMe_09_02	Opiekunem jest ktoś z ludzi Gomeza i on robi ci próbę. Nie ja. Ja mam bramę.
+Info_Thorus_TryMe_09_03	A jak coś zmalujesz, to on za to płaci. Dlatego chętnych na opiekunów mam dokładnie jednego i ma na imię Diego.
+Info_Thorus_TryMeAgain_09_01	Nie. Robota Strażników cię przerasta, chłopcze. Trzeba stać, patrzeć i pobierać. Latami się tego uczą.
+Info_Thorus_TryMeAgain_09_02	Słuchaj swojego opiekuna i nie zasłaniaj.
+Info_Thorus_TryMeICanDoIt_09_01	Tak ci się spieszy do wpadki? Hmm. Jest jedna sprawa. Może ją ruszyć tylko ktoś, kto nie jest na liście płac Gomeza.
+Info_Thorus_TryMeICanDoIt_09_02	Tylko uprzedzam: jak to schrzanisz, będziesz miał kłopoty. I ja też, a wtedy ty będziesz miał podwójne.
+Info_WorkForGomez_09_01	Tak? A po co Gomezowi ktoś taki jak ty? Podaj trzy powody. Dwa wystarczą, trzech nikt tu nie policzy.
+GRD_200_Thorus_Teach_09_01#2	Szkolę. Siła, zręczność, płatne z góry. Reszty nie wydaję, bo nie lubię odejmować.
+GRD_200_Thorus_ZWEIHAND1_Info_09_07#2	Wystarczy na dziś. Ćwicz tam, w kącie. Kąt jest za darmo, na razie.
+Info_Thorus_Give1000Ore_09_01#2	Dobra, wierzę, że tam jest tysiąc. Wygląda na tysiąc. Właź i niczego nie dotykaj, bo wszystko jest policzone. Przez kogoś innego.
+Info_Thorus_Give1000Ore_09_02#2	To ma być tysiąc?! Podniosłem i za lekkie! Tysiąc to ja mam w ręce, nie w głowie!
+Info_Thorus_KdWSiegel_09_01#2	Amulet jest, więc droga wolna. Szkoda. Gdyby go nie było, byłoby tysiąc.
+Info_Thorus_KdWSiegel_09_02#2	Magowie to nie moja brama. Oni do mnie nie schodzą, ja do nich nie wchodzę, i tak ma zostać. Odejdź.
+Info_Thorus_KdWSiegel_09_03#2	Kurier? A amulet gdzie? W praniu? Tak mówił ostatni i był Szkodnikiem.
+Info_Thorus_LetterForMages_09_01#2	Mam cię wpuścić za darmo, a nagrodę weźmiesz ty? Ktoś tu źle liczy i pierwszy raz to nie jestem ja.

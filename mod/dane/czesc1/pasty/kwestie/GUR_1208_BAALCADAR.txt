@@ -1,0 +1,29 @@
+# Baal Cadar (GUR_1208_BAALCADAR)
+DIA_BaalCadar_NoTalk_Imp_02_01	(Wzdycha.)
+DIA_BaalCadar_NoTalk_Sleeper_02_01	(Wzdycha głębiej.)
+DIA_BaalCadar_SleepSpell_02_00	Co ty wyprawiasz? Próbuję medytować z uczniami! Prawie już mnie nie było!
+DIA_BaalCadar_SleepSpell_02_01	Kto cię nauczył używać magii Śniącego?
+DIA_BaalCadar_SleepSpell_02_03	Wygląda mi na to, że jesteś pojętny. Będę twoim mistrzem. Tamten i tak śpi.
+Gur_1208_BaalCadar_FIRSTTEST_Info_02_02	Wielu zna język run, ale mało kto rozumie, skąd bierze się ich magia.
+Gur_1208_BaalCadar_FIRSTTEST_Info_02_03	Spróbuję ci to wyjaśnić.
+Gur_1208_BaalCadar_KREIS1_Info_02_02	Słuchaj uważnie:
+Gur_1208_BaalCadar_KREIS1_Info_02_03	Dawno temu Śniący zesłał ludziom proroczą wizję.
+Gur_1208_BaalCadar_KREIS1_Info_02_04	Ale wielu nie chciało widzieć jego potęgi. Nie chciało wierzyć. Zaślepiała ich chciwość rudy.
+Gur_1208_BaalCadar_KREIS1_Info_02_05	Tylko Y'Berion i garstka towarzyszy usłuchali jego głosu. Tak powstało Bractwo. Rano pamiętali niemal wszystko.
+Gur_1208_BaalCadar_KREIS1_Info_02_06	Kiedy weszli na ścieżkę zbawienia, powstał Pierwszy Krąg. Magię run rozumie każdy, kto idzie śladem Śniącego.
+Gur_1208_BaalCadar_KREIS2_Info_02_02	Zatem słuchaj uważnie:
+Gur_1208_BaalCadar_KREIS2_Info_02_03	Śniący wskazał Y'Berionowi i uczniom miejsce, gdzie mają zamieszkać. Bagno. O nic nie pytali. To jest wiara.
+Gur_1208_BaalCadar_KREIS2_Info_02_04	Wybrani pracowali dzień i noc, nie zważając na niebezpieczeństwa i zmęczenie. Przychodzili wciąż nowi, gotowi słuchać Śniącego.
+Gur_1208_BaalCadar_KREIS2_Info_02_05	Razem próbowali połączyć się z nim w modlitwie.
+Gur_1208_BaalCadar_KREIS2_Info_02_06	I tak narodził się Drugi Krąg.
+Gur_1208_BaalCadar_KREIS3_Info_02_02	Zapamiętaj:
+Gur_1208_BaalCadar_KREIS3_Info_02_03	Wizje były coraz wyraźniejsze, ale Bractwo było za słabe, żeby nawiązać kontakt.
+Gur_1208_BaalCadar_KREIS3_Info_02_04	Rozwiązanie znalazł jeden z Guru, alchemik. Napój z wydzieliny pełzaczy. Bracia wypili go przed modlitwą i pierwszy raz połączyli siły ducha. Smaku ci nie opiszę.
+Gur_1208_BaalCadar_KREIS3_Info_02_05	W tym czasie Nowicjusze ruszyli do innych obozów, żeby głosić słowa Śniącego i wyprowadzać niewiernych z błędu.
+Gur_1208_BaalCadar_KREIS3_Info_02_06	Tak zamknął się Trzeci Krąg.
+Gur_1208_BaalCadar_KREIS4_Info_02_02	Od założenia obozu minęło dużo czasu. Wiele się tu zmieniło. Bagno zostało.
+Gur_1208_BaalCadar_KREIS4_Info_02_03	Nasza wiara umocniła się i rozeszła szeroko.
+Gur_1208_BaalCadar_KREIS4_Info_02_04	I nie zapomnieliśmy o celu. Nie przestaliśmy próbować przyzwać Śniącego do tego świata.
+Gur_1208_BaalCadar_KREIS4_Info_02_05	Czwarty Krąg oznacza, że nasza wiara jest trwała i niezmienna.
+Gur_1208_BaalCadar_KREIS4_Info_02_06	Wiesz już o magii wszystko, co powinien wiedzieć członek Bractwa. Byłeś pojętnym uczniem. Nie zasnąłeś ani razu.
+Gur_1208_BaalCadar_Teach_Info_02_02	Kluczem jest siła twojego ducha.

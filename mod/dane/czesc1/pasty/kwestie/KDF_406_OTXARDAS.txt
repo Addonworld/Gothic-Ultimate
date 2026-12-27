@@ -1,0 +1,11 @@
+# Xardas (KDF_406_OTXARDAS)
+Info_Xardas_OT_14_01	Nie mamy czasu, więc słuchaj. Wyjątkowo będzie krótko.
+Info_Xardas_OT_14_03	Śniący jest blisko. Zużyłem całą moc, żeby się tu dostać. I nie, nie było schodów.
+Info_Xardas_OT_14_04	Przetłumaczyłem stare przepowiednie orków. Wiem już, o co chodzi z pięcioma sercami. Moja teoria była bezbłędna.
+Info_Xardas_OT_14_05	Serca pięciu kapłanów, których pokonałeś, leżą w pięciu kapliczkach.
+Info_Xardas_OT_14_06	Kapliczki da się otworzyć, ale zniszczyć je mogą tylko sztylety tych kapłanów.
+Info_Xardas_OT_14_07	Przebij serca pięcioma sztyletami. Pięć serc, pięć sztyletów. Tylko tak wygnasz Śniącego z tego świata.
+Info_Xardas_OT_14_09	Spiesz się. Demon zaraz się obudzi. Szalony Cor Kalom i jego ludzie już tu są.
+Info_Xardas_OT_14_10	Zebrali się w krypcie Śniącego.
+Info_Xardas_OT_14_12	Śniący rośnie w siłę z każdą minutą, nie mogę...
+Info_Xardas_OT_14_14	Ja... muszę... Schody... znowu schody...

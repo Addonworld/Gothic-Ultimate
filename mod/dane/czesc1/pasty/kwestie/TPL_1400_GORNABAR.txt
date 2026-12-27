@@ -1,0 +1,7 @@
+# Gor Na Bar (TPL_1400_GORNABAR)
+Tpl_1400_GorNaBar_Exit_Info_09_02	Niech Śniący zawsze będzie z tobą!
+Tpl_1400_GorNaBar_INFO_Info_09_02	Te bestie muszą mieć tu gdzieś gniazdo. Gdyby je znaleźć, wytępilibyśmy wszystkie za jednym zamachem! I nareszcie bym się wykąpał.
+Tpl_1400_GorNaBar_SUGGEST_Info_09_04	Gniazdo pełzaczy! Nareszcie! Mój miecz jest do twojej dyspozycji. Ja przy nim.
+Tpl_1400_GorNaBar_VICTORY_Info_09_02	Pokazałeś odwagę i siłę ducha. Potrzebujemy takich ludzi jak ty! Mamy głównie takich, co siedzą.
+Tpl_1400_GorNaBar_Exit_Info_09_02#2	Śniący z tobą, bracie! I tuż za tobą!
+Tpl_1400_GorNaBar_INFO_Info_09_02#2	Gdzieś tu jest gniazdo tych bestii! Znajdziemy je, wytłuczemy wszystko i pójdę wreszcie prać zbroję!

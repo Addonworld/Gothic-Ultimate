@@ -1,0 +1,50 @@
+INFO_BAU_4_WICHTIGEPERSONEN_04_01	Na papierze szefem jest Ryżowy Książę. Papieru nikt nie widział, ale pałki jego ludzi widzieli wszyscy.
+INFO_BAU_4_WICHTIGEPERSONEN_04_01#2	Rządzi Książę. My go szanujemy ze strachu, on nas z przyzwyczajenia.
+INFO_BAU_4_WICHTIGEPERSONEN_04_02	Ja tu jestem z wyboru. W obozie Szkodniki biły mnie co tydzień, a na polu bije mnie tylko słońce.
+INFO_BAU_4_WICHTIGEPERSONEN_04_02#2	Mnie tam pasuje. Ryż nie wyzywa, nie kradnie i nie oddaje.
+INFO_BAU_4_DASLAGER_04_01	Uważaj, chłopcze! W Obozie co drugi to morderca, a ten pierwszy mu pożycza nóż.
+INFO_BAU_4_DASLAGER_04_01#2	Trzymaj się za kieszeń, chłopcze. I za drugą też. I najlepiej nie miej kieszeni.
+INFO_BAU_4_DIELAGE_04_01	Roboty po pas, dosłownie. Tylu ludzi chce jeść, a żaden nie chce się schylić.
+INFO_BAU_4_DIELAGE_04_01#2	Ryż, ryż, ryż. Jak zamknę oczy, to widzę ryż. Jak otworzę, to też.
+INFO_BAU_4_WASSER_04_01	Dzięki, chłopcze. Zapamiętam. Imienia nie, ale butelkę tak.
+INFO_BAU_4_WASSER_04_01#2	Pięknie, chłopcze. Od razu mi się lepiej schyla.
+INFO_BAU_4_WASSER_NOWATER_04_00	Pusta, chłopcze. Dobre chęci się nie piją. Trudno, popytam dalej.
+INFO_BAU_4_WASSER_NOWATER_04_00#2	No i nic nie zostało. Tak to jest być czwartym w kolejce.
+INFO_VLK_4_EINERVONEUCHWERDEN_04_01	Uważaj na siebie, chłopcze. My już nie zdążyliśmy.
+INFO_VLK_4_EINERVONEUCHWERDEN_04_01#2	Dobrze ci radzę, chłopcze, trzymaj głowę nisko. Wyżej latają pałki.
+INFO_VLK_4_EINERVONEUCHWERDEN_04_04	Strażnikiem albo Cieniem, tak? To nie takie hop, kolego. Przejdziesz kilka prób, zanim Thorus wpuści cię do Gomeza. On najpierw musi je policzyć.
+INFO_VLK_4_EINERVONEUCHWERDEN_04_04#2	Chcesz być Cieniem albo Strażnikiem? Będą cię sprawdzać, kolego. A na końcu stoi Thorus i sprawdza, czy sprawdzili.
+INFO_VLK_4_EINERVONEUCHWERDEN_04_02	Musisz też przekonać ważnych ludzi w obozie. Dopóki nie jesteś nasz, traktują cię jak mebel. Na mebel się chociaż siada.
+INFO_VLK_4_EINERVONEUCHWERDEN_04_02#2	Najpierw niech cię polubią tutejsi. Bezobozowego nikt nie słucha, choćby krzyczał, że się pali.
+INFO_VLK_4_EINERVONEUCHWERDEN_04_03	Ja bym pogadał z Cieniami. Któryś ci pomoże, jeśli coś z tego będzie miał. Za darmo to tu tylko Bariera świeci.
+INFO_VLK_4_EINERVONEUCHWERDEN_04_03#2	Zagadaj paru Cieni. Pomogą, byle było za co. Uśmiechu nie wezmą, mają swoje.
+INFO_VLK_4_WICHTIGEPERSONEN_04_01	Żyj dobrze z Gravo. Niby Kopacz, a rozmawia z Magnatami tak, że mu dziękują.
+INFO_VLK_4_WICHTIGEPERSONEN_04_01#2	Nowy powinien znać Gravo. Wygląda jak my, tylko umyty, i potrafi ugadać każdego.
+INFO_VLK_4_WICHTIGEPERSONEN_04_02	Podpadniesz ludziom Gomeza, to on cię z tego wyciągnie. Rudę z ciebie też.
+INFO_VLK_4_WICHTIGEPERSONEN_04_02#2	Jak narozrabiasz, Gravo załatwi, żeby zapomnieli. Pamięć u nich i tak krótka, ale drogo skraca.
+INFO_VLK_4_DASLAGER_04_01	Nie chcesz kopać, to trzymaj się terenu od bramy północnej do zamkowej. Tam się kręcą ważni i udają, że się nie kręcą.
+INFO_VLK_4_DASLAGER_04_01#2	Jak ci kopalnia niemiła, spaceruj między bramą północną a zamkiem. Ważne, żeby wyglądać na zajętego.
+INFO_VLK_4_DASLAGER_04_02	Może Thorus albo Diego będą czegoś chcieli. Przysługa dla takich to skarb. Tylko nie pytaj, po co im to.
+INFO_VLK_4_DASLAGER_04_02#2	Z odrobiną szczęścia Diego albo Thorus dadzą ci robotę. Chody u nich to lepsze niż ruda, bo ruda się kończy.
+INFO_VLK_4_DASLAGER_04_03	Możesz też spotkać maga. Czasem o coś proszą i dobrze płacą. Raz jeden zapłacił mi, żebym sobie poszedł.
+INFO_VLK_4_DASLAGER_04_03#2	Bywa, że mag potrzebuje przysługi. Płacą uczciwie, tylko brwi potem długo odrastają.
+INFO_VLK_4_DASLAGER_04_05	A skąd ja mam to wiedzieć? Tamtych pytaj, oni tam mieszkają i jeszcze żyją.
+INFO_VLK_4_DASLAGER_04_05#2	Nie wiem, nie byłem, nie wybieram się. Spytaj na miejscu.
+INFO_VLK_4_DIELAGE_04_01	Tak samo jak dwadzieścia lat temu. Nawet zupa ta sama. Dosłownie ta sama.
+INFO_VLK_4_DIELAGE_04_01#2	Bez zmian od dwudziestu lat. Tylko plecy mam nowsze, bo te stare już nie działają.
+SVM_4_SMALLTALK01	Widziałem, jak gadał z Lesterem. Po godzinie obaj zapomnieli, który pyta.
+SVM_4_SMALLTALK02	Zebrał mi wszystkie rzepy z ogródka. Na moich oczach.
+SVM_4_SMALLTALK03	Snaf mówi, że Bezi przyniósł mu robaki. Snaf mówi, że świeże.
+SVM_4_SMALLTALK04	Bezi stanął na stole u Gomeza. Kruk to zapisał.
+SVM_4_SMALLTALK05	Uciekał przed krwiopijcą przez pół lasu. Krwiopijca był zdechły od wczoraj.
+SVM_4_SMALLTALK06	Zapytał mnie, kto tu rządzi. Wczoraj też mnie pytał. I przedwczoraj.
+SVM_4_SMALLTALK07	Scatty stawia na Beziego, że się przewróci. Zawsze wygrywa.
+SVM_4_SMALLTALK08	Każdy mu przerywa, jak chce się przedstawić. Ja też przerwałem.
+SVM_4_SMALLTALK09	Pomógł mi, a potem wyciągnął rękę. I tak stał, dopóki mu nie zapłaciłem.
+SVM_4_SMALLTALK10	Zabrał pochodnię w biały dzień i chodził z nią po targu.
+SVM_4_SMALLTALK11	Wlazł do jaskini z jednym łukiem, a wyszedł z trzema. I bez spodni.
+SVM_4_SMALLTALK12	Nie patrz tam. Idzie tu. Udawaj, że kopiesz.
+SVM_4_SMALLTALK13	Słyszałem, że zjadł grzyba i zmądrzał. Na dwie minuty.
+SVM_4_SMALLTALK14	Wypił dwanaście mikstur naraz. Brzuch mu świecił jak Bariera.
+SVM_4_SMALLTALK15	Bezi szukał skarbu za każdą skałą. Za moją znalazł mnie. Akurat byłem zajęty.
+SVM_4_SMALLTALK16	Lares mówi, że Bezi jest już na liście. Na której, nie powie.

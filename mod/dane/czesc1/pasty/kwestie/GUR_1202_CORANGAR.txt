@@ -1,0 +1,70 @@
+# Cor Angar (GUR_1202_CORANGAR)
+GUR_1202_CorAngar_LaterTrainer_08_01	Chcesz być silnym wojownikiem i szukasz mistrza, który pokaże ci drogę. Znam to spojrzenie. Sam bym je miał, ale obowiązki.
+GUR_1202_CorAngar_LaterTrainer_08_02	To się chwali! Ale nie mogę ci pomóc. Właśnie wychodziłem.
+GUR_1202_CorAngar_LaterTrainer_08_03	Uczę tylko Strażników Świątynnych. Takie są zasady. Ktoś musi ich pilnować, więc zostałem.
+GUR_1202_CorAngar_WieTempler_08_01	Najpierw odsłuż swoje jako Nowicjusz, aż uznamy, że wiernie służysz Śniącemu.
+GUR_1202_CorAngar_WieTempler_08_02	Wtedy wróć, a dam ci lekcję. Będę tu. Zawsze jestem tu, taki mam posterunek.
+GUR_1202_CorAngar_AFTER_Info_08_02	A co z Baalem Lukorem i Strażnikami?
+GUR_1202_CorAngar_AFTER_Info_08_04	Zginęli? Wszyscy? Co tam się stało?
+GUR_1202_CorAngar_AFTER_Info_08_08	Pewnie nie zniósł tego, że misja się nie udała.
+GUR_1202_CorAngar_AFTER_Info_08_09	Nie wierzę, żeby Śniący mógł go popchnąć do czegoś takiego.
+GUR_1202_CorAngar_AFTER_Info_08_10	To nie może... Nie może... NIEWAŻNE!
+GUR_1202_CorAngar_AFTER_Info_08_11	Najważniejsze, że żyjesz i że mu się nie udało.
+GUR_1202_CorAngar_AFTER_Info_08_12	Teraz cała nasza nadzieja w Y'Berionie.
+GUR_1202_CorAngar_SENDS_Info_08_02	Wizja była niejasna. Dostaliśmy więcej pytań niż odpowiedzi. Ziele było to samo co zwykle, sprawdzałem.
+GUR_1202_CorAngar_SENDS_Info_08_03	Ale jedno wiem na pewno: widziałem orka w jaskini. Niedaleko jest opuszczone miejsce orkowego kultu.
+GUR_1202_CorAngar_SENDS_Info_08_04	Orkowie chowali tam zmarłych, dlatego mówimy na te jaskinie Cmentarzysko Orków.
+GUR_1202_CorAngar_SENDS_Info_08_05	Poszedł tam Guru Baal Lukor z oddziałem Strażników. Może znajdą coś, co wyjaśni wizję. Sam bym poszedł, już miałem buty.
+GUR_1202_CorAngar_SENDS_Info_08_06	Potrzebuję kogoś, kto się tam rozejrzy i wróci z raportem. Najlepiej w tej kolejności.
+GUR_1202_CorAngar_SENDS_Info_08_08	Chciałbym! Naprawdę! Już prawie szedłem! Ale muszę strzec Y'Beriona. Do tego głowa. Przy pogodzie na bohaterstwo zawsze mnie boli.
+GUR_1202_CorAngar_SENDS_Info_08_09	Oddałeś obozowi wielkie usługi. Tylko na tobie mogę polegać.
+GUR_1202_CorAngar_SENDS_Info_08_10	Proszę, idź na Cmentarzysko Orków i dowiedz się, co odkryli Strażnicy. Sercem idę z tobą. Reszta zostaje.
+GUR_1202_CorAngar_SENDS_EARN_Info_08_02	Rudy? Trzeba działać dla idei, człowieku! Źle cię oceniłem. No dobrze, potrzebuję cię. Masz sto bryłek i więcej ze mnie nie wyciśniesz!
+GUR_1202_CorAngar_SENDS_KNOW_Info_08_02	Zanim ruszysz, weź ten pierścień. Niech cię chroni w walce. Ja go tu nie potrzebuję, tu nic się nie dzieje.
+GUR_1202_CorAngar_Teach_08_01	Siła i zręczność! Po tym poznaje się wielkiego wojownika! Po tym i po dyżurach.
+GUR_1202_CorAngar_WANNABETPL_Info_08_02	Jeszcze nie jesteś gotów. Nabierz doświadczenia i wróć. Nie ucieknę, mam służbę.
+GUR_1202_CorAngar_WANNABETPL_Info_08_03	Nadszedł dzień, w którym możesz do nas dołączyć! Gdybym mógł, sam bym zatrąbił!
+GUR_1202_CorAngar_WANNABETPL_Info_08_04	Pamiętaj, Strażnik Świątynny to więcej niż wojownik przy bramie. Sześciu nas jej pilnuje. Mówią, że obóz nie ma muru. No i co z tego? Brama jest.
+GUR_1202_CorAngar_WANNABETPL_Info_08_05	Używamy siły ciała i siły ducha. Prawdziwym Strażnikiem jest ten, u kogo jedno i drugie wstaje o tej samej porze.
+GUR_1202_CorAngar_WANNABETPL_Info_08_06	Cieszę się, że tak szybko tyle osiągnąłeś.
+GUR_1202_CorAngar_WANNABETPL_Info_08_07	Pamiętaj: skupiony duch i zdrowe ciało poradzą sobie ze wszystkim. Oprócz migreny.
+GUR_1202_CorAngar_WANNABETPL_Info_08_08	Idź do Gor Na Totha na plac treningowy, da ci nowy pancerz. Sam bym zaprowadził, ale widzisz.
+GUR_1202_CorAngar_WHERE_Info_08_02	Niedaleko. Nowicjusz Talas pokaże ci drogę, jest na dziedzińcu świątyni. Ja bym pokazał, tylko ktoś musi stać tutaj.
+GUR_1202_CorAngar_ZWEIHAND1_Info_08_02	Dwuręczny to wyzwanie dla siły i zręczności. Unieś. Wyżej. Nie w moją stronę.
+GUR_1202_CorAngar_ZWEIHAND1_Info_08_03	Żeby nim władać, trzeba ćwiczyć ciało i umysł. Naraz. Wielu umie tylko po kolei.
+GUR_1202_CorAngar_ZWEIHAND1_Info_08_04	Dopiero kiedy panujesz nad jednym i drugim, idziesz naprzód. Albo zostajesz na posterunku, to też sztuka.
+GUR_1202_CorAngar_ZWEIHAND1_Info_08_05	Skupienie to podstawa. Łączy ciało z umysłem. Jak brama, tylko w środku.
+GUR_1202_CorAngar_ZWEIHAND2_Info_08_02	Umiesz już zmusić miecz do tańca. Teraz pokażę ci, jak tańczyć, kiedy ktoś ci przeszkadza.
+GUR_1202_CorAngar_ZWEIHAND2_Info_08_03	Zobacz w myślach ruch przeciwnika, zanim go zrobi.
+GUR_1202_CorAngar_ZWEIHAND2_Info_08_04	Kto wie, jak walczy wróg, ma połowę zwycięstwa. Drugą połowę ma ten, kto nie dostał.
+GUR_1202_CorAngar_ZWEIHAND2_Info_08_05	Bądź szybki i płynny, a siłę i precyzję trzymaj w jednym miejscu. Najlepiej w mieczu.
+GUR_1202_CorAngar_ZWEIHAND2_Info_08_06	Naucz się nie zważać na ból. O wyniku decyduje siła ducha. Głowa to co innego, głowa to sprawa medyczna.
+GUR_1202_CorAngar_ZWEIHAND2_Info_08_07	Zachowaj spokój. Czysty umysł i skupienie przypieczętują zwycięstwo.
+GUR_1202_CorAngar_ZWEIHAND2_Info_08_08	Używaj tego rozsądnie. Kto prowokuje walkę, ten w walce ginie. Ja nie prowokuję od lat i proszę, stoję.
+Mis_3_NC_CorAngar_FindHerb_08_02	Nie budzi się. Z godziny na godzinę słabnie. Wiem, jak go obudzić, ale potrzebuję twojej pomocy.
+Mis_3_NC_CorAngar_FindHerb_08_04	Przynieś mi pięć najmocniejszych ziół leczniczych z bagna! Pięć!
+Mis_3_NC_CorAngar_FindHerb_08_05	Spiesz się!
+Info_CorAngar_FindHerb_LOOK_08_02	Wyglądają jak gwiazda z ośmioma liśćmi, zielonymi i pomarańczowymi.
+Info_CorAngar_FindHerb_LOOK_08_03	Idź już.
+Info_CorAngar_FindHerb_Running_08_02	Może ma je Fortuno, handlarz zielem. O tam. Trzy kroki.
+Info_CorAngar_FindHerb_Running_08_03	Pospiesz się. Potrzebuję pięciu, a Y'Berion nie ma już wiele czasu.
+Info_CorAngar_FindHerb_Success_08_02	Dobra robota. Obudził się na chwilę, tuż przed tobą.
+Info_CorAngar_FindHerb_Success_08_04	Tak. Powiedział, że Śniący nie jest tym, za kogo go mamy. I że pod żadnym pozorem nie wolno go budzić.
+Info_CorAngar_FindHerb_Success_08_05	Zostaje nam nadzieja, że dla Y'Beriona nie jest za późno.
+GUR_1202_CorAngar_DEATH_Info_08_00	Y'BERION NIE ŻYJE. Odszedł nasz przywódca.
+GUR_1202_CorAngar_DEATH_Info_08_01	Zrobiłeś wszystko, co się dało. Nie zdążyliśmy.
+GUR_1202_CorAngar_DEATH_Info_08_03	Zawsze mu ufałem. Przed śmiercią powiedział, że nasza nadzieja jest w planie Magów Wody.
+GUR_1202_CorAngar_DEATH_Info_08_05	Potrzebują kamienia ogniskującego i almanachu. A jedno i drugie ma Cor Kalom.
+GUR_1202_CorAngar_DEATH_Info_08_07	Zabrał w gniewie oddział Strażników i poszedł szukać Śniącego. Moich Strażników.
+GUR_1202_CorAngar_DEATH_Info_08_09	Kamień i księga powinny być jeszcze w jego laboratorium. Masz klucz do skrzyni.
+Info_CorAngar_FindHerb_WHERE_08_02	Szukaj na bagnach za obozem. Trzeba wejść głęboko, więc uważaj na błotne węże!
+Info_CorAngar_FindHerb_WHERE_08_03	I nie trać ani chwili. Idź!
+Info_CorAngar_TELEPORT_08_01	Jeszcze coś!
+Info_CorAngar_TELEPORT_08_03	Weź tę runę. To podziękowanie za to, co zrobiłeś.
+Info_CorAngar_TELEPORT_08_04	Przeniesie cię na dziedziniec świątyni, kiedy zechcesz. Będę tam. Teraz naprawdę muszę zostać.
+GUR_1202_CorAngar_WieTempler_08_01#2	Najpierw służba Nowicjusza. Zamieść, zbierać, wierzyć. Kto zamiata z wiarą, ten zajdzie daleko.
+GUR_1202_CorAngar_WieTempler_08_02#2	Wróć wtedy, nauczę cię. Znajdziesz mnie tutaj. Od lat wszyscy mnie tutaj znajdują.
+GUR_1202_CorAngar_Teach_08_01#2	Silne ramię i szybka noga! Tak rośnie wojownik! Resztę załatwia ranna zmiana!
+GUR_1202_CorAngar_WANNABETPL_Info_08_02#2	Jeszcze za wcześnie. Ćwicz. Ja poczekam, czekanie mam opanowane mistrzowsko.
+Info_CorAngar_FindHerb_Running_08_02#2	Zapytaj Fortuno, on ma wszystko. Stoi niedaleko i uśmiecha się do ściany.
+Info_CorAngar_FindHerb_Running_08_03#2	Szybko! Trzeba pięciu jaj, a Y'Berion słabnie. Sam bym pobiegł, ale posterunek.

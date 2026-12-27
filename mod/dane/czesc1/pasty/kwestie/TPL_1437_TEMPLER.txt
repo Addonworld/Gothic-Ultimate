@@ -1,0 +1,10 @@
+# Strażnik Świątynny (TPL_1437_TEMPLER)
+Tpl_1437_Templer_LEAVE_Info_13_02	Potrzebuję chwili spokoju, jasne? Idź i zajmij się czymś pożytecznym!
+Tpl_1437_Templer_LEAVENOW_Info_13_02	To powiem prościej.
+Tpl_1437_Templer_LEAVENOW_Info_13_03	SPADAJ!
+Tpl_1437_Templer_LEAVENOW_Info_13_04	Wyjdź z tej kopalni!
+Tpl_1437_Templer_LEAVENOW_Info_13_05	I NIGDY WIĘCEJ SIĘ DO MNIE NIE ODZYWAJ!
+Tpl_1437_Templer_LEAVENOW_Info_13_06	Idź sobie! Zostaw mnie. Medytuję.
+Tpl_1437_Templer_LEAVENOW_Info_13_07	SPADAJ STĄD! MEDYTUJĘ!!!
+Tpl_1437_Templer_NERV_Info_13_02	Słuchaj, mógłbyś przestać nam zawracać głowę? Prawie już byłem spokojny.
+Tpl_1437_Templer_NERV_Info_13_02#2	Idź, bracie, proszę. Doliczyłem już do spokoju i przez ciebie muszę od nowa.

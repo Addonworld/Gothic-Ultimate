@@ -1,0 +1,9 @@
+# Strażnik (GRD_218_GARDIST)
+DIA_Grd_218_FirstIn_07_00	Czekaj! Czego tu szukasz?
+DIA_Grd_218_FirstIn_07_02	Kpisz sobie ze mnie?
+DIA_Grd_218_FirstIn_07_04	Zapytam. A jak łżesz, to po tobie!
+DIA_Grd_218_FirstIn_07_06	Tak! No ruszaj się wreszcie!
+Info_Grd_218_FirstWarn_Info_07_01	STÓJ! Ani kroku dalej!
+Info_Grd_218_FirstWarn_Info_07_03	Takie łachudry jak ty nie wchodzą do siedziby Magnatów! Tu się wchodzi w czystych łachach!
+Info_Grd_218_FirstWarn_Info_07_01#2	STÓJ! Tam, gdzie stoisz, jest już za blisko!
+Info_Grd_218_FirstWarn_Info_07_03#2	Do Magnatów w takich butach?! Tam jest dywan! Dywan jest więcej wart od nas obu!

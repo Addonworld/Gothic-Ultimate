@@ -1,0 +1,5 @@
+# Strażnik Świątynny (TPL_1416_TEMPLER)
+DIA_Tpl_1416_Torwache_Life_08_01	Mam bardzo ważne zadanie. Jaśnie Oświecony i jego uczniowie złożyli życie w moje ręce. Dlatego nie drapię się po nosie.
+DIA_Tpl_1416_Torwache_Life_08_02	Niech cień zapomnienia okryje moje dawne życie. Teraz jestem GOR NA, Święty Strażnik Śniącego! Mama dalej mówi do mnie inaczej.
+DIA_Tpl_1416_Torwache_Life_08_01#2	Odpowiadam za życie Jaśnie Oświeconego. Od świtu nie kichnąłem, żeby go nie zbudzić.
+DIA_Tpl_1416_Torwache_Life_08_02#2	Zapomniałem, kim byłem! Teraz jestem GOR NA, Święty Strażnik! Czasem tylko odwracam się, jak ktoś woła Zbychu.

@@ -1,0 +1,228 @@
+# Lee (SLD_700_LEE)
+DIA_Addon_Lee_Ranger_04_01	Mogłem się spodziewać. Nie twoja sprawa. Dwa kroki w tył.
+DIA_Addon_Lee_Ranger_04_03	Mnie to nie dotyczy. Wiem tyle, że to tajna gildia i stoją za nią Magowie Wody. Tajna tak bardzo, że Lares mówił mi o niej trzy razy.
+DIA_Addon_Lee_Ranger_04_04	Odkąd padła Bariera, umowa z Magami Wody mnie nie wiąże. Dziesięć lat pilnowałem ich kupy rudy. Wystarczy.
+DIA_Addon_Lee_Ranger_04_05	Pomogę, jeśli będzie trzeba. Ale czasu mam mało. Mam własny plan i czterdziestu ludzi, którzy próbują go zepsuć.
+DIA_Addon_Lee_Ranger_04_06	Chcesz wiedzieć więcej, idź do Corda. O ile wiem, należy do nich. Udaje, że nie należy. Źle udaje.
+DIA_Lee_AboutGorn_04_01	Pamiętasz go chyba? Trudno zapomnieć. Zwykle zostaje siniak.
+DIA_Lee_AboutGorn_Who_04_01	Duży, ciemne włosy, wielki topór. Wysłałem was dwóch na Wolną Kopalnię. Koledzy do dziś mówią, że się pomyliłem w liczeniu.
+DIA_Lee_AboutGorn_Yes_04_01	Złapali go paladyni i odesłali do Górniczej Doliny. Karny konwój. Podobno konwojentów trzeba było potem leczyć.
+DIA_Lee_AboutGorn_Yes_04_02	Gdyby na drogach nie było tylu paladynów i orków, posłałbym po niego ludzi. Trzeźwych. Czyli obu.
+DIA_Lee_AboutGorn_Yes_04_03	Nie mogę ryzykować. Szkoda człowieka. Przy nim nawet Sylvio mówił ciszej.
+DIA_Lee_Add_04_01	Daj mi spokój z owcami. Dowodziłem armią króla. Teraz dostaję meldunki o owcach.
+DIA_Lee_Add_04_03	I co z tego? Postaw mu się.
+DIA_Lee_Add_04_04	I powiedz mu, że jak się nie uspokoi, potrącę mu owce z żołdu. Po sztuce.
+DIA_Lee_Add_04_05	Aaa... Dobrze, że jesteś. Stań tam. Trochę dalej. Dziękuję.
+DIA_Lee_Add_04_07	Zobacz, co znalazłem w starej kaplicy.
+DIA_Lee_Add_04_08	Runa. Jeśli się nie mylę, przeniesie cię z powrotem na farmę. Sprawdziłbym na kimś, ale wszyscy nagle mieli wartę.
+DIA_Lee_Add_04_09	Pomyślałem, że ci się przyda. Mnie nie. Ja nie zamierzam tu wracać.
+DIA_Lee_Add_04_11	Byłem generałem w armii króla. Może pamiętasz. To długa historia, opowiem krótko.
+DIA_Lee_Add_04_12	Kilku dworaków uznało, że za dużo wiem. Dostałem proces. Dwa zdania i koniec.
+DIA_Lee_Add_04_13	Wrzucili mnie do Kolonii, a król nie kiwnął palcem. Stał przy oknie. Widziałem go.
+DIA_Lee_Add_04_14	Miałem dużo czasu na myślenie. W Kolonii można było myśleć albo pić. Moi ludzie wybrali za mnie.
+DIA_Lee_Add_04_15	Zamierzam się zemścić.
+DIA_Lee_Add_04_17	Na królu i na każdym, kto mu wtedy szeptał do ucha. Zapłacą za te lata. Listę mam w głowie. Jest krótka i dokładna.
+DIA_Lee_Add_04_19	Czyli to prawda. Lares mówił o smokach pod miastem. Lares mówił też kiedyś, że rozmawiał z ryżem, więc to odłożyłem.
+DIA_Lee_Add_04_20	Co z paladynami?
+DIA_Lee_Add_04_22	BARDZO dobrze. Może Lord Hagen przeczyta moją propozycję jeszcze raz. Tym razem do końca.
+DIA_Lee_Add_04_23	A jak nie, znajdziemy inną drogę. Cierpliwość mam. Kończą się tylko zapasy piwa, a to przyspiesza decyzje.
+DIA_Lee_Add_04_24	Świetnie! Może Hagen weźmie teraz ludzi i sam pojedzie do Doliny...
+DIA_Lee_Add_04_25	Im mniej paladynów na miejscu, tym lepiej. To nie złośliwość. To strategia.
+DIA_Lee_Add_04_26	A potem złożę królowi wizytę. Nie zapowiem się.
+DIA_Lee_Add_04_27	Długo na to czekałem. Dziesięć lat i jedno śniadanie. Nie pytaj o śniadanie.
+DIA_Lee_AngebotSuccess_04_01	I co odpowiedział?
+DIA_Lee_AngebotSuccess_04_03	Nadęty głupiec. Moi ludzie to baranki przy niektórych z jego armii. Pijane baranki, ale baranki.
+DIA_Lee_AngebotSuccess_04_05	Znajdę inny sposób. Jak będzie trzeba, wezmę królewski okręt. Daj mi pomyśleć. I ciszej tam, przy beczce!
+DIA_Lee_AngebotSuccess_04_06	Nie zostawię tu swoich ludzi. Wykluczone. Są, jacy są, ale to ja ich policzyłem.
+DIA_Lee_AnyNews_04_01	Podobno w więzieniu go nie poturbowali. To dobrze. Kowal bez rąk to tylko świadek.
+DIA_Lee_AnyNews_04_02	Dobra robota.
+DIA_Lee_AnyNews_04_03	Nie. Za mało wiemy. Od godziny przychodzą tu ludzie i mówią mi, że nic nie wiedzą. Po kolei.
+DIA_Lee_ArmorH_04_01	Jasne, że mam!
+DIA_Lee_ArmorM_04_01	Wykonałeś zadanie.
+DIA_Lee_ArmorM_04_02	Mam dla ciebie solidniejszą zbroję. Jeśli masz czym zapłacić. Poprzedni właściciel nie narzekał. Tak, żyje. Przytył.
+DIA_Lee_ArmorM_04_03	Torlof ma zlecenie od Onara. Powinno być załatwione dawno temu. Ludzie losowali, kto pójdzie, i zgubili zapałki.
+DIA_Lee_ArmorM_04_04	Załatw to, a porozmawiamy o zbroi.
+DIA_Lee_BuyArmorH_04_01	Proszę. Porządny pancerz. Sam taki noszę. Mój ma mniej wgnieceń, bo nie stoję obok Gorna.
+DIA_Lee_BuyArmorH_04_02	Znasz zasady. Najpierw złoto. Zaufanie mam, ale trzymam je osobno.
+DIA_Lee_BuyArmorM_04_01	Proszę, to dobry pancerz.
+DIA_Lee_BuyArmorM_04_02	Prezentów nie rozdaję. Raz rozdałem buty i następnego dnia pół obozu przyszło boso. Najpierw złoto.
+DIA_Lee_CanHelpYou_04_01	Możesz. Trochę rozumu na pewno nie zaszkodzi. Tu nikt go nie nadużywa.
+DIA_Lee_CanHelpYou_04_02	Innos widzi, ilu idiotów się tu kręci. Ja też widzę. Mam na nich listę obecności.
+DIA_Lee_CanHelpYou_04_03	Idź do miasta i wyciągnij Benneta.
+DIA_Lee_CanHelpYou_04_04	I szybko. Nie wiem, ile jeszcze utrzymam ludzi. Dwóch już ostrzy widły. To nawet nie nasze widły.
+DIA_Lee_CanTeach_04_01	Dwuręczny. Mogę ci pokazać, jak się nim walczy.
+DIA_Lee_CanTeach_04_02	Ale podstaw uczyć nie będę. Nie mam czasu. Za którą stronę się trzyma, dowiesz się gdzie indziej.
+DIA_Lee_CanTeach_04_03	Poucz się u kogoś innego. Jak będziesz gotowy, pokażę ci resztę. Spokojnie. Bez krzyku i bez bicia.
+DIA_Lee_CanTeach_04_04	Słyszałem, że dobrze sobie radzisz. Paru rzeczy jeszcze nie widziałeś. Pokażę.
+DIA_Lee_CanTeach_04_05	Mogę cię uczyć. Ale to kosztuje.
+DIA_Lee_CanTeach_04_07	Tysiąc sztuk złota. Generałowie nie są tani. Jest nas mało.
+DIA_Lee_CanTeach_No_04_01	Zastanów się. Drugiego takiego nauczyciela nie znajdziesz. Tamci są jeszcze przy dworze.
+DIA_Lee_CanTeach_Yes_04_01	Dobrze. Nie pożałujesz.
+DIA_Lee_ClearWhat_04_01	Szefem jest tu Onar, właściciel tych ziem. Zostaniesz, jeśli on się zgodzi. Ja dowodzę. On płaci. Codziennie mi o tym przypomina.
+DIA_Lee_ClearWhat_04_02	I są jeszcze chłopcy. Przyjmę cię, jeśli większość się za tobą wstawi. Głosują podniesieniem ręki. Zwykle z kubkiem.
+DIA_Lee_ClearWhat_04_03	Nie idź do Onara, zanim nie wyjaśnisz reszty. To niecierpliwy człowiek. Dla niego nawet zboże rośnie za wolno.
+DIA_Lee_DI_Hallo_04_01	Ktoś musi pilnować statku. Zostaję. Będziesz miał do czego wrócić.
+DIA_Lee_DI_PERM6_04_01	Bez obaw. Pełna kontrola. Jeden próbował usiąść w moim miejscu. Poprosiłem raz.
+DIA_Lee_DI_PERM6_04_02	W porządku. Czekam, aż te orki wrócą. Od dawna nie miałem przeciwnika, który przychodzi na czas.
+DIA_Lee_DI_Teach_04_01	A czego dokładnie chcesz się uczyć?
+DIA_Lee_DI_Teach_1H_1_04_00	Parujesz żałośnie. Ale widziałem gorszych. Mam ich czterdziestu na farmie.
+DIA_Lee_DI_Teach_1H_5_04_00	Za sztywne nadgarstki. Nie duś tego miecza. Nic ci nie zrobił.
+DIA_Lee_DI_Teach_2H_5_04_00	Najmocniejszy cios jest nic niewart, jeśli nie trafia. Gorn do dziś mi nie wierzy. Mniej siły, więcej głowy.
+DIA_Lee_DI_UndeadDragonDead_04_01	Świetnie. Każ kapitanowi podnieść kotwicę.
+DIA_Lee_DI_UndeadDragonDead_04_02	Na kontynent mnie zabierzesz? Pytam raz.
+DIA_Lee_DI_UndeadDragonDead_04_05	Cierpliwość się opłaca. Dziesięć lat to mówię. Dziś pierwszy raz mam dowód.
+DIA_Lee_DI_UndeadDragonDead_04_07	No właśnie. Tym razem bez bitki się nie obejdzie. Walczyć przy tobie to zaszczyt. Nawet jeśli stoisz za blisko.
+DIA_Lee_DI_UndeadDragonDead_04_08	Mam nadzieję, że jeszcze się spotkamy. A najpierw kupię chleb. Sam. Nie pytaj.
+DIA_Lee_DRACHENEI_04_01	Można było się spodziewać. Najpierw owce, teraz jaja. Czas się stąd wynosić.
+DIA_Lee_DRACHENEI_04_03	Rozbić. A co innego? Nie, Fester, nie na jajecznicę.
+DIA_Lee_DRACHENEI_04_04	Może skorupy nadadzą się na zbroję albo coś takiego.
+DIA_Lee_DRACHENEI_04_05	Wyglądają solidnie. Pogadaj o tym z Bennetem.
+DIA_Lee_DoAboutBennet_04_01	Jeszcze nie wiem. Chłopcy chcą biec do miasta i wbić Hagenowi zęby do gardła. Połowa nie wie, w którą stronę jest miasto.
+DIA_Lee_DoAboutBennet_04_02	Na szczęście jest nas za mało na taki szturm. I to nie mój styl. Mój styl to poczekać, aż druga strona zgłodnieje.
+DIA_Lee_DoAboutBennet_04_04	W żadnym wypadku.
+DIA_Lee_DoAboutBennet_04_05	Lares siedzi w mieście i kombinuje, jak wyciągnąć Benneta. Przysyła raporty. Trzy strony. Dwie są o mewach.
+DIA_Lee_DoAboutBennet_04_06	Ja trzymam ludzi w ryzach. Oby Lares się pospieszył. Skończyły mi się groźby, zostały prośby.
+DIA_Lee_DoAboutBennet_04_07	I zanim zapomnę: Buster chce z tobą mówić. Nie powiedział mi o co. Powiedział „to tajne” tak, że słyszała cała farma. Zajrzyj do niego.
+DIA_Lee_GetShip_04_01	Gdybym wiedział, to bym tu siedział? Ten okręt jest pilnowany lepiej niż konwoje Starego Obozu. A tamte Lares brał raz w miesiącu, z przerwą na obiad.
+DIA_Lee_GetShip_04_03	Wejść na pokład to akurat łatwizna.
+DIA_Lee_GetShip_04_04	Mamy w garści sędziego. Idź do niego i wyduś pismo, że wolno ci zająć okręt. Jak się będzie wahał, uśmiechnij się. Długo.
+DIA_Lee_GetShip_04_05	Mam tu sfałszowane pełnomocnictwo. Z nim strażnicy powinni cię wpuścić. Pieczęć robił człowiek, który wcześniej robił sery. Nie dawaj im powąchać.
+DIA_Lee_GetShip_04_06	To nie wszystko. Najpierw znajdź kapitana, załogę i całą resztę.
+DIA_Lee_GetShip_04_07	Sam okręt nie popłynie. Dużo roboty przed tobą. Zacznij po kolei. Tak się robi plany.
+DIA_Lee_GetShip_crew_04_01	Twoja decyzja. Ja brałbym tylko tych, którym mogę ufać. Policz ich. Jeśli wyszło ci więcej niż pięciu, policz jeszcze raz.
+DIA_Lee_GetShip_crew_04_02	Jeśli potrzebujesz kowala, weź Benneta. Lepszego nie ma. I jest ci coś winien.
+DIA_Lee_GetShip_torlof_04_01	Torlof kiedyś dużo pływał, jeśli dobrze pamiętam. On będzie wiedział. O morzu mówi głośno, więc nie stój blisko.
+DIA_Lee_GotRichtersPermissionForShip_04_01	A nie mówiłem? Wiedziałem, że ten sukinsyn się jeszcze przyda. Zły sędzia, dobry stempel.
+DIA_Lee_Hallo_04_00	Kto cię tu, do diabła... TY?! Myślałem, że nie żyjesz. Wypiliśmy za ciebie. Chłopcy pili za ciebie cały tydzień.
+DIA_Lee_Hallo_04_02	Gorn powiedział, że to ty zniszczyłeś Barierę. Powiedział to tak, że usłyszał też kontynent.
+DIA_Lee_Hallo_04_04	No, no. Kto by pomyślał, że wyjdziesz z tego cało. Co cię sprowadza? Bo chyba nie wspomnienia. Wspominamy tu tylko po trzecim kubku.
+DIA_Lee_JoinNOW_04_01	Nie przeszedłeś jeszcze próby u Torlofa.
+DIA_Lee_JoinNOW_04_02	Czyli próbę Torlofa masz za sobą?
+DIA_Lee_JoinNOW_04_04	Bardzo dobrze.
+DIA_Lee_JoinNOW_04_05	Co mówią o tobie inni najemnicy?
+DIA_Lee_JoinNOW_04_07	To zapytaj Torlofa. On wie o wszystkim, co się mówi na farmie. Mówi się dużo i niemądrze, więc go podziwiam.
+DIA_Lee_JoinNOW_04_09	To idź do Onara. Ja już z nim rozmawiałem. Trwało to godzinę. O tobie były dwie minuty, reszta była o owcach.
+DIA_Lee_JoinNOW_04_10	Ale żołd negocjujesz sam. Dowodziłem trzema kampaniami i z Onarem nie wygrałem ani grosza.
+DIA_Lee_JoinNOW_04_11	Rozmawiałeś z Onarem?
+DIA_Lee_JoinNOW_04_13	To witamy u nas!
+DIA_Lee_JoinNOW_04_14	Masz porządny pancerz. Przyda ci się. Od pierwszego wieczoru.
+DIA_Lee_JoinNOW_04_15	Cieszę się, że jesteś z nami. Dwa kroki w tył.
+DIA_Lee_JoinNOW_04_16	Mam już dla ciebie pierwsze zadanie.
+DIA_Lee_JoinNOW_04_17	Chodzi o paladynów. Czas, żebyś ich odwiedził.
+DIA_Lee_JoinNOW_04_18	I tak chciałeś tam iść. Lubię, jak rozkaz zgadza się z planem żołnierza. Zdarzyło mi się to dwa razy.
+DIA_Lee_KAP4_Perm_04_01	Odkąd poszedł Sylvio, jest spokój. Pierwszej nocy nie mogłem przez to spać.
+DIA_Lee_KAP4_Perm_04_03	Niby tak. Ale roboty zostało tyle samo, a ludzi mniej. Chłopcy narzekają, bo robią teraz za siebie i za tych, których zabrał. Przedtem nie robili za nikogo.
+DIA_Lee_KAP4_Perm_04_04	Mój problem. Poradzę sobie.
+DIA_Lee_KeinSld_04_00	Widzę, że służysz u paladynów. Błyszczysz. Słychać cię z daleka.
+DIA_Lee_KeinSld_04_01	W klasztorze? Po tobie wszystkiego bym się spodziewał. Ale nie tego.
+DIA_Lee_KeinSld_04_02	Najemnikiem już raczej nie zostaniesz.
+DIA_Lee_KeinSld_04_03	Ale kto wie. Może zrobisz mi przysługę albo dwie. Albo ja tobie.
+DIA_Lee_KeinSld_04_04	Tak czy inaczej, powodzenia.
+DIA_Lee_KeinSld_04_05	Tylko żadnych numerów. Proszę raz.
+DIA_Lee_KnowWhereEnemy_04_01	Żartujesz? Oczywiście. Mam na kontynencie parę rachunków. I króla.
+DIA_Lee_KnowWhereEnemy_04_02	Po drodze pokażę ci coś z dwuręcznego. Na pokładzie jest mało miejsca, więc nauczysz się nie machać.
+DIA_Lee_KnowWhereEnemy_No_04_01	Ty wiesz najlepiej. Ale dobrych żołnierzy nigdy za wielu.
+DIA_Lee_KnowWhereEnemy_No_04_02	Chyba że to idioci jak Sylvio. Takich za wielu jest już przy jednym.
+DIA_Lee_KnowWhereEnemy_Yes_04_01	Co? Teraz? Naprawdę teraz?
+DIA_Lee_KnowWhereEnemy_Yes_04_03	Dziesięć lat miałem plan. Zajmował trzy mapy i wymagał świtu. Dobrze. Może być teraz. Licz na mnie.
+DIA_Lee_LeaveMyShip_04_01	Jak chcesz. Wiesz, gdzie mnie szukać? Stoję dwa kroki dalej niż wszyscy.
+DIA_Lee_LeesPlan_04_01	Proste. Szukam sposobu, jak nas wyrwać z tej przeklętej wyspy.
+DIA_Lee_LeesPlan_04_02	Onar wynajął nas do obrony farmy i farmy bronimy. Umowa to umowa.
+DIA_Lee_LeesPlan_04_03	Ale nie robię tego tylko dla złota. Kiedy pomagamy chłopom, do miasta nie idzie jedzenie.
+DIA_Lee_LeesPlan_04_04	A im bardziej głodny paladyn, tym uważniej słucha. Tego mnie uczyła armia. I Gorn.
+DIA_Lee_LeesPlan_04_05	Szkoda, że związałeś się akurat z nimi.
+DIA_Lee_LeesPlan_04_07	W skrócie: wolność dla nas i powrót na kontynent. Szczegóły, kiedy przyjdzie pora. Jeszcze nie przyszła. Sprawdzam codziennie.
+DIA_Lee_OtherSld_04_01	Udowodnij, że się nadajesz. Nie muszą cię lubić. Mnie połowa nie lubi, ale wstają, kiedy mówię.
+DIA_Lee_OtherSld_04_02	Idź do Torlofa. Stoi przed domem. Zrobi ci próbę.
+DIA_Lee_OtherSld_04_03	Przejdziesz ją, to będziesz prawie jednym z nas. „Prawie” znaczy, że nie śpisz jeszcze przy oknie.
+DIA_Lee_OtherSld_04_04	Torlof powie ci wszystko, co trzeba. I kilka rzeczy, których nie trzeba.
+DIA_Lee_PETZMASTER_04_00	Kto cię tu, do cholery... To TY jesteś ten nowy, co narobił tyle bałaganu? Powinienem był poznać po bałaganie.
+DIA_Lee_PETZMASTER_04_01	Gorn mówił, że żyjesz. Że przyjdziesz tutaj i od razu... mniejsza z tym.
+DIA_Lee_PETZMASTER_04_02	Dobrze, że przyszedłeś do mnie, zanim zrobiło się naprawdę źle.
+DIA_Lee_PETZMASTER_04_03	Najemnicy są twardzi, a chłopi też mają widły. Nie możesz zabijać, kogo popadnie. Nawet jeśli bardzo popadnie.
+DIA_Lee_PETZMASTER_04_04	O reszcie twoich wyczynów nie wspomnę. Mam je spisane. Dwie strony.
+DIA_Lee_PETZMASTER_04_05	Mogę ci pomóc z tego wyjść.
+DIA_Lee_PETZMASTER_04_06	Ale to kosztuje. Onar jest chciwy, a sprawa zniknie dopiero wtedy, gdy ON jej nie zobaczy. Oczy zamyka mu złoto.
+DIA_Lee_PETZMASTER_04_07	Dobrze, że cię widzę. Podobno coś stąd ukradłeś. W Kolonii byś dostał za to awans. Tu nie.
+DIA_Lee_PETZMASTER_04_08	I pobiłeś paru wieśniaków.
+DIA_Lee_PETZMASTER_04_09	I zabiłeś kilka owiec. Znowu te owce.
+DIA_Lee_PETZMASTER_04_10	Tak się tu nie robi. Onar chce ode mnie winnego. Codziennie. Przed śniadaniem.
+DIA_Lee_PETZMASTER_04_11	Więc tak: ty płacisz, Onar chowa złoto do kieszeni, wszyscy zapominają. Ja najchętniej.
+DIA_Lee_PETZMASTER_04_12	Bójka z najemnikami to nie sprawa. To wieczór.
+DIA_Lee_PETZMASTER_04_13	Ale rusz wieśniaka, a pobiegnie do Onara. A Onar do mnie. A ja nie lubię, jak ktoś do mnie biegnie.
+DIA_Lee_PETZMASTER_04_14	A co się dzieje po zabiciu owcy, tego nie opiszę. Byłem na wojnie. Tam było ciszej.
+DIA_Lee_PETZMASTER_04_15	Musisz zapłacić. Pieniądze weźmie Onar i będzie po sprawie.
+DIA_Lee_PETZMASTER_04_16	Onar płaci mi za ochronę farmy. Owce też się liczą. Tak, spytałem. Jest to w umowie, trzy razy.
+DIA_Lee_PETZMASTER_04_17	Musisz mu to wynagrodzić.
+DIA_Lee_PETZMASTER_PayLater_04_01	To je zdobądź. Szybko.
+DIA_Lee_PETZMASTER_PayLater_04_02	Tylko nie okradaj nikogo na farmie. Jak cię złapią, siedzisz po uszy. Wtedy nawet ja cię nie znajdę.
+DIA_Lee_PETZMASTER_PayNow_04_01	Mądrze. Pieniądze trafią do Onara. Sprawa zamknięta. Możesz odejść. Tak, już.
+DIA_Lee_PMSchulden_04_00	Masz pieniądze dla Onara?
+DIA_Lee_PMSchulden_04_01	Prosiłem, żebyś nie robił nic głupiego. Prosiłem raz.
+DIA_Lee_PMSchulden_04_02	Onar wie, że przez ten czas jeszcze coś dołożyłeś.
+DIA_Lee_PMSchulden_04_03	Teraz chce więcej.
+DIA_Lee_PMSchulden_04_04	Myślałem, że jesteś mądrzejszy. To był optymizm. Wyleczyłem się.
+DIA_Lee_PMSchulden_04_05	Mam dla ciebie dobrą wiadomość.
+DIA_Lee_PMSchulden_04_06	Nie został żaden świadek morderstwa. Nie pytam, jak to się stało. Naprawdę nie pytam.
+DIA_Lee_PMSchulden_04_07	Nikt już nie chce zeznawać, że widział, jak kradłeś. Nagle wszyscy byli wtedy w stodole. Mała ta stodoła.
+DIA_Lee_PMSchulden_04_08	Nie ma nikogo, kto WIDZIAŁ, jak pobiłeś tego wieśniaka. Wieśniak też nie widział.
+DIA_Lee_PMSchulden_04_09	Wygląda na to, że wszystkie zarzuty wycofano.
+DIA_Lee_PMSchulden_04_10	To też jest sposób. Na moim procesie zadziałał w drugą stronę.
+DIA_Lee_PMSchulden_04_11	W każdym razie nie musisz już płacić.
+DIA_Lee_PMSchulden_04_12	Na przyszłość uważaj.
+DIA_Lee_PMSchulden_04_13	Jedno jest pewne: grzywnę i tak zapłacisz.
+DIA_Lee_PMSchulden_04_14	No i?
+DIA_Lee_Paladine_04_01	A co cię tak ciągnie do paladynów?
+DIA_Lee_Paladine_04_03	Mam czas. Czekanie to moja specjalność.
+DIA_Lee_Paladine_04_05	Dalej z tym nekromantą? Rozumiem. Każdy ma jakiegoś znajomego, o którym się nie mówi. A amulet mają paladyni?
+DIA_Lee_Paladine_04_07	Pomogę ci do nich dotrzeć. Ale najpierw musisz być jednym z nas.
+DIA_Lee_PaladineHOW_04_01	Zaufaj mi. Mam plan, a ty do niego pasujesz. Pierwszy raz od dawna ktoś pasuje do planu, a nie odwrotnie.
+DIA_Lee_PaladineHOW_04_02	Ja zaprowadzę cię do paladynów, ty wyświadczysz mi drobną przysługę. Ale najpierw do nas dołącz.
+DIA_Lee_RescueGorn_04_01	Wiedziałem, że długo na farmie nie usiedzisz. Ściany cię parzą.
+DIA_Lee_RescueGorn_04_02	To rozejrzyj się za Gornem. Paladyni zaciągnęli go z powrotem do Kolonii. Podobno we czterech, na zmianę.
+DIA_Lee_RescueGorn_04_03	Gorn to porządny człowiek. Kogoś takiego mi tu brakuje. Jeśli da się go wyciągnąć, wyciągnij. Drzwi możesz mu zostawić.
+DIA_Lee_Richter_04_01	Ciągle ci mało? Siedzisz po uszy, a prosisz o głębsze.
+DIA_Lee_Richter_04_03	Dobrze. Mam coś w sam raz dla ciebie.
+DIA_Lee_Richter_04_04	Mam rachunek z miejskim sędzią. Najchętniej załatwiłbym to sam.
+DIA_Lee_Richter_04_05	Ale paladyni nie dopuszczą mnie do jego domu nawet na rzut kamieniem. Mierzyłem. Dorzuciłem.
+DIA_Lee_Richter_04_06	To delikatna sprawa. Pójdziesz do sędziego i zaproponujesz mu usługi. Grzecznie. Tak, ty.
+DIA_Lee_Richter_04_07	Zdobędziesz jego zaufanie, zrobisz parę brudnych robót i znajdziesz na niego haka.
+DIA_Lee_Richter_04_08	Ten wieprz siedzi w takim błocie, że wystarczy patrzeć, gdzie stawia nogi.
+DIA_Lee_Richter_04_09	Ale dowody mają być SOLIDNE. Takie, po których posiedzi do końca życia. Wiem, jak wyglądają słabe dowody. Skazano mnie na podstawie słabych.
+DIA_Lee_Richter_04_10	I nie zabijaj go. Pod żadnym pozorem. To za proste. Ma mieć czas pomyśleć. Ja miałem dziesięć lat.
+DIA_Lee_Richter_04_11	Dasz radę?
+DIA_Lee_RichterBeweise_04_01	Naprawdę? Co znalazłeś?
+DIA_Lee_RichterBeweise_04_05	Pokaż.
+DIA_Lee_RichterBeweise_04_06	Nareszcie. No, panie sędzio, teraz ja poproszę wszystkich o powstanie. Dobra robota!
+DIA_Lee_RichterBeweise_04_07	Zasłużyłeś. Proszę, twoja nagroda.
+DIA_Lee_RichterBeweise_04_08	Nikomu ani słowa.
+DIA_Lee_RichterBeweise_04_09	Dobrze, tylko że sprawa sama się rozwiązała. Sędzia nie żyje.
+DIA_Lee_RichterBeweise_04_10	Rozwalił go jakiś idiota. Trudno. Miałem przygotowaną całą przemowę. Trzy zdania.
+DIA_Lee_RichterBeweise_04_11	Masz tu parę monet. Więcej za martwego sędziego nie dam.
+DIA_Lee_Richter_nein_04_01	Spokojnie z tym honorem. To on kazał cię wrzucić za Barierę. Mnie zresztą też ktoś taki. Dlatego robi się to powoli i do końca.
+DIA_Lee_Richter_nein_04_02	Zresztą rób, jak chcesz. Moim zdaniem popełniasz błąd.
+DIA_Lee_Richter_wieviel_04_01	Zależy, co przyniesiesz. Postaraj się.
+DIA_Lee_SYLVIO_04_01	Sylvio, ten sukinsyn, usłyszał o smokach w Górniczej Dolinie i namieszał ludziom w głowach. Miejsca tam było dużo.
+DIA_Lee_SYLVIO_04_02	Namawiał chłopaków, żeby poszli z nim do Doliny. Bogactwo, sława, zaszczyty. O smokach wspomniał na końcu. Szeptem.
+DIA_Lee_SYLVIO_04_03	Większość go nie słuchała. Paru idiotów posłuchało. Zapisałem nazwiska, żeby już ich nie przyjąć.
+DIA_Lee_SYLVIO_04_04	Kazali Bennetowi zrobić sobie sprzęt i poszli. Jeden wrócił po kanapkę. Potem też poszedł.
+DIA_Lee_SYLVIO_04_05	Prawdę mówiąc, cieszę się, że Sylvio wreszcie poszedł do diabła. Diabłu współczuję.
+DIA_Lee_StealShip_04_01	A jak chcesz to zrobić?
+DIA_Lee_StealShip_04_03	Jak chcesz. Ja planowałem to miesiącami. Ty wejdziesz i zapytasz. Najgorsze, że to może zadziałać.
+DIA_Lee_StillNeedYou_04_01	Wiedziałem. Do zobaczenia na statku.
+DIA_Lee_StillNeedYou_04_02	Wiesz co? Najpierw mam przyjść, potem mam odejść. Dowodziłem armią. Nawet król był bardziej zdecydowany.
+DIA_Lee_StillNeedYou_04_03	Poszukaj sobie kogoś innego.
+DIA_Lee_Success_04_01	Mówiłeś. Dobra robota. A nawet gdybyś nie mówił, to go słychać.
+DIA_Lee_Success_04_02	Jest wart więcej niż Sylvio i cała jego banda. I tyle samo je.
+DIA_Lee_TalkAboutBennet_04_01	Już wiesz? Sukinsyny zamknęły go w lochu!
+DIA_Lee_TalkAboutBennet_04_02	Mało mam kłopotów z własnymi ludźmi, teraz doszli paladyni. Jedni piją, drudzy się modlą. Z obydwoma się nie dogadasz przed południem.
+DIA_Lee_Teach_2H_5_04_00	Jesteś teraz prawdziwym mistrzem dwuręcznego.
+DIA_Lee_Teach_2H_5_04_01	Nauczyciela już nie potrzebujesz. Rzadko to mówię. Zapamiętaj, bo nie powtórzę.
+DIA_Lee_ToHagen_04_01	To proste. Zaniesiesz im moją propozycję pokoju.
+DIA_Lee_ToHagen_04_02	Lorda Hagena, ich dowódcę, znam jeszcze z królewskiej armii. Dobry żołnierz. Dopóki mu ktoś nie da mapy.
+DIA_Lee_ToHagen_04_03	Wiem, co teraz myśli: że ma za mało ludzi. Więc przyjmie moje warunki. A przynajmniej cię wysłucha.
+DIA_Lee_ToHagen_04_04	Napisałem do niego list. Masz. Bez błędów, chłopcom nie dałem przeczytać.
+DIA_Lee_ToHagen_04_05	Dzięki niemu dopuszczą cię przed dowódcę paladynów.
+DIA_Lee_WannaJoin_04_01	Liczyłem, że to powiesz. Potrzebuję ludzi, na których mogę polegać. Na razie polegam na ścianie.
+DIA_Lee_WannaJoin_04_02	Ostatni, których przyjąłem, narobili tylko kłopotów. Jeden zgubił własną zbroję. Miał ją na sobie.
+DIA_Lee_WannaJoin_04_03	Możesz zacząć choćby zaraz. Tylko najpierw wyjaśnimy parę spraw. Drobiazgi. Na przykład Onara.

@@ -1,0 +1,4 @@
+# Sharky (ORG_843_SHARKY)
+Org_843_Sharky_Fisk_Info_10_01	A czemu mówisz to akurat mnie? Kto mnie polecił? Nikt mnie nie poleca!
+Org_843_Sharky_Fisk_Info_10_03	Czemu nie... Powiedz Fiskowi, że może na mnie liczyć. Towar prawie zawsze wycieram.
+Org_843_Sharky_GREET_Info_10_02	Chcesz coś kupić?

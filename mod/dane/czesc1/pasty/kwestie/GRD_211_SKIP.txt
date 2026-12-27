@@ -1,0 +1,14 @@
+# Skip (GRD_211_SKIP)
+DIA_Skip_First_12_01	Dbam o broń strażników. Oni o nią nie dbają. Jeden kroi nią cebulę.
+DIA_Skip_First_12_03	Tak, ale tylko Gomezowi i jego ludziom.
+DIA_Skip_First_Thorus_12_01	Doprawdy?
+DIA_Skip_First_Thorus_AskHim_12_01	Jasne, że zapytam! Ale później. Na pewno go zainteresuje, co o nim opowiadasz.
+DIA_Skip_First_Thorus_AskHim_12_02	Nie wiem, kto cię wpuścił, ale radzę wyjść, póki możesz chodzić.
+DIA_Skip_First_Thorus_KickAss_12_01	Naprawdę? Wiesz co? Zrobimy odwrotnie: jak zaraz nie wyjdziesz, to TY dostaniesz kopa! Mam nawet do tego but!
+DIA_Skip_First_Thorus_Stranger_12_01	Tak? I stary Thorus nie ma nic lepszego do roboty, tylko przysyła cię do mnie?
+DIA_Skip_First_Thorus_KickAssAGAIN_12_01	Dobra, stary, czego ci trzeba? To brzmi jak Thorus.
+DIA_Skip_First_Gomez_12_01	To co zwykle, tak? Nowy pancerz i najlepsza broń, jaką mam.
+DIA_Skip_First_Gomez_12_02	Wynoś się albo cię wyniosą!
+DIA_Skip_VERPATZT_12_01	Spadaj!
+GRD_211_Skip_TRADE_Info_12_02	Mam parę drobiazgów na sprzedaż. Bez śladów cebuli.
+GRD_211_Skip_WELCOME_Info_12_01	Hej, daleko zaszedłeś jak na kogoś, kto jest tu tak krótko.

@@ -1,0 +1,4 @@
+# Khorinis w rozdziale 0, glos 09
+DIA_Canthar_Hallo_09_04	Może nawet z Kolonii, zza Bariery. Tylko że stamtąd nikt nie wychodzi, więc kłamiesz lepiej ode mnie. Szanuję.
+DIA_Canthar_Again_09_05	Kupcy szepczą, że jesteś skazańcem zza Bariery. Skąd wiedzą? No przecież ja im szepnąłem.
+DIA_PAL_298_Pass_09_01	Za bramą jest przełęcz, a za przełęczą Bariera. Świeci, buczy i nie wypuszcza. Dla niej nie trzeba by tu nikogo stawiać, a jednak stoję.

@@ -1,0 +1,24 @@
+# Gravo (VLK_572_GRAVO)
+DIA_Gravo_Hallo_04_01	Odkąd rzuciłem kopalnię, nie narzekam. Teraz narzekają u mnie inni, i płacą za to.
+DIA_Gravo_Hallo_04_03	Pomagam ludziom rozwiązywać problemy. Zwłaszcza te, które mają z ludźmi, których znam.
+DIA_Gravo_Hallo_04_04	Jak podpadniesz komuś ważnemu, przyjdź do mnie. Coś wymyślimy.
+DIA_Gravo_HelpAngryNow_04_01	Mogę spróbować, ale uprzedzam: kosztuje to od stu do pięciuset bryłek!
+B_Gravo_HelpAttitude_ANGRY_04_00	Zgadza się. Ma do ciebie żal.
+B_Gravo_HelpAttitude_ANGRY_04_01	Poproszę paru ludzi, żeby go uspokoili. Sto bryłek i po sprawie. Przeprosiny w cenie, piszę sam.
+B_Gravo_HelpAttitude_ANGRY_04_02	Zobaczmy, ile tu masz... Tak, wystarczy. Uznaj, że nic nie było.
+B_Gravo_HelpAttitude_ANGRY_04_03	Tylko nikomu ani słowa. Zachowuj się, jakby nic się nie stało. Umiesz? To najtrudniejsza część.
+B_Gravo_HelpAttitude_NoOre_04_02	Przykro mi, chłopcze, ale w takim razie nic nie mogę zrobić. Współczucie mam tylko na kredyt.
+B_Gravo_HelpAttitude_HOSTILE_04_00	To mają być kłopoty? To cholerna katastrofa! On by cię najchętniej rozerwał na kawałki i porozdawał!
+B_Gravo_HelpAttitude_HOSTILE_04_01	Spróbuję namówić paru ludzi, żeby się za tobą wstawili, ale tanio nie będzie. Pięćset bryłek, co najmniej!
+B_Gravo_HelpAttitude_HOSTILE_04_02	Zobaczmy, ile tu masz... Masz szczęście. Biorę te pięćset i spróbuję to odkręcić.
+B_Gravo_HelpAttitude_HOSTILE_04_03	I pamiętaj: nigdy, przenigdy nie mów, że to ja pomogłem. Buzia na kłódkę. Jasne?
+B_Gravo_HelpAttitude_NoProb_04_00	Z tego, co wiem, nie masz z nim żadnych kłopotów. Mogę załatwić, jakby ci zależało.
+DIA_Gravo_HelpHow_04_01	Powiedzmy, że nadepnąłeś Thorusowi na odcisk. Lepiej mu nie wchodzić w drogę, ale wypadki się zdarzają...
+DIA_Gravo_HelpHow_04_02	Thorus jest uparty. Jak się na ciebie obrazi, nie powie ci ani słowa. A to bardzo źle, bo i tak mówi ich mało.
+DIA_Gravo_HelpHow_04_03	Jako nowy musisz go mieć po swojej stronie. Więc przychodzisz do mnie i mówisz, co jest. Znam ludzi, których słucha nawet Thorus.
+DIA_Gravo_HelpHow_04_04	Szepną o tobie dobre słowo i przestanie się boczyć. Oczywiście nie za darmo. Takie rzeczy kosztują.
+DIA_Gravo_HelpHow_04_05	A ja pilnuję, żeby ruda trafiła do właściwych rąk... Mam dwie i obie są właściwe.
+DIA_Gravo_Influence_04_01	Chcesz mieć po swojej stronie ważnych ludzi, co?
+DIA_Gravo_Influence_04_02	Najważniejszy z Cieni jest Diego. Ufa Rączce, Świstakowi i Złemu. Nikt nie wie, czemu Złemu, ale to działa.
+DIA_Gravo_Influence_04_03	Dexter i Fisk handlują na targu. Kupuje u nich mnóstwo ludzi, nawet strażnicy, więc sporo mogą.
+DIA_Gravo_Influence_04_04	No i Scatty. Rządzi areną, organizuje walki i tak dalej. Wielu jest mu winnych rudę, więc wszyscy go lubią i skręcają w inną uliczkę.

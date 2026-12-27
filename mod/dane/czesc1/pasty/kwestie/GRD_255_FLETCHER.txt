@@ -1,0 +1,37 @@
+# Fletcher (GRD_255_FLETCHER)
+DIA_Fletcher_First_06_00	Hej, ty!
+DIA_Fletcher_First_06_02	Dobrze wiesz, do kogo mówię, synku!
+DIA_Fletcher_First_06_03	To mój rejon. Od niedawna i wbrew mojej woli. I nie chcę tu żadnych kłopotów!
+DIA_Fletcher_First_06_04	A nowi zawsze robią kłopoty. Zwłaszcza kiedy łażą po nocy i mówią, że tylko sprzątają garnki.
+DIA_Fletcher_First_06_05	Idź do domu i nie pokazuj się szybko. Przy arenie jest pusta chata z daszkiem nad wejściem. Idź spać! Ktoś z nas powinien!
+DIA_Fletcher_First_06_06	A jak cię złapię, że grzebiesz po cudzych chatach, to osobiście dopilnuję, żeby to był ostatni raz!
+DIA_Fletcher_Hello_06_01	Jeśli chcesz oddać pieniądze za ochronę, to zły dzień.
+DIA_Fletcher_Hello_06_03	Bo mnie tu nie ma.
+DIA_Fletcher_Hello_WhyTalk_06_01	Nek gdzieś zniknął. Normalnie on pilnuje tego rejonu.
+DIA_Fletcher_Hello_WhyTalk_06_02	A dopóki nie wróci, Thorus kazał MNIE mieć na wszystko oko. Mam dwa i oba chcą stąd iść.
+DIA_Fletcher_Hello_WhereElse_06_01	W tej chwili siedzę w zamku przy ognisku i piję piwo. Zimne. Nie budź mnie.
+DIA_Fletcher_Problem_06_01	Wiszę Scatty'emu grubą rudę. Arena jest tam. Ja jestem tu. Jak się dowie, że mam rewir po Neku, będzie przychodził codziennie, z rachunkiem...
+DIA_Fletcher_TroSchu_06_01	Nek zebrał już, co się dało. Więcej z nich nie wycisnę, próbowałem. Jeden dał mi łyżkę.
+DIA_Fletcher_WegenNek_06_01	Tak?
+DIA_Fletcher_WegenNek_06_03	Co? Gdzie on jest?
+DIA_Fletcher_WegenNek_06_05	O cholera! To będę tu stał do końca życia. A tak liczyłem, że ten bęcwał wróci.
+DIA_Fletcher_WegenNek_06_06	No to mam kłopot. Na stałe.
+DIA_Fletcher_WegenNek_06_08	Informuj mnie na bieżąco. Gdyby pytał Scatty, mnie nie ma.
+DIA_Fletcher_WoNek_06_01	Nie, i pewnie się nie dowiem.
+DIA_Fletcher_WoNek_06_02	Jak ktoś coś wie, to kopacze. Ale oni nie gadają ze strażnikami.
+DIA_Fletcher_WoNek_06_03	A już ze mną wcale, bo wiedzą, że brzydzę się ich robotą. Założę się, że się śmieją za plecami. Odwracam się, a oni kopią. Za szybko.
+Grd_255_Fletcher_WELCOME_Info_06_01	Widzę, że szybko się nauczyłeś dbać o swoje. Witaj w Straży! Nie chcesz może rewiru?
+Info_Fletcher_DIE_06_01	Zdrajco! A myśleliśmy, że jesteś jednym z nas!
+Info_Fletcher_DIE_06_02	To jeden z tych zdradzieckich Magów Ognia!
+Info_Fletcher_DIE_06_03	Witaj, ZDRAJCO! Teraz nie pomogą ci nawet koledzy z Cieni!
+Info_Fletcher_DIE_06_05	Zadajesz się z bandziorami z Nowego Obozu! A może nie?!
+Info_Fletcher_DIE_06_07	Myślałeś, że się nie domyślimy, co? CO?! Domyśliliśmy się! Zajęło nam to tylko tydzień!
+Info_Fletcher_DIE_06_09	Ja? Skąd. Za to TY zaraz stracisz GŁOWĘ, kolego.
+Info_Fletcher_DIE_06_10	GIŃ, ZDRAJCO!!!
+Info_Fletcher_DIE_06_11	No proszę. Gość z Nowego Obozu!
+Info_Fletcher_DIE_06_12	Patrzcie no. Gość z Sekty! Czułem, zanim zobaczyłem!
+Info_Fletcher_DIE_06_14	Mieć, to my będziemy waszą małą kopalnię!
+Info_Fletcher_DIE_06_16	Przykro mi, ale nie możemy pozwolić, żebyś to komuś powtórzył!
+Info_Fletcher_DIE_06_18	Trzeba było o tym myśleć, zanim tu przyszedłeś!
+Info_Fletcher_DIE_06_20	Dalej, chłopcy! Na niego! Wy pierwsi!
+DIA_Fletcher_WegenNek_06_08#2	Jak się czegoś dowiesz, to mi powiedz. Jak czegoś złego, to powiedz komuś innemu.

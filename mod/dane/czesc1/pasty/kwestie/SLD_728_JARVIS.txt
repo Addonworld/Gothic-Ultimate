@@ -1,0 +1,21 @@
+# Jarvis (SLD_728_JARVIS)
+DIA_Jarvis_Erzhaufen_08_01	No, można tak powiedzieć. Za tyle rudy Rhobar oddałby koronę i jeszcze dopłacił butami.
+DIA_Jarvis_Erzhaufen_08_02	Ale my mamy tego starego pierdziela gdzieś. Chcemy stąd wyjść! Ja nawet stoję najbliżej drzwi.
+DIA_Jarvis_EXIT_08_00	Uważaj na siebie!
+DIA_Jarvis_First_08_00	Dokąd? Przez tę bramę? Wszyscy tu idą. Dalej nic nie ma.
+DIA_Jarvis_First_08_02	Nie. Ale powinieneś wiedzieć, co cię czeka. To nie Stary Obóz ani te świry z bagna!
+DIA_Jarvis_First_08_04	Tu nie ma Cieni ani Strażników, którzy cię wyciągną. Każdy radzi sobie sam. Tylko my, Najemnicy, trzymamy się razem. Oni tam, a ja przy bramie. Stanowisko strategiczne.
+DIA_Jarvis_Magier_08_01	Badają magię w rudzie, którą kopią Krety.
+DIA_Jarvis_Magier_08_02	Z tego, co wiem, chcą wysadzić cały ten kopiec i zniszczyć Barierę. My stoimy obok.
+DIA_Jarvis_Magier_08_04	Magowie mówią, że nie ma się czego bać. Zawsze to mówią, zanim się kładą na ziemię.
+DIA_Jarvis_PERM_08_01	Krety kopią. Jak uzbierają dość rudy, wysadzamy.
+DIA_Jarvis_Rest_08_01	Szumowiny, co do jednego. Obóz ich nie obchodzi. Wolałbym, żeby bramy pilnowali zbieracze ryżu. Ryż przynajmniej wraca.
+DIA_Jarvis_SldInfo_08_01	Jesteśmy żołnierzami Magów Wody. Elitarnymi. Ja jestem elitarny od bramy.
+DIA_Jarvis_SldInfo_08_02	Chcemy się stąd wydostać. Ciężko na to pracujemy, bo nie poszliśmy na łatwiznę jak Magnaci, co żyją z cudzej pracy.
+DIA_Jarvis_SldInfo_08_03	Wszyscy słuchamy Lee. Porządny człowiek. Tylko dzięki niemu ten cholerny obóz jeszcze stoi. Jak ja.
+DIA_Jarvis_WoHaufen_08_01	Chcesz zobaczyć wielką górę rudy, tak? Na środku jaskini jest dziura. Tam wszystko zrzucają.
+DIA_Jarvis_WoHaufen_08_02	Ale blisko cię nie puszczą. Magowie i nasi pilnują jej dzień i noc. Tam się pilnuje rudy. Tu się pilnuje przeciągu.
+Sld_728_Jarvis_AUFNAHMESOLDIER_Info_08_01	Hej, słyszałem, że dałeś popalić pełzaczom w kopalni! Ja dziś zapytałem dziewięciu ludzi, dokąd idą.
+Sld_728_Jarvis_AUFNAHMESOLDIER_Info_08_02	Lee pewnie przyjmie cię do Najemników. Pogadaj z nim. Tylko nie bierz bramy.
+DIA_Jarvis_EXIT_08_00#2	Trzymaj się! I trzymaj coś ostrego!
+DIA_Jarvis_PERM_08_01#2	Krety kopią, góra rośnie, a potem będzie bum. Reszta to szczegóły.

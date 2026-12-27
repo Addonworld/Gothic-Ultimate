@@ -1,0 +1,38 @@
+# Dexter (STT_329_DEXTER)
+DIA_Addon_Dexter_Add_09_01	Jak sobie życzysz!
+DIA_Addon_Dexter_Add_09_02	Skoro tego chcesz... Leczyć nie będę.
+DIA_Addon_Dexter_Boss_09_01	Myślisz, że od razu ci powiem, co? Pewnie tak myślisz. Taka informacja kosztuje. Złoto z góry.
+DIA_Addon_Dexter_Boss_09_02	Nie mam powodu, żeby ci odpowiadać.
+DIA_Addon_Dexter_Greg_09_01	Ostatnio wszyscy mnie szukają... Mam się przejąć? Thorus szukał mnie dwa lata i nawet nie umiał policzyć, za ile.
+DIA_Addon_Dexter_Greg_09_02	Jak czegoś ode mnie chce, niech tu przyjdzie. Obydwoma okami na mnie patrzył nie będzie.
+DIA_Addon_Dexter_Hallo_09_00	Nie myślałem, że przyjdziesz tu z własnej woli. Dostawa do domu.
+DIA_Addon_Dexter_Hallo_09_02	To, że ktoś płaci za twoją głowę. Nie widziałeś listów gończych?
+DIA_Addon_Dexter_Hallo_09_03	Jest na nich TWOJA gęba. Tak... Szukają cię. Kucyk wyszedł całkiem ładnie. Nie wiedziałeś?
+DIA_Addon_Dexter_Hallo_09_04	Ale masz rację. To ja je rozwiesiłem. I co? Sam do mnie przychodzisz. Najlepsza reklama w moim życiu.
+DIA_Addon_Dexter_Hallo_09_06	Ja? Nic. Lubiłem cię nawet, zawsze kupowałeś mikstury. Ale mój szef strasznie chce się ciebie pozbyć.
+DIA_Addon_Dexter_Hallo_09_07	Dlatego miałem cię znaleźć i zanieść mu twoją głowę. Nic osobistego. Interes.
+DIA_Addon_Dexter_Patrick_09_01	Patrick? Nigdy o nim nie słyszałem.
+DIA_Addon_Dexter_Patrick_09_02	A, był taki jeden krzykliwy najemnik, kręcił się tu czasem ze swoimi.
+DIA_Addon_Dexter_Patrick_09_03	Ale dawno go nie widziałem.
+DIA_Addon_Dexter_Patrick_09_04	Może go właśni ludzie powiesili... Kto to wie.
+DIA_Addon_Dexter_Vor_09_01	Jasne. A może mnie zmusisz?
+DIA_Addon_Dexter_Vor_09_02	Lepiej już idź!
+DIA_Addon_Dexter_missingPeople_09_01	Czyli jednak na to wpadłeś... Gratuluję, dobra robota. Moi dwaj by nie wpadli.
+DIA_Addon_Dexter_missingPeople_09_02	A myślałem, że zatarłem ślady. Raz w lesie zgubiłem gorsze rzeczy. Nie pytaj.
+DIA_Addon_Dexter_missingPeople_Raven_09_01	A co ty tam wiesz?! Ja go znam lepiej.
+DIA_Addon_Dexter_missingPeople_Raven_09_02	Już w Kolonii był z niego kawał sukinsyna, ale teraz...
+DIA_Addon_Dexter_missingPeople_Raven_09_03	Po upadku Bariery bardzo się zmienił. Jakby mu czarny cień leżał na twarzy.
+DIA_Addon_Dexter_missingPeople_Raven_09_04	Popatrz mu za długo w oczy, a poczujesz się, jakby wbiły się w ciebie pazury. Znam to uczucie z jaskini cieniostwora. Kruk jest gorszy.
+DIA_Addon_Dexter_missingPeople_Raven_09_05	Dobrze ci radzę: uciekaj z Khorinis, póki możesz.
+DIA_Addon_Dexter_missingPeople_Raven_09_06	Czeka cię tu tylko śmierć. A na to mikstury nie mam.
+DIA_Addon_Dexter_missingPeople_RavenTot_09_01	Magnatem już nie jest. Ma tajny plan i Khorinis niedługo się o nim przekona...
+DIA_Addon_Dexter_missingPeople_Wo_09_01	Dawno ich tu nie ma. Są za górami, na północnym wschodzie. Nikt się tam nie dostanie...
+DIA_Addon_Dexter_missingPeople_Wo_09_02	Niby mogę ci pokazać gdzie... Tylko co ja z tego będę miał?
+DIA_Addon_Dexter_missingPeople_wer_09_01	Mój szef, groźny typ. Znasz go. To Kruk, magnat ze Starego Obozu w Górniczej Dolinie.
+DIA_Addon_Dexter_missingPeople_wer_09_02	Potrzebował tych ludzi do swojego planu. I tyle się dowiesz.
+DIA_Dexter_Glaube_09_01	Hej, to prawda! Przysięgam na grób matki! Zaufanie to podstawa!
+DIA_Dexter_Hallo_09_00	Proszę, proszę, kogo my tu mamy. Nasz wielki wyzwoliciel! Klient z Kolonii! Co tu robisz, bohaterze? Rabatu nie będzie.
+DIA_Dexter_Hallo_09_03	Ktoś tu za dużo gada. Rączka by nie powiedział. Zły... Zły by powiedział.
+DIA_Dexter_Kill_09_01	Trzeba było się tu nie pokazywać. Złe miejsce, zły czas. Mnie też się to zdarzyło. Straciłem spodnie, a ty stracisz głowę.
+DIA_Dexter_Vor_09_01	Tak. Ale to ty nas uwolniłeś. Dlatego dam ci jeszcze jedną szansę, za darmo. Pierwszy raz daję coś za darmo, doceń to. Wynoś się stąd, zniknij, zapadnij się pod ziemię i nigdy więcej nie pokazuj mi się na oczy.
+DIA_Dexter_Vor_09_02	Jeśli jeszcze raz cię tu zobaczę, zabiję bez wahania.

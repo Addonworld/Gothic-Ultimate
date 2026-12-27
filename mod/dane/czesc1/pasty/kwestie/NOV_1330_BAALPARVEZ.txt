@@ -1,0 +1,29 @@
+# Baal Parvez (NOV_1330_BAALPARVEZ)
+DIA_BaalParvez_AtPSI_10_00	Jesteśmy na miejscu. Tam leży obóz Bractwa Śniącego. Wdychaj już stąd, to w cenie.
+DIA_BaalParvez_AtPSI_LATE_10_00	Nie spieszyłeś się, bracie! Oto obóz Śniącego!
+DIA_BaalParvez_AtPSI_10_01	Przejdź przez bramę i porozmawiaj z braćmi. Gwarantuję, że nie przyszedłeś na próżno. Zwrotów nie przyjmujemy, bo nikt nie pamięta, że chciał.
+DIA_BaalParvez_AtPSI_10_02	Zapytaj o Cor Kaloma. To on zajmuje się Nowicjuszami.
+DIA_BaalParvez_AtPSI_10_03	Ja wracam do Starego Obozu. Tylu niewiernych nie próbowało jeszcze naszej oferty.
+DIA_BaalParvez_GotoPSI_10_01	Wspaniale! Chodź za mną! Pierwszy klient dzisiaj!
+DIA_BaalParvez_Greet_10_00	Niech Śniący będzie z tobą, nieznajomy.
+DIA_BaalParvez_Greet_10_01	Jestem tu, żeby wskazać ci właściwą ścieżkę. Wolność ducha, spokój serca i darmowe ziele. O, zatrzymałeś się.
+DIA_BaalParvez_MyAdvantage_10_01	Może okaże się, że jesteś wybrany i dostaniesz od Śniącego dar magii.
+DIA_BaalParvez_MyAdvantage_10_02	A może będziesz służył w Straży Świątynnej. Tam trafiają tylko najlepsi wojownicy. I najspokojniejsi.
+DIA_BaalParvez_MyAdvantage_10_03	A jak Śniący cię szczególnie polubi, dostaniesz jedno i drugie! Najlepsi Strażnicy mają też dar magii! Dwa w jednym!
+DIA_BaalParvez_MyAdvantage_10_04	Jak widzisz, Bractwo daje ogromne możliwości! I obiad!
+DIA_BaalParvez_MyAdvantage_10_05	Pamiętaj o tym, zanim pójdziesz do innego obozu! Tam dają kilof!
+DIA_BaalParvez_PSIMagic_10_01	Dzięki magii Śniącego kierujesz rzeczami siłą woli.
+DIA_BaalParvez_PSIMagic_10_02	Ale jej tajniki znają tylko wtajemniczeni Guru. Ja znam cennik.
+DIA_BaalParvez_RightWay_10_01	Ścieżka Śniącego, oczywiście. Tylko on może nas stąd uwolnić.
+DIA_BaalParvez_RightWay_10_02	Guru szykują w obozie rytuał wielkiego przyzwania. Chcą nawiązać kontakt ze Śniącym.
+DIA_BaalParvez_RightWay_10_03	Dotąd mówił do nas tylko przez wizje, ale niedługo stanie przed nami w całej chwale. Zmieni się wszystko!
+DIA_BaalParvez_RightWay_10_04	Tylko potrzebujemy jak najwięcej wyznawców. Razem mamy dość siły ducha, żeby się dodzwonić.
+DIA_BaalParvez_RightWay_10_05	Nasz obóz jest daleko stąd, na wielkim bagnie. Mogę cię zaprowadzić, jeśli chcesz.
+DIA_BaalParvez_Sleeper_10_01	Śniący mówi do nas przez sny i wizje.
+DIA_BaalParvez_Sleeper_10_02	Prowadzi nas, odkąd pięć lat temu odezwał się pierwszy raz do Y'Beriona.
+DIA_BaalParvez_Sleeper_10_03	Wszyscy wyrzekliśmy się trzech bogów. O zbawienie prosimy tylko Śniącego. Jedno okienko, bez kolejek.
+DIA_BaalParvez_Sleeper_10_05	Od tego przeklętego miejsca, oczywiście! Śniący wskaże nam drogę do wolności!
+DIA_BaalParvez_SleeperSaid_10_01	Zaprowadził nas na bagno, do ruin starej świątyni. Tam zbudowaliśmy obóz.
+DIA_BaalParvez_SleeperSaid_10_02	Dał nam niezależność. Nikt z nas nie musi pracować pod ziemią.
+DIA_BaalParvez_SleeperSaid_10_03	Pokazał nam, jaka moc jest w bagiennym zielu. Teraz sprzedajemy je innym obozom i mamy wszystko, czego nam trzeba. Świeża dostawa była rano.
+DIA_BaalParvez_SleeperSaid_10_04	A niektórym dał dar magii. Starej i potężnej, zupełnie innej niż ta, której używają magowie królestwa.

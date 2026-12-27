@@ -1,0 +1,22 @@
+# Balor (NOV_1304_BALOR)
+DIA_Balor_FetchWeed_01_01	Świetnie. Nie będę musiał sam tego dźwigać. Plecy ci dziękują. Moje.
+DIA_Balor_FetchWeed_01_02	Zajrzyj jeszcze do Virana po drugiej stronie bagna, jeśli u niego nie byłeś.
+DIA_Balor_FetchWeed_01_03	Inaczej będzie za mało i ktoś pomyśli, że część opchnąłeś na boku, he, he. Kto by tak robił, he, he.
+DIA_Balor_Perm_01_01	A co ja według ciebie robię? Stokrotki zbieram?
+DIA_Balor_RipOff_01_01	Jasne! Żeby znowu sprzedać w Nowym Obozie!
+DIA_Balor_RipOff_01_02	Najpierw moje pięćdziesiąt bryłek zaliczki!
+DIA_Balor_RipOff_01_03	Znowu ty? No dobra, bierz. Tylko bez numerów, jasne?
+DIA_Balor_SellUnder_01_01	Oho! Podsunąłem ci dobry pomysł, co? Ja nic nie mówiłem. To bagno mówiło.
+DIA_Balor_SellUnder_HalfHalf_01_01	No, znam jednego w Nowym Obozie. Takiego nasze ziele by zainteresowało...
+DIA_Balor_SellUnder_HalfHalf_01_02	Ale jak cię Guru złapią, to rzucą cię wężom! Ja o niczym nie wiem, jasne? Pierwszy raz cię widzę, nawet teraz!
+DIA_Balor_SellUnder_ComeOn_01_01	Widzę, że kombinujesz. Słuchaj: jak ten towar nie dotrze do Cor Kaloma, obaj będziemy mieli kłopoty!
+DIA_Balor_TellDealer_01_01	Myślisz, że podam ci imię, a ty znikniesz z całym towarem? Nie ma tak łatwo! Też bym tak zrobił!
+DIA_Balor_TellDealer_01_02	Chcę pięćdziesiąt bryłek zaliczki. Potem pogadamy.
+DIA_Balor_TellDealer_ForgetIt_01_01	Tylko nie myśl, że możesz pójść do Nowego Obozu i sprzedać pierwszemu z brzegu! Bez właściwego człowieka nigdy się tego nie pozbędziesz.
+DIA_Balor_TellDealer_ForgetIt_01_02	Chyba że jakiś Szkodnik ci to zabierze. Oni tak pomagają.
+DIA_Balor_TellDealer_Pay_01_01	Dobra, słuchaj. Nazywa się Cipher. Pewnie siedzi w karczmie na jeziorze.
+DIA_Balor_TellDealer_Pay_01_02	Uważaj na siebie i nie daj się naciąć.
+DIA_Balor_TellDealer_Pay_NoOre_01_00	Nie widzę tu żadnych pięćdziesięciu bryłek. Chcę pięćdziesiąt i ani jednej mniej, jasne?
+DIA_Balor_Perm_01_01#2	A na co to wygląda? Piknik mam!
+DIA_Balor_TellDealer_01_01#2	Za darmo imienia nie dam. Weźmiesz towar, znikniesz, a ja zostanę z komarami!
+DIA_Balor_TellDealer_01_02#2	Najpierw pięćdziesiąt bryłek. Moja pamięć działa na rudę.

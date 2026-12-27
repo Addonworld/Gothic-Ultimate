@@ -1,0 +1,11 @@
+# Szkodnik (ORG_804_ORGANISATOR)
+Info_Org_804_FirstWarn_Info_06_00	Ludzie Gomeza nie mają tu wstępu! Spadaj!
+Info_Org_804_LastWarn_06_00	Idź stąd, póki możesz!
+Org_804_Organisator_Greet_06_00	A dokąd to?
+Org_804_Organisator_PERM_06_01	Najpierw pogadaj z Roscoe. Wszystko przez Roscoe. Dostał tabliczkę.
+Org_804_Organisator_ToLares_06_01	Ale Lares raczej nie będzie chciał gadać z tobą.
+Org_804_Organisator_ToLares_06_03	Jak chcesz...
+Org_804_Organisator_WayTo_06_01	Do Laresa.
+Info_Org_804_FirstWarn_Info_06_00#2	Człowiek Gomeza?! Tutaj?! Zmiataj, zanim zawołam kolegę i zostaniesz w skarpetkach!
+Info_Org_804_LastWarn_06_00#2	Radzę ci odejść, dopóki masz na czym!
+Org_804_Organisator_PERM_06_01#2	Do Roscoe najpierw. Bez Roscoe nic. On jest teraz ważny i trzeba mu to dawać odczuć.

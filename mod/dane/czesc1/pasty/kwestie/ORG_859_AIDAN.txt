@@ -1,0 +1,15 @@
+# Aidan (ORG_859_AIDAN)
+DIA_Aidan_Hello_13_01	Jestem myśliwym. Żyję ze skór i kłów. Zwierzęta trochę mniej.
+DIA_Aidan_Hello_13_03	Jak ktoś umie dobrze oprawić zwierzaka, to tak, i to całkiem nieźle!
+Org_859_Aidan_Creatures_13_01	A co chcesz wiedzieć?
+Org_859_Aidan_Creatures_TaughtAll_13_00	Nauczyłem cię już wszystkiego, co sam wiem. Teraz mi trochę głupio.
+Org_859_Aidan_Creatures_Zahn_13_01	Uważaj, żeby kieł nie pękł. Wbij nóż przy środku zęba i podważaj delikatnie. Najpierw sprawdź, czy nie oddycha.
+Org_859_Aidan_Creatures_Zahn_13_02	Bierz kły wilków, cieniostworów i zębaczy.
+Org_859_Aidan_Creatures_Fell_13_01	Zaczynaj od zadu i idź w stronę głowy. Parę prób i umiesz, a futra bywają bardzo cenne! Pierwsze wyjdzie jak czapka.
+Org_859_Aidan_Creatures_Fell_13_02	Z wilka i cieniostwora szyje się ubrania. Popatrz na futro i od razu wiesz, czy się nada.
+Org_859_Aidan_Creatures_Kralle_13_01	Dziecinnie proste, tylko trzeba znać sposób. Pazur wyginasz do przodu, nigdy do tyłu! I pod żadnym pozorem nie ciągnij!
+Org_859_Aidan_Creatures_Kralle_13_02	Najlepsze są z jaszczurów. Teraz już wiesz, komu patrzeć na łapy.
+Org_859_Aidan_Creatures_Haut_13_01	Najwięcej warte są skóry topielców i błotnych węży.
+Org_859_Aidan_Creatures_Haut_13_02	Natnij po bokach i sama odejdzie od mięsa. Dalej już sobie poradzisz. I zostaw trochę dla innych, bo ostatnio dziwnie pusto.
+Org_859_Aidan_Creatures_13_01#2	Mów, co chcesz wiedzieć. Od której strony się skóruje?
+Org_859_Aidan_Creatures_TaughtAll_13_00#2	Wszystko już umiesz. Teraz ty mógłbyś uczyć mnie, ale nie będę płacił.

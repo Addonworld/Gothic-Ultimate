@@ -1,0 +1,5 @@
+# Bullit (GRD_203_BULLIT)
+DIA_Bullit_AufsMAul_06_01	Ha! Nareszcie ktoś z inicjatywą! No to chodź, synku!
+DIA_Bullit_First_06_00	Kogo my tu mamy? Czy to nie ten, którego osobiście witałem? Przyszedłeś po drugie powitanie?
+DIA_GRD_203_Bullit_Wait4SC_06_01	Znowu ty?! Trzeba cię było utopić od razu w tym jeziorku, a nie robić ceremonię!
+DIA_GRD_203_Bullit_Wait4SC_06_03	Ty gnido! Oby było trudniej niż wtedy! Wtedy nawet pięści nie zdążyłem rozgrzać!

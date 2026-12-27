@@ -1,0 +1,26 @@
+# Mieszkancy Khorinis, glos 03
+DIA_Gaan_HALLO_03_01	Ładnie, prawda? W Górniczej Dolinie też było ładnie. Była łąka, a po jednej uczcie z żelkami zostało bagno.
+DIA_Addon_Gaan_AufgabeBeimRing_03_02	Paladyni zamknęli bramę i mało kto tędy chodzi. Kto musi, ten idzie bokiem i mówi, że go nie było.
+DIA_Gaan_JAGD_03_04	Jest coraz gorzej. Odkąd nie ma Bariery, przyłażą tu całymi tuzinami. Chyba sobie nawzajem powiedziały.
+DIA_Valentino_HALLO_03_01	Jestem Valentino. Innos dał mi kolejny dzień, a ja nie zamierzam go psuć pracą.
+DIA_NOV_3_STANDARD_03_01	Co nowego? Ty! Nowicjusze gadają tylko o tobie. Dotąd gadali o miotle.
+DIA_NOV_3_STANDARD_03_02	Nikt obcy nie wszedł do Kręgu Ognia tak szybko. Ja zamiatam szósty rok i dostałem raz większą szufelkę.
+DIA_NOV_3_STANDARD_03_05	Beliar wszedł nam do klasztoru! Tysiąc sztuk złota od każdego brali, a jego wpuścili za darmo!
+DIA_NOV_3_STANDARD_03_06	Pedro stał przy tej bramie latami. Jak człowiek tyle stoi po złej stronie drzwi, to mu się strony mylą. Szkoda, umiał ładnie milczeć.
+DIA_NOV_3_STANDARD_03_07	Dobrze, że jesteś. Sam Innos cię tu przysłał. Albo pomyliłeś wejścia, ale to też jego sprawka.
+DIA_NOV_3_STANDARD_03_08	Obrońca Oka pozna wszystkie tajemnice klasztoru. Zdradzę ci pierwszą: ser jest w piwnicy, za świętym obrazem.
+DIA_NOV_3_STANDARD_03_09	Z Górniczej Doliny przychodzą złe wieści. Innos nas doświadcza. Wczoraj doświadczył mnie dodatkowo schodami.
+DIA_NOV_3_STANDARD_03_10	Paladyni poszli do Doliny i cisza. Co robić, wie tylko Najwyższa Rada. A Rada kazała się modlić i nie pytać o Radę.
+DIA_NOV_3_STANDARD_03_11	Z pomocą Innosa zniszczymy smoki! On da gniew, ty dasz miecz, a my potem posprzątamy.
+DIA_NOV_3_STANDARD_03_12	Chwała Innosowi, że skończyło się bez kolejnej wojny. Kto by po niej zamiatał, ja się pytam?
+DIA_NOV_3_STANDARD_03_03	Niedługo któryś z nas zostanie magiem. Zamiatam teraz z podniesionym czołem, żeby było mnie widać. Wpadłem już na dwie kolumny.
+DIA_Gaan_HALLO_03_02	Zapytaj kogoś z konwoju o to bagno. Zbledną i nie skończą obiadu. Każdy opowiada co innego, ale za brzuch łapią się wszyscy.
+DIA_Gaan_WASMACHSTDU_03_01	Jestem Gaan, myśliwy. Poluję dla Bengara. On je, a ja biegam, taki mamy podział.
+DIA_Gaan_WASMACHSTDU_03_02	Większość dnia leżę na słońcu i czekam na zwierzynę. Raz przyszła. Nie byłem gotowy.
+DIA_Addon_Gaan_AufgabeBeimRing_03_01	Pilnuję przełęczy i zapisuję każdego, kto stamtąd wyjdzie. Kartka jest bardzo czysta.
+DIA_NOV_3_PEOPLE_03_01	My, nowicjusze, służymy Magom Ognia, a magowie Najwyższej Radzie. Rada służy Innosowi, a zamiata zawsze ten na dole.
+DIA_NOV_3_PEOPLE_03_02	Nami zajmuje się Parlan. Stoi na dziedzińcu i patrzy, czy zamiatamy. Raz mrugnął, do dziś o tym mówimy.
+DIA_NOV_3_LOCATION_03_01	Żyjemy skromnie. Hodujemy owce i robimy wino. Owce oddajemy Innosowi, a z winem bywa różnie.
+DIA_NOV_3_LOCATION_03_02	Mamy bibliotekę, ale tylko dla magów i wybranych. Ja byłem raz. Odkurzyć. Okładki bardzo pouczające.
+DIA_NOV_3_LOCATION_03_03	Dbamy, żeby magom niczego nie brakło. Wczoraj zabrakło im miotły. Przeżyłem to ciężko.
+DIA_NOV_3_STANDARD_03_04	Wkrótce próby! Trenuję już próbę cierpliwości. Długo jeszcze będziesz tak stał?

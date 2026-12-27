@@ -1,0 +1,10 @@
+# Najemnik (SLD_723_SOELDNER)
+Info_SLD_723_FirstWarn_11_01	STAĆ! Bez hasła nikt nie przejdzie. Nawet jak zna je pół obozu.
+Info_SLD_723_Parole_CRONOS_11_02	To podałby ci też hasło. Zejdź mi z oczu, kłamco. Cronos nigdy na nic nie pozwala.
+Info_SLD_723_Parole_FORGOT_11_02	To wróć, jak ci się przypomni, i przestań mi zawracać głowę!
+Info_SLD_723_Parole_FALSE2_11_02	BŁĄD!
+Info_SLD_723_Parole_TRUE_11_02	Zgadza się. Przechodź.
+Info_SLD_723_Parole_FALSE1_11_02	BŁĄD! Ale blisko!
+Info_SLD_723_LastWarn_11_01	Nie będę powtarzał. ANI KROKU DALEJ!
+Info_SLD_723_FirstWarn_11_01#2	STAĆ! Hasło! I nie takie z wczoraj, chociaż z wczoraj też działa!
+Info_SLD_723_LastWarn_11_01#2	Mówię ostatni raz! Ani kroku! Pół kroku też nie!

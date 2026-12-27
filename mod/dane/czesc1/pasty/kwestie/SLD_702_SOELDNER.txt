@@ -1,0 +1,10 @@
+# Najemnik (SLD_702_SOELDNER)
+DIA_Sld_702_First_04_00	Wiesz, dokąd idziesz?
+DIA_Sld_702_First_04_02	To droga do naszego przywódcy, Lee.
+DIA_Sld_702_PERM_04_01	Nic!
+DIA_Sld_702_PERM_04_02	To nie Stary Obóz, a Lee to nie Gomez! Tylko nie podchodź za blisko. Dwa kroki.
+DIA_Sld_702_PERM_04_03	Nie musi się chować za armią zbirów. Sam umie o siebie zadbać.
+DIA_Sld_702_PERM_04_04	MY tu jesteśmy tylko na wypadek, gdyby nas potrzebował. Jeszcze nie potrzebował. Jest nam trochę przykro.
+DIA_Sld_702_PERM_04_02#2	Tu rządzi Lee, nie jakiś Gomez! Trochę szacunku i trochę miejsca. Dwa kroki.
+DIA_Sld_702_PERM_04_03#2	Lee nie chowa się za plecami zbirów. Raczej my za jego.
+DIA_Sld_702_PERM_04_04#2	Stoimy tu na wszelki wypadek. Wypadków nie ma, a my stoimy.

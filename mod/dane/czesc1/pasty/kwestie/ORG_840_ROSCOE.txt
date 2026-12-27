@@ -1,0 +1,15 @@
+# Roscoe (ORG_840_ROSCOE)
+DIA_Roscoe_BringList_10_01	Niezłe! Skąd ją masz?
+DIA_Roscoe_BringList_10_03	Masz tupet! To miał być twój test, co? Założę się, że Thorusa szlag trafia! Powoli, ale trafia!
+DIA_Roscoe_BringList_10_05	Diego robi tylko, co mu Thorus każe. Jak go znam, pękłby ze śmiechu, że tu z tym przyszedłeś.
+DIA_Roscoe_BringList_10_07	Wchodź śmiało. Laresowi oczy wyjdą! Będzie chciał to wpisać do raportu!
+DIA_Roscoe_ComeAgain_10_00	Znowu ty. Jestem od niewpuszczania, a wchodzisz jak do siebie.
+DIA_Roscoe_Mordrag_10_01	Mordraga dawno tu nie było. Pewnie przeszedł do Starego Obozu. Albo go sprzedał.
+DIA_Roscoe_Mordrag_10_03	Mordrag wrócił?! Jak go zobaczysz, powiedz, że Lares chce z nim gadać. Zalega z raportem.
+DIA_Roscoe_Mordrag_10_05	Co takiego?
+DIA_Roscoe_Mordrag_10_07	Na pewno cenny... Dobra, możesz iść do szefa.
+DIA_Roscoe_WannaJoin_10_01	Nie ty jeden, ale samo "chcę" nie wystarczy. Pokaż, że będzie z ciebie pożytek. Szef każdemu to mówi, a potem i tak bierze.
+Info_Roscoe_FirstWarn_Info_10_00	Dokąd?
+Info_Roscoe_FirstWarn_Info_10_02	Szef jest u siebie, ale żeby mu przeszkodzić, trzeba mieć porządny powód. "Zabiję Gomeza" już dziś było.
+Info_Roscoe_LastWarn_10_00	Ogłuchłeś?
+Info_Roscoe_FirstWarn_Info_10_02#2	Szef jest zajęty. Musisz mieć ważny powód. "Przechodziłem obok" mam już zapisane trzy razy.

@@ -1,0 +1,40 @@
+# Mieszkancy Khorinis, glos 01
+DIA_Lothar_FirstEXIT_01_05	Porządku pilnują tu królewscy paladyni! Od świtu do zmierzchu! Po zmierzchu porządek radzi sobie sam!
+DIA_VLK_1_LOCATION_01_02	Ale tanio nie jest. Przyszedł tu jeden z dawnej Kolonii, zobaczył ceny i zapytał, czy może wrócić.
+DIA_VLK_1_STANDARD_01_01	Odkąd huknęło i padła Bariera, na targu jest dwa razy więcej podejrzanych twarzy. Jedna pytała mnie, gdzie tu się śpi w cudzych łóżkach.
+DIA_VLK_1_STANDARD_01_02	Onar dalej nie śle nam zboża. A do tego przygarnął najemników z Kolonii. Siedzą, jedzą i pilnują, żeby nikt inny nie jadł.
+DIA_VLK_1_STANDARD_01_03	Bandyci dogadali się z czarnymi magami! Widziałem jednego nocą. Czarna szata, kaptur, a pytał o jakiegoś z kucykiem.
+DIA_BAU_1_PEOPLE_01_03	Najgorszy jest Sylvio. Za to ten ich Lee jest w porządku. Raz popatrzył na pole i pole się wyrównało.
+DIA_OUT_1_STANDARD_01_00	Odkąd padła ta Bariera, mamy tu plagę bandytów. Wczoraj napadło mnie dwóch i pokłócili się, czyja kolej.
+DIA_Baltram_Hallo_01_01	Niestety, półki puste. Ta marchewka to wystawa.
+DIA_Baltram_Hallo_01_02	Ale zaraz będzie dostawa. Mówię to od miesiąca i za każdym razem sam się cieszę.
+DIA_BAU_1_STANDARD_01_02	Po staremu. Straż zabiera, orkowie zabierają, zębacz zabiera. Najuprzejmiejszy jest zębacz.
+DIA_BAU_1_STANDARD_01_03	Dziwne rzeczy się dzieją. Nocą stał na polu ktoś czarny. Myślałem, że strach na wróble, a on zapytał o drogę.
+DIA_BAU_1_STANDARD_01_04	Orków coraz więcej. Gdzie jeden padnie, tam stoi dwóch nowych. Z rzepą tak nie umiem.
+DIA_BAU_1_STANDARD_01_05	Paladyni idą do Górniczej Doliny. Od przyjazdu mówili, że się nie ruszą, a teraz idą tam, skąd wszyscy uciekli.
+DIA_VLK_1_STANDARD_01_04	Słyszałem, że najemnik Onara poszedł zabijać smoki. Nareszcie się na coś przydadzą. Na coś albo komuś, na obiad.
+DIA_VLK_1_STANDARD_01_05	Smoki pokonane! Paladyni ruszają wyzwalać Górniczą Dolinę. Tyle lat zamykali, żeby nikt nie wyszedł, a teraz będą się tam pchać.
+DIA_Lothar_Hallo_01_00	Stój, nieznajomy! Nie po to stoję, żebyś ty szedł!
+DIA_Lothar_Hallo_01_01	Nie widziałem, żebyś wchodził tą bramą. A patrzyłem na nią cały dzień. Nawet jak jadłem.
+DIA_Lothar_Hallo_01_03	A przy drugiej bramie mają zakaz wpuszczania kogokolwiek. Bardzo go sobie chwalą.
+DIA_Lothar_Hallo_01_05	Będę musiał rozmówić się z tymi obwiesiami! Na piśmie! W trzech kopiach!
+DIA_Lothar_Hallo_01_08	Lord Hagen kazał mi ogłaszać nowe prawa każdemu, kto wejdzie. Dziś słyszałeś je tylko ty i gołąb.
+DIA_Lothar_FirstEXIT_01_01	Zaczekaj! Jeszcze nie znasz przepisów! Jest nawet przepis o odchodzeniu w połowie!
+DIA_Lothar_FirstEXIT_01_03	I jeszcze raz usłyszę coś o smokach, to się pogniewamy. W tym mieście wolno się bać tylko rzeczy z listy.
+DIA_Lothar_ToOV_01_01	Czy ty mnie w ogóle słuchasz? Czy tylko zamierasz i patrzysz w pustkę?
+DIA_Lothar_ToOV_01_02	Nie jesteś obywatelem. Obywatel nie śpi w cudzym łóżku i nie mówi, że sprawdzał sprężyny.
+DIA_VLK_1_PEOPLE_01_01	Do niedawna gubernator i sędzia. Potem przypłynęli paladyni i teraz gubernator pyta, czy może wejść do własnej sypialni.
+DIA_VLK_1_PEOPLE_01_02	Rządzi Lord Hagen. Podobno. Widziano go raz, jak wychodził na balkon i wracał z powrotem.
+DIA_VLK_1_PEOPLE_01_03	Jego prawą ręką jest Lord Andre. Lewą nikt nie chce być, bo lewa podpisuje rachunki.
+DIA_VLK_1_PEOPLE_01_04	Każdy złoczyńca staje przed Andre. Zapłacisz, jesteś niewinny. Szybki, uczciwy sąd.
+DIA_VLK_1_LOCATION_01_01	Kupisz tu wszystko. Nawet to, co ci rano ukradli, i to z rabatem dla stałych klientów.
+DIA_VLK_1_LOCATION_01_03	Jak nie masz złota, idź do lichwiarza Lehmara przy wejściu do portu. Złoto dostaniesz od ręki. O rękę zapyta później.
+DIA_BAU_1_PEOPLE_01_01	To farma Onara i on tu o wszystkim decyduje. O tym, że pada, też zdecydował on, tylko poniewczasie.
+DIA_BAU_1_PEOPLE_01_02	Dobra rada: nie zaczepiaj jego najemników. Oni nie lubią, jak się im staje na drodze, a stoją wszędzie.
+DIA_BAU_1_LOCATION_01_01	Dookoła pola, farmy i znowu pola. I najemnicy. Ich się nie sieje, sami wychodzą.
+DIA_BAU_1_LOCATION_01_02	Na północy jest farma Sekoba. Najemnicy chodzą tam tylko po czynsz. Sekob chodzi wtedy na grzyby.
+DIA_BAU_1_LOCATION_01_03	Na południowym zachodzie masz farmę Bengara. Widok ładny, bo wszystko inne mu zabrali.
+DIA_BAU_1_STANDARD_01_01	Onar wynajął najemników, żeby straż nie zabierała nam owiec. Teraz owce zabierają najemnicy, ale swoi.
+DIA_Moe_Hallo_01_00	Hej, nie znam cię. A ja tu znam każdego, bo każdego już raz uderzyłem. Do knajpy idziesz?
+DIA_OUT_1_STANDARD_01_01	Na straż nie ma co liczyć. Przychodzą po wszystkim i pytają, czy coś zostało.
+DIA_OUT_1_STANDARD_01_02	Nie dam się wykorzystywać. Ani Królowi, ani temu tłustemu Onarowi. Wykorzystuję się sam, od świtu do nocy.

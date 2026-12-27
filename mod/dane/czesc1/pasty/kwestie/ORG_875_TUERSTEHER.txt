@@ -1,0 +1,5 @@
+# Wykidajło (ORG_875_TUERSTEHER)
+DIA_Org_875_PERM_13_01	Do Braci z Sekty też nic nie mamy. Śpią i nie biją szyb.
+DIA_Org_875_PERM_13_02	Ale poza nimi nikogo nie wpuszczamy.
+DIA_Org_875_PERM_13_01#2	Ci z Sekty mogą wejść. Siedzą w kącie, uśmiechają się i nic nie tłuką.
+DIA_Org_875_PERM_13_02#2	Reszta wypad. Regulamin jest na drzwiach. Drzwi były wczoraj.

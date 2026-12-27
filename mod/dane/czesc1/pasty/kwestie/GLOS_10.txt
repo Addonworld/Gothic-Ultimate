@@ -1,0 +1,26 @@
+INFO_STT_10_EINERVONEUCHWERDEN_10_01	Tak? A Diego o tym wie? Bo tu nic się nie dzieje, dopóki Diego się nie oprze o ścianę i nie kiwnie.
+INFO_STT_10_EINERVONEUCHWERDEN_10_01#2	Doprawdy? To idź do Diego. On stoi od tego, żeby z takimi rozmawiać.
+INFO_STT_10_WICHTIGEPERSONEN_10_01	Podpadniesz Strażnikom, to idź do Gravo. Siedzi na kąpielisku, przy bramie zamku. Wyciąga ludzi z kłopotów, a z ludzi rudę. Nowi trafiają do niego jak po sznurku.
+INFO_STT_10_WICHTIGEPERSONEN_10_01#2	Zapamiętaj Gravo, tego z kąpieliska obok bramy zamkowej. Obrazisz Strażnika, to Gravo go przeprosi za ciebie. Za opłatą, bo on się nie obraża za darmo.
+INFO_STT_10_DASLAGER_10_01	Targowisko, bez dwóch zdań. Kupisz tam wszystko, a czasem nawet własne buty.
+INFO_STT_10_DASLAGER_10_01#2	Idź na targ. Najciekawsze miejsce w obozie, bo ciągle ktoś kogoś goni.
+INFO_STT_10_DASLAGER_10_02	Jest pod dużym zadaszeniem, na południu Zewnętrznego Pierścienia. Idź za krzykiem, że to było droższe.
+INFO_STT_10_DASLAGER_10_02#2	Pod wielkim dachem w południowej części Zewnętrznego Pierścienia. Kieszenie trzymaj oburącz.
+INFO_STT_10_DIELAGE_10_01	Czego chcesz? Zasłaniasz mi ścianę.
+INFO_STT_10_DIELAGE_10_01#2	Leci. Mów, o co chodzi, bo mam jeszcze jedną ścianę do oparcia.
+SVM_10_SMALLTALK01	Nosi amulet na szczęście. Widocznie zepsuty.
+SVM_10_SMALLTALK02	Widziałem, jak gadał z Lesterem. Po godzinie obaj zapomnieli, który pyta.
+SVM_10_SMALLTALK03	Znowu ktoś mi zabrał kilof. Stał obok Bezi i patrzył w niebo.
+SVM_10_SMALLTALK04	Bezi stał pół nocy pod drzewem. Potem ktoś zapalił ognisko i się ocknął.
+SVM_10_SMALLTALK05	Pokłócił się z wilkiem. Wilk miał rację.
+SVM_10_SMALLTALK06	Nie patrz tam. Idzie tu. Udawaj, że kopiesz.
+SVM_10_SMALLTALK07	Mówię ci, on już tu był. Wczoraj też był wczoraj.
+SVM_10_SMALLTALK08	Podobno umie czytać. Czyta każdą książkę, stojąc, i zawsze jedną stronę.
+SVM_10_SMALLTALK09	Cały dzień machał mieczem w powietrzu. Powietrze się poddało.
+SVM_10_SMALLTALK10	Ponoć ma list do magów. Od tygodnia go nosi i czyta wszystkim oprócz magów.
+SVM_10_SMALLTALK11	Wypił ryżówkę i mówił, że widzi podwójnie. Zapłacił też podwójnie.
+SVM_10_SMALLTALK12	Przysięgam, on wie, co powiem, zanim to powiem. Jakby już raz to słyszał.
+SVM_10_SMALLTALK13	Pokazałem mu drogę palcem. Obejrzał palec.
+SVM_10_SMALLTALK14	Lewus kazał mu nosić wodę. Zaniósł. Potem wrócił i oddał Lewusowi w zęby.
+SVM_10_SMALLTALK15	Słyszałeś? Bezi zjadł cały garnek u Snafa. I poprosił o pokrywkę.
+SVM_10_SMALLTALK16	Podobno rozmawia sam ze sobą. Mówi: tu nic nie ma. I idzie dalej.

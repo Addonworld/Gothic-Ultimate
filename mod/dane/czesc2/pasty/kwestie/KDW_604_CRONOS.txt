@@ -1,0 +1,24 @@
+# Cronos (KDW_604_CRONOS)
+DIA_Addon_Cronos_ADWHello_04_00	Dobrze, że jesteś. Baliśmy się najgorszego. Saturas już szukał winnego i patrzył na mnie.
+DIA_Addon_Cronos_ADWHello_04_02	Bardzo tu niebezpiecznie. Zgłaszałem to. Kazano mi wpisać to do zeszytu.
+DIA_Addon_Cronos_ADWHello_04_03	Żyją tu zwierzęta, jakich nikt z nas jeszcze nie widział. One nas też nie, ale szybciej się oswajają.
+DIA_Addon_Cronos_ADWHello_04_04	Obok jest ogromne bagno, może mieć setki lat. Pachnie, jakby miało więcej.
+DIA_Addon_Cronos_ADWHello_04_05	Co dzień napada nas coś z tego bagna. Pytam, czy było umówione. Nigdy nie jest.
+DIA_Addon_Cronos_ADWHello_04_06	Jeśli chcesz się rozejrzeć, bądź ostrożny. A jeśli coś zniknie, to od razu powiedz, że to nie ja.
+DIA_Addon_Cronos_Hallo_04_01	To TY? Nie. To znaczy, poznaję. Nie. Nie myślałem, że jeszcze cię zobaczę.
+DIA_Addon_Cronos_Hallo_04_02	Odważny jesteś. Chcieliśmy obedrzeć cię ze skóry. Kopiec zgasł na MOJEJ zmianie! Zapytałeś mnie o godzinę!
+DIA_Addon_Cronos_Hallo_04_03	Masz szczęście, że minęło parę tygodni i wszyscy się trochę uspokoili. Do mnie Saturas odezwał się już wczoraj.
+DIA_Addon_Cronos_NW_Trade_04_01	Czemu nie? Ostatnio też handlowaliśmy. Ty przynajmniej płacisz. Gnat próbował farbowanym kamieniem.
+DIA_Addon_Cronos_NW_Trade_04_02	Powiedz, czego ci trzeba. Hasła już nie wymagam, i tak wszyscy znali.
+DIA_Addon_Cronos_Waechter_04_01	Więcej ci nie powiem. Musieliśmy ich zniszczyć i teraz już nic nie robią. Wreszcie porządni strażnicy.
+DIA_Addon_Cronos_Waechter_04_02	Zaatakowali nas od razu, kiedy przyszliśmy. Bez pytania, bez hasła. Trochę im zazdroszczę.
+DIA_Addon_Cronos_Waechter_04_03	Daliśmy radę dopiero wszyscy razem. A po drugiej stronie portalu czeka ich pewnie więcej. Tak podejrzewam. Nikt mnie nie pytał.
+DIA_Addon_Cronos_Waechter_04_04	Musi się dać jakoś wyłączyć tę energię, która nimi rusza. Żeby były z nich zwykłe posągi. Będę podejrzanym, jak się nie uda.
+DIA_Addon_Cronos_WaechterADW_04_01	Kilku udało nam się zniszczyć. Pierwszy raz pochwalono mnie za to, że coś się zepsuło.
+DIA_Addon_Cronos_WaechterADW_04_02	Stoją jak słupy soli. Ja też tak stałem przy kracie. Szanuję.
+DIA_Addon_Cronos_WaechterADW_04_03	Ale nie daj się nabrać! Podejdziesz krok bliżej i ruszają!
+DIA_Addon_Cronos_WaechterADW_04_04	Źródło ich siły musi być gdzieś w pobliżu, nie ma wątpliwości.
+DIA_Addon_Cronos_WasMachstdu_04_01	Mam się dowiedzieć jak najwięcej o strażnikach świątyni. Pilnowałem kraty przez dziesięć lat, więc uznano mnie za specjalistę.
+DIA_Addon_Cronos_WasMachstdu_04_02	Są z kamienia! Nie jedzą, nie śpią i nikt nie zwala na nich cudzych kawałów. Zdumiewające istoty.
+DIA_Addon_Cronos_WasMachstdu_04_03	Stoją bez ruchu, a potem nagle rzucają się na człowieka jak opętani. Saturas też tak potrafi.
+DIA_Addon_Cronos_WasMachstdu_04_04	Nie wiem jeszcze, jaka energia nimi rusza, ale na pewno magiczna. I to nie ja ją tam włożyłem.

@@ -1,0 +1,78 @@
+# Corristo (KDF_402_CORRISTO)
+Info_Saturas_Intruder_14_00	Co ty tu robisz? Nikt cię nie prosił! Precz! Milten, od czego ja mam ciebie pod tymi drzwiami?
+KDF_402_Corristo_AUFNAHME_Info_14_01	Zebraliśmy się dziś, aby przyjąć do naszego grona nowego sługę Ognia. Nareszcie ktoś, kto wytarł buty.
+KDF_402_Corristo_AUFNAHME_Info_14_02	Teraz złożysz przysięgę Ognia. Powtarzaj dokładnie, bo Milten się pomylił i do dziś mrozi.
+KDF_402_Corristo_EXPLAINCIRCLES_Info_14_02	Oczywiście. Kręgi mówią, ile magii możesz dźwignąć, zanim spadnie ci na nogę.
+KDF_402_Corristo_EXPLAINCIRCLES_Info_14_03	Oznaczają wiedzę, umiejętności i znajomość zaklęć. Oraz to, kto pierwszy bierze wino.
+KDF_402_Corristo_EXPLAINCIRCLES_Info_14_04	Musisz ukończyć jeden Krąg, zanim wejdziesz w następny. Nie skaczemy. Mówię to wyraźnie, bo słyszałem o tobie.
+KDF_402_Corristo_EXPLAINCIRCLES_Info_14_05	Czeka cię dużo ćwiczeń. Trudna droga i łatwo z niej zjechać. Nie, nie po lodzie i nie ze schodów. Kto ci to powiedział?
+KDF_402_Corristo_EXPLAINCIRCLES_Info_14_06	W każdym Kręgu poznasz nowe, mocniejsze zaklęcia. Ale Krąg to coś więcej niż głośniejszy huk. Próbowałem to wytłumaczyć Saturasowi.
+KDF_402_Corristo_EXPLAINCIRCLES_Info_14_07	Kręgi zostaną z tobą na zawsze. Niech będą częścią ciebie. Rozsądną częścią.
+KDF_402_Corristo_EXPLAINCIRCLES_Info_14_08	Kto zrozumie ich potęgę, zrozumie własną. A kto zrozumie własną, ten przestanie krzyczeć na korytarzu.
+KDF_402_Corristo_EXPLAINMAGE_Info_14_02	Jesteśmy Magami Ognia. Służymy Innosowi, najpotężniejszemu z bogów. Odpowiadamy za wszystko i nikt nam nie dziękuje.
+KDF_402_Corristo_EXPLAINMAGE_Info_14_03	Nasza magia to dar niebios. Jesteśmy kapłanami, nauczycielami i sędziami naraz. A przy Gomezie także niańkami.
+KDF_402_Corristo_EXPLAINMAGE_Info_14_04	Dar jest wielkim ciężarem i nadaje sens życiu. Tak mówię uczniom. Sobie mówię, że miałem piwnicę win z Archolos.
+KDF_402_Corristo_WANNBEKDF_Info_14_04	Jeszcze nie jesteś gotów. Wróć, kiedy nabierzesz doświadczenia. I manier.
+KDF_402_Corristo_HEAVYARMOR_Info_14_03	Nie masz dość rudy! Szata Arcymaga to nie worek po ziemniakach.
+KDF_402_Corristo_HEAVYARMOR_Info_14_04	Twój czas nadszedł. Jesteś godzien szaty Arcymaga Ognia. To był mój pomysł. Zanotuj to.
+KDF_402_Corristo_KDFTEST_Info_14_02	Dobrze. Służyłeś Bractwu na bagnach, prawda? Czuć z daleka.
+KDF_402_Corristo_KDFTEST_JA_Info_14_02	Hmm...
+KDF_402_Corristo_KDFTEST_JA_Info_14_03	Jak ma na imię najwyższy z bogów? To jest pytanie łatwe. Na rozgrzewkę. Tak myślałem.
+KDF_402_Corristo_KDFTEST_ADANOS_Info_14_02	Hmm...
+KDF_402_Corristo_KDFTEST_ADANOS_Info_14_03	Zła odpowiedź. Taką dałby Saturas. Spróbuj w Straży, tam nie pytają.
+KDF_402_Corristo_KDFTEST_SLEEPER_Info_14_02	Hmm...
+KDF_402_Corristo_KDFTEST_SLEEPER_Info_14_03	Za długo siedziałeś wśród wyznawców Śniącego. Wróć tam i przewietrz się. W dowolnej kolejności.
+KDF_402_Corristo_KDFTEST_INNOS_Info_14_02	Hmm...
+KDF_402_Corristo_KDFTEST_INNOS_Info_14_03	A jaka jest najważniejsza z cnót?
+KDF_402_Corristo_KDFTEST_FIGHT_Info_14_02	Hmm...
+KDF_402_Corristo_KDFTEST_FIGHT_Info_14_03	Piękne. Bardzo głośne. Ktoś taki przyda się w Straży. Idź do Thorusa, on lubi takie zdania!
+KDF_402_Corristo_KDFTEST_DEMUT_Info_14_02	Hmm...
+KDF_402_Corristo_KDFTEST_DEMUT_Info_14_03	Mądre, przemyślane odpowiedzi. Zapomniałem już, jak to brzmi. Możesz zostać moim uczniem.
+KDF_402_Corristo_KDFTEST_DEMUT_Info_14_04	Chodź za mną. Pójdziemy do Komnaty Magii i złożysz starożytne ślubowanie. Uwaga, stopień.
+KDF_402_Corristo_KDFTEST_DISZIPLIN_Info_14_02	Hmm...
+KDF_402_Corristo_KDFTEST_DISZIPLIN_Info_14_03	Mądre, przemyślane odpowiedzi. Dyscyplina! Słyszysz, Milten? Możesz zostać moim uczniem.
+KDF_402_Corristo_KDFTEST_DISZIPLIN_Info_14_04	Chodź za mną. Pójdziemy do Komnaty Magii i złożysz starożytne ślubowanie. Bez biegania.
+KDF_402_Corristo_KDFTEST_EHRFURCHT_Info_14_02	Hmm...
+KDF_402_Corristo_KDFTEST_EHRFURCHT_Info_14_03	Mądre, przemyślane odpowiedzi. Innos się uśmiechnął, ja prawie też. Możesz zostać moim uczniem.
+KDF_402_Corristo_KDFTEST_EHRFURCHT_Info_14_04	Chodź za mną. Pójdziemy do Komnaty Magii i złożysz starożytne ślubowanie. Niczego nie dotykaj.
+KDF_402_Corristo_KDFTEST_GOMEZ_Info_14_02	Hmm... Gomez. Najwyższym z bogów. Powiem mu, ucieszy się na tydzień.
+KDF_402_Corristo_KDFTEST_GOMEZ_Info_14_03	Ktoś taki jak ty przyda się raczej w Straży. Porozmawiaj z Thorusem. I z nikim więcej.
+KDF_402_Corristo_KDFTEST_NO_Info_14_02	Hmm...
+KDF_402_Corristo_KDFTEST_NO_Info_14_03	Nie potrzebujemy ludzi, którzy wypierają się tego, co zrobili. Od tego są Magnaci.
+KDF_402_Corristo_KDFTEST_NO_Info_14_04	Zostań wojownikiem albo Kopaczem. Magia jest dla ciebie zamknięta na zawsze. Tamte drzwi też, i proszę je zamknąć cicho.
+KDF_402_Corristo_KREIS1_Info_14_02	Pierwszy Krąg to początek nauki o runach. Usiądź. Prosto.
+KDF_402_Corristo_KREIS1_Info_14_03	Każda runa kryje w sobie jedno zaklęcie.
+KDF_402_Corristo_KREIS1_Info_14_04	Swoją mocą będziesz umiał je uwolnić. Na zewnątrz, nie w bibliotece.
+KDF_402_Corristo_KREIS1_Info_14_05	Zwój działa raz, runa działa zawsze. To jak różnica między obietnicą Gomeza a dobrym rocznikiem.
+KDF_402_Corristo_KREIS1_Info_14_06	Runa nigdy cię nie zawiedzie. W moim wieku człowiek to docenia.
+KDF_402_Corristo_KREIS1_Info_14_07	Potrzebuje jednak twojej własnej mocy, tak samo jak zwój.
+KDF_402_Corristo_KREIS1_Info_14_08	Z każdym kolejnym Kręgiem poznasz nowe runy.
+KDF_402_Corristo_KREIS1_Info_14_09	Przez ich moc poznasz samego siebie. Uprzedzam, nie każdy był zadowolony.
+KDF_402_Corristo_KREIS2_Info_14_02	Znasz już naturę run. Teraz poznasz ich tajniki. Bez wykrzykników, proszę.
+KDF_402_Corristo_KREIS2_Info_14_03	Drugi Krąg daje mocniejsze zaklęcia ofensywne i magię leczenia. Ta druga przydaje się po tej pierwszej.
+KDF_402_Corristo_KREIS2_Info_14_04	Wiele jeszcze musisz się nauczyć, nim zobaczysz prawdziwe oblicze magii. Ja je widziałem. Było zmęczone.
+KDF_402_Corristo_KREIS2_Info_14_05	Wiesz już, że runy działają, dopóki masz własną moc.
+KDF_402_Corristo_KREIS2_Info_14_06	Zanim jednak czegoś użyjesz, zastanów się, po co. To, czym władasz, może nieść śmierć i zniszczenie. Oraz dym w zasłonach.
+KDF_402_Corristo_KREIS2_Info_14_07	Prawdziwy mag sięga po magię tylko wtedy, gdy to absolutnie konieczne. W pozostałych przypadkach sięga po kieliszek.
+KDF_402_Corristo_KREIS2_Info_14_08	Kiedy to pojmiesz, pojmiesz prawdę o magii run.
+KDF_402_Corristo_KREIS3_Info_14_02	Trzeci Krąg to jeden z najważniejszych kroków w życiu maga. Od dziś nie jesteś już uczniem. Od dziś to twoja wina.
+KDF_402_Corristo_KREIS3_Info_14_03	Zaszedłeś daleko. Umiesz posługiwać się runami i ani razu nie podpaliłeś obrusu.
+KDF_402_Corristo_KREIS3_Info_14_04	Na tej wiedzy zbudujesz następną. Używaj run świadomie i z rozwagą.
+KDF_402_Corristo_KREIS3_Info_14_05	Czy po nie sięgniesz, zależy tylko od ciebie.
+KDF_402_Corristo_KREIS3_Info_14_06	Ale wybór musi być ostateczny. W magii nie ma miejsca na wahanie. Dwunastu ludzi nad jednym zaklęciem i każdy miał inne zdanie, wiesz, czym się to skończyło. Wyjrzyj przez okno.
+KDF_402_Corristo_KREIS3_Info_14_07	Wyobraź sobie jasno swoją drogę i przyjmij wszystkie jej skutki.
+KDF_402_Corristo_KREIS4_Info_14_02	Masz za sobą trzy Kręgi. Pora poznać prawdziwą naturę magii.
+KDF_402_Corristo_KREIS4_Info_14_03	Magia run jest zaklęta w kamieniu. Runy to przecież kawałki magicznej rudy.
+KDF_402_Corristo_KREIS4_Info_14_04	Tej samej, którą kopią w kopalniach. Bogowie nasycają ją mocą w naszych świątyniach, a Gomez zamienia ją na kiełbasę. Obie drogi są podobno boskie.
+KDF_402_Corristo_KREIS4_Info_14_05	Z twoją znajomością run stoi przed tobą otworem wiedza wszystkich świątyń królestwa. Oddawaj książki w terminie.
+KDF_402_Corristo_KREIS4_Info_14_06	Nauczyłem cię wszystkiego, co potrafię. Reszta to wino.
+KDF_402_Corristo_KREIS4_Info_14_07	Pamiętaj: kto zna naturę magii, zna naturę potęgi i władzy.
+KDF_402_Corristo_MANA_Info_14_02	Pokażę ci, jak zwiększyć moc. Co z nią zrobisz, to już twoja sprawa. Ja przy tym nie byłem.
+KDF_402_Corristo_ROBE_Info_14_01	Słowa przysięgi związały cię ze świętym Ogniem na zawsze. Wypisać się nie można, sprawdzałem w zeszłym roku.
+KDF_402_Corristo_ROBE_Info_14_02	Noś tę szatę na znak przymierza. Plamy z czerwonego schodzą solą.
+KDF_402_Corristo_WANNBEKDF_Info_14_02	Chcesz zostać Magiem Ognia? Hmmm...
+KDF_402_Corristo_WANNBEKDF_Info_14_03	Wielu chciało. Przez te wszystkie lata przyjąłem jednego ucznia. Stoi pod drzwiami, bo tam najmniej psuje. Reszta zawiodła.
+KDF_402_Corristo_WANNBEKDF_Info_14_05	Twój duch jest dojrzały. Zanim jednak zostaniesz magiem, zdasz egzamin. Powiedz, kiedy będziesz gotów. Nie krzycz. Podejdź i powiedz.
+Info_Saturas_Intruder_14_00#2	Kto cię wpuścił?! Wyjdź! Milten! On znowu przepuścił! Czy te drzwi w ogóle mają klamkę?
+KDF_402_Corristo_WANNBEKDF_Info_14_04#2	Za wcześnie. Dojrzej. Wino też nikt nie otwiera po tygodniu.
+KDF_402_Corristo_HEAVYARMOR_Info_14_03#2	Rudy brakuje! Szata Arcymaga kosztuje, bo ktoś musiał ją haftować po ciemku.

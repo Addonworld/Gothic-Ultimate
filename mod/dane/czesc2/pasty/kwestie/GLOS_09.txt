@@ -1,0 +1,23 @@
+# Gestath (GLOS_09)
+DIA_Gestath_Drachen_09_01	Jak nabierzesz wprawy, to może i tego cię nauczę! Na razie zostaw mi parę sztuk.
+DIA_Gestath_Drachen_09_02	Jasne.
+DIA_Gestath_EXIT_09_00	Niezła zbroja! Od Wilka. Szew poznam wszędzie.
+DIA_Gestath_HALLO_09_01	Żeby tu przyjść, trzeba mieć odwagę. Albo się zgubić. Pewnie się zgubiłeś, co?
+DIA_Gestath_HALLO_plate_09_01	Taak. Niełatwo coś takiego dostać. To z pancerza pełzacza. Zrobił mi ją niejaki Wilk.
+DIA_Gestath_HALLO_plate_09_02	Siedziałem wtedy w Kolonii. Dałem mu trochę płytek, a po paru dniach zbroja była gotowa. Dużo przy niej gadał o jakimś kucyku. Porządny facet.
+DIA_Gestath_HALLO_plate_woWolf_09_01	Nie widziałem go, odkąd był najemnikiem w Kolonii.
+DIA_Gestath_HALLO_plate_woWolf_09_02	Pewnie dalej trzyma się z tymi samymi ludźmi.
+DIA_Gestath_HALLO_was_09_01	Zarabiam.
+DIA_Gestath_HALLO_was_09_03	Jestem myśliwym. Biorę tylko trudne sztuki. Wilka to upoluje dziecko.
+DIA_Gestath_HALLO_was_09_04	Ogniste jaszczury, pełzacze, zębacze... Wszystko, czego nikt inny nie chce ruszyć. W Kolonii w końcu ktoś ruszył i rano nie było ani jednego.
+DIA_Gestath_HALLO_waszusehen_09_01	Trochę ognistych jaszczurów, orkowie i cholera wie co jeszcze. Na górze jeszcze nie byłem.
+DIA_Gestath_HALLO_waszusehen_09_02	Ale lepiej tam nie idź. To, co tam mieszka, nie wygląda zbyt przyjaźnie. Zostawiam sobie na niedzielę.
+DIA_Gestath_TEACHHUNTING_09_01	Czemu nie? Na razie i tak mam dość wrażeń.
+DIA_Gestath_TEACHHUNTING_09_02	Co chcesz wiedzieć?
+DIA_Gestath_TEACHHUNTING_09_03	Nie wiem, czego jeszcze mógłbym cię nauczyć. Zostaw coś innym, człowieku.
+DIA_Gestath_TEACHHUNTING_CrawlerPlate_09_00	Do pancerza pełzacza potrzebujesz naprawdę ostrego noża. Tępym możesz go najwyżej połaskotać.
+DIA_Gestath_TEACHHUNTING_DragonBlood_09_00	Krew najłatwiej spuścić, jak ostrym nożem natniesz brzuch albo gardło.
+DIA_Gestath_TEACHHUNTING_DragonScale_09_00	Smocze łuski strasznie trudno wyrwać. Ale na plecach siedzą dość płytko.
+DIA_Gestath_TEACHHUNTING_DrgSnapperHorn_09_00	Do rogu smoczego zębacza potrzebny jest naprawdę mocny nóż. Wbij go w sam czubek głowy.
+DIA_Gestath_TEACHHUNTING_FireTongue_09_00	Język ognistego jaszczura przytrzymujesz ręką i odcinasz jednym ruchem. Najpierw upewnij się, że nie żyje. Pytają mnie, czemu to mówię. Nie odpowiadam.
+DIA_Gestath_TEACHHUNTING_Mandibles_09_00	Żuwaczki siedzą w czaszce dość mocno, czy to u polnej bestii, czy u pełzacza. Trzeba się trochę naszarpać.

@@ -1,0 +1,6 @@
+# Najemnik (SLD_751_SOELDNER)
+DIA_SLD_751_Soeldner_EXIT_1_INFO_01_02	Mam nadzieję, że się rozumiemy.
+DIA_SLD_751_Soeldner_EXIT_2_INFO_01_02	No to idź!
+DIA_SLD_751_Soeldner_INMINE_INFO_01_02	Wielkich szans ci nie daję, ale pogadaj z Okylem. Zapyta o nazwisko. Moje pomiń.
+DIA_SLD_751_Soeldner_INTRO_INFO_01_01	O, gość! Tylko nie rób nam tu kłopotów, bo oberwiesz!
+DIA_SLD_751_Soeldner_UMSEHEN_INFO_01_02	Tylko nie nadepnij nikomu na odcisk. Tu każdy ma jakiś.

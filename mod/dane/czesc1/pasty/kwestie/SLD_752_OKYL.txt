@@ -1,0 +1,11 @@
+# Okyl (SLD_752_OKYL)
+DIA_SLD_752_OKYL_EXIT_INFO_11_02	To nie zawracaj mi głowy! Warta ma być trzeźwa, a ja sam muszę wąchać!
+DIA_SLD_752_OKYL_INMINE_INFO_11_02	Och, spacerek po kopalni ci się zamarzył, co?
+DIA_SLD_752_OKYL_INMINE_INFO_11_03	Widzę, że nie masz pojęcia, jak tu jest. Bez mojego pozwolenia nikt nie wchodzi do kopalni.
+DIA_SLD_752_OKYL_INMINE_INFO_11_04	I zapamiętaj: kto wejdzie do stróżówki bez mojej zgody, ten jest martwy.
+DIA_SLD_752_OKYL_INTRO_INFO_11_01	Hej, ty! Nie jesteś od moich ludzi! Kto cię tu wpuścił? Nazwisko! I jego też!
+DIA_SLD_752_OKYL_PERMIT_INFO_11_02	Nawet cię nie znam. Czemu miałbym cię wpuścić? Od lat czuję, że wszystko zepsuje mi jakiś nowy.
+DIA_SLD_752_OKYL_PERMIT_INFO_11_03	A teraz spadaj, mam dużo roboty.
+DIA_SLD_752_OKYL_UMSEHEN_INFO_11_02	Tylko nie rozrabiaj mi w Kotle, bo trafisz do piachu szybciej, niż myślisz.
+DIA_SLD_752_OKYL_WERBISTDU_INFO_11_02	Okyl. W Kotle rozkazuję ja. Co wieczór sobie to powtarzam i co rano się zgadza.
+DIA_SLD_752_OKYL_EXIT_INFO_11_02#2	To idź! Ja pracuję! Wącham wartownika, a potem wącham następnego!

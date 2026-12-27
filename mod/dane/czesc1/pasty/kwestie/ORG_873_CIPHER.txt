@@ -1,0 +1,14 @@
+# Cipher (ORG_873_CIPHER)
+DIA_Cipher_Fisk_12_01	Nie interesuje mnie to. Fisk maca worki. Tak się nie da pracować.
+DIA_Cipher_Fisk_12_02	Ale pogadaj z Sharkym. On może na to pójdzie.
+DIA_Cipher_FromBalor_12_01	Nie, nie! Pytanie brzmi: co TY masz do zaoferowania! Mnie interesują tylko poważne ilości.
+DIA_Cipher_FromBalor_12_03	Mhm. Masz coś na sprzedaż?
+DIA_Cipher_FromBalor_12_05	To wróć, jak będziesz miał coś, co mnie zainteresuje.
+DIA_Cipher_Hello_12_01	Nasypaliśmy trochę piachu w tryby Gomeza.
+DIA_Cipher_Hello_12_02	Trzech strażników leży i mnóstwo towaru do sprzedania. Trzeba to oblać! Silas akurat generalnie nie pije, więc zaraz naleje.
+DIA_Cipher_Hello_12_04	Nie. Napadamy tylko wtedy, kiedy się opłaca. My jesteśmy firma.
+DIA_Cipher_TRADE_12_01	Czego chcesz?
+DIA_Cipher_Fisk_12_01#2	Nie kupuję. Mnie to pachnie Fiskiem, a jak coś pachnie Fiskiem, to zaraz brakuje worka.
+DIA_Cipher_Fisk_12_02#2	Idź do Sharky'ego. On bierze wszystko, a potem się zastanawia.
+DIA_Cipher_FromBalor_12_03#2	No? Co masz? Tylko szeptem, towar jest nieśmiały.
+DIA_Cipher_FromBalor_12_05#2	Przyjdź, jak będziesz miał coś porządnego. Ilość też jest jakością.

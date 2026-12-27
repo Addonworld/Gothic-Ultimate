@@ -1,0 +1,17 @@
+# Bartholo (EBR_106_BARTHOLO)
+Info_Bartholo_12_01	Tak myślałem, że prędzej czy później ktoś skorzysta z pentagramu. Mam o tym piosenkę. Smutną.
+Info_Bartholo_12_02	Ale ciebie, inaczej niż tego zdradzieckiego kowala Stone'a, już nie potrzebujemy!
+Info_Bartholo_12_04	Za kratkami! A na ciebie czeka miły, przytulny GRÓB! I nie, to nie jest początek kawału!
+Info_Bartholo_12_05	Brać go, chłopcy! Zagram, jak skończycie!
+Info_Bartholo_HAllo_12_01	Bartholo jestem. Zaopatruję Magnatów i robię tu za dobry nastrój.
+Info_Bartholo_HAllo_12_02	Dostarczam im wszystko: ziele, jedzenie, wino. Kawały dorzucam gratis. Długie.
+Info_Bartholo_HAllo_12_03	I pilnuję tych imbecyli z kuchni.
+Info_Bartholo_HAllo_12_04	Powinni mi dziękować. Gomez nie znosi fuszerki, nawet w zupie. Dwóch poprzednich kucharzy nakarmiło topielce. Sobą. No, zrobiło się smutno. Zagram coś. Nie?
+Info_Bartholo_Krautbote_12_01	Pokaż!
+Info_Bartholo_Krautbote_12_02	Hmmmmmm...
+Info_Bartholo_Krautbote_12_03	Świetnie! Gomez już się niecierpliwił. Masz szczęście, że doniosłeś dzisiaj! Jutro śpiewałbym o tobie ballady!
+Info_Bartholo_Krautbote_12_05	Spokojnie... Masz pięćset bryłek. Tak się umówiliśmy. Liczyłem ja, nie Thorus, więc się zgadza.
+Info_Bartholo_Krautbote_NoKraut_12_00	Jak na posłańca masz trochę mało ziela! Mam nadzieję, że nie opchnąłeś go komu innemu! Wróć z całą partią. Mój brat bliźniak też tak znikał. Chyba. Nie rozmawiamy.
+Info_Bartholo_PERM_12_01	Mam sporo ciekawych rzeczy, jeśli masz dość rudy. Znam o tym kawał, ale najpierw zapłać.
+Info_Bartholo_Krautbote_12_05#2	Pięćset bryłek, jak było mówione. Przelicz sobie, ja już umiem.
+Info_Bartholo_Krautbote_NoKraut_12_00#2	Mało! Miało być więcej! Albo ktoś ci to wypalił po drodze, albo ty sam. Przynieś resztę!

@@ -1,0 +1,12 @@
+# Homer (BAU_935_HOMER)
+DIA_Homer_BuiltDam_02_01	Tak. Dawno temu, jak Nowy Obóz dopiero powstawał. Od tamtej pory nie spałem.
+DIA_Homer_BuiltDam_02_02	Pomagali wszyscy, ale ja pilnowałem budowy. Teraz pilnuję sam, a reszta pomaga dobrym słowem.
+DIA_Homer_Hello_02_01	Szukam pęknięć w tamie. Topielec podgryza mi fundamenty. To nie jest woda. To ON.
+DIA_Homer_Hello_02_02	Gryzie kamienie i pale pod wodą. Trzy belki. Wczoraj były cztery. Nie, nie pomyliłem się.
+DIA_Homer_Hello_02_03	Jeśli nie przestanie, całą tamę trafi szlag! A potem bagno, a potem rachunki Silasa!
+DIA_Homer_PERM_02_01	Mocna jak skała. Nic jej nie ruszy! Słyszysz? Cisza. Nie wiem, czy to dobrze.
+DIA_Homer_Running_02_01	Rozejrzyj się po drugiej stronie jeziora. Nikt tam nie zagląda. Założę się, że tam śpi. ON śpi, a ja nie!
+DIA_Homer_Success_02_01	Świetnie! Ściągnąłem paru ludzi od Ryżowego Księcia i naprawiliśmy, co pogryzł.
+DIA_Homer_Success_02_02	Nareszcie się wyśpię. Będzie mi tylko trochę cicho.
+DIA_Homer_WannaHelp_02_01	Tak. Spraw, żeby ta bestia przestała mi zjadać tamę.
+DIA_Homer_PERM_02_01#2	Stoi jak stała. Co rano pytam ją, jak się czuje. Milczy, czyli dobrze.

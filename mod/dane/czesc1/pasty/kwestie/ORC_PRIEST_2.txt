@@ -1,0 +1,3 @@
+# Varrag-Kasorg (ORC_PRIEST_2)
+Info_HighPriest2_17_01	NIEWIERNY? W DOMU PANA?! W BUTACH?!
+Info_HighPriest2_17_02	BĄDŹ PRZEKLĘTY!

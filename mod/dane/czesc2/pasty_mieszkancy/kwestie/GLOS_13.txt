@@ -1,0 +1,13 @@
+# Mieszkancy Khorinis, glos 13
+DIA_BAU_13_STANDARD_13_02	Paladyni nic o nas nie wiedzą. Wysłałem im list, odpisali, że taka farma nie istnieje. I że podatek do piątku.
+DIA_BAU_13_STANDARD_13_03	A do tego smoki w Górniczej Dolinie! Podobno mają przyjść przez przełęcz. Czym ja mam smoka przegonić, grabiami?
+DIA_BAU_13_STANDARD_13_04	Mówią, że bandyci z gór ciągną teraz do Górniczej Doliny. Całe życie chcieli stamtąd wyjść. Zrozum człowieka.
+DIA_BAU_13_STANDARD_13_05	Jak podatki spadną, to znowu będziemy handlować z miastem. Na razie spadła mi tylko stodoła.
+DIA_BAU_13_PEOPLE_13_01	Moim zdaniem rządzą najemnicy. Onar płaci, oni kiwają głowami. Jak przestanie płacić, przestaną kiwać.
+DIA_BAU_13_PEOPLE_13_02	Jak tylko któryś zacznie myśleć, Onar straci farmę. Na szczęście pilnuje, żeby mieli co pić.
+DIA_BAU_13_LOCATION_13_01	Są tu trzy farmy. Onara na wschodzie, Sekoba na północy, a trzecią znajdź sam, spacer ci nie zaszkodzi.
+DIA_BAU_13_LOCATION_13_02	Ścieżką w górę na południowy zachód dojdziesz do Bengara. Pod górę ciężko, za to z powrotem można się sturlać.
+DIA_BAU_13_STANDARD_13_01	Odkąd się bronimy, straż już nas nie okrada! Raz tylko przysłali list, że im przykro, i zabrali kopertę.
+DIA_OUT_1_STANDARD_13_00	Do niedawna orków dawało się odgonić. Teraz przychodzi ich tylu, że zaczęli się między sobą umawiać na godziny.
+DIA_OUT_1_STANDARD_13_01	Straż też nie pomaga. Przychodzą z miasta tylko po to, co my wyhodujemy. Z workiem przychodzą, więc planują.
+DIA_OUT_1_STANDARD_13_02	Onar chyba upadł na głowę, żeby się buntować, kiedy w mieście siedzą paladyni. Oni wprawdzie tylko siedzą, ale jednak.

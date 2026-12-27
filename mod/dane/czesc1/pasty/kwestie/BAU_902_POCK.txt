@@ -1,0 +1,15 @@
+# Pock (BAU_902_POCK)
+DIA_Pock_ForgotAll_04_01	Miło zobaczyć nową twarz.
+DIA_Pock_ForgotAll_04_03	Nie! To niemożliwe. Pierwszy raz w życiu cię widzę! Twarz pamiętam zawsze. Tylko nie wiem czyją.
+DIA_Pock_Hello_04_01	Miło zobaczyć nową twarz.
+DIA_Pock_Hello_04_03	Święta prawda, chłopcze. Byłem tu jednym z pierwszych. Albo z drugich.
+DIA_Pock_KnowMuch_04_01	To i owo. Większość czasu jestem tutaj, na polu. Ryż jest rozmowny, jak wiatr powieje.
+DIA_Pock_KnowMuch_04_02	Pewnie dlatego tyle żyję. Jest ryż, jest trochę gorzałki. Niewiele, ale mnie wystarcza.
+DIA_Pock_WhyJail_04_01	Podatki, chłopcze. Podatki! Chata była pusta jak mój brzuch i nie miałem już z czego płacić!
+DIA_Pock_WhyJail_04_02	No i przyszli żołnierze króla i mnie zabrali. Prawdę mówiąc, na zewnątrz wcale nie było lepiej. Tu przynajmniej nie głoduję.
+DIA_Pock_WhyJail_04_03	A całe życie płaciłem! Ale dla tego sukinsyna w koronie to żaden argument!
+Info_Pock_Wasser_04_01	Dzięki, chłopcze. Piękne dzięki. Miło zobaczyć nową twarz.
+Info_Pock_Wasser_NOWATER_04_00	Ale nic ci już nie zostało! Trudno, wezmę trochę od innych.
+DIA_Pock_ForgotAll_04_01#2	O, ktoś nowy! Znamy się?
+Info_Pock_Wasser_04_01#2	Dzięki, chłopcze. Dobry z ciebie chłopak, kimkolwiek jesteś.
+Info_Pock_Wasser_NOWATER_04_00#2	Nic tam nie ma, chłopcze! Zapamiętam ci to. Do jutra na pewno.

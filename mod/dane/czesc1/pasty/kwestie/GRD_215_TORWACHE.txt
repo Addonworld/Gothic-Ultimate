@@ -1,0 +1,11 @@
+# Strażnik bramy (GRD_215_TORWACHE)
+DIA_Grd_215_Torwache_First_06_00	A ty dokąd?
+DIA_Grd_215_Torwache_First_06_02	Chyba nie przyszedłeś robić kłopotów, co?
+DIA_Grd_215_Torwache_First_Trouble_06_01	Hej, śmieszny jesteś... Nie lubię śmiesznych. Ostatni śmieszny mieszka w beczce.
+DIA_Grd_215_Torwache_First_JustLooking_06_01	To będzie dziesięć bryłek.
+DIA_Grd_215_Torwache_First_NoPay_06_01	To spadaj.
+DIA_Grd_215_Torwache_First_Pay_06_01	Dobra. Zapraszam. Uważaj na głowę, wrota też kosztują.
+DIA_Grd_215_Torwache_First_Pay_NoOre_06_01	No nic. Tym razem zrobię wyjątek, bo jesteś nowy. Drugi raz nowy nie będziesz.
+DIA_Grd_215_Torwache_First_Diego_06_01	To wchodź.
+DIA_Grd_215_Torwache_PERM_06_01	Nie. Po staremu. Stoimy.
+DIA_Grd_215_Torwache_PERM_06_01#2	Nic nowego. Brama stoi, ja stoję, słońce chodzi.

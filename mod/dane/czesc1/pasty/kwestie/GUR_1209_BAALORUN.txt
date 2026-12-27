@@ -1,0 +1,17 @@
+# Baal Orun (GUR_1209_BAALORUN)
+DIA_BaalOrun_FirstTalk_12_00	Rozmawiałem z Ghorimem. Pomogłeś jednemu z naszych braci. Twoja sprawa była słuszna, a jego kolega wreszcie wstał.
+DIA_BaalOrun_FirstTalk_12_01	Dlatego mam dla ciebie szczególne zadanie.
+DIA_BaalOrun_FirstTalk_12_02	Cor Kalom pilnie potrzebuje do swoich eksperymentów świeżego ziela.
+DIA_BaalOrun_FirstTalk_12_03	Zbieracze pracują dzień i noc. Idź do nich i zanieś wszystko, co zebrali, do laboratorium Kaloma. Wszystko. On waży.
+DIA_BaalOrun_FirstTalk_Where_12_01	Nie pozwoliłem ci się do mnie odzywać!
+DIA_BaalOrun_FirstTalk_Where_12_02	Módl się, żeby Śniący ci to wybaczył! A teraz idź! Zadanie jest niezwykle ważne. Wszystkie są.
+DIA_BaalOrun_GotWeed_12_00	Obroniłeś naszych zbieraczy...
+DIA_BaalOrun_GotWeed_12_01	To dowód, że jesteś po naszej stronie i że godnie służysz Śniącemu.
+DIA_BaalOrun_GotWeed_12_02	Myślę, że zasłużyłeś na szatę Nowicjusza. Rozmiar jest jeden.
+DIA_BaalOrun_NoTalk_Imp_12_01	(Wzdycha.)
+DIA_BaalOrun_NoTalk_Sleeper_12_01	(Wzdycha i liczy snopki.)
+DIA_BaalOrun_NoTalk_Hi_12_01	(Wzdycha, gubi rachunek, wzdycha mocniej.)
+DIA_BaalOrun_Perm_12_01	Staramy się nadążyć. Musi starczyć dla nas i jeszcze na wymianę. Najwięcej idzie na "dla nas".
+DIA_BaalOrun_Perm_12_02	Ale Nowicjusze chętnie to robią, na chwałę Śniącego. Pytałem wszystkich. Jeden nawet odpowiedział.
+DIA_BaalOrun_WeedAtKaloms_12_01	Dobrze się spisałeś. Mam dla ciebie drobną nagrodę. Proszę, weź.
+DIA_BaalOrun_WeedAtKaloms_12_02	To zaklęcie snu. Działa tylko raz, ale na pewno się przyda. U nas używamy go rzadko, bo i po co.

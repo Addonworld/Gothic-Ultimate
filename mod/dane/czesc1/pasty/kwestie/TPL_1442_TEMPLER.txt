@@ -1,0 +1,7 @@
+# Strażnik Świątynny (TPL_1442_TEMPLER)
+Info_TPL_1442_FirstWarn_13_01	STÓJ! Na wzgórze świątynne wolno wejść tylko za zgodą któregoś z Guru!
+Info_TPL_1442_FirstWarn_Condition_YBERION_13_02	Kłamcy łatwo tracą język, więc uważaj, co mówisz. Y'Berion o tej porze nikomu niczego nie udziela, bo leży.
+Info_TPL_1442_FirstWarn_Condition_LESTER_13_02	Lestera znam. Można mu ufać, jest za powolny, żeby kłamać. Przechodź.
+Info_TPL_1442_LastWarn_13_01	Jeszcze jeden krok i po tobie.
+Info_TPL_1442_FirstWarn_13_01#2	STÓJ! Dalej wchodzi się za zgodą Guru! Masz zgodę? Nie słyszę zgody!
+Info_TPL_1442_LastWarn_13_01#2	Jeszcze krok i będziesz leżał bardzo świątobliwie.

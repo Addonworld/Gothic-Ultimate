@@ -1,0 +1,3 @@
+# Strażnik bramy (GRD_217_TORWACHE)
+DIA_Grd_217_First_06_01	Rusz tyłek! Wchodź albo wychodź, mnie to wisi! Tylko nie stój w środku, bo nie wiem, na którą stronę mam pilnować!
+DIA_Grd_217_First_06_01#2	Decyduj się! Wchodzisz, wychodzisz, ja się od tego przeciągu przeziębię!

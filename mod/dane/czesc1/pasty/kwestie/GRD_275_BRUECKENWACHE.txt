@@ -1,0 +1,10 @@
+# Strażnik mostu (GRD_275_BRUECKENWACHE)
+Info_GRD_275_PreExit_06_01	Leć szybko do Starego Obozu! Tam czeka już na ciebie nowiutki kilof! Hi, hi, hi!
+Info_GRD_275_Tips_06_01	Tak. Nie chodź sam do lasu.
+Info_GRD_275_Tips_06_02	Chyba że masz dość siły, żeby poradzić sobie ze zwierzakami. One się nie przedstawiają.
+Info_GRD_275_WasMachtIhrHier_06_01	A na co to wygląda? Pilnujemy mostu! Dotąd nikt go nie ukradł!
+Info_GRD_275_WasMachtIhrHier_06_02	I tego, żeby żadne paskudztwo nie przeszło na drugą stronę. Ciebie przepuścimy.
+Info_GRD_275_Tips_06_01#2	Tak. Las cię widzi wcześniej niż ty las.
+Info_GRD_275_Tips_06_02#2	No chyba że umiesz przyłożyć. Wilk szanuje dwie rzeczy i jedną z nich jest ucieczka.
+Info_GRD_275_WasMachtIhrHier_06_01#2	Most. Stoimy na moście. Pilnujemy, żeby był tam, gdzie wczoraj.
+Info_GRD_275_WasMachtIhrHier_06_02#2	I żeby nic paskudnego nie przelazło. Raz przelazł kopacz, ale wyglądał uczciwie.

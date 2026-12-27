@@ -1,0 +1,12 @@
+# Caine (NOV_1301_CAINE)
+DIA_Caine_AddInfoKalom_13_01	On... on jest inny niż reszta Guru. Każdy może się do niego odezwać, ale NIKOMU nie wolno marnować mu czasu. On to mierzy.
+DIA_Caine_Hallo_13_01	Ja... ja jestem Caine, uczeń Cor Kaloma. Na pewno o nim słyszałeś, prawda? Powiedz, że tak.
+DIA_Caine_Hallo_Nein_13_01	Nie?! Niedawno tu jesteś, co? Ciszej. Ściana jest cienka.
+DIA_Caine_Hallo_Nein_13_02	Cor Kalom to po Y'Berionie najważniejszy człowiek w Bractwie. To on decyduje, kto zostanie Nowicjuszem. I kto próbuje pierwszy.
+DIA_Caine_Hallo_Ja_13_01	To wiesz, że jest tu najważniejszy, zaraz po Jaśnie Oświeconym Y'Berionie.
+DIA_Caine_Job_13_01	Po... pomagam mistrzowi przy magicznych napojach. Podaję. Odkładam. Nie wącham.
+DIA_Caine_Job_13_02	Głównie z ziela i wydzieliny pełzaczy. A właśnie, mistrz pilnie potrzebuje tej wydzieliny. Bardzo pilnie. Pytał już dwa razy.
+DIA_Caine_WoSekret_13_01	W Starej Kopalni roi się od pełzaczy, ale trzeba umieć ją wydobyć.
+DIA_Caine_WoSekret_13_02	Jeśli mówisz poważnie, pogadaj z którymś ze Strażników, co na nie polują. Na przykład z Gor Na Drakiem.
+DIA_Caine_WoSekret_13_03	On codziennie chodzi od nas do Starej Kopalni. Wcześnie rano jest koło laboratorium. Jedyny, który się tu uśmiecha.
+Nov_1301_Caine_CHEST_Info_13_02	Nie możesz. Wszystkie receptury są w zamkniętej skrzyni. A ja... ja nic nie mówiłem o żadnej skrzyni.

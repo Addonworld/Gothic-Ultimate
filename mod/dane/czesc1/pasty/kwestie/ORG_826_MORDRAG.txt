@@ -1,0 +1,43 @@
+# Mordrag (ORG_826_MORDRAG)
+Org_826_Mordrag_AtNewcamp_11_00	No, jesteśmy. Widzisz, na skróty. Jeden Najemnik szedł kiedyś za mną tą drogą i dalej idzie.
+Org_826_Mordrag_AtNewcamp_LATE_11_00	Myślałem, że już nie dojdziesz! Zdążyłem sprzedać dwie rzeczy. Nieważne, jesteśmy!
+Org_826_Mordrag_AtNewcamp_11_01	Za bramą jest Nowy Obóz. Pogadaj z Laresem, on ci pomoże. Daj mu ten pierścień, jest cenny. Dla poprzedniego właściciela też był.
+Org_826_Mordrag_AtNewcamp_11_02	To twoja przepustka. Do Laresa bez powodu się nie wchodzi, bo każe pisać raport.
+Org_826_Mordrag_AtNewcamp_11_03	Wiesz co? Posiedzę tu parę dni. Zarobiłem swoje, a w Starym Obozie robi się gorąco. Pójdę, jak zatęsknią za swoimi rzeczami.
+Org_826_Mordrag_AtNewcamp_11_04	Szukaj mnie w karczmie na środku jeziora. I uważaj na siebie. Na kieszenie też.
+Org_826_Mordrag_Courier_11_01	A jeśli tak? Będziesz pisał wniosek?
+Org_826_Mordrag_Courier_11_03	Kurier ma magiczną pieczęć i wchodzi z nią do zamku. Przed nosem Thorusa. Powoli. Czasem wracam, żeby wejść jeszcze raz. Gdybyś był nasz, też byś taką mógł dostać.
+Org_826_Mordrag_Fight_11_01	Słucham? Mięso mi skwierczy, powtórz.
+Info_Mordrag_Fight_GetAway_11_01	Wielkie słowa. A taki niewielki człowiek. Buty ci przypadkiem nie zginęły? Mam podobne.
+Info_Mordrag_Fight_OreBarons_11_01	A, o to chodzi! Trzeba było od razu. Ja im nie kradnę, ja im odsprzedaję. Taniej niż nowe.
+Info_Mordrag_Fight_Thorus_11_01	Thorus? Naprawdę? Bez wniosku? No, to wiem już wszystko, co chciałem...
+Org_826_Mordrag_GotoKalom_11_01	Czego chce? Bo jeśli raportu, to jestem w podróży.
+Org_826_Mordrag_GotoKalom_11_03	Mam przeczucie, że ta sprawa załatwi się sama. Większość się załatwia, jak dobrze poczekać.
+Org_826_Mordrag_GotoKalomNOW_11_01	Widzisz! Wiedziałem, że nie będę się z tym męczył sam!
+Org_826_Mordrag_GotoKalomNOW_11_03	Poradzisz sobie. Słuchaj, musisz wywęszyć, co się kryje za tym całym przywołaniem.
+Org_826_Mordrag_GotoKalomNOW_11_04	Te świry szykują wielkie przywołanie. W Śniącego nie wierzę, ale powiem ci jedno:
+Org_826_Mordrag_GotoKalomNOW_11_05	ich Guru mają prawdziwą magię. Dlatego patrzymy im na ręce. Co się świeci, to się też da sprzedać. Nadążasz?
+Org_826_Mordrag_GotoKalomNOW_Precise_11_01	Pogadaj z Lesterem. Siedziałem kiedyś u nich trochę i on mi pomógł. Porządny gość. Wolny, ale porządny.
+Org_826_Mordrag_GotoKalomNOW_DoIt_11_01	Jak się czegoś dowiesz, przyjdź do mnie. Najpierw do mnie.
+Org_826_Mordrag_GotoNewcamp_11_01	Dobra! Za mną! I nie patrz na Thorusa, on teraz liczy.
+Org_826_Mordrag_Greet_11_00	Hej, nowa twarz! Mordrag jestem, zapamiętaj. Kupisz u mnie wszystko i tanio! Podoba ci się? Powinno. Wczoraj było twoje.
+Org_826_Mordrag_JoinNewcamp_11_01	Jak mówisz poważnie, to możemy iść od razu. Zaprowadzę cię do Laresa, szefa bandy.
+Org_826_Mordrag_JoinNewcamp_11_02	A jak wolisz wyrzucić mnie siłą, to próbuj. Tylko mięsa nie przewróć.
+Org_826_Mordrag_NCInfo_11_01	Tam jest prawdziwa wolność. No, jak na więzienie. Żadnych Magnatów, żadnych Guru, nikt tobą nie pomiata. Najwyżej ktoś cię okradnie, ale po przyjacielsku.
+Org_826_Mordrag_NCInfo_11_02	Mamy własną kopalnię i nie sprzedajemy królowi ani okrucha! Niech mu Gomez wozi.
+Org_826_Mordrag_NCInfo_11_04	Nasi magowie robią plan ucieczki. Ruda jest do planu. Plan jest na kupie i leży pod kratą.
+Org_826_Mordrag_NCInfo_11_05	Gomez pije wino, a my harujemy, żeby się stąd wydostać. To znaczy, Krety harują. Ja jeżdżę.
+Org_826_Mordrag_Problem_11_01	Ja? A jaki? Mów, zbieram je. Mam już cały worek.
+Org_826_Mordrag_Problem_11_03	Tak? To niech przyślą kogoś, kto mnie wygoni. Ostatni kupił u mnie nóż i poszedł.
+Org_826_Mordrag_Problem_11_05	Bo wyglądasz na mądrzejszego. Zobaczysz, że w tej kolonii są lepsze zajęcia niż noszenie Gomezowi kapci. Kapcie też mam, jakby co.
+Org_826_Mordrag_Problem_11_06	Nowy Obóz potrzebuje zdolnych ludzi. Tam nikt nie mówi, co masz robić. Lares próbuje, ale nikt nie czyta.
+Org_826_Mordrag_RUNNING_11_01	Tak?
+Org_826_Mordrag_RUNNING_11_09	Nie gadaj! I ty tam byłeś? W środku?
+Org_826_Mordrag_RUNNING_11_07	Banda idiotów! Jaja pełzaczy! I oni to będą PIĆ? I naprawdę w to wierzą?
+Org_826_Mordrag_RUNNING_11_11	Ja też. Daj znać, jak się Guru ośmieszą do końca. Przyjdę z mięsem i popatrzę.
+Org_826_Mordrag_RUNNING_11_03	To do roboty! Ja tu za ciebie odpoczywam!
+Org_826_Mordrag_Trade_11_01	Wybierz coś. Jak poznasz coś swojego, to jest rabat.
+Org_826_Mordrag_Courier_11_01#2	Może tak, a może siedzę tu dla widoku. Kto pyta?
+Org_826_Mordrag_Courier_11_03#2	Jest taka pieczęć kurierów. Pokazujesz i Thorus musi się usunąć. Robi wtedy taką minę, że chodzę tam dla samej miny. Będziesz nasz, to też sobie taką załatwisz.
+Org_826_Mordrag_RUNNING_11_03#2	Do roboty! Ja mam ważne zadanie: nie przeszkadzać ci!
+Org_826_Mordrag_Trade_11_01#2	Bierz, co się podoba. Wszystko legalne. Prawie wszystko. Czapka jest moja.

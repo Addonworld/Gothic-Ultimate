@@ -1,0 +1,13 @@
+# Kyle (VLK_536_KYLE)
+DIA_Kyle_HutRage_10_00	Ile razy mam mówić, sukinsyny, żebyście nie biegali przez moją chatę!
+DIA_Kyle_Problem_10_01	Zostaw mnie! Mam was wszystkich dość! Ty też wszedłeś jednymi, a wyjdziesz drugimi!
+DIA_Kyle_Problem_10_02	Wszystko zaczęło się, kiedy postawiłem tę chatę.
+DIA_Kyle_Problem_10_03	Wszyscy mówili: nie stawiaj chaty tak blisko rowu.
+DIA_Kyle_Problem_10_04	Ale żaden z tych sukinkotów nie powiedział, CO będzie, jak ją tu postawię!
+DIA_Kyle_Problem_10_05	Parę dni temu wracam z kopalni i mam drugie drzwi. Nie zamawiałem.
+DIA_Kyle_Problem_10_06	Banda wieprzy! Nienawidzę ich! Nie masz pojęcia, jak ja ich NIENAWIDZĘ!!!
+DIA_Kyle_Problem_10_07	Teraz wszyscy łażą mi przez chatę, jakby nigdy nic. Każdy cholerny dureń! Jeden się wczoraj przywitał! Drugi spytał, co na obiad!
+DIA_Kyle_HutRage_10_00#2	Znowu ktoś lezie! To jest CHATA, nie ulica! Tu się MIESZKA!
+DIA_Kyle_Problem_10_01#2	Daj mi spokój! Od rana przeszło czterdziestu! Jeden prowadził świnię!
+DIA_Kyle_Problem_10_06#2	Wieprze! Sukinsyny! Powiesiłem tabliczkę "nie przechodzić" i teraz się na niej podpisują!!!
+DIA_Kyle_Problem_10_07#2	I tak chodzą, jeden za drugim! Wczoraj zrobił się korek! W MOJEJ kuchni!

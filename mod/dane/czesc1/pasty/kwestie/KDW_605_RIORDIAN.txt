@@ -1,0 +1,17 @@
+# Riordian (KDW_605_RIORDIAN)
+Info_Riordian_MESSAGE_14_01	Dobrze, że jesteś. Czekałem na ciebie! Zdążyłem przez ten czas uwarzyć trzy rzeczy i jedną zakopać.
+Info_Riordian_MESSAGEWHY_14_02	Gorn prosił, żebym cię do niego wysłał, jak tylko się pokażesz.
+Info_Riordian_MESSAGEWHY_14_04	Ma plan, jak odbić kopalnię. Trzymał przy tym topór, więc plan jest krótki.
+Info_Riordian_MESSAGEWHY_14_06	Tak! Zajrzyj do niego jak najszybciej, proszę!
+Info_Riordian_NEWS_14_02	A, podejdź. Już o wszystkim wiem. U nas się wszystko niesie, sufit jest wysoko.
+Info_Riordian_NEWS_14_03	Proszę, weź. Są tu różne wywary. Wszystkie podpisane. Prawie.
+Info_Riordian_NEWS_14_04	Możesz ruszać po kamienie ogniskujące. Jesteś naszą jedyną nadzieją. Druga jest w pentagramie i krzyczy na Cronosa.
+Info_Riordian_REWARD_14_02	A, chodź, chodź!
+Info_Riordian_REWARD_14_03	Saturas opowiedział mi, czego dokonałeś. Po ludzku, bez winy dla nikogo. Musiał być wzruszony.
+Info_Riordian_REWARD_14_04	Cały nasz obóz... Ech, co ja mówię, cała KOLONIA powinna ci dziękować.
+Info_Riordian_REWARD_14_05	Przyjmij tę skromną nagrodę za to, co zrobiłeś.
+KDW_605_Riordian_GREET_Info_14_02	Riordian, alchemik. Pewnie szukasz napoju. Każdy szuka napoju, a potem pyta, czy to na pewno woda.
+KDW_605_Riordian_HEAL_Info_14_01	Jeśli jesteś ranny, mogę pomóc.
+KDW_605_Riordian_HEALINFO_Info_14_02	Niech siła wody cię uleczy! Niech ciało i duch wrócą do siebie! Buty zostają mokre.
+KDW_605_Riordian_WELCOME_Info_14_01	Cieszę się, że jesteś z nami. Szlafroki są w szafie.
+KDW_605_Riordian_HEALINFO_Info_14_02#2	Woda niech cię uzdrowi! Wstań! Wolniej! Tak, noga jest z powrotem twoja!

@@ -1,0 +1,11 @@
+# Asghan (GRD_263_ASGHAN)
+Grd_263_Asghan_LAIRFOUND_Info_06_02	Wspaniała wiadomość! Wyślę gońca do Thorusa! Niech mu to powie dwa razy!
+Grd_263_Asghan_NEST_Info_06_02	Cała ta przeklęta góra to jedno wielkie gniazdo pełzaczy! My tu tylko wynajmujemy!
+Grd_263_Asghan_NEST_Info_06_04	Ile byśmy ich nie zabili, zaraz wychodziły następne. Jak spod ziemi. No, spod ziemi.
+Grd_263_Asghan_NEST_Info_06_06	Nie! Te drzwi otwieramy tylko za zgodą Iana! Bez niej nie ma o czym mówić!
+Grd_263_Asghan_OPEN_Info_06_02	Mówiłem ci już: tylko jak Ian pozwoli.
+Grd_263_Asghan_OPEN_Info_06_04	No, jak Ian bierze to na siebie... Jeszcze jedno na niego. Ale pod jednym warunkiem!
+Grd_263_Asghan_OPEN_Info_06_06	Przyprowadź mi najpierw dwóch albo trzech Strażników Świątynnych. Nie będę tu stał sam, jak z szybu zaczną wyłazić pełzacze!
+Grd_263_Asghan_OPEN_NOW_Info_06_02	Dobra, otwieramy. Będzie niezły bal! One już mają buty!
+Grd_263_Asghan_SMALLTALK_Info_06_02	Ujdzie... Dopóki nikt nie chce otwierać tych drzwi, nie muszę się z nikim bić.
+Grd_263_Asghan_SMALLTALK_Info_06_04	Pełzacze. Wielkie, paskudne pełzacze. Całe mnóstwo wielkich, paskudnych pełzaczy! Pytasz, jakbyś liczył na stokrotki!

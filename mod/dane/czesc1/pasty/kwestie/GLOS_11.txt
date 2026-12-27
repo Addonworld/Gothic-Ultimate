@@ -1,0 +1,56 @@
+INFO_MINE_SLD_11_EINERVONEUCHWERDEN_011_01	Chcesz do nas, to wyrób sobie nazwisko. Swoje, nie cudze, bo tu wszyscy już mają cudze.
+INFO_MINE_SLD_11_EINERVONEUCHWERDEN_011_01#2	Najpierw reputacja. Dobra albo zła, byle głośna.
+INFO_MINE_SLD_11_EINERVONEUCHWERDEN_011_02	Idź i pokaż, co umiesz, to może wpuścimy cię do Kotła. To brzmi jak groźba, ale jest zaproszeniem.
+INFO_MINE_SLD_11_EINERVONEUCHWERDEN_011_02#2	Udowodnij coś komuś ważnemu. Potem wróć, znajdziemy ci kawałek Kotła.
+INFO_MINE_SLD_11_WICHTIGEPERSONEN_011_01	W Kotle Okyl. Zna wszystkich ważnych w Obozie, a oni znają jego, i dlatego chodzą na palcach.
+INFO_MINE_SLD_11_WICHTIGEPERSONEN_011_01#2	Rządzi Okyl. Ma takie układy, że nawet kopiec przed nim siada.
+INFO_MINE_SLD_11_WICHTIGEPERSONEN_011_02	Narozrabiasz, to przyjdą po ciebie Magowie Wody. Wyglądają łagodnie, ale potem jesteś mokry i cię nie ma.
+INFO_MINE_SLD_11_WICHTIGEPERSONEN_011_02#2	Za kłopoty odpowiadasz przed magami. Raz jeden wrócił. Kapie do dzisiaj.
+INFO_MINE_SLD_11_DASLAGER_011_01	Możesz popatrzeć. Spróbuj czegoś głupiego, a popatrzymy my, jak lecisz.
+INFO_MINE_SLD_11_DASLAGER_011_01#2	Rób, co chcesz, byle nic głupiego. Czyli w twoim przypadku lepiej nic.
+INFO_MINE_SLD_11_DASLAGER_011_02	A zwłaszcza nie pchaj się do kopalni ani do stróżówki. W stróżówce jest mój obiad.
+INFO_MINE_SLD_11_DASLAGER_011_02#2	Do kopalni i stróżówki bez pozwolenia ani kroku. Nawet na czworakach, już próbowano.
+INFO_MINE_SLD_11_DIELAGE_011_01	Cicho. Za cicho. Jak jest tak cicho, to zaraz komuś coś spada na głowę.
+INFO_MINE_SLD_11_DIELAGE_011_01#2	Spokojnie, a ja spokoju nie lubię. Spokój się zawsze skrada.
+INFO_SLD_11_EINERVONEUCHWERDEN_11_01	Nic trudnego. Chcesz walczyć za naszą sprawę, to Lee cię weźmie. Sprawa jest na środku jaskini i się świeci.
+INFO_SLD_11_EINERVONEUCHWERDEN_11_01#2	Walcz za nas, a Lee się znajdzie. Zwykle stoi tam, gdzie jest najmniej ludzi.
+INFO_SLD_11_EINERVONEUCHWERDEN_11_02	Tyle że Najemnik musi umieć machać mieczem i trafiać. Najlepiej w kogoś obcego. Umiesz?
+INFO_SLD_11_EINERVONEUCHWERDEN_11_02#2	Warunek jeden: miecz. I żebyś wiedział, który koniec jest czyj. Jak z tym?
+INFO_SLD_11_EINERVONEUCHWERDEN_11_04	Tak myślałem. Mówisz serio, to idź do Gorna. Kiedyś szkolił nowych. Weź ze sobą jedzenie, wtedy słucha.
+INFO_SLD_11_EINERVONEUCHWERDEN_11_04#2	No właśnie. Pogadaj z Gornem. On uczył świeżych, a niektórzy z nich nadal chodzą.
+INFO_SLD_11_EINERVONEUCHWERDEN_11_05	Może Gorn cię poduczy. Jak poklepie po plecach, to znaczy, że się podobasz. Potem wstań.
+INFO_SLD_11_EINERVONEUCHWERDEN_11_05#2	Będziesz miał szczęście, to Gorn się zgodzi. Będziesz miał pecha, to zgodzi się od razu.
+INFO_SLD_11_WICHTIGEPERSONEN_11_01	Słuchamy magów, tylko że oni rzadko coś mówią. Siedzą przy kopcu i czytają, a my pilnujemy, żeby nikt nie szeleścił.
+INFO_SLD_11_WICHTIGEPERSONEN_11_01#2	Rozkazują magowie. Ostatni rozkaz brzmiał: ciszej. To było zimą.
+INFO_SLD_11_WICHTIGEPERSONEN_11_02	Tak naprawdę szefem jest Lee. Mało mówi, stoi dwa kroki dalej i wszyscy wiedzą, o co chodzi.
+INFO_SLD_11_WICHTIGEPERSONEN_11_02#2	Rządzi Lee. Nie musi krzyczeć, bo i tak nikt nie stoi blisko.
+INFO_SLD_11_DASLAGER_11_01	Ciągle coś, chłopie! Szkodniki rozrabiają, a my biegamy między magami i bramą. Wczoraj minąłem samego siebie.
+INFO_SLD_11_DASLAGER_11_01#2	Problemów po uszy! My pilnujemy magów, Obozu i Szkodników, a Szkodniki pilnują, żebyśmy mieli co robić.
+INFO_SLD_11_DIELAGE_11_01	Na razie cicho. Nie lubię, jak jest na razie.
+INFO_SLD_11_DIELAGE_11_01#2	Cicho... Aż słychać, jak ryż rośnie.
+INFO_SLD_11_DIELAGE_11_03	Szkodniki dalej biją konwoje Gomeza. Kiedyś mu się przeleje i przyjdzie tu osobiście, po swoje kiełbasy.
+INFO_SLD_11_DIELAGE_11_03#2	Jak chłopaki nie zostawią tych konwojów, to Gomez zapuka do bramy. A on nie puka ręką.
+INFO_SLD_11_DIELAGE_11_04	Oj, będzie się działo! Już wybrałem sobie topór na tę okazję!
+INFO_SLD_11_DIELAGE_11_04#2	Wtedy się zabawimy! W końcu ktoś do nas wpadnie z wizytą!
+INFO_SLD_11_KRAUTPROBE_11_01	No jasne. Dziesięć bryłek, proszę. Na służbie nie palę, więc zaraz skończę służbę.
+INFO_SLD_11_KRAUTPROBE_11_01#2	Daję dziesięć bryłek. To na nerwy. Magowie mi je psują tym czytaniem.
+INFO_SLD_11_KRAUTPROBE_11_02	Gdyby ci się jeszcze coś ziela przyplątało, no to... wiesz, gdzie stoję.
+INFO_SLD_11_KRAUTPROBE_11_02#2	Miałbyś kiedyś więcej, to ja jestem zawsze tutaj. Taka praca.
+INFO_SLD_11_KRAUTPROBE_NO_JOINT_11_00	Najpierw ziele, potem rozmowa. Odwrotnie robią tylko magowie.
+INFO_SLD_11_KRAUTPROBE_NO_JOINT_11_00#2	Pokaż towar, to pogadamy. Na słowo to ja mogę ci najwyżej uwierzyć.
+SVM_11_SMALLTALK01	Milten się go boi. Milten boi się wszystkich, ale jego grzecznie.
+SVM_11_SMALLTALK02	Bezi zapytał Thorusa, czy może wejść. Thorus liczył do tysiąca i zasnął.
+SVM_11_SMALLTALK03	Mordrag prowadził go do Nowego Obozu. Doszli tylko dlatego, że Bezi raz się nie zatrzymał.
+SVM_11_SMALLTALK04	Jak podejdzie, to mów, że ja o niczym nie wiem.
+SVM_11_SMALLTALK05	Stał przy sakwie z rudą i gwizdał. Potem sakwy nie było.
+SVM_11_SMALLTALK06	Bezi wypchnął kogoś z mostu i zawołał straż.
+SVM_11_SMALLTALK07	Ukradł Guru miskę. Guru nic nie powiedział. Guru nigdy nic nie mówi.
+SVM_11_SMALLTALK08	Chleb mu leczy złamane nogi. Mnie po chlebie zostają tylko okruszki.
+SVM_11_SMALLTALK09	Mówię ci, on ma kieszeń bez dna. Wsadził tam patelnię i halabardę.
+SVM_11_SMALLTALK10	Scatty stawia na Beziego, że się przewróci. Zawsze wygrywa.
+SVM_11_SMALLTALK11	Ponoć pobił trzech Szkodników. Potem spali, a on im zabierał buty.
+SVM_11_SMALLTALK12	Bezi rozmawiał z orkiem i przeżył. Ork też był zdziwiony.
+SVM_11_SMALLTALK13	Zapytał kowala, czy może pokuć. Kowal mówi, że od tej pory kuje sam.
+SVM_11_SMALLTALK14	Bezi zapukał. Pierwszy raz w życiu. Tak się przestraszyłem, że nie otworzyłem.
+SVM_11_SMALLTALK15	Położył się spać w południe i kazał się obudzić o północy. Kogo on o to prosił?
+SVM_11_SMALLTALK16	Dotknął Bariery. Pytam go, i co? A on: kopie.

@@ -1,0 +1,18 @@
+# Rufus (BAU_903_RUFUS)
+DIA_Rufus_Hello_02_01	Zapytaj kogoś innego, dobra? Ja tu sadzę ryż. Na ryżu się znam. Rośnie w dół i w plecy.
+DIA_Rufus_Hello_02_02	Najchętniej powiedziałbym Księciuniowi, żeby sam sobie sadził! Mówię mu to codziennie. W myślach.
+DIA_Rufus_Ricelord_02_01	Był jednym z pierwszych. Pomagał zakładać obóz i zaczął uprawiać ryż.
+DIA_Rufus_Ricelord_02_02	Dziś obnosi tylko brzuch po magazynie. W jedną stronę brzuch, w drugą Książę. Wieprz!
+DIA_Rufus_Why_02_01	To było pierwszego dnia. Przyszedł do mnie Lewus, jeden z jego oprychów, i spytał, czy bym nie pomógł na polu.
+DIA_Rufus_Why_02_02	Powiedziałem "jasne". Byłem nowy, chciałem mieć kolegów. Najdroższe słowo w moim życiu.
+DIA_Rufus_Why_02_03	Następnego dnia śpię sobie, a on znowu stoi.
+DIA_Rufus_Why_02_04	I mówi: "Chyba nie chcesz, żeby koledzy robili za ciebie całą robotę, co?".
+DIA_Rufus_Why_02_05	Powiedziałem, że padam po wczorajszym i muszę odpocząć. Wysłuchał. Nie zainteresowało go.
+DIA_Rufus_Why_02_06	Złapał mnie za kołnierz i ZACIĄGNĄŁ na pole. Kołnierz został tam do dziś.
+DIA_Rufus_Why_02_07	Potem codziennie czekał przed chatą, aż nauczyłem się wychodzić sam. Nie chciałem dostać.
+DIA_Rufus_Why_02_08	To banda morderców. Trzymaj się od nich z daleka. I nie mów "jasne".
+Info_Rufus_Wasser_02_01	Dzięki, stary. W gębie miałem już drugie pole.
+Info_Rufus_Wasser_NOWATER_02_00	Woda?! Hej, kolego! Tu nic nie ma! Tylko mi nie mów, że znowu wszyscy pili oprócz mnie!
+DIA_Rufus_Ricelord_02_02#2	Teraz to chodzący magazyn. Je za trzech, a nas za to liczy po trzech na miskę. Wieprz!
+Info_Rufus_Wasser_02_01#2	Dzięki, stary. Język już mi kiełkował.
+Info_Rufus_Wasser_NOWATER_02_00#2	Pusto?! Zawsze jestem ostatni! Jak się urodziłem, to też już wszystko było zajęte!

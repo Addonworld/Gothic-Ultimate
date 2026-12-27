@@ -1,0 +1,5 @@
+# Gor Boba (TPL_1455_GORBOBA)
+Info_TPL_1455_GorBoba_08_01	Odejdź, nie jesteś tu mile widziany.
+Info_TPL_1455_GorBoba1_08_02	TAK! Powstrzymam cię. Nie przeszkodzisz mistrzowi Kalomowi w przebudzeniu Śniącego.
+Info_TPL_1455_GorBoba1_08_03	Nie próbuj mnie atakować. Arcykapłan dał część swojej mocy Mistrzowi Kalomowi i nam. Jesteśmy nieśmiertelni! Mamy to na piśmie!
+Info_TPL_1455_GorBoba1_08_05	Przygotuj się na spotkanie ze stwórcą!

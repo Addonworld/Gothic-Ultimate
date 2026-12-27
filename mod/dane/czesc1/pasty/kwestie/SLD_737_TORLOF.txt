@@ -1,0 +1,15 @@
+# Torlof (SLD_737_TORLOF)
+DIA_Torlof_Hallo_04_01	Nazywam się Torlof.
+DIA_Torlof_Hallo_04_02	Brałem udział w buncie na królewskim okręcie.
+DIA_Torlof_Hallo_04_03	Chyba nie był to najlepszy pomysł. Bunt był dobry, tylko większość załogi była po stronie kapitana. Nie policzyliśmy.
+DIA_Torlof_Hallo_04_04	I tak znalazłem się tutaj. Pilnuję kopca rudy. Kopiec nie płynie, to plus.
+DIA_Torlof_Mitmachen_04_01	Lee bierze tylko najlepszych, uwierz mi.
+DIA_Torlof_Mitmachen_04_02	A dopóki do nich nie należysz, żyj dobrze z Laresem i jego bandą.
+DIA_Torlof_Mitmachen_04_03	Dobra rada, chłopcze: gwizdnij coś ze Starego Obozu albo ze Starej Kopalni.
+DIA_Torlof_Mitmachen_04_04	Jak chłopaki zobaczą, że nie przepadasz za Gomezem, dadzą ci spokój.
+DIA_Torlof_Mitmachen_04_06	Najpierw zdobądź ich zaufanie, a potem możesz ich okradać! Tak zrobił z nami kapitan!
+DIA_Torlof_Mitmachen_04_01#2	Lee nie bierze byle kogo. Wziął mnie, więc wiesz, jaki jest poziom.
+DIA_Torlof_Mitmachen_04_02#2	Na razie trzymaj sztamę z bandą Laresa. Oni nie gryzą. Kradną, ale nie gryzą.
+DIA_Torlof_Mitmachen_04_03#2	Podpowiem ci, chłopcze: przynieś coś, co należało do Gomeza. Im bardziej należało, tym lepiej.
+DIA_Torlof_Mitmachen_04_04#2	Jak zobaczą, że Gomez cię nie lubi, to oni cię polubią. Tak działa każda załoga.
+DIA_Torlof_Mitmachen_04_06#2	Najpierw niech ci zaufają, potem łap za sakiewki! Stara morska szkoła!

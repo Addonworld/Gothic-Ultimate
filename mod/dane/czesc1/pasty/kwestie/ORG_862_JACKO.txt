@@ -1,0 +1,11 @@
+# Jacko (ORG_862_JACKO)
+ORG_862_Jacko_Banditencamp_06_01	Mało brakowało. Strażnicy z Sekty posiekaliby nas na sałatkę. A potem by ją wypalili.
+ORG_862_Jacko_GoAway_Info_06_00	Czego tu, do cholery, szukasz?
+ORG_862_Jacko_GUARD_Info_06_00	Zabłądziliśmy, co?
+ORG_862_Jacko_GUARD_Info_06_02	Co? Po co przyszedłeś?
+ORG_862_Jacko_GUARD_Templer_Info_06_01	Że co? Chyba żartujesz! Pięciu? Na nas trzech i kociołek?
+ORG_862_Jacko_GUARD_Templer_Info_06_03	Niech to szlag! Trzeba wiać!
+ORG_862_Jacko_GUARD_InfoWert_Info_06_01	A, o to chodzi... No dobra. Ty coś dla mnie, ja coś dla ciebie. Masz, to cała ruda, jaką mam przy sobie.
+ORG_862_Jacko_GUARD_InfoWert_Info_06_02	Musimy znikać! Tobie też radzę! Kociołek zostaw, gorący!
+ORG_862_Jacko_GUARD_Angriff_Info_06_01	Chłopaki! Chodźcie no tu na chwilę!
+ORG_862_Jacko_GoAway_Info_06_00#2	Czego tu szukasz? I nie mów, że nas, bo nas tu nie ma!

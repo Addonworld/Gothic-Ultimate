@@ -1,0 +1,10 @@
+# Shrat (NOV_1356_SHRAT)
+DIA_Shrat_ComeWithMe_02_01	To właśnie chciałem usłyszeć! Idziemy! Szybko, zanim ktoś się do nas nie odezwie!
+DIA_Shrat_JoinPSI_02_01	Chcesz tu mieszkać? A ja właśnie kombinuję, jak stąd uciec! Zamieńmy się!
+DIA_Shrat_JoinPSI_02_02	Moglibyśmy przejść całą kolonię, ulżyć paru frajerom, zebrać trochę rudy. Co ty na to?
+DIA_Shrat_LeaveMe_02_01	Dobra. Wracam do swojej kryjówki na bagnie. Trzymaj się! Komary pozdrowię!
+DIA_Shrat_WhyHere_02_01	Czy pozwoliłem ci się odezwać?!
+DIA_Shrat_WhyHere_02_02	Żartuję! Te cholerne świry tak mnie już wkurzają, że siedzę tutaj!
+DIA_Shrat_WhyHere_02_03	"Nie odzywaj się do mnie!", "Módl się o łaskę Śniącego!", "Twoje zadanie jest szczególnie ważne!", a potem niesiesz wiadro!
+DIA_Shrat_WhyHere_02_04	Przy nich można zwariować. Nic dziwnego, że mieszkają tam sami wariaci. Jeden rozmawia z drzewem. I drzewo to ten rozsądny.
+DIA_Shrat_WhyHere_02_05	Shrat, Nowicjusz pierwszego stopnia. I tak już zostanie do końca życia! Drugi stopień dostaje się za milczenie!

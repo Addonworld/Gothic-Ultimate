@@ -1,0 +1,10 @@
+# Glen (VLK_583_GLEN)
+VLK_583_Glen_INFO_Info_02_02	Uważaj na pełzacze.
+VLK_583_Glen_INFO_Info_02_03	Im niżej schodzisz, tym ich więcej. Przeklęte stwory! Wychodzą chyba prosto od Beliara i idą prosto do mnie!
+VLK_583_Glen_INFO_Info_02_04	Ciągle słychać, jak drapią i kopią. Szybciej od nas. Siedzą po ciemku i czekają na biednego kopacza na obiad.
+VLK_583_Glen_INFO_Info_02_05	Bez litości i bardzo szybkie. Jak ci życie miłe, uciekaj, ile sił w nogach. Kiedyś i na ciebie przyjdzie kolej. Miłego dnia.
+VLK_583_Glen_LOCKPICK_02_02	Skoro byłeś na tyle sprytny, żeby do mnie trafić, to kilka możesz kupić. Dziesięć bryłek za sztukę.
+VLK_583_Glen_INFO_Info_02_02#2	Uważaj na pełzacze. One na ciebie już uważają.
+VLK_583_Glen_INFO_Info_02_03#2	Na dole jest ich najwięcej. Na górze też. W środku ja.
+VLK_583_Glen_INFO_Info_02_04#2	Drapią i drapią. Wczoraj drapały do rytmu i ktoś z naszych zaczął śpiewać.
+VLK_583_Glen_INFO_Info_02_05#2	Pełzacz jest szybki, głodny i nie rozmawia. Uciekaj od razu, a przeprosisz go później. Miłego dnia.

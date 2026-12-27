@@ -1,0 +1,26 @@
+# Scatty (GRD_210_SCATTY)
+DIA_Scatty_JoinOC_01_01	Pomogę ci, jeśli zrobisz na mnie wrażenie. Wrażenia przyjmuję przy kasie.
+DIA_Scatty_JoinOC_01_02	Na moją arenę przychodzą najlepsi wojownicy ze wszystkich obozów. Miejsca stojące, siedzące, kryte i niekryte!
+DIA_Scatty_JoinOC_01_03	Wyzwij któregoś na pojedynek. Popatrzę, i jak mi się spodoba, szepnę o tobie słówko. Za patrzenie nie liczę. Dziś.
+DIA_Scatty_KHARIMSuccess_01_01	I dostałeś takie lanie, że sprzedałem dwa razy więcej piwa!
+DIA_Scatty_KHARIMSuccess_01_02	Ale przeciwnika wybrałeś dobrze. Nie cierpię tych z Nowego Obozu. Wchodzą na jeden bilet we trzech.
+DIA_Scatty_KHARIMSuccess_01_03	Myślimy podobnie. Przyda się nam ktoś taki. Publiczność lubi, jak ktoś wstaje.
+DIA_Scatty_KHARIMSuccess_01_04	I go pokonałeś! Świetna robota! Kharim od dawna uchodził za jednego z najlepszych w kolonii. Zwrotów za bilety nie ma!
+DIA_Scatty_KHARIMSuccess_01_05	Zrobiłeś na mnie wrażenie! Razem z kosztami miotły!
+DIA_Scatty_KirgoSuccess_01_01	Tak, i przegrałeś! Z Kirgo! On kiedyś zapomniał, że trzeba bić, i do dziś ma to za najlepszą walkę!
+DIA_Scatty_KirgoSuccess_01_02	Chyba nie myślisz, że to na mnie zrobiło wrażenie...
+DIA_Scatty_KirgoSuccess_01_03	I go pokonałeś! Nieźle jak na żółtodzioba! Jestem pod wrażeniem! Ludzie pytali, czy to się liczy, bo krótkie.
+DIA_Scatty_OtherCamps_01_01	To proste. Raz na tydzień są walki, a kopacze lubią patrzeć, jak Szkodnik z Nowego Obozu dostaje po głowie. Za to dopłacają.
+DIA_Scatty_OtherCamps_01_02	Kiedy walczy któryś z nich, zakładów jest więcej, a to dobre dla kasy!
+DIA_Scatty_OtherCamps_01_03	Ja ich nie znoszę, ale ruda nie ma obozu. Ruda ma mieszek. Mój.
+DIA_Scatty_TRAIN_01_01	Uczę, ale nie za darmo. Cennik wisi. Zębów nie zwracam.
+DIA_Scatty_WannaBet_01_01	Przecież nikt teraz nie walczy! Możesz obstawić, kto pierwszy zamiecie. Nikt.
+DIA_Scatty_WannaBet_01_02	Najbliższa walka za parę dni, będzie ogłoszenie! Bilet na jutro tylko z biletem na dziś!
+DIA_Scatty_WannaFight_01_01	Nie wpuszczę cię, dopóki nie dołączysz do któregoś obozu.
+DIA_Scatty_WannaFight_01_02	Wojownik bez obozu nikogo nie interesuje. Nie wiadomo, kto ma gwizdać.
+DIA_Scatty_WhatDoYouDo_01_01	Prowadzę arenę. Zakłady, zawodnicy, bilety, ogórki. Stawiasz, walczysz czy przeszkadzasz?
+DIA_Scatty_TRAIN_01_01#2	Uczę walczyć, za rudę. Za darmo mogę ci pokazać, gdzie jest podłoga.
+DIA_Scatty_WannaBet_01_01#2	Pusta arena, człowieku! Chyba że chcesz postawić na piasek. Piasek jeszcze nie przegrał!
+DIA_Scatty_WannaBet_01_02#2	Walka będzie za parę dni! Kto przyjdzie wcześniej, ten dłużej czeka! Zapraszam!
+DIA_Scatty_WannaFight_01_01#2	Bez obozu nie ma areny. Muszę wiedzieć, kto po ciebie przyjdzie z noszami.
+DIA_Scatty_WannaFight_01_02#2	Zawodnik niczyj to żaden zawodnik. Kogo mam ogłosić, przeciąg?

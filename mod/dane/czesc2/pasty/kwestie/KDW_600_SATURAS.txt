@@ -1,0 +1,267 @@
+# Saturas (KDW_600_SATURAS)
+DIA_ADDON_Saturas_Nefarius_14_01	Co? Niemożliwe! Nefarius też się do ciebie zwrócił? Dobrowolnie?!
+DIA_ADDON_Saturas_Nefarius_14_03	A wiesz chociaż, gdzie szukać?
+DIA_ADDON_Saturas_Nefarius_14_05	Pokaż! Powoli. I niczego nie wysysaj.
+DIA_ADDON_Saturas_Nefarius_14_06	Hmmm. Wielki las to niebezpieczne miejsce. Nie idź tam sam. Martwię się. O ornament.
+DIA_ADDON_Saturas_Nefarius_14_07	Znajdź w Khorinis kogoś, kto z tobą pójdzie. Najlepiej kogoś, kto cię jeszcze nie zna.
+DIA_ADDON_Saturas_Nefarius_14_08	Nie chcę, żeby zjadły cię potwory. Razem z ornamentem. Zwłaszcza tego drugiego bym nie przebolał.
+DIA_ADDON_Saturas_Nefarius_14_09	Oddaję ci mapę. Widzisz? Tak się robi: bierze się, a potem ODDAJE.
+DIA_Addon_Saturas_ADWStart_14_00	Dzięki Adanosowi, jesteś! Myśleliśmy, że przepadłeś. Cronos zdążył już powiedzieć parę ciepłych słów. Odwołuję je.
+DIA_Addon_Saturas_ADWStart_14_02	Ty wszedłeś w portal, a my za tobą. I byliśmy na miejscu od razu.
+DIA_Addon_Saturas_ADWStart_14_03	Siedzimy tu już od kilku dni.
+DIA_Addon_Saturas_ADWStart_14_05	Kiedy zniknąłeś, Nefarius próbował obliczyć, co się stało. Wyszło mu, że jesteś kałużą. Policzył jeszcze raz. Większą kałużą.
+DIA_Addon_Saturas_ADWStart_14_06	No dobrze. Jesteś, suchy i w całości. Możesz zaczynać pracę.
+DIA_Addon_Saturas_ADWStart_Raven_14_01	Kruk pisał w liście o świątyni. Chce wejść do środka.
+DIA_Addon_Saturas_ADWStart_Raven_14_02	Jesteśmy pewni, że chodzi o świątynię Adanosa. Kruk chce ją zbezcześcić. Za Gomeza bezcześcił tylko cudze kolacje.
+DIA_Addon_Saturas_ADWStart_Raven_14_03	Te trzęsienia ziemi to skutek bezbożnych czarów. Ktoś próbuje przełamać potężne zaklęcie. Głupio i na siłę. Wiem, jak to wygląda, mieliśmy kopiec.
+DIA_Addon_Saturas_ADWStart_Raven_14_04	Bramy świątyni zamyka magia i to ona ożywia kamiennych strażników.
+DIA_Addon_Saturas_ADWStart_Raven_14_05	Świątynia się broni. Musimy powstrzymać Kruka, zanim dotrze do sanktuarium.
+DIA_Addon_Saturas_ADWStart_RavenOnlyBaron_14_01	Może to nie on. Może ma jakiegoś maga renegata. Zawsze znajdzie się mag, który nie spyta, po co.
+DIA_Addon_Saturas_ADWStart_RavenOnlyBaron_14_02	Tak czy inaczej, MUSIMY temu zapobiec. Tym razem bez wysadzania.
+DIA_Addon_Saturas_ADWStart_back_14_01	I jeszcze jedno. Kruk ma ze sobą wielu bandytów.
+DIA_Addon_Saturas_ADWStart_back_14_02	Kiedy cię nie było, przyjęliśmy do Wodnego Kręgu kolejnego człowieka.
+DIA_Addon_Saturas_ADWStart_back_14_03	Wysłaliśmy go na bagna. Nie wrócił. To był dobry chłopak. Za szybko się zgłosił.
+DIA_Addon_Saturas_ADWStart_back_14_04	Myślimy, że bandyci atakują każdego, kto nie wygląda tak jak oni.
+DIA_Addon_Saturas_ADWStart_back_14_05	Zdobądź ich zbroję.
+DIA_Addon_Saturas_ADWStart_back_14_06	Podejdziesz wtedy pod sam obóz i nikt cię nie zaczepi. Z twarzy i tak pasujesz.
+DIA_Addon_Saturas_ADWStart_missingPeople_14_01	Wczoraj w ruinach na wschodzie znaleźliśmy ciało rybaka.
+DIA_Addon_Saturas_ADWStart_missingPeople_14_02	Chyba był z Khorinis. Obejrzyj je. Z szacunkiem i bez sprawdzania kieszeni.
+DIA_Addon_Saturas_ADWStart_was_14_01	Doszliśmy do wielu wniosków. Do części z nich nawet zgodnie.
+DIA_Addon_Saturas_ADWStart_was_14_02	Ziemia trzęsie się coraz mocniej. Jesteśmy blisko środka. Cronos twierdzi, że to nie on.
+DIA_Addon_Saturas_ADWStart_was_14_03	Ci, którzy to zbudowali, mieli tu całe miasto. Odkryliśmy je. Było pod liśćmi.
+DIA_Addon_Saturas_ADWStart_was_14_04	Coś jednak zniszczyło ich cywilizację.
+DIA_Addon_Saturas_ADWStart_was_14_05	Możemy się tylko domyślać co. W mojej młodości winni zwykle byli Magowie Ognia.
+DIA_Addon_Saturas_ADWStart_wastun_14_01	Zostaniemy i będziemy badać tę cywilizację.
+DIA_Addon_Saturas_ADWStart_wastun_14_02	Ich stare zwoje pełne są tajemnic. Jeśli chcemy wiedzieć, co się tu stało, musimy je odczytać. Wszystkie. Bez kawałków zawiniętych w ser.
+DIA_Addon_Saturas_ADWStart_wastun_14_03	A teraz musisz coś dla nas zrobić...
+DIA_Addon_Saturas_ADWStart_wastun2_14_01	Znajdź Kruka i nie pozwól mu zbezcześcić świątyni Adanosa.
+DIA_Addon_Saturas_ADWStart_wastun2_14_03	Jeśli nie da się inaczej... to TAK! W imię Adanosa! Mówię to bardzo spokojnie.
+DIA_Addon_Saturas_ADWStart_wastun2_14_04	Zbieraj wszystkie zapiski i relikty budowniczych, jakie znajdziesz, i przynoś nam. NAM. Nie do kuźni, nie do kupca i nie do miecza.
+DIA_Addon_Saturas_ADWStart_wastun2_14_05	Musimy wiedzieć, kim byli i co ich spotkało.
+DIA_Addon_Saturas_ADWStart_wastun2_14_06	Kiedy zrozumiemy, czego chce Kruk, będziemy mogli mu przeszkodzić.
+DIA_Addon_Saturas_ADWStart_wastun2_14_07	I znajdź sposób, żeby uwolnić niewolników.
+DIA_Addon_Saturas_ADWStart_wastun2_14_09	To nie jest łatwe zadanie. To twoja szansa, żebym znowu ci zaufał. Ostatnim razem kosztowało mnie to dziesięć lat zbierania rudy.
+DIA_Addon_Saturas_ADW_CIRCLE_14_01	Tak, jesteś gotów na dalszą naukę. Odsuńcie wszystko, co świeci.
+DIA_Addon_Saturas_ADW_CIRCLE_14_02	Wstąp do drugiego kręgu magii. Niech Adanos da ci mądrość. Resztę już sam sobie weźmiesz, jak zwykle.
+DIA_Addon_Saturas_ADW_CIRCLE_14_03	Tak, już czas. Wstąp do trzeciego kręgu magii.
+DIA_Addon_Saturas_ADW_CIRCLE_14_04	Możesz teraz rzucać nowe, silne zaklęcia. Używaj ich rozsądnie. Wiem, do kogo mówię, ale powiedzieć muszę.
+DIA_Addon_Saturas_ADW_CIRCLE_14_05	Już czas. Jesteś gotów wstąpić do czwartego kręgu magii.
+DIA_Addon_Saturas_ADW_CIRCLE_14_06	Twoje słowa i gesty mają teraz wielką moc. Nie drap się bez zastanowienia.
+DIA_Addon_Saturas_ADW_CIRCLE_14_07	Masz przywilej wstąpienia do piątego kręgu magii.
+DIA_Addon_Saturas_ADW_CIRCLE_14_08	Zaklęcia, których się teraz nauczysz, niszczą wszystko dookoła. Czyli nic się dla ciebie nie zmieni.
+DIA_Addon_Saturas_ADW_CIRCLE_14_09	Pamiętaj, jaką masz moc, i nie zachwycaj się sobą. Corristo się zachwycał. Potem oglądaliśmy Barierę od środka.
+DIA_Addon_Saturas_ADW_CIRCLE_14_10	To już nie moje zadanie.
+DIA_Addon_Saturas_ADW_CIRCLE_14_11	Szósty i ostatni krąg poznasz w klasztorze, Magu Ognia. Pozdrów tam Pyrokara. Chłodno.
+DIA_Addon_Saturas_ADW_CIRCLE_14_12	Za wcześnie. Wróć później.
+DIA_Addon_Saturas_ADW_EXIT_14_00	Niech Adanos ma cię w opiece. A nas przed tobą.
+DIA_Addon_Saturas_ADW_PreTeachCircle_14_01	Jesteś Magiem Ognia. Co na to powie Pyrokar? Żebyśmy znowu nie musieli tego załatwiać pięściami. To znaczy... modlitwą.
+DIA_Addon_Saturas_ADW_PreTeachCircle_14_03	Widzę, że mówisz poważnie. Zrobię to. Corristo przewróciłby się w grobie. Tym chętniej.
+DIA_Addon_Saturas_ADW_PreTeachCircle_14_04	Ale jeśli użyjesz tej wiedzy do złego, możesz na mnie więcej nie liczyć.
+DIA_Addon_Saturas_ADW_PreTeachCircle_14_05	Nie zawiedź mnie. Drugi raz. No dobrze, trzeci.
+DIA_Addon_Saturas_AdanosZorn_14_01	Świątynia w tym mieście była kiedyś wielka i jasna.
+DIA_Addon_Saturas_AdanosZorn_14_02	Wszyscy ją podziwiali i modlili się w niej do naszego boga, Adanosa.
+DIA_Addon_Saturas_AdanosZorn_14_03	A potem Rademes, syn dowódcy Quarhodrona, zbezcześcił świątynię. Zawsze jest jeden taki, który musi dotknąć.
+DIA_Addon_Saturas_AdanosZorn_14_04	Budowniczowie po kolei schodzili na złą drogę.
+DIA_Addon_Saturas_AdanosZorn_14_05	Adanos im nie wybaczył. Zesłał na ten kraj karę. Mnie po kopcu też kusiło.
+DIA_Addon_Saturas_AdanosZorn_14_06	Dlatego musimy zatrzymać Kruka. On chce wejść do tej świątyni, a czym to się kończy, już wiemy.
+DIA_Addon_Saturas_BeliarWeapGeben_14_01	Jak chcesz, synu. Oddaj mi tę broń. Zaskakujesz mnie. Dobrowolnie coś ODDAJESZ.
+DIA_Addon_Saturas_BeliarWeapGeben_14_02	Zatopię ją głęboko w morzu i nikogo już nie skrzywdzi.
+DIA_Addon_Saturas_BeliarWeapGeben_14_03	Pilnować jej będzie mądrość Adanosa. A nie Cronos.
+DIA_Addon_Saturas_BeliarsWeapon_14_02	Szpon Beliara to broń inna niż wszystkie.
+DIA_Addon_Saturas_BeliarsWeapon_14_03	Ma własną duszę i własną wolę. Czyli już więcej niż niejeden strażnik Gomeza.
+DIA_Addon_Saturas_BeliarsWeapon_14_04	Ty ją zdobyłeś i ty jesteś jej panem.
+DIA_Addon_Saturas_BeliarsWeapon_14_05	Jest teraz częścią ciebie i dopasuje się do tego, co umiesz.
+DIA_Addon_Saturas_BeliarsWeapon_14_06	Ale sama z siebie tego nie zrobi.
+DIA_Addon_Saturas_BeliarsWeapon_14_07	Tylko BELIAR może kazać jej ci służyć.
+DIA_Addon_Saturas_BeliarsWeapon_besser_14_01	Przekonać go można tylko modlitwą. Nie spodziewałem się, że kiedyś komuś to doradzę.
+DIA_Addon_Saturas_BeliarsWeapon_besser_14_02	Ale uważaj. Beliar jest podły.
+DIA_Addon_Saturas_BeliarsWeapon_besser_14_03	Jeśli go rozgniewasz, poczujesz to na własnej skórze. Widziałeś mnie po kopcu? On jest gorszy.
+DIA_Addon_Saturas_BeliarsWeapon_geben_14_03	Jeśli mi ją oddasz, dopilnuję, żeby nikt już jej nie użył. Na zawsze. Mam z tobą praktykę w żegnaniu się z cennymi rzeczami.
+DIA_Addon_Saturas_BeliarsWeapon_geben_14_04	Dobrze to przemyśl. Wiem, że to dla ciebie nowość.
+DIA_Addon_Saturas_BeliarsWeapon_wastun_14_01	To zależy od ciebie. Zdobyłeś ją i jesteś jej panem.
+DIA_Addon_Saturas_BeliarsWeapon_wastun_14_02	Ale mogę ci doradzić.
+DIA_Addon_Saturas_BeliarsWeapon_wastun_14_03	Albo oddasz ją MNIE, a ja dopilnuję, żeby nie zrobiła więcej szkód...
+DIA_Addon_Saturas_BeliarsWeapon_wastun_14_04	...albo przejmiesz jej moc i będziesz nią walczył. Rozładowywanie cudzych rzeczy masz opanowane.
+DIA_Addon_Saturas_Erdbeben_14_01	To zagadka, nad którą pracuję.
+DIA_Addon_Saturas_Erdbeben_14_02	Gdzieś za górami coś rozerwało porządek magii. Tym razem to NIE TY. Sprawdziłem dwa razy.
+DIA_Addon_Saturas_Erdbeben_14_03	Wygląda na to, że ktoś ze wszystkich sił łamie potężne zaklęcie.
+DIA_Addon_Saturas_Erdbeben_14_04	Boję się, że wkrótce zatrzęsie się cała wyspa.
+DIA_Addon_Saturas_Flut_14_02	Pisma mówią, że Adanos zstąpił z nieba, żeby ukarać niewiernych i posłać ich do królestwa umarłych.
+DIA_Addon_Saturas_Flut_14_03	W świętym gniewie kazał morzu zmyć budowniczych razem z miastem. Dlatego radzę nie drażnić nikogo, kto zajmuje się wodą.
+DIA_Addon_Saturas_Flut_14_04	Bagno na wschodzie to to, co po tym zostało.
+DIA_Addon_Saturas_FreedMissingPeople_14_01	Bardzo dobrze. Oby szczęśliwie wrócili do domu. Widzisz? Potrafisz też coś naprawić.
+DIA_Addon_Saturas_GhostQuestions_14_01	I co powiedział?
+DIA_Addon_Saturas_GhostQuestions_14_03	To w czym kłopot?
+DIA_Addon_Saturas_GhostQuestions_14_05	Hm... Wiemy, że uczeni z tego miasta mieli na północy bibliotekę.
+DIA_Addon_Saturas_GhostQuestions_14_06	Spisywali tam dokładnie wszystko, co się działo. Nawet rzeczy, o których my wolelibyśmy milczeć. Na przykład kamienie do Bariery.
+DIA_Addon_Saturas_GhostQuestions_14_07	Może tam znajdziesz odpowiedzi na pytania Quarhodrona.
+DIA_Addon_Saturas_Hallo_14_00	Oszalałeś? Wynoś się stąd.
+DIA_Addon_Saturas_Hallo_14_01	Te krypty to nie miejsce dla niedzielnych poszukiwaczy przygód.
+DIA_Addon_Saturas_Hallo_14_02	Zaraz... Ja cię znam. Oczywiście, że znam. TY! TY SUKINSYNU!
+DIA_Addon_Saturas_Hallo_14_03	Nie myśl, że zapomnieliśmy, jak nas urządziłeś w Nowym Obozie. Mieliśmy plan. MIELIŚMY. I kopiec. MIELIŚMY.
+DIA_Addon_Saturas_Hallo_Spott_14_02	No nie! Kto ci dał prawo nas oceniać? Skąd wiemy, że by zadziałało? Bo jestem MAGIEM WODY!
+DIA_Addon_Saturas_Hallo_Spott_14_03	Gdybym nie miłował pokoju, ściągnąłbym ci na głowę gniew Adanosa. Miłuję. Ledwo.
+DIA_Addon_Saturas_Hallo_notwendig_14_01	Co ty mówisz? Śniącego? Pokonałeś? MOIM kopcem?!
+DIA_Addon_Saturas_Hallo_sorry_14_01	Naprawdę? I myślisz, że „przepraszam” wystarczy? Dziesięć lat! Bryłka po bryłce!
+DIA_Addon_Saturas_Hallo_weißtdu_14_00	Wiesz ty, co zrobiłeś?
+DIA_Addon_Saturas_Hallo_weißtdu_14_01	Tak rozregulowałeś porządek magii, że usłyszą to aż w Khorinis. Mnie też usłyszeli. Bez magii.
+DIA_Addon_Saturas_Hallo_weißtdu_14_02	Ciesz się, że Bariery już nie ma, bo wrzuciłbym cię do środka osobiście.
+DIA_Addon_Saturas_Hallo_weißtdu_14_04	MILCZ!
+DIA_Addon_Saturas_Hallo_weißtdu_14_05	Czego ty chcesz, na Adanosa? Nie mamy już nic, co świeci!
+DIA_Addon_Saturas_LanceLeiche_14_01	Oby jego dusza trafiła do królestwa Adanosa. Wysłałem go tam sam. Będę o tym pamiętał.
+DIA_Addon_Saturas_LanceLeiche_14_02	Uważaj na siebie, synu. Nie chcę opłakiwać następnego.
+DIA_Addon_Saturas_LanceRing_14_01	Lepiej mi go oddaj, zanim wpadnie w niepowołane ręce. Twoje jeszcze sprawdzam.
+DIA_Addon_Saturas_Lares_14_01	Z Laresem? Naprawdę? To gdzie on jest?
+DIA_Addon_Saturas_Lares_14_03	Co? Przysłał cię SAMEGO? Do mnie? CIEBIE? On to zrobił specjalnie.
+DIA_Addon_Saturas_OpenPortal_14_01	Dobrze! Jesteś nowy w naszym bractwie, zasługujesz na ten zaszczyt. Nie wierzę, że to powiedziałem.
+DIA_Addon_Saturas_OpenPortal_14_02	Ale czekam jeszcze na wieści od Vatrasa. Ruszamy, jak tylko przyjdą.
+DIA_Addon_Saturas_OpenPortal_14_04	Hmm. I oczywiście nie wytrzymałeś i ją otworzyłeś?
+DIA_Addon_Saturas_OpenPortal_14_06	Dla twojego dobra, obym nie żałował, że ci zaufałem. Mam z tym już pewne doświadczenie. Bryłkowe.
+DIA_Addon_Saturas_OpenPortal_14_07	Bardzo ciekawe. Vatras pisze o tobie dobrze. Zostawiłem go w mieście samego na zbyt długo.
+DIA_Addon_Saturas_OpenPortal_14_08	Weź pierścień. Spotkamy się przy portalu. Czekam tam na ciebie.
+DIA_Addon_Saturas_OpenPortal_14_09	Jeśli Nefarius ma rację, portal otworzy się, gdy włożysz tam pierścień. Jeśli nie ma, zdążymy się schylić.
+DIA_Addon_Saturas_OpenPortal_14_10	Dopóki Vatras nie da mi znaku, że można ci ufać, pierścień zostaje u mnie. W zaciśniętej ręce.
+DIA_Addon_Saturas_Ornament_14_01	Skąd to masz? Tylko nie mów, że od Laresa.
+DIA_Addon_Saturas_Ornament_14_03	Pewnie, że tak. Tylko martwi mnie, że w ogóle go trzymasz. On jeszcze działa?
+DIA_Addon_Saturas_Ornament_14_06	I co ja z tego miałem? Pusty kopiec! Nie myśl, że ci ufam.
+DIA_Addon_Saturas_Ornament_ADD_14_00	Jak to?
+DIA_Addon_Saturas_PERM_14_01	Magii? Ciebie? Żebyś dokończył to, co zacząłeś?!
+DIA_Addon_Saturas_PERM_14_02	Nie. Nie mam czasu na takie zabawy. Ani drugiego kopca.
+DIA_Addon_Saturas_PermENDE_ADDON_14_01	Zostajemy. Doprowadzimy świątynię do dawnej świetności.
+DIA_Addon_Saturas_PermENDE_ADDON_14_02	Te mury za długo stały w ruinie. Cronos już zamiata. Powiedziałem mu, że to starożytny rytuał.
+DIA_Addon_Saturas_PermENDE_ADDON_14_03	A ty, mój synu...
+DIA_Addon_Saturas_PermENDE_ADDON_14_04	Cieszę się, że się co do ciebie myliłem. Mówię to raz i bez świadków. Jesteś Strażnikiem Równowagi, nie ma wątpliwości.
+DIA_Addon_Saturas_PermENDE_ADDON_14_05	Bez twojej siły i odwagi wyspa by przepadła. Dziękujemy ci. Nawet kopiec ci wybaczam. Prawie cały.
+DIA_Addon_Saturas_PermENDE_ADDON_14_06	Zajmij się teraz tym, co ci zostało, i przywróć światu równowagę i pokój.
+DIA_Addon_Saturas_PermENDE_ADDON_14_07	Idź, Strażniku, i wypełnij swoje przeznaczenie. Będziemy się za ciebie modlić. Cronos pierwszy, bo nie wie, że wylosował.
+DIA_Addon_Saturas_Piraten_14_01	Na zachodzie mają obóz piraci.
+DIA_Addon_Saturas_Piraten_14_02	O ile wiem, handlują z bandytami.
+DIA_Addon_Saturas_Piraten_14_03	Nie sądzę, żeby cię zaatakowali. Swój pozna swego.
+DIA_Addon_Saturas_Piraten_14_04	Może ktoś od nich ci pomoże...
+DIA_Addon_Saturas_PoorRanger_14_01	Nazywał się Lance.
+DIA_Addon_Saturas_PoorRanger_14_02	Daleko chyba nie zaszedł.
+DIA_Addon_Saturas_RavenInfos_14_03	Dobrze. Powodzenia. Tylko się spiesz. Tak jak wtedy, kiedy wychodziłeś spod kopca.
+DIA_Addon_Saturas_RavenInfos_14_04	Kruk nie może dostać tego, czego chce.
+DIA_Addon_Saturas_RavenInfos_14_06	To do niego podobne. Ludzie Gomeza zawsze woleli, żeby kopał ktoś inny. Uwolnij więźniów.
+DIA_Addon_Saturas_RavenInfos_14_12	W tym grobie może być klucz do świątyni. Rozejrzyj się tam.
+DIA_Addon_Saturas_RavenInfos_14_14	To niedobrze. Musisz się spieszyć i usunąć Kruka.
+DIA_Addon_Saturas_RavenInfos_14_16	I co z nim?
+DIA_Addon_Saturas_RavenInfos_14_18	Co?! To TRAGEDIA! Czemu za nim nie poszedłeś?! Zwykle wchodzisz wszędzie, gdzie nie wolno!
+DIA_Addon_Saturas_RavenInfos_14_19	Masz jakieś wieści?
+DIA_Addon_Saturas_RavenInfos_14_21	Dam ci radę: nie lekceważ Kruka. Rozumiesz? Ja lekceważyłem ciebie i popatrz.
+DIA_Addon_Saturas_RavensDead_14_00	Ziemia się uspokoiła, a ty żyjesz. Obie rzeczy mnie dziwią.
+DIA_Addon_Saturas_RavensDead_14_01	Udało ci się?
+DIA_Addon_Saturas_RavensDead_14_03	Więc już po wszystkim. Dzięki Adanosowi! I... no dobrze. Tobie też.
+DIA_Addon_Saturas_RavensDead_14_04	Dobrze zrobiłeś, mój synu. Mamy u ciebie dług. Tylko nie wpadnij na pomysł, żeby odebrać go w rudzie.
+DIA_Addon_Saturas_RavensDead_14_05	Odebrałeś sługom zła potężną broń i przywróciłeś równowagę w tej części świata.
+DIA_Addon_Saturas_RavensDead_14_06	Kiedy przestało się trząść, ustaliliśmy, co dalej. Bez kłótni. No, prawie. Nefarius obraził się tylko raz.
+DIA_Addon_Saturas_RavensDead_14_07	Weź Szpon Beliara. Ta broń jest przeznaczona dla ciebie.
+DIA_Addon_Saturas_RavensDead_14_08	W twoich rękach może się stać naszym silnym sojusznikiem.
+DIA_Addon_Saturas_RavensDead_14_09	Używaj jej mądrze, synu. Niech Adanos ci pomoże. Będzie miał co robić.
+DIA_Addon_Saturas_RavensDead_14_11	My zostajemy tutaj i zadbamy, żeby świątynia odzyskała dawny blask.
+DIA_Addon_Saturas_RavensDead_14_12	Tylko Myxir wyruszył do Khorinis, żeby wspomóc Vatrasa.
+DIA_Addon_Saturas_RavensDead_14_13	Vatras za długo był tam sam. Wstyd mi było nawet do niego napisać. Teraz niech Myxir się tłumaczy.
+DIA_Addon_Saturas_RelictsBack_14_03	Wiemy o tym niewiele. Miejmy nadzieję, że zrozumiesz, do czego służą, kiedy już wejdziesz do świątyni.
+DIA_Addon_Saturas_RelictsBack_14_05	Naprawdę mi przykro, że nie umiem pomóc bardziej. Teraz wszystko zależy od ciebie. Sam nie wierzę, że to mówię i jestem spokojny.
+DIA_Addon_Saturas_RelictsBack_14_06	Bierz relikty i natychmiast idź do świątyni.
+DIA_Addon_Saturas_RelictsBack_14_07	Niech Adanos się nad nami zmiłuje.
+DIA_Addon_Saturas_RelictsBack_14_08	Może nie jest jeszcze za późno.
+DIA_Addon_Saturas_SCBroughtAllToken_14_01	Zapiski, które znaleźliśmy w ruinach, mają dziury. Częściowo od myszy.
+DIA_Addon_Saturas_SCBroughtAllToken_14_02	Ale piszą w nich o pięciu władcach miasta.
+DIA_Addon_Saturas_SCBroughtAllToken_14_03	Każdy miał jedną tabliczkę, znak swojej władzy.
+DIA_Addon_Saturas_SCBroughtAllToken_14_04	Te tabliczki powinny mi odpowiedzieć na parę pytań. Kamień przynajmniej nie kłamie. Chyba że to kamień ogniskujący... Nieważne.
+DIA_Addon_Saturas_ScRanger_14_01	Widzę na tobie zbroję naszego bractwa.
+DIA_Addon_Saturas_ScRanger_14_02	Widzę na palcu nasz tajny znak. Pierścień z akwamarynem.
+DIA_Addon_Saturas_ScRanger_14_03	I widzę po oczach, że mówisz prawdę. Aż musiałem sprawdzić, czy to na pewno ty.
+DIA_Addon_Saturas_ScRanger_14_04	Dobrze. Pozwalam ci do nas dołączyć. Cronos, zapisz to, zanim zmienię zdanie.
+DIA_Addon_Saturas_ScRanger_14_05	Pamiętaj, że to wielka odpowiedzialność.
+DIA_Addon_Saturas_ScRanger_14_06	I mam nadzieję, że będziesz jej godny. Nadziei miałem kiedyś cały kopiec.
+DIA_Addon_Saturas_ScRanger_14_07	A skąd ja mam wiedzieć, że jesteś jednym z nas?
+DIA_Addon_Saturas_ScRanger_14_08	Ten pierścień z akwamarynem należy do Laresa. Poznaję go, ma ślady od otwierania piwa.
+DIA_Addon_Saturas_ScRanger_14_09	Chcesz mnie oszukać? Niczego innego się po tobie nie spodziewałem. Co za ulga.
+DIA_Addon_Saturas_StonePlateHint_14_00	Dobrze, że jesteś. Mamy coś nowego. Cronos też już wie, więc wiedzą wszyscy.
+DIA_Addon_Saturas_StonePlateHint_14_02	Zaginione miasto nazywało się Jarkendar. Rządziło nim razem 5 władców. Pięciu. My mieliśmy jedną Barierę we dwunastu i zobacz, jak wyszło.
+DIA_Addon_Saturas_StonePlateHint_14_03	Każdy władca miał własny dom i tam trzymał swoje skarby.
+DIA_Addon_Saturas_StonePlateHint_14_04	Kiedy będziesz szukał reliktów tej cywilizacji, szukaj też tych domów.
+DIA_Addon_Saturas_StonePlateHint_unter_14_01	Jeśli ich nie znajdziesz, to pewnie zniszczyła je zagłada miasta. Pamiętaj: zagłada, nie ty. Będę liczył kamienie.
+DIA_Addon_Saturas_StonePlateHint_unter_14_02	Ale jeśli stoją, są dla naszych badań bezcenne.
+DIA_Addon_Saturas_StonePlateHint_wo_14_01	Riordian badał, jak stały budynki w Jarkendarze.
+DIA_Addon_Saturas_StonePlateHint_wo_14_02	On ci powie, gdzie są te domy.
+DIA_Addon_Saturas_TalkedToGhost_14_01	Duch przemówił?
+DIA_Addon_Saturas_TalkedToGhost_14_03	Wiesz, jak wejść do świątyni?
+DIA_Addon_Saturas_TalkedToGhost_14_06	Na Adanosa! Jak mogliśmy być tacy ślepi?
+DIA_Addon_Saturas_TalkedToGhost_14_07	Przecież to było w dokumentach... Trzymałem na nich kubek.
+DIA_Addon_Saturas_TalkedToGhost_14_08	Tym mieczem może być tylko Szpon Beliara.
+DIA_Addon_Saturas_TalkedToGhost_14_09	Musimy jak najszybciej przejść komnaty i zdobyć tę broń.
+DIA_Addon_Saturas_TalkedToGhost_kammern_14_01	Wiem, że brama ma tylko utrudnić wejście. Taka krata przy kopcu, tylko z lepszą obsługą.
+DIA_Addon_Saturas_TalkedToGhost_kammern_14_02	W środku są trzy komnaty, które mają zatrzymać każdego intruza.
+DIA_Addon_Saturas_TalkedToGhost_kammern_14_03	Kluczem do nich są kolorowe relikty budowniczych.
+DIA_Addon_Saturas_TalkedToGhost_kammern_14_04	Jeśli zdobędziemy wszystkie i rozwiążemy zagadki, wejdziemy do sanktuarium.
+DIA_Addon_Saturas_TalkedToGhost_kammern_14_05	Nie wiem, czy Kruk rozgryzł tajemnice świątyni. Jeśli tak, mamy duży kłopot. My. Znowu.
+DIA_Addon_Saturas_TalkedToGhost_wasistdas_14_01	To samo zło. Beliar zrobił ten miecz własnymi rękami.
+DIA_Addon_Saturas_TalkedToGhost_wasistdas_14_02	Kto nim włada, ma w ręku zniszczenie.
+DIA_Addon_Saturas_TalkedToGhost_wasistdas_14_03	Im silniejszy właściciel, tym silniejszy Szpon.
+DIA_Addon_Saturas_TalkedToGhost_wasistdas_14_04	Oprze mu się tylko ktoś wielkiego ducha i mocnej wiary. Szukałem w pamięci kogoś takiego. Wyszło mi, że zostajesz ty. Biada nam.
+DIA_Addon_Saturas_TalkedToGhost_wasistdas_14_05	Teraz jasne, czemu budowniczowie odcięli tę dolinę od świata.
+DIA_Addon_Saturas_TalkedToGhost_wasistdas_14_06	Przynieśli to do swojego miasta i dali się mu uwieść.
+DIA_Addon_Saturas_TalkedToGhost_wasistdas_14_07	A potem ci pyszni głupcy pozabijali się nawzajem z chciwości. Dziesięć lat Kolonii, tylko szybciej.
+DIA_Addon_Saturas_TalkedToGhost_wasistdas_14_08	Na tym się nie skończyło. Gniew Adanosa przetoczył się po kraju i wszystko zabrało morze.
+DIA_Addon_Saturas_TalkedToGhost_wasistdas_14_09	Twórcy portalu dobrze zrobili, chowając to przed resztą świata. My zrobiliśmy odwrotnie: schowaliśmy się razem z tym.
+DIA_Addon_Saturas_TalkedToGhost_wasistdas_14_10	Tragiczny koniec takiej wspaniałej kultury.
+DIA_Addon_Saturas_TalkedToGhost_wasistdas_14_11	Rozumiesz teraz, jakie to ważne?
+DIA_Addon_Saturas_TalkedToGhost_wasistdas_14_12	Kruk to silny wojownik i oślepiła go żądza władzy.
+DIA_Addon_Saturas_TalkedToGhost_wasistdas_14_13	W jego ręku Szpon przyniesie tylko zniszczenie.
+DIA_Addon_Saturas_TalkedToGhost_wasistdas_14_14	Nie wolno mu go dostać. Inaczej będzie po nas.
+DIA_Addon_Saturas_Tokens_14_02	Takie tabliczki już mamy. Te na nic nam się nie przydadzą. Cronos, nie waż się podstawiać na nich garnków.
+DIA_Addon_Saturas_Tokens_14_03	Musi tam być coś więcej.
+DIA_Addon_Saturas_Tokens_14_05	Wygląda dobrze. Skąd to masz?
+DIA_Addon_Saturas_Tokens_14_07	To znak Quarhodrona, wielkiego wojownika i dowódcy.
+DIA_Addon_Saturas_Tokens_14_08	Jego syn, Rademes, doprowadził do zagłady całego miasta. Dzieci. Dlatego wybrałem magię.
+DIA_Addon_Saturas_Tokens_14_09	Phi! Założę się, że bandyci nie mają pojęcia, co mają w rękach. Tak jak pewien człowiek z moim kopcem.
+DIA_Addon_Saturas_Tokens_14_11	Ach! Tablica strażników umarłych. Tą przywołuje się duchy zmarłych. Nie czytaj na głos! Ani po cichu!
+DIA_Addon_Saturas_Tokens_14_12	Budowniczowie byli bardzo związani ze swoimi przodkami. My też, ale nasi przynajmniej leżą.
+DIA_Addon_Saturas_Tokens_14_14	Tu jest napisane, że w tym domu mieszkali kapłani miasta.
+DIA_Addon_Saturas_Tokens_14_15	Najwyższy kapłan nazywał się KHARDIMON. Tyle o nim wiemy. O mnie za tysiąc lat napiszą, że miał kopiec.
+DIA_Addon_Saturas_Tokens_14_16	To na pewno był dom uzdrowicieli.
+DIA_Addon_Saturas_Tokens_14_17	Mało o nich wiemy. Chyba zniknęli pierwsi. Mądrzy ludzie.
+DIA_Addon_Saturas_Tokens_14_19	To była biblioteka tego starego ludu.
+DIA_Addon_Saturas_Tokens_14_20	To pewnie tablica uczonych. Widzę ślad po kubku. Zawsze miałem o nich dobre zdanie.
+DIA_Addon_Saturas_Tokens_14_21	Bardzo dobrze. Coraz lepiej widzimy to miasto, ale jeszcze nie wszystko.
+DIA_Addon_Saturas_Tokens_14_22	W tej okolicy musi być ukrytych pięć takich kamiennych tablic.
+DIA_Addon_Saturas_Tokens_14_23	Znajdź je i przynieś do mnie.
+DIA_Addon_Saturas_Tokens_14_24	Weź to złoto, zasłużyłeś. Złoto. Rudy przy tobie nie wyjmuję.
+DIA_Addon_Saturas_Tokens_14_25	Mamy już wszystkie potrzebne relikty.
+DIA_Addon_Saturas_Tokens_14_26	Oddałeś nam wielką przysługę. Dziękujemy. Widzisz, jak ładnie wychodzi ci przynoszenie? Zostań przy tym.
+DIA_Addon_Saturas_Tokens_14_27	Teraz nasze badania mogą zrobić decydujący krok.
+DIA_Addon_Saturas_Tokens_14_29	Dobrze. Tylko się spiesz. Czas ucieka.
+DIA_Addon_Saturas_Tokens_14_80	Większość pism, które znaleźliśmy, napisał przywódca Kasty Uczonych.
+DIA_Addon_Saturas_Tokens_14_81	Dziwne tylko, że żadnego nie podpisał. Też bym nie podpisał, gdybym wiedział, jak to się skończy.
+DIA_Addon_Saturas_TuerZu_14_02	Muszę pomyśleć... Nikt nie oddycha.
+DIA_Addon_Saturas_TuerZu_14_03	Ciekawe, jak Kruk wszedł do świątyni...
+DIA_Addon_Saturas_TuerZu_14_04	Co robił, zanim przeszedł przez portal?
+DIA_Addon_Saturas_TuerZu_14_06	A jeszcze wcześniej?
+DIA_Addon_Saturas_TuerZu_14_10	Właśnie!
+DIA_Addon_Saturas_TuerZu_14_11	Rytuał...
+DIA_Addon_Saturas_TuerZu_14_12	Tak! O to chodzi!
+DIA_Addon_Saturas_TuerZu_14_13	Obawiam się, że Kruk zdobył moc strażników umarłych.
+DIA_Addon_Saturas_TuerZu_14_14	O świątyni opowiedział mu duch!
+DIA_Addon_Saturas_TuerZu_14_15	Idź do Myxira i powiedz mu o tym. Biegiem. To umiesz.
+DIA_Addon_Saturas_Video_14_00	Wyssałeś całą magię z NASZEJ RUDY i zniknąłeś! Bez słowa! Nawet Milten powiedział „przepraszam”! Zza drzwi!
+DIA_Addon_Saturas_Video_14_01	Dlaczego? No? Dlaczego?!
+DIA_Addon_Saturas_WhatsOrnament_14_01	To klucz do portalu.
+DIA_Addon_Saturas_WhatsOrnament_14_02	I nic więcej ci nie powiem. Ostatnio jak ci coś pokazałem, przestało świecić.
+DIA_Addon_Saturas_auftrag_14_01	Nie wierzę, żebyś oderwał od pracy kogokolwiek z magów, więc możesz przekazać jednemu z nich wiadomość ode mnie.
+DIA_Addon_Saturas_auftrag_14_02	Powiedz Riordianowi, że chcę z nim mówić.
+DIA_Addon_Saturas_auftrag_14_03	Jest w głębi krypty. Po drodze niczego nie dotykaj. NICZEGO.
+DIA_Addon_Saturas_geheimbund_14_01	CO? Skąd o tym wiesz?! Kto...? LARES! Zabiję go! Spokojnie i w zgodzie z równowagą.
+DIA_Addon_Saturas_geheimbund_14_02	Złamał nasze zasady. O Wodnym Kręgu się nie mówi. To jest JEDYNA zasada!
+DIA_Addon_Saturas_geheimbund_14_03	Brak mi słów. Mogę ci ufać tylko wtedy, kiedy na ciebie patrzę. I kiedy masz puste ręce.
+DIA_Addon_Saturas_geheimbund_14_05	Vatras? Świetnie! Ze wszystkich Magów Wody trafiłeś na jedynego, który cię NIE znał!
+DIA_Addon_Saturas_geheimbund_14_06	Słuchaj uważnie, bo mówię cicho: żadnych głupot.
+DIA_Addon_Saturas_keineAhnung_14_01	Marnujesz mój czas. Idź sobie.
+DIA_Addon_Saturas_keineAhnung_14_02	Tobą zajmę się później. Mam to zapisane od dawna.
+DIA_Addon_Saturas_raus_14_00	Wyjdź stąd szybko, zanim coś ci się stanie. Coś zaczyna mi drgać w powiece.
+DIA_Addon_Saturas_wasmachstdu_14_01	W tych salach są stare tajemnice. Niesamowite. I jeszcze NIEROZŁADOWANE.
+DIA_Addon_Saturas_wasmachstdu_14_02	Te napisy i freski zostawiła bardzo stara cywilizacja.
+DIA_Addon_Saturas_wasmachstdu_14_03	Wszystko w języku, którego nikt nie zna. Cronos mówi, że to przepis na zupę. Nie słuchamy Cronosa.
+DIA_Addon_Saturas_wasmachstdu_14_04	Próbujemy ten język zrozumieć.

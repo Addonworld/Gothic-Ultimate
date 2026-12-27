@@ -1,0 +1,49 @@
+# Wrzód (VLK_574_MUD)
+DIA_Mud_GetLost_07_00	Hej! Czemu mnie bijesz? Co ja ci zrobiłem? Mówiłem coś? Mówiłem, ale miło!
+DIA_Mud_GetLost_07_02	Dziwny jesteś, wiesz? Nie chcę się z tobą kolegować! Do jutra!
+DIA_Mud_FirstEXIT_07_00	Hej, kolego! Nowy? Nie widziałem cię! A ty mnie widziałeś? A gdzie patrzyłeś?
+DIA_Mud_FirstEXIT_07_01	Pójdę kawałek z tobą, dobrze? Przyda ci się przyjaciel... Szkodniki przy mnie nikogo nie ruszą! Najpierw ruszają mnie!
+DIA_Mud_FirstEXIT_Verpiss_07_01	Oho, nie w humorze? Powiedziałeś "spadaj", ale nie uderzyłeś! To prawie przyjaźń! Idę z tobą!
+DIA_Mud_FirstEXIT_Komm_07_01	Świetnie! Po drodze pogadamy! Ja zacznę! I ja skończę!
+DIA_Mud_GetLost_07_01	Chcesz być sam? Rozumiem... Będę sam razem z tobą. Kawałeczek z tyłu.
+DIA_Mud_Nerve_0_07_00	Dokąd idziemy? A to niespodzianka?! Uwielbiam niespodzianki! Ostatnia miała topór!
+DIA_Mud_Nerve_1_07_00	Nie zwracaj na mnie uwagi, idę za tobą! A ty zwracasz? A teraz?
+DIA_Mud_Nerve_10_07_00	Wiesz co? Wstawię się za tobą u Gomeza! Może cię przyjmą! Będziemy się widywać codziennie! Gomez jeszcze nie wie, kim jestem, ale to się powie!
+DIA_Mud_Nerve_11_07_00	Niektórzy mówią, że jestem wariat. Ale czy ty byś chodził z wariatem? No właśnie! To znaczy, że albo ja nie jestem, albo ty też!
+DIA_Mud_Nerve_12_07_00	Jesteś moim najlepszym kumplem, wiesz? Inni mnie zaraz przeganiają, a ty dopiero się zastanawiasz! Dziękuję, naprawdę!
+DIA_Mud_Nerve_13_07_00	Zmęczyło mnie to bieganie. Siądziemy gdzieś? Tylko nie na wozie. Na wozie już siedziałem i już nie ma wozu.
+DIA_Mud_Nerve_14_07_00	Jesteś dla mnie jak starszy brat. Nie miałem brata. Mama mówiła, że jeden taki wystarczy, i długo potem patrzyła w okno.
+DIA_Mud_Nerve_15_07_00	Skąd jesteś? Ja z Khorinis! Płynąłem statkiem z piwem! Albo stałem na murze. Raz tak pamiętam, raz tak. Byłeś kiedyś w Khorinis? Nieważne, ono też nas nie szuka.
+DIA_Mud_Nerve_16_07_00	Masz coś do jedzenia? Bo jestem tak jakby twoim gościem, a gościa się częstuje! Tak mnie uczyli w Khorinis! Raz zjadłem u Snafa i do dziś ze mną rozmawia!
+DIA_Mud_Nerve_17_07_00	Myślisz, że ktoś nas tu kiedyś odwiedzi? Pewnie nie, bo by nie mógł wyjść. Tylko my umiemy wchodzić bez zastanowienia.
+DIA_Mud_Nerve_18_07_00	Teraz jest nas dwóch! Możemy im wszystkim pokazać! Latami za mną chodzą! Jak któregoś zobaczę, to mu powiem! Z daleka, ale powiem!
+DIA_Mud_Nerve_19_07_00	Dobrana z nas para! Moglibyśmy przejąć cały Stary Obóz! Ty bijesz Magnatów, a ja trzymam ci rzeczy! Obmyślę plan! Masz ołówek?
+DIA_Mud_Nerve_2_07_00	Zdecydowałeś już, dokąd idziemy? Bo buty masz ładne, szkoda, żeby stały!
+DIA_Mud_Nerve_3_07_00	Może szukasz spokojnego miejsca, żeby pogadać? Znam takie! Było spokojne, dopóki nie przyszedłem!
+DIA_Mud_Nerve_4_07_00	Czy my chodzimy w kółko? Bo tego chrząszcza już witałem...
+DIA_Mud_Nerve_5_07_00	Ale fajnie! Dzięki, że mnie zabrałeś! Możemy tak częściej! Przez większość dnia nic nie robię, a przez resztę uciekam!
+DIA_Mud_Nerve_6_07_00	Lubię cię, wiesz? Przeżyjemy mnóstwo przygód! Gdzie śpisz? Możesz spać u mnie! Miejsca nie ma, ale jest dach! Był dach!
+DIA_Mud_Nerve_7_07_00	A za co cię tu wrzucili? Bo mnie przez złodzieja owiec! Zapytałem go, czy to jego owce, i tak pytałem, aż przyszła straż, i wzięli nas obu. Owce mnie lubiły.
+DIA_Mud_Nerve_8_07_00	Ciągle mnie ktoś bije! Ci z Nowego Obozu, bandziory! Następnym razem powiem im, że kto mnie rusza, ten rusza ciebie! Jak się nazywasz? Pytałem już?
+DIA_Mud_Nerve_9_07_00	Ale się zdziwią, jak im powiem, jakiego mam obrońcę! Oni zabijają bez mrugnięcia okiem, a teraz mrugną! Mój poprzedni przyjaciel też tak mówił. Też biegł.
+DIA_Mud_ShutUp_07_01	Jasne. Wiesz, że jak jest cicho, to słychać, ilu nas tu nie ma? No. Już jestem cicho.
+DIA_Mud_GetLost_07_01#2	Chcesz pobyć sam? Super! To będziemy sami we dwóch!
+DIA_Mud_Nerve_0_07_00#2	A gdzie idziemy? Daleko? Ja mogę daleko! Blisko też mogę! Ja wszystko mogę, tylko nie bij!
+DIA_Mud_Nerve_1_07_00#2	Idę za tobą cichutko! Słyszałeś, jak cicho? A teraz? A teraz głośniej, żebyś wiedział, że jestem!
+DIA_Mud_Nerve_10_07_00#2	Załatwię ci u Gomeza robotę! Raz mu pomachałem i strażnik odmachał halabardą! Prawie jak znajomi!
+DIA_Mud_Nerve_11_07_00#2	Mówią na mnie dziwak! Na ciebie też już mówią, bo chodzisz ze mną! Mamy wspólną ksywę!
+DIA_Mud_Nerve_12_07_00#2	Nikt ze mną tak długo nie wytrzymał! Poprzedni skoczył z mostu, ale mówił, że mu gorąco!
+DIA_Mud_Nerve_13_07_00#2	Nogi mnie bolą. Ciebie nie bolą? Mogą nas boleć razem! Usiądźmy!
+DIA_Mud_Nerve_14_07_00#2	Zawsze chciałem mieć brata! Teraz mam! Jak będziesz miał urodziny? Ja wczoraj, ale nie szkodzi!
+DIA_Mud_Nerve_16_07_00#2	Jest coś do jedzenia? Cokolwiek? Zjadłem dziś ziele, ale chyba nie tym końcem, co trzeba!
+DIA_Mud_Nerve_17_07_00#2	A gdyby nas ktoś odwiedził, to co byśmy mu dali? Ja mam kamyk! Ładny! Chcesz zobaczyć?
+DIA_Mud_Nerve_18_07_00#2	We dwóch jesteśmy niepokonani! Ciebie biją, a ja krzyczę, że boli! Sprawiedliwie!
+DIA_Mud_Nerve_19_07_00#2	Zdobędziemy razem ten obóz! Mam plan! Punkt pierwszy: ty! Punktu drugiego nie ma!
+DIA_Mud_Nerve_2_07_00#2	To gdzie teraz? Może tam? Albo tam? Tam mnie jeszcze nie bili!
+DIA_Mud_Nerve_3_07_00#2	Znam jedno ciche miejsce! Nikt tam nie chodzi, bo tam są wilki! Ale one ładnie słuchają!
+DIA_Mud_Nerve_4_07_00#2	Hej, ten kamień już był! Cześć, kamień! On cię pamięta!
+DIA_Mud_Nerve_5_07_00#2	Najlepszy dzień w życiu! W zeszłym tygodniu też był najlepszy, bo zgubili mój trop!
+DIA_Mud_Nerve_6_07_00#2	Fajnie nam razem! Możemy mieszkać razem, jeść razem i razem uciekać! Bierzesz stronę od ściany?
+DIA_Mud_Nerve_8_07_00#2	Znowu mnie ktoś kopnął! Powiedziałem mu, że mam kolegę! Zapytał, jak wyglądasz, więc uważaj!
+DIA_Mud_Nerve_9_07_00#2	Już im o tobie opowiedziałem! Że masz dwa metry i zioniesz ogniem! Umiesz zionąć ogniem? Naucz się do wtorku!
+DIA_Mud_ShutUp_07_01#2	Dobrze, milczę. Patrz, jak milczę! Długo już milczę, nie? Najdłużej w życiu!

@@ -1,0 +1,88 @@
+INFO_MINE_VLK_1_MINE_01_01	Rosną tu grzyby i zioła. Jeden grzyb jest smaczny, po drugim widzisz mamę. Mięsa i tak nie zastąpią.
+INFO_MINE_VLK_1_MINE_01_01#2	Je się grzyby ze ściany. Kawałek mięsa widziałem ostatnio na Strażniku, od środka też był twardy.
+INFO_MINE_VLK_1_MINE_01_02	Pełzacza też się da zjeść, ale on ma na ciebie ten sam pomysł. Cholerna nora!
+INFO_MINE_VLK_1_MINE_01_02#2	Próbowałem pełzacza. Smakuje jak but, tylko but nie patrzy. Przeklęta dziura!
+INFO_MINE_VLK_1_WICHTIGEPERSONEN_01_01	Ian. On rozdziela ludzi i towary. Jak ci czegoś brakuje, to on wie, komu zabrakło przez ciebie.
+INFO_MINE_VLK_1_WICHTIGEPERSONEN_01_01#2	Pogadaj z Ianem. Ma to wszystko w głowie, bo papier zjadły pełzacze.
+INFO_MINE_VLK_1_MINECRAWLER_01_01	Straż z Sekty tłucze pełzacze i zabiera sobie flaki. Gomez się zgodził, bo flaków i tak nie chciał.
+INFO_MINE_VLK_1_MINECRAWLER_01_01#2	Świątynni zabijają robale i biorą, co w środku. Nie pytałem po co. Raz zapytałem i już nie jem zupy.
+INFO_MINE_VLK_1_DIELAGE_01_01	Roboty dużo, spania mało. Mów szybko, bo kilof stygnie.
+INFO_MINE_VLK_1_DIELAGE_01_01#2	Haruję. Masz sprawę, to zmieść ją między dwoma uderzeniami.
+INFO_MINE_VLK_2_MINE_01_01	Rudy jest jeszcze pełno, tylko siedzą na niej pełzacze. My mamy kilofy, a one mają zdanie odmienne.
+INFO_MINE_VLK_2_MINE_01_01#2	W bocznych jaskiniach aż błyszczy. Tylko że to raz ruda, a raz oczy.
+INFO_MINE_VLK_2_MINE_01_02	Za dużo ataków, za duże straty. Połowa mojej zmiany to teraz same czapki.
+INFO_MINE_VLK_2_MINE_01_02#2	Za często ktoś nie wraca. Potem trzeba kopać za niego, i to jest najgorsze.
+INFO_MINE_VLK_2_WICHTIGEPERSONEN_01_01	Ważny jest Wąż, nasz hutnik. Stoi przy piecu cały dzień i się nie poci. Podejrzewam, że sam jest odlany.
+INFO_MINE_VLK_2_WICHTIGEPERSONEN_01_01#2	Wąż od pieca. O żelazie wie wszystko, a o cieniu nic, bo nigdy w nim nie był.
+INFO_MINE_VLK_2_MINECRAWLER_01_01	Wielki szyb na dole zamknięty. Był nasz, teraz jest pełzaczy, i to one mają więcej miejsca.
+INFO_MINE_VLK_2_MINECRAWLER_01_01#2	Zabiliśmy deskami największy szyb. Od środka ktoś puka. Nie otwieramy.
+INFO_MINE_VLK_2_MINECRAWLER_01_02	Są wszędzie. O, słyszysz? Drapie. Nie słyszysz? To gorzej, bo to znaczy, że stanął.
+INFO_MINE_VLK_2_MINECRAWLER_01_02#2	Pełzacze są w ścianach. Ja je słyszę, kolega słyszy, tylko Strażnik mówi, że to brzuch.
+INFO_MINE_VLK_2_DIELAGE_01_01	Nie mogę gadać. Strażnik patrzy, a jak zobaczy, to utnie mi racje. Kiedyś uciął mi pół bułki, a to była cała kolacja.
+INFO_MINE_VLK_2_DIELAGE_01_01#2	Cicho, kopię! Za rozmowę jest pół zupy mniej, a pół zupy to u nas cała zupa.
+INFO_MINE_VLK_3_MINE_01_01	Kopiemy i kopiemy, a słońca ani widu. Wyjście stąd jest jedno i jest poziome.
+INFO_MINE_VLK_3_MINE_01_01#2	Dnia nie widziałem od tak dawna, że jak ktoś mówi rano, to wierzę mu na słowo.
+INFO_MINE_VLK_3_WICHTIGEPERSONEN_01_01	Ian pilnuje kopalni, Asghan Strażników, a my swoich kilofów, bo giną.
+INFO_MINE_VLK_3_WICHTIGEPERSONEN_01_01#2	Ian i Asghan. Pierwszy krzyczy o rudę, drugi krzyczy w ogóle.
+INFO_MINE_VLK_3_MINECRAWLER_01_01	Spotkasz pełzacza, to uciekaj. Nie oglądaj się, on się obejrzy za ciebie.
+INFO_MINE_VLK_3_MINECRAWLER_01_01#2	Rada na pełzacza jest jedna: bądź szybszy ode mnie.
+INFO_MINE_VLK_3_MINECRAWLER_01_02	Zginiesz tutaj, to nikt nie zapłacze. Najwyżej ktoś zapyta, w jakim rozmiarze masz buty.
+INFO_MINE_VLK_3_MINECRAWLER_01_02#2	Zgubisz się, to po tobie. My pomilczymy chwilę, bo dłuższej przerwy nie dają.
+INFO_MINE_VLK_3_DIELAGE_01_01	Zobaczmy: plecy bolą, ręce odpadają, w gardle piach. Czyli wtorek.
+INFO_MINE_VLK_3_DIELAGE_01_01#2	Bolą mnie rzeczy, o których nie wiedziałem, że je mam. Poza tym zdrów.
+INFO_MINE_VLK_3_DIELAGE_01_02	Do tego ten ciągły łoskot. Wczoraj złapałem się na tym, że kiwam głową do rytmu.
+INFO_MINE_VLK_3_DIELAGE_01_02#2	Od tego walenia mam już świra. Mówi, że ma na imię Zbychu.
+INFO_MINE_VLK_4_MINE_01_01	Kilof i pot, tyle zapamiętasz. Jak masz pecha, to jeszcze zapach.
+INFO_MINE_VLK_4_MINE_01_01#2	Co tu jest? Kamień, kilof i ja. W tej kolejności ważności.
+INFO_MINE_VLK_4_MINE_01_02	Ty wyjdziesz, a ja zostanę i dalej będę drapał ścianę. Znamy się już, ja i ściana. Mamy ciche dni.
+INFO_MINE_VLK_4_MINE_01_02#2	Pójdziesz sobie na słońce, a ja będę tu dłubał rudę. Ktoś musi, żeby ktoś inny nie musiał.
+INFO_MINE_VLK_4_WICHTIGEPERSONEN_01_01	Santino i Alberto. Ty im rudę, oni tobie rzeczy. Zawsze wychodzi, że to ty jesteś im winien.
+INFO_MINE_VLK_4_WICHTIGEPERSONEN_01_01#2	Santino i Alberto wymieniają rudę na jedzenie. Jedzenie waży mniej niż ruda, sprawdzałem ręką.
+INFO_MINE_VLK_4_MINECRAWLER_01_01	Pełzacza wal kilofem między oczy. Celuj dobrze, bo ma ich sporo, a ty jedną próbę.
+INFO_MINE_VLK_4_MINECRAWLER_01_01#2	Zobaczysz robala, to raz a dobrze, między ślepia. Drugiego razu nie ma, zapytaj Zenka. A, nie zapytasz.
+INFO_MINE_VLK_4_DIELAGE_01_01	Bywało lepiej. Kiedy, nie pamiętam, ale musiało.
+INFO_MINE_VLK_4_DIELAGE_01_01#2	Leci. Głównie na głowę.
+INFO_SFB_1_EINERVONEUCHWERDEN_01_01	Do nas? Nikt tu nie stoi z batem, to fakt, ale kilof sam cię pogoni.
+INFO_SFB_1_EINERVONEUCHWERDEN_01_01#2	Chcesz do Kotła? Bata nie ma, ale skała jest ta sama i tak samo nie chce pęknąć.
+INFO_SFB_1_EINERVONEUCHWERDEN_01_02	Myślisz, że się tu wylegujemy, przyjacielu? Ja raz usiadłem, w zeszłym roku, i jeszcze mi to wypominają.
+INFO_SFB_1_EINERVONEUCHWERDEN_01_02#2	Jak liczysz na leżenie, to źle trafiłeś. Leżące miejsca zajęła ruda.
+INFO_SFB_1_EINERVONEUCHWERDEN_01_03	Dalej chcesz? To pogadaj ze Swineyem. Poznasz go, bo wygląda, jakby się palił.
+INFO_SFB_1_EINERVONEUCHWERDEN_01_03#2	Skoro musisz, to idź do Swineya. Kłąb dymu z nogami, trudno przegapić.
+INFO_SFB_1_WICHTIGEPERSONEN_01_01	Kto dowodzi? Na pewno nie ten z kilofem! Ha! Kilof mają ci, co słuchają!
+INFO_SFB_1_WICHTIGEPERSONEN_01_01#2	Szukasz szefa? Znajdź kogoś z czystymi rękami! Ha!
+INFO_SFB_1_DASLAGER_01_01	A co to jest? Pałac? Fontanny dziś nieczynne, waszmość!
+INFO_SFB_1_DASLAGER_01_01#2	Dziura w ziemi, a w niej my. Królewskie apartamenty są po lewej, też dziura.
+INFO_SFB_1_DASLAGER_01_02	Do Wolnej Kopalni trafia ten, kogo znają w Kotle. Pokaż ludziom, że umiesz coś więcej niż pytać.
+INFO_SFB_1_DASLAGER_01_02#2	Chcesz tu kopać, to najpierw niech cię w Kotle zapamiętają. Byle nie z upadku.
+INFO_SFB_1_DIELAGE_01_01	Fatalnie, jak co dzień! Żarcia nic, roboty góra! Dosłownie góra! Psia mać!
+INFO_SFB_1_DIELAGE_01_01#2	Podle! Brzuch pusty, ręce pełne! Ktoś to odwrotnie poukładał!
+INFO_SFB_1_DIELAGE_01_02	Jeden Swiney się nie spoci. Zrobili go przedstawicielem Kretów i teraz reprezentuje nas przy siedzeniu.
+INFO_SFB_1_DIELAGE_01_02#2	Swiney dostał awans i odtąd dba o rączki. Mówi, że chodzi za nas. Rzeczywiście, chodzi.
+INFO_VLK_1_EINERVONEUCHWERDEN_01_01	Bierzesz kilof i schodzisz do kopalni. Połowa rudy idzie na ochronę, druga połowa na życie, a trzeciej szukam do dziś.
+INFO_VLK_1_EINERVONEUCHWERDEN_01_01#2	Bardzo proste: kilof w łapę i na dół. Pół urobku zabiorą Strażnicy, żeby nikt ci go nie zabrał.
+INFO_VLK_1_EINERVONEUCHWERDEN_01_02	Gomez zdziera za towary, ile wlezie, ale to i tak lepsze niż ryż w Nowym Obozie. Ryż na ryżu z sosem ryżowym.
+INFO_VLK_1_EINERVONEUCHWERDEN_01_02#2	Ceny Gomeza to rozbój, tylko że z kiełbasą. W Nowym Obozie rozbój jest z ryżem.
+INFO_VLK_1_WICHTIGEPERSONEN_01_01	Magnaci. Oni handlują z królem. Im ważniejszy jesteś, tym więcej dostajesz. Ja dostałem łyżkę.
+INFO_VLK_1_WICHTIGEPERSONEN_01_01#2	Rządzą Magnaci. Ruda idzie do króla, towar do nich, a do nas echo.
+INFO_VLK_1_DASLAGER_01_01	Wieczorem jest arena. Strażnicy łamią sobie kości, a człowiek siedzi i cieszy się, że to nie jego.
+INFO_VLK_1_DASLAGER_01_01#2	Zajrzyj wieczorem na arenę. Biją się tak, że aż się chce wrócić do kopalni.
+INFO_VLK_1_DASLAGER_01_02	Coś pięknego. Raz ząb wpadł mi do zupy i oddałem, bo uczciwy jestem.
+INFO_VLK_1_DASLAGER_01_02#2	Cudny widok. Wart każdej bryłki, zwłaszcza cudzej.
+INFO_VLK_1_DIELAGE_01_01	Dwa tygodnie w kopalni, a teraz mam wolne. Moje wolne polega na tym, że nikogo nie ma. Zejdź mi z oczu.
+INFO_VLK_1_DIELAGE_01_01#2	Wyszedłem spod ziemi i chcę tylko posiedzieć i popatrzeć na nic. Zasłaniasz mi nic.
+SVM_1_SMALLTALK01	Zapytałem, po co mu tyle serów. Powiedział, że na później. Później trwa od wiosny.
+SVM_1_SMALLTALK02	Ponoć pobił trzech Szkodników. Potem spali, a on im zabierał buty.
+SVM_1_SMALLTALK03	Bił się z cieniem. Nie z Cieniem, z cieniem. Swoim.
+SVM_1_SMALLTALK04	Bezi mówi, że każdy ma jakieś zadanie. Na Innosa, ja mam tylko plecy.
+SVM_1_SMALLTALK05	Mówię ci, on już tu był. Wczoraj też był wczoraj.
+SVM_1_SMALLTALK06	Zostawił w lesie górę mieczy, bo mu było ciężko. Wrócił po nie sześć razy.
+SVM_1_SMALLTALK07	Wrzucili go do wody za Barierą, a on wstał i zaczął pytać o drogę.
+SVM_1_SMALLTALK08	Miał mi przynieść piwo. To było w zeszłym rozdziale. Co ja mówię, w zeszłym miesiącu.
+SVM_1_SMALLTALK09	Uderzył mnie, a potem przeprosił i zniknął. A potem stał tam, gdzie wcześniej, i mówił, że nic nie było.
+SVM_1_SMALLTALK10	Bezi zapytał mnie o drogę, a potem poszedł w drugą stronę.
+SVM_1_SMALLTALK11	Wczoraj Bezi pobił Kirgo i od razu go przeszukał. Potem zapytał, jak leci.
+SVM_1_SMALLTALK12	Ukradł Guru miskę. Guru nic nie powiedział. Guru nigdy nic nie mówi.
+SVM_1_SMALLTALK13	Zapytał Baala, jak się czuje. Baal nie odpowiedział, więc zapytał jeszcze pięć razy.
+SVM_1_SMALLTALK14	Założył pancerz Strażnika i chodził dumny. Potem spotkał Strażnika.
+SVM_1_SMALLTALK15	Ponoć ma list do magów. Od tygodnia go nosi i czyta wszystkim oprócz magów.
+SVM_1_SMALLTALK16	Grał u nas ktoś na lutni. Bezi wyłączył go jednym ciosem.

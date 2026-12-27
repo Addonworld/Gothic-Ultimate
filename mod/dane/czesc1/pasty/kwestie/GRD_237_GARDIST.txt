@@ -1,0 +1,10 @@
+# Strażnik (GRD_237_GARDIST)
+Info_Grd_237_FirstWarn_07_01	Lepiej stąd zmykaj. Za barykadą zaczynają się ziemie orków!
+Info_Grd_237_FirstWarn_07_03	Powiem tak: możesz mi od razu oddać całą rudę. Za parę minut i tak nie będzie ci potrzebna, bo będziesz gryzł ziemię!
+Info_Grd_237_FirstWarn_07_09	To ani kroku dalej!
+Info_Grd_237_FirstWarn_07_07	Ojej, jakie to szlachetne. Zaraz się rozpłaczę. O, już, przeszło.
+Info_Grd_237_FirstWarn_07_05	Szkoda, chętnie zaopiekowałbym się twoją rudą.
+Info_Grd_237_LastWarn_07_01	Ogłuchłeś? Jeszcze krok i nakarmię tobą robaki!
+Info_Grd_237_FirstWarn_07_01#2	Dalej nie idź. Za barykadą są orkowie, a oni nie pytają o drogę.
+Info_Grd_237_FirstWarn_07_03#2	Chcesz iść, to idź. Ale rudę zostaw u mnie, orkowie i tak nie wydają reszty!
+Info_Grd_237_LastWarn_07_01#2	Głuchy? Jeszcze jeden krok i robaki będą miały niedzielę!

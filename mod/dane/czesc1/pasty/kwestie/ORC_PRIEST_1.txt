@@ -1,0 +1,4 @@
+# Varrag-Hashor (ORC_PRIEST_1)
+Info_HighPriest1_17_01	ŚMIERTELNY!
+Info_HighPriest1_17_02	JAK ŚMIESZ ZAKŁÓCAĆ MÓJ SPOKÓJ?! DOPIERO SIĘ POŁOŻYŁEM!
+Info_HighPriest1_17_03	PRZYGOTUJ SIĘ NA ŚMIERĆ!

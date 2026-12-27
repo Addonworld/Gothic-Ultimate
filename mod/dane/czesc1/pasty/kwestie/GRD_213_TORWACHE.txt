@@ -1,0 +1,11 @@
+# Strażnik bramy (GRD_213_TORWACHE)
+Grd_213_Torwache_WELCOME_Info_07_01	Podobno jesteś teraz jednym z nas? Nieźle jak na kogoś, kto jest tu od niedawna. Ja na tę bramę czekałem trzy lata.
+Info_Grd_213_Abblitzen_07_01	Bardziej emocjonującego? Dobry pomysł, dawno nikomu nie obiłem gęby.
+Info_Grd_213_FirstWarn_Info_07_01	STÓJ!
+Info_Grd_213_FirstWarn_Info_07_03	Nie wejdziesz do zamku. Spadaj!
+Info_Grd_213_LastWarn_07_01	Ogłuchłeś? Jeszcze krok i nakarmię tobą robaki!
+Info_Grd_213_Passgate_07_01	Przestań się tu kręcić. Wchodź, przeciąg robisz.
+Info_Grd_213_Abblitzen_07_01#2	Coś ciekawszego? No pewnie. Stań tu, zamknij oczy i licz do trzech.
+Info_Grd_213_FirstWarn_Info_07_03#2	Zamek zamknięty. Dla ciebie nawet ściana jest zamknięta!
+Info_Grd_213_LastWarn_07_01#2	Głuchy jesteś? Robaki u Snafa czekają na dostawę! Ani kroku!
+Info_Grd_213_Passgate_07_01#2	Wchodzisz czy stoisz? Bo jak stoisz, to musisz mieć halabardę jak ja.

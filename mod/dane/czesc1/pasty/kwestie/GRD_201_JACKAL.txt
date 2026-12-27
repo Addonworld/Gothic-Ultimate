@@ -1,0 +1,29 @@
+# Szakal (GRD_201_JACKAL)
+GRD_201_Jackal_WELCOME_Info_07_01	Widzę, że szybko się pniesz. Dobra robota, stary! Cennik dla ciebie się nie zmienia.
+Info_Jackal_Hello_07_00	Ach! Nowa twarz! Jeszcze cała!
+Info_Jackal_Hello_07_02	Chcę ci pomóc. Jesteś nowy, a nowi ciągle mają kłopoty... Możesz ich sobie oszczędzić, jak dasz mi... drobny datek.
+Info_Jackal_Hello_07_03	Marne dziesięć bryłek. To grosze. Bloodwyn liczy drożej i jeszcze poucza.
+Info_Jackal_Hello_WhatIf_07_01	Człowieku, nie rób sobie nerwów! Jesteś nowy, rozejrzyj się. Pozbieraj trochę rudy, a jak ci się znudzi obrywać, to zapłać.
+Info_Jackal_Hello_WhatIf_07_02	Możesz teraz, możesz później. Tylko bez rudy nie licz na moją pomoc. Rozumiemy się?
+Info_Jackal_Hello_Later_07_01	Miej oczy otwarte.
+Info_Jackal_Hello_WhatDoIGet_07_01	Dopilnuję, żeby na moim terenie nic złego ci się nie stało. To znaczy nic, o czym bym wcześniej nie wiedział.
+Info_Jackal_Hello_WhatDoIGet_07_02	Jak nadepną ci na odcisk goście z Nowego Obozu albo wkurzy cię jakiś świr z Sekty, możesz na mnie liczyć.
+Info_Jackal_Hello_WhatDoIGet_07_03	Jak weźmiesz się za łby z kopaczem, pomożemy temu, który zapłacił. Proste, nie?
+Info_Jackal_Hello_WhatDoIGet_07_05	Wtedy patrzymy, jak się tłuczecie, i też jest miło. Ale to rzadko się zdarza.
+Info_Jackal_Hello_Pay_07_01	Jeśli będę blisko, licz na mnie. Jestem między targiem a południową bramą.
+Info_Jackal_Hello_Pay_07_02	Resztę obozu mają Fletcher i Bloodwyn. Fletcher akurat udaje, że go nie ma.
+Info_Jackal_Schutz_NoOre_07_00	Hej, masz mnie za idiotę?! Wróć, jak będziesz miał dość rudy!
+Info_Jackal_PAYDAY_07_01	Patrzcie państwo! Toż to nasz arcyzdrajca!
+Info_Jackal_PAYDAY_07_02	Gdybyś się nie zadawał z tymi fajtłapami, dalej byłbyś jednym z nas!
+Info_Jackal_PAYDAY_07_03	Hej, patrzcie! To ten z Nowego Obozu, przez którego mamy tyle kłopotów!
+Info_Jackal_PAYDAY_07_04	Gdybyś miał wtedy trochę rozumu, stałbyś teraz po stronie zwycięzców... po NASZEJ stronie!
+Info_Jackal_PAYDAY_07_05	Patrzcie no! To ten z bagna!
+Info_Jackal_PAYDAY_07_06	Za długo siedziałeś z tymi świrami. Zrobili ci z mózgu zupę.
+Info_Jackal_PAYDAY_07_07	Teraz nie uratuje cię nawet ruda, którą zapłaciłeś za ochronę! Umowa obejmowała tylko obóz!
+Info_Jackal_PAYDAY_07_08	Trzeba było płacić, jak była okazja! Teraz to już odsetki!
+Info_Jackal_PAYDAY_07_10	A wygląda na to, że się udało. I tobie już nic do tego!
+Info_Jackal_PAYDAY_07_11	DALEJ, CHŁOPCY! WYKOŃCZMY GO!!!
+Info_Jackal_PermPaid_07_01	Możesz na mnie liczyć, chłopcze! Do końca okresu rozliczeniowego!
+Info_Jackal_Schutz_07_01	Mądra decyzja, kolego. Od teraz możesz na mnie liczyć.
+Info_Jackal_Schutz_07_02	Nie widzę u ciebie żadnych dziesięciu bryłek. Wróć, jak będziesz miał całość. Na raty nie chronię.
+Info_Jackal_PermPaid_07_01#2	Jesteś pod dobrą opieką, kolego! Do piątku! W piątek pogadamy znowu!

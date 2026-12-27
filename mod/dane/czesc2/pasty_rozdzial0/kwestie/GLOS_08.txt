@@ -1,0 +1,14 @@
+# Khorinis w rozdziale 0, glos 08
+DIA_Maleth_Hallo_08_01	Widziałem, jak wyszedłeś spomiędzy gór. Tam nic nie ma. Tam jest tylko Bariera i dużo brzęczenia.
+DIA_Maleth_Hallo_08_03	Wzięlibyśmy cię za zbiega z Kolonii! Śmieszne, co? Stamtąd się nie wychodzi. No, śmiej się, bo się denerwuję.
+DIA_Jora_Sperre_08_00	Ty jesteś z Kolonii! Nic ci nie sprzedam! Tam się podobno płaci kamieniami i nikt nie umie ich policzyć!
+DIA_Andre_Add_08_06	Większość bandytów to zbiry, których nie zdążyliśmy zesłać za Barierę. Kolejka jest na dwa miesiące.
+DIA_VLK_8_LOCATION_08_02	Na pokład cię nie wpuszczą. Pilnują go jak Gomez swoich portek, jeśli wierzyć strażnikom z konwoju.
+DIA_VLK_8_STANDARD_08_03	Mówią, że chcą tylko rudy na wojnę. A ruda siedzi za Barierą i ani myśli wychodzić.
+DIA_Malak_WASMACHSTDU_08_02	Ale przy przełęczy trzeba uważać. Jedna owca podeszła za blisko Bariery. Do dziś ma loki.
+DIA_Malak_PASS_08_01	Prowadzi do Górniczej Doliny, tej pod Barierą. Mieli zamknąć kopalnię, a zamknęli całą dolinę razem z magami. Do dziś się kłócą, kto mierzył.
+DIA_Malak_PASS_08_02	Raz w miesiącu idzie tamtędy karawana dla Kolonii. Wino, ser, czasem skazaniec. W drugą stronę jedzie ruda i skargi na ser.
+DIA_Malak_WARSTDUSCHONDA_08_02	Wygląda to tak, jakby pilnowali, żeby nic nie wyszło. A przecież od tego jest Bariera! Dostała pomocników.
+DIA_Malak_WARSTDUSCHONDA_08_03	Dolina to jedno wielkie więzienie. Kto tam wszedł, ten nie wraca. Za to podobno mieszka na drzewie i jest łysy.
+DIA_Malak_PALADINE_08_02	Poszedł tam niedawno cały oddział paladynów. Doszli do Bariery, zapukali i rozbili obóz. Czekają, aż ktoś otworzy.
+DIA_Malak_FLEEFROMPASS_08_01	Uciekłem od Bengara. Od strony przełęczy lezą takie rzeczy, że owce same stanęły w parach i wyszły.

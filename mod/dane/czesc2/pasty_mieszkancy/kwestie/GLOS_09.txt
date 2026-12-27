@@ -1,0 +1,27 @@
+# Mieszkancy Khorinis, glos 09
+DIA_Canthar_Hallo_09_04	Może nawet z Kolonii. Wy z Kolonii macie to w oczach: patrzycie na człowieka i widzicie pojemnik.
+DIA_Canthar_Again_09_05	Kupcy szepczą, że jesteś skazańcem z Kolonii. Szept kosztował mnie trzy piwa, więc doceń.
+DIA_PAL_298_Pass_09_01	Za bramą jest przełęcz do Górniczej Doliny. Kto idzie w tamtą stronę, temu życzę powodzenia. Kto wraca, temu nie wierzę.
+DIA_PAL_9_STANDARD_09_01	Mamy zmierzyć się ze smokami. Dowódca odpowiednio zareaguje. Najpierw zareagował słowem, którego nie powtórzę.
+DIA_PAL_9_STANDARD_09_02	Żadnych wieści od naszych w Dolinie. Bardzo niepokojące. Kazano nam niepokoić się z podniesioną głową.
+DIA_PAL_9_STANDARD_09_03	Chwała Innosowi, smoki pokonane! Zostali orkowie. Ich jest więcej, za to nie latają. Sprawdzaliśmy.
+DIA_Canthar_Hallo_09_00	No proszę, kogo my tu mamy? Nogi brudne, kucyk równy. Ciekawe połączenie.
+DIA_Canthar_Hallo_09_01	Do miasta idziesz, prawda? Wszyscy tam idą. Rzadko który wie po co.
+DIA_Canthar_Hallo_09_03	Hmmm! Wyglądasz na zbiega. Zbiegowie zawsze patrzą na skrzynie, zanim powiedzą dzień dobry.
+DIA_Canthar_Hallo_09_05	Zresztą nieważne, skąd jesteś. Mam dla ciebie ofertę. Dobrą. Dla któregoś z nas na pewno.
+DIA_Canthar_WhatOffer_09_01	W tym stroju strażnicy cię nie wpuszczą. Oni wpuszczają ubranie, człowiek wchodzi przy okazji.
+DIA_Canthar_WhatOffer_09_04	Mam tu papier. Pieczęć prawdziwa, podpis prawdziwy, tylko gubernator o niczym nie wie.
+DIA_Canthar_WhatOffer_09_05	Z tym glejtem idziesz, gdzie chcesz, a straż udaje, że umie czytać.
+DIA_Canthar_WhatOffer_Strings_09_01	Haczyk? Jaki haczyk? Będziesz mi winien przysługę. Haczyk jest dopiero w przysłudze.
+DIA_PAL_9_PEOPLE_09_01	Lord Hagen. Nad nim jest już tylko Innos i cennik krawca.
+DIA_PAL_9_PEOPLE_09_03	I nikt więcej. On tu jest najwyższy, choć stoi na podwyższeniu.
+DIA_PAL_9_LOCATION_09_01	Nie twoja sprawa, kolego! Służymy Królowi i Innosowi. W tej kolejności, w dni robocze.
+DIA_PAL_9_STANDARD_09_04	Skończyłeś? To spływaj. Tarasujesz mi widok na nic.
+DIA_Matteo_Paladine_09_01	Odkąd te bydlaki siedzą w mieście, mam same kłopoty. Wcześniej też miałem, ale to były moje kłopoty, kupieckie.
+DIA_Matteo_Paladine_09_06	A wczoraj zabrali mi połowę towaru! Na potrzeby Korony! Od kiedy Korona potrzebuje dwunastu patelni?
+DIA_Pedro_WELCOME_09_00	Witaj w klasztorze Innosa, wędrowcze. Kasa jest po lewej, zbawienie po prawej.
+DIA_Pedro_WELCOME_09_01	Jestem brat Pedro, pokorny sługa Innosa i odźwierny. Otwieram duszom, bramę otwieram za opłatą.
+DIA_Pedro_EINLASS_09_01	Do środka wchodzą tylko słudzy Innosa. I dostawa sera.
+DIA_Pedro_EINLASS_09_02	Pomodlić się możesz przy kapliczce. Innos słyszy tam tak samo, tylko nie wystawia pokwitowania.
+DIA_ADDON_Pedro_TEMPEL_09_03	Od nowicjusza wymagamy daru dla Innosa. Dar jest dobrowolny i ma stałą cenę.
+DIA_ADDON_Pedro_TEMPEL_09_04	Owca i tysiąc sztuk złota. Kiedyś tysiąc bryłek nosiło się komuś innemu, wiem. U nas dochodzi owca.

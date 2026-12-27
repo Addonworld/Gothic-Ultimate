@@ -1,0 +1,11 @@
+# Graham (VLK_573_GRAHAM)
+DIA_Graham_BuyMaps_02_01	Jasne. Jaka ma być? Im więcej na mapie widać, tym droższa. Pustą mam najtaniej.
+DIA_Graham_Hello_02_01	Graham jestem. Rysuję mapy. Chyba się jeszcze nie znamy... Czego ci trzeba?
+DIA_Graham_SellMap_02_01	Nie ma sprawy. Dla ciebie... tylko dwadzieścia bryłek.
+DIA_Graham_SellMap_Pay_02_01	Świetnie. Trafiła ci się prawdziwa okazja, uwierz mi. Las jest zaznaczony tam, gdzie był.
+DIA_Graham_SellMap_Pay_NoOre_02_00	Najpierw zdobądź trochę rudy. Coś upoluj albo nazbieraj grzybów. W obozie je sprzedasz.
+DIA_Graham_SellMap_AufsMaul_02_01	Spokojnie, stary. Nie chcę tu kłopotów. Masz, weź tę mapę i daj mi spokój! Kłopoty też umiem narysować!
+DIA_Graham_SellMap_GiveNotSell_02_01	A co mnie to obchodzi?! Wiesz, ile się nad taką mapą siedzi? Raz mnie zębacz popędził i mam tam prostą kreskę!
+DIA_Graham_SellMap_GiveNotSell_02_02	Dwadzieścia bryłek to cena dla przyjaciół Diego. Normalnie biorę pięćdziesiąt.
+DIA_Graham_BuyMaps_02_01#2	Każdą narysuję. Dokładniejsza jest droższa. Najtańsza pokazuje, że gdzieś tam jest północ.
+DIA_Graham_SellMap_02_01#2	Dla ciebie dwadzieścia bryłek. Za mapę płacisz raz, za jej brak codziennie.

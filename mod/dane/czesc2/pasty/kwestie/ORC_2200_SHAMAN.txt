@@ -1,0 +1,32 @@
+# Urshak (ORC_2200_SHAMAN)
+DIA_Urshak_GEH_18_00	Przyjaciel lepiej iść przez przełęcz. I po drodze nie zaglądać do garnków.
+DIA_Urshak_HALLO_18_00	KHROTOK JABARTH!!!
+DIA_Urshak_HALLO_18_01	Stój! Ja znać! Ty przyjaciel-człowiek z kucyk! I z łagodny głos.
+DIA_Urshak_HALLO_18_02	Przyjaciel, co zabić demon KRUSHAK! I pytać demona, czy ma zadanie!
+DIA_Urshak_HALLO_freund_18_01	Ur-Shak idzie zobaczyć, co się stało z jego bracia.
+DIA_Urshak_HALLO_wer_18_01	Zapomniał Ur-Shak? Ur-Shak smutny.
+DIA_Urshak_HALLO_wer_18_02	Dużo dni wcześniej Ur-Shak pomógł zdobyć ULU-MULU, żeby przyjaciel wszedł do wioski. Orki go nie zabić. Orki tylko płakać przy garnki.
+DIA_Urshak_HALLO_wer_18_03	Przyjaciel był w świątynia orków i pokonał demon. Dużo dni wcześniej! Nie pamięta? Orki pamięta. Orki do dziś chować zupa.
+DIA_Urshak_HOSHPAKDEAD_18_01	Hosh-Pak nie żyje? RUSHTASOK!
+DIA_Urshak_HOSHPAKDEAD_18_02	Moje serce smutne. Ur-Shak nie zapomni wielki ork, który zrobił go szamanem.
+DIA_Urshak_HOSHPAKDEAD_18_04	Ur-Shak musi nieść swój smutek. Musi pogrzebać Hosh-Pak. Ur-Shak musi już iść.
+DIA_Urshak_HOSHPAKDEAD_18_05	Przyjaciel lepiej iść na przełęcz. Tu niebezpiecznie.
+DIA_Urshak_HOSHPAKDEAD_18_06	Ur-Shak bardzo smutny, jeśli przyjaciel-człowiek też zginąć. Drugi taki nie ma. Orki sprawdzać.
+DIA_Urshak_HOSHPAKRACHE_18_00	KHROTOK! Ja wiem, że ty był, gdzie zabili Hosh-Pak. Duży błąd, obcy człowiek!
+DIA_Urshak_HOSHPAKRACHE_18_03	Obcy dobrze mówi. Ur-Shak zna teraz tylko nienawiść i zemsta.
+DIA_Urshak_HOSHPAKRACHE_18_04	Ur-Shak zobaczył błąd, że zaufał człowiek. Ur-Shak żałuje, że pomógł zły człowiek i mówił mu przyjaciel.
+DIA_Urshak_HOSHPAKRACHE_18_05	Obcy iść już z doliny i przez przełęcz. Ur-Shak nie może zabić obcy. Honor szamana nie pozwala teraz zabić.
+DIA_Urshak_HOSHPAKRACHE_18_06	Następnym razem będziemy wrogi. Ty już lepiej iść.
+DIA_Urshak_KEINEWAHL_18_00	Ty iść. Nie rozmawiać z obcy.
+DIA_Urshak_SOVIELE_18_01	Jedne orki idą z gór, a inne ze statków. Te ze statków chorować na morze. Wszystkie robią wielkie ogrodzenie.
+DIA_Urshak_WASHASTDUVOR_18_01	Ur-Shak poczeka, aż zwiadowcy zaprowadzić go do Hosh-Pak.
+DIA_Urshak_WASHASTDUVOR_18_03	Bardzo duży szaman. Wielki wpływ ma na wojownicy. Wielki plan ma dla orków. Mały cierpliwość.
+DIA_Urshak_WASHASTDUVOR_Urshak_18_01	On ma miejsce, gdzie widzi wojownicy, nad fortecą, przy ognista góra. Tam Hosh-Pak dowodzi wojownicy.
+DIA_Urshak_WASHASTDUVOR_hoshpak_18_01	Ur-Shak próbować i próbować odzyskać honor i być znów w rada szamanów. Rada mówi: ty przyprowadzić człowiek z kucyk. Rada długo pamięta.
+DIA_Urshak_WASHASTDUVOR_hoshpak_18_02	Ale Hosh-Pak nie chciał słuchać. Bez zwiadowców orki zabiją Ur-Shak. Ur-Shak musi porozmawiać z Hosh-Pak.
+DIA_Urshak_WASHASTDUVOR_hoshpak_18_03	Może dzisiaj udać. Wczoraj nie udać. Przedwczoraj uciekać.
+DIA_Urshak_WASMACHENORKS_18_01	Ur-Shak zawsze mówił, że ludzie nie złe, że tam też przyjaciele. Jeden, ale jest.
+DIA_Urshak_WASMACHENORKS_18_02	Ale szaman nie słuchać Ur-Shak, a bracia ciągle nie lubić Ur-Shak.
+DIA_Urshak_WASMACHENORKS_18_03	Ur-Shak nie wie, czemu wielka wojna z ludzie.
+DIA_Urshak_ZAUN_18_01	U orków zawsze duży pali-sada. Tam wojenny obóz.
+DIA_Urshak_ZAUN_18_02	Pali-sada dobry na wojnę. Nie widać, ilu orki, a orki bezpieczne. I kucyk nie wejść. Tak mówić strażnik.

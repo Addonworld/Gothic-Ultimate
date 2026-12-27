@@ -1,0 +1,3 @@
+# Mieszkancy Khorinis, glos 11
+DIA_Bosper_HALLO_11_00	Witaj w moim sklepie, nieznajomy! Buty wytrzyj o wilka, tego przy drzwiach. On już nic nie powie.
+DIA_Bosper_HALLO_11_01	Jestem Bosper. Robię łuki i handluję futrami. Zające mnie znają i nie pozdrawiają.

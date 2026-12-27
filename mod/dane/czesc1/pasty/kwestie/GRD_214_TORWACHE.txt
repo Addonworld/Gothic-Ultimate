@@ -1,0 +1,10 @@
+# Strażnik bramy (GRD_214_TORWACHE)
+DIA_Grd_214_Torwache_job_07_01	Pilnuję, żeby nikt nieproszony nie wszedł do zamku. Stoję i nie wpuszczam. Jak nikt nie przychodzi, nie wpuszczam na zapas.
+DIA_Grd_214_Torwache_job_07_02	Dlatego nawet nie próbuj rozrabiać, bo zrobię ci krzywdę.
+Grd_214_Torwache_NODUSTY_Info_07_01	HEJ, TY!!! Nie próbujesz przypadkiem wyprowadzić Dusty'ego, co? On ma na plecach tobołek i napis na czole!
+Grd_214_Torwache_NODUSTY_Info_07_03	Zaraz wam się odechce!
+Grd_214_Torwache_SEETHORUS_Info_07_01	Hej, dobrze, że jesteś. Thorus chce cię widzieć!
+Grd_214_Torwache_SEETHORUS_Info_07_03	Sam ci powie w swoim czasie. Jego czas jest dłuższy od naszego.
+DIA_Grd_214_Torwache_job_07_01#2	Stoję i pilnuję wejścia. Wczoraj nikt nie przyszedł, więc nie wpuściłem podwójnie.
+DIA_Grd_214_Torwache_job_07_02#2	I bez wygłupów, bo mam krótki lont i długą halabardę.
+Grd_214_Torwache_NODUSTY_Info_07_03#2	Zaraz wam obu ucieczka wyjdzie bokiem! Tym bokiem!

@@ -1,0 +1,60 @@
+# Bloodwyn (GRD_233_BLOODWYN)
+GRD_233_Bloodwyn_WELCOME_Info_08_01	Teraz jesteś jednym z nas! Gratulacje! Od dziś nie płacisz, od dziś pobierasz. Wzruszam się, dam ci potrzymać skarbonkę.
+Info_Bloodwyn_DIE_08_01	Proszę, proszę, nasz zdrajca! A ja cię miałem w zeszycie pod literą P, jak przyjaciel!
+Info_Bloodwyn_DIE_08_02	Patrzcie, został nam jeden Mag Ognia. Lista się nie zgadzała i już wiem, czemu.
+Info_Bloodwyn_DIE_08_03	To ten Cień, co nas zdradził! Skreślić!
+Info_Bloodwyn_DIE_08_05	Dogadałeś się z Nowym Obozem, tak? Za ile? U nas miałbyś taniej!
+Info_Bloodwyn_DIE_08_07	Myślałeś, że się nie połapiemy? My może wolno liczymy, ale do jednego umiemy!
+Info_Bloodwyn_DIE_08_09	Za zdradę jest tylko jedna stawka. Śmierć. Bez rat.
+Info_Bloodwyn_DIE_08_10	GIŃ!!!
+Info_Bloodwyn_DIE_08_11	Zachciało ci się wyjść z Nowego Obozu na spacer? Zła okolica. Bardzo zła. To przez nas.
+Info_Bloodwyn_DIE_08_12	No proszę, znudziło się bagienko? Trzeba było zostać i palić. Zdrowiej by wyszło.
+Info_Bloodwyn_DIE_08_14	Nie słyszałeś? Odwiedziliśmy waszą kopalnię. Tak po sąsiedzku. Z toporami.
+Info_Bloodwyn_DIE_08_16	Przykro mi, ale nie możesz tego nikomu powtórzyć. Taka usługa. Dyskrecja, dożywotnio.
+Info_Bloodwyn_DIE_08_18	Trzeba było pomyśleć wcześniej! Składka była dziesięć bryłek, taniocha!
+Info_Bloodwyn_DIE_08_20	Ja też! ZABIĆ GO! I sprawdźcie potem kieszenie, on mi od początku zalega!
+Info_Bloodwyn_Doch_08_01	No i można po ludzku! Mądry z ciebie gość. Dzwoni ładnie, zapiszę.
+Info_Bloodwyn_Doch_08_02	Ale teraz już co dzień, tak? To dobrowolne. Tak jak oddychanie.
+Info_Bloodwyn_Doch_NoOre_08_00	To wróć, jak będziesz miał rudę. Ja poczekam. Ja zawsze gdzieś za rogiem czekam.
+Info_Bloodwyn_EXIT_Schutzgeld_08_01	Trzymaj się, kolego.
+Info_Bloodwyn_EXIT_Schutzgeld_08_02	W obozie nic ci nie grozi. Mamy na ciebie oko. Cały czas. Nawet jak nie chcesz.
+Info_Bloodwyn_Hello_08_00	Hej, ty! Tak, ty, z tą zdrową nogą!
+Info_Bloodwyn_Hello_08_02	Ostrzegam po przyjacielsku. Takim jak ty łatwo coś się tu stanie. Potkną się. O kogoś.
+Info_Bloodwyn_Hello_08_03	Bo tu przecież siedzą same zbiry! Wiem, bo z połową pracuję.
+Info_Bloodwyn_Hello_08_04	Myślą, że im wszystko wolno. A nie wolno. Nam wolno.
+Info_Bloodwyn_Hello_08_05	Gomez chce spokoju, a my, Strażnicy, o ten spokój dbamy. To męczące... i KOSZTOWNE. Sama skarbonka ile kosztowała!
+Info_Bloodwyn_Hello_08_06	Dlatego proszę o drobne wsparcie. Z przyjaźni. Ty pomożesz nam, my pomożemy tobie. Szkoda by było, gdyby coś ci się stało. Na przykład ja.
+Info_Bloodwyn_Hello_HowMuch_08_02	Drobiazg. Dziesięć bryłek rudy. Tyle, co nic, a zęby masz wszystkie.
+Info_Bloodwyn_Hello_NotNow_08_01	Trudno, wezmę, ile masz. Resztę dopłacisz następnym razem, zapiszę ołówkiem.
+Info_Bloodwyn_Hello_NotNow_08_02	Zobaczmy... Nie wierć się, liczę...
+Info_Bloodwyn_Hello_NotNow_TenOreMore_08_00	No patrzcie! Do dziesięciu nie umie! Nie śmieję się, u nas też nie każdy.
+Info_Bloodwyn_Hello_NotNow_TenOreMore_08_01	To ja wezmę wszystko i zapomnę, że mnie chciałeś oszukać. Za zapominanie powinienem brać osobno.
+Info_Bloodwyn_Hello_NotNow_LessThanTen_08_00	Mniejsze datki też przyjmuję. Liczy się gest! Dziękuję, chłopcze, skarbonka też dziękuje.
+Info_Bloodwyn_Hello_NotNow_LessThanTen_08_01	Od teraz mam na ciebie oko. Nic ci w obozie nie grozi. Oprócz podwyżki.
+Info_Bloodwyn_Hello_NotNow_NoOre_08_00	Hmmm, ty naprawdę jesteś goły. Przykro patrzeć. Innym razem, a teraz idź, bo mi klientów straszysz.
+Info_Bloodwyn_Hello_OkTakeIt_08_01	Mądry z ciebie gość. Od teraz cię pilnujemy.
+Info_Bloodwyn_Hello_OkTakeIt_08_02	Ale nie myśl, że za dziesięć bryłek wszystko ci wolno. Cennik na wszystko jest osobny.
+Info_Bloodwyn_ForgetIt_08_01	Jak chcesz, chłopcze. Pożałujesz szybciej, niż zdążysz się przewrócić. A przewrócisz się.
+Info_Bloodwyn_SollDrohungSein_08_01	Ja? Skąd! Ja oferuję pomoc! Problem dostarczam w komplecie!
+Info_Bloodwyn_PayDay_08_00	Przyjaciel! Jak miło! Jak zdrowie? Jeszcze dobre?
+Info_Bloodwyn_PayDay_08_01	A jak tam składka? Dziesięć bryłek się należy! Skarbonka pyta o ciebie. Smutna jest.
+Info_Bloodwyn_PayDay_Den_08_00	Hej, ty!
+Info_Bloodwyn_PayDay_Den_08_02	Pora pokazać, że jesteś prawdziwym przyjacielem. Prawdziwego poznaje się po dziesięciu.
+Info_Bloodwyn_PayDay_Den_08_03	Marne dziesięć bryłek i wszystko gra. Nie licz przy mnie, denerwuje mnie to. No to jak?
+Info_Bloodwyn_PayDay_PayAgain_08_01	Czytasz mi w myślach! Też tam mam same dziesiątki.
+Info_Bloodwyn_PayDay_PayNoMore_08_01	Zawiodłem się. Tyle dni znajomości i taki finał. Dobrze, umywam ręce. Od teraz sam się chroń. Zwłaszcza za rogiem.
+Info_Bloodwyn_PayDay_PayNoMore_08_03	Zobaczymy. Ja w każdym razie będę w pobliżu.
+Info_Bloodwyn_PayForJesse_08_01	Lepiej byś zapłacił SWOJE dziesięć.
+Info_Bloodwyn_PayForJesse_08_02	Daj sobie z nim spokój. Jesse długo nie pociągnie, takie abonamenty same się kończą.
+Info_Bloodwyn_PayForJesse_08_04	Dobra, jak chcesz. Pierwszy raz ktoś płaci za kogoś. Muszę zrobić nową rubrykę.
+Info_Bloodwyn_PayForJesse_08_06	To znak, człowieku! Przemyśl to! Płacić za Jessego to jak sypać rudę do rzeki. A ja stoję tu, suchy.
+Info_Bloodwyn_Doch_08_01#2	I od razu milej! Widzisz, jak się dobrze oddycha po zapłaceniu?
+Info_Bloodwyn_Doch_08_02#2	To jutro o tej samej porze? Oczywiście z własnej woli. Ja tylko przyjdę po tę wolę.
+Info_Bloodwyn_Doch_NoOre_08_00#2	Nie masz? Nic nie szkodzi. Wrócisz, jak będziesz miał. A jak nie wrócisz, to ja wrócę.
+Info_Bloodwyn_EXIT_Schutzgeld_08_01#2	Bywaj, przyjacielu. Ładnie wyglądasz z całymi rękami.
+Info_Bloodwyn_EXIT_Schutzgeld_08_02#2	Śpij spokojnie, w obozie ktoś nad tobą czuwa. Ja. Przez dziurkę od klucza.
+Info_Bloodwyn_PayDay_08_00#2	O, mój ulubiony przyjaciel! Ładnie wyglądasz! Szkoda by było!
+Info_Bloodwyn_PayDay_08_01#2	Dziesięć bryłek, jak co dzień. To nie jest opłata, to abonament na spokój.
+Info_Bloodwyn_PayDay_Den_08_02#2	Przyjaciele się wspierają. Ja ciebie wspieram, że nic ci się nie dzieje, a ty mnie dziesięcioma.
+Info_Bloodwyn_PayDay_Den_08_03#2	Dziesięć bryłeczek. Tyle co nic, a ile zębów zostaje na miejscu! To jak?
+Info_Bloodwyn_PayForJesse_08_01#2	Zajmij się SWOJĄ dziesiątką, a cudzą zostaw mnie.
