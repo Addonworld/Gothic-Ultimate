@@ -1,0 +1,16 @@
+# kto moze wiedziec|rozdzialy|tekst
+KAZDY||Król znów domaga się większych dostaw rudy.
+KAZDY||Na drodze do Nowego Obozu napadnięto konwój.
+KAZDY||Ktoś próbował przejść przez Barierę. Znaleziono tylko zwęglone ciało.
+KAZDY||Orkowie podchodzą coraz bliżej mostów.
+KAZDY|2-|W Starej Kopalni pełzacze zabiły kilku kopaczy.
+KAZDY|II&!ZAGINIENI_WROCILI|W porcie znów ktoś zniknął bez śladu.
+KAZDY|II&ZAGINIENI_WROCILI|Zaginieni wrócili do miasta. Podobno porwali ich bandyci.
+KAZDY|II|Na drogach roi się od bandytów. Lepiej nie podróżować samemu.
+KAZDY|II|Paladyni nie mówią, po co przypłynęli.
+KAZDY|II|Najemnicy Onara pobili dwóch strażników.
+PALADYN|II|Zapasy na zamku w Górniczej Dolinie się kończą.
+KAZDY|B|Na placu wymian brakowało w tym miesiącu rudy. Woźnice wrócili w złym humorze.
+KAZDY|B|Ktoś w porcie znowu nie wrócił do domu na noc.
+KAZDY|B|Onar przegonił poborcę podatków psami.
+KAZDY|B|Woźnica słyszał, że skazańcy na dole pobili się o transport z góry. Szczegółów nie znał.

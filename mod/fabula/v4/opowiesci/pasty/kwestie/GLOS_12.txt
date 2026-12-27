@@ -1,0 +1,30 @@
+# Kwestie (glos 12)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_GORN_SPOTKANIE_12_01	ZLOT! Będą się bić?
+DIA_WATEK_GORN_SPOTKANIE_12_03	To jak się zmęczą wspominaniem, niech się biją! Masz, gorzałka. Sprawdzona. Ławka, na którą się wylała, już nie ma nóg.
+DIA_WATEK_GORN_SPOTKANIE_12_04	A Diego powiedz, że go ściskam. Wiem, że wystawi mi za to rachunek.
+DIA_WATEK_GORN_PO_SPOTKANIU_12_01	Bili się?
+DIA_WATEK_GORN_PO_SPOTKANIU_12_03	To co to za zlot? Następnym razem przychodzę osobiście. Niech wystawi coś mocniejszego. Stół, na przykład.
+DIA_WATEK_GORN_ORK_12_01	STU ORKÓW I MNIE NIE ZAWOŁAŁEŚ?
+DIA_WATEK_GORN_ORK_12_03	Stałem! Ja się od stania starzeję! No trudno. Ale jednego mi załatw. Łamie topory gołymi rękami, stoi na orkowym posterunku.
+DIA_WATEK_GORN_ORK_12_04	Dwa razy się z nim biłem. Za pierwszym on się poślizgnął, za drugim ja. Podaliśmy sobie ręce. Złamał mi topór.
+DIA_WATEK_GORN_ORK_12_06	Bardzo! Dlatego nie może go bić byle kto. Idź i wróć, i masz mi opowiedzieć z odgłosami.
+DIA_WATEK_GORN_ORK_PADL_12_01	Z odgłosami!
+DIA_WATEK_GORN_ORK_PADL_12_03	BUM! Cały on! Widzę to! Zawsze robił bum na końcu!
+DIA_WATEK_GORN_ORK_PADL_12_04	Szkoda chłopa. Masz, wypij jego zdrowie. Rosną od tego mięśnie. Mnie już nie wolno, bo nie mieszczę się w drzwiach Miltena.
+DIA_WATEK_GORN_DROGA_12_01	Garond coś POSTANOWIŁ? Ten Garond? Jak u niego siedziałem, trzy dni nie mógł się zdecydować, czy dać mi dolewkę.
+DIA_WATEK_GORN_DROGA_12_02	Sam sobie dolałem. Razem z drzwiami.
+DIA_WATEK_GORN_ZYJE_12_01	Ja też! Leżę, ciemno, cicho. Pomyślałem: umarłem. A potem zaburczało mi w brzuchu.
+DIA_WATEK_GORN_ZYJE_12_02	Umarli nie są głodni. To wstałem. Ktoś mi zasypał drzwi ziemią, ale na drzwi mam sposób.
+DIA_WATEK_THORUS_ZYJE_12_01	Żeby umrzeć w Starym Obozie, trzeba było mieć moją zgodę. Nie wydałem jej.
+DIA_WATEK_THORUS_ZYJE_12_02	Potem policzyłem rany. Wyszło mi tysiąc. Podobno było ich pięć.
+DIA_WATEK_THORUS_KRUK_12_01	Też widziałem. Leżał, wstał, otrzepał płaszcz i zapytał, czemu nikt nie pracuje.
+DIA_WATEK_THORUS_KRUK_12_02	Mówi, że Beliar oddał go z powrotem. Ja się nie dziwię, też bym oddał.
+DIA_WATEK_FISK_ZYJE_12_01	Kupiec nie umiera, kupiec robi inwentaryzację. Brakowało mi wozu, miecza i sporo krwi.
+DIA_WATEK_FISK_ZYJE_12_02	Krew się uzupełniła. Za wóz dalej ktoś mi zapłaci.
+DIA_WATEK_MYXIR_ZYJE_12_01	W starych pismach jest słowo na takiego, który wrócił. Tłumaczy się je jako „spóźniony”.
+DIA_WATEK_MYXIR_ZYJE_12_02	Drugie znaczenie to „niezapłacony”. Pracuję nad trzecim.
+DIA_WATEK_GORN_NOWY_12_01	Brakuje mi drzwi! Tam każde można było otworzyć głową. Tu paladyni robią je z dębu.
+DIA_WATEK_GORN_NOWY_12_02	I tamtej karczmy brakuje. Wchodziłem raz, a wychodziłem przez trzy ściany.
+DIA_WATEK_GORN_STARY_12_01	Wiem! Dlatego biłem cię tylko z otwartej ręki.
+DIA_WATEK_GORN_STARY_12_02	Wasza brama była mocna. Próbowałem trzy razy. Czwarty raz zapukałem i otworzyli.

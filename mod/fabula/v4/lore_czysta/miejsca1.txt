@@ -1,0 +1,20 @@
+Stary Obóz	OCR_MAINGATE_OUTSIDE
+północna brama	OCR_NORTHGATE_RAMP_BELOW
+arena	OCR_ARENABATTLE_OUTSIDE
+targowisko	OCR_MARKETPLACE_HANGAROUND
+zamek	OCC_GATE_LEFT_GUARD
+plac wymiany	OW_PATH_1_16_B
+chata Cavalorna	OW_CAVALORN_01
+Nowy Obóz	NC_PATH_JARVIS
+tama	NC_DAM
+karczma	NC_TAVERN_BAR
+Bractwo	PSI_PATH_9_12
+bagno	PSI_PATH_9_12
+świątynia	PSI_TEMPLE_NOVIZE_PR
+Stara Kopalnia	OW_OM_ENTRANCE02_WHEEL_USE
+Wolna Kopalnia	FMC_ENTRANCE
+kamienny krąg	OW_PATH_3_STONES
+ziemie orków	OW_PATH_018
+wieża Xardasa	DT_E3_07
+cmentarzysko orków	OW_PATH_198_ORCGRAVEYARD8
+obóz myśliwych	OW_WOODRUIN_WOLF_SPAWN

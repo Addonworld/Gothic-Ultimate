@@ -1,0 +1,19 @@
+# Kwestie (glos 08)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_CAVALORN_DACH_08_01	Częściej, niż bym chciał. To był mój pierwszy dom, z którego nikt nie mógł mnie wyrzucić.
+DIA_WATEK_CAVALORN_DACH_08_02	Dach zawsze przeciekał. Obiecywałem sobie, że go naprawię, a potem runęła Bariera.
+DIA_WATEK_CAVALORN_DACH_08_03	Gdybyś tam przechodził i miał przy sobie młotek... Wiem, to głupia prośba. Ale chciałbym, żeby stała, gdy wrócę.
+DIA_WATEK_CAVALORN_DACH_KONIEC_08_01	Naprawdę tam poszedłeś? Wśród orków i smoków, z młotkiem?
+DIA_WATEK_CAVALORN_DACH_KONIEC_08_03	Ten róg przeciekał od zawsze. Zostaw go, bez niego to nie byłaby moja chata.
+DIA_WATEK_CAVALORN_DACH_KONIEC_08_04	Weź strzały i trochę złota. A gdy to wszystko się skończy, przyjdź na pieczeń. Wiesz już, gdzie mieszkam.
+DIA_WATEK_DOBAR_KUZNIA_08_01	Pierwszy raz od tygodni mam z czego kuć. Miecz to godzina. Zbroja dwa razy tyle.
+DIA_WATEK_DOBAR_KUZNIA_08_02	Najpierw straż przy bramie, potem rycerze. Kiedy skończy się ruda, skończy się robota.
+DIA_WATEK_DOBAR_KUZNIA_08_04	W nocy śpię. Zmęczony kowal robi miecze, które pękają.
+DIA_WATEK_DOBAR_MIECZE_08_01	Przestałem liczyć po dziesiątym. Każdy z nich trafił do człowieka, który stoi na murze, zamiast pod nim leżeć.
+DIA_WATEK_DOBAR_MIECZE_08_02	To także twoja zasługa. Dobre ostrze zaczyna się od dobrej rudy.
+DIA_WATEK_TANDOR_MIECZ_08_01	Bywa. Nasi ludzie mają już swoje, więc Dobar czasem odkłada jeden dla mnie.
+DIA_WATEK_TANDOR_MIECZ_08_02	Nie będzie tani. Złoto idzie na jedzenie dla zamku, a targować się nie zamierzam.
+DIA_WATEK_CAVALORN_ZYJE_08_01	Zwierzyna, która leży, nie zawsze jest martwa. Powinieneś to wiedzieć, sam cię uczyłem.
+DIA_WATEK_CAVALORN_ZYJE_08_02	Doczołgałem się do chaty i przeleżałem tam dwa tygodnie. Potem znaleźli mnie ludzie z Kręgu.
+DIA_WATEK_WILK_ZYJE_08_01	Pancerz z płytek pełzacza wytrzymuje więcej niż człowiek w środku. Tym razem wystarczyło.
+DIA_WATEK_WILK_ZYJE_08_02	Kiedy się ocknąłem, w obozie było pusto. Zabrałem łuk i poszedłem.

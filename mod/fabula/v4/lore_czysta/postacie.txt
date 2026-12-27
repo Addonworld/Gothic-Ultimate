@@ -1,0 +1,62 @@
+# postać w grze <TAB> karta <TAB> dopisek (kim dokładnie jest, gdy karta opisuje kilka osób)
+PC_THIEF	diego
+PC_FIGHTER	gorn
+PC_FIGHTERFM	gorn
+PC_MAGE	milten
+PC_PSIONIC	lester
+EBR_100_GOMEZ	gomez
+EBR_101_SCAR	blizna
+EBR_105_RAVEN	kruk
+EBR_106_BARTHOLO	bartholo
+GRD_200_THORUS	thorus
+GRD_203_BULLIT	bullit
+GRD_233_BLOODWYN	bloodwyn
+GRD_210_SCATTY	scatty
+GRD_224_PACHO	pacho
+GRD_219_STONE	stone
+VLK_538_HUNO	huno
+GRD_215_TORWACHE	straznik_poludniowej_bramy
+GRD_216_TORWACHE	straznik_poludniowej_bramy	Pilnujesz drugiej bramy niż opisana.
+STT_301_IAN	ian
+STT_311_FISK	fisk
+STT_329_DEXTER	dexter
+STT_331_FINGERS	raczka
+STT_315_SLY	zly
+STT_336_CAVALORN	cavalorn
+VLK_574_MUD	wrzod
+VLK_581_SNAF	snaf
+VLK_536_KYLE	od_przejscia
+VLK_586_GRIMES	grimes
+KDF_402_CORRISTO	corristo
+KDF_404_XARDAS	xardas
+KDF_406_OTXARDAS	xardas
+KDF_405_TORREZ	torrez
+KDW_600_SATURAS	saturas
+KDW_604_CRONOS	cronos
+KDW_605_RIORDIAN	riordian
+SLD_700_LEE	lee
+SLD_728_JARVIS	jarvis
+SLD_752_OKYL	okyl
+SLD_753_BALORO	baloro
+ORG_801_LARES	lares
+ORG_826_MORDRAG	mordrag
+ORG_833_BUSTER	buster
+ORG_841_SILAS	silas
+ORG_844_LEFTY	ryzowy_ksiaze_i_lewus	Ty to Lewus.
+ORG_855_WOLF	wilk
+BAU_900_RICELORD	ryzowy_ksiaze_i_lewus	Ty to Ryżowy Książę.
+BAU_901_HORATIO	horatio
+BAU_912_JEREMIAH	jeremiasz
+BAU_935_HOMER	homer
+NON_1500_GILBERT	gilbert
+GUR_1200_YBERION	yberion
+GUR_1201_CORKALOM	cor_kalom
+GUR_1212_MADCORKALOM	cor_kalom
+GUR_1202_CORANGAR	cor_angar
+GUR_1204_BAALNAMIB	baal_namib_i_parvez	Ty to Baal Namib.
+NOV_1330_BAALPARVEZ	baal_namib_i_parvez	Ty to Baal Parvez.
+NOV_1371_BAALNETBEK	baal_netbek
+NOV_1357_FORTUNO	fortuno
+TPL_1439_GORNADRAK	gor_na_drak
+ORC_2200_SHAMAN	ur_shak	Ty to Ur-Shak, szaman i jedyny ork przyjazny Bezimiennemu.
+FREEMINEORC	ur_shak	Ty to Tarrok, ork uwięziony w Wolnej Kopalni.

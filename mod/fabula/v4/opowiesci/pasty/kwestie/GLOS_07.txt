@@ -1,0 +1,12 @@
+# Kwestie (glos 07)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_BRAHIM_BLASK_07_01	Nad najlepszą. Brakuje mi tylko Bariery. Wiem, że świeci. Nie wiem, czy ładnie.
+DIA_WATEK_BRAHIM_BLASK_07_03	Na mojej mapie duża plama i napis „nie wiadomo". Wszyscy chwalą za dokładność. Idź traktem w stronę farm i popatrz, czy stamtąd widać blask.
+DIA_WATEK_BRAHIM_TRAKT_07_01	Nad starą. Narysowałem Barierę na czterdziestu mapach i wtedy ona znikła. Czterdzieści! Mogła uprzedzić.
+DIA_WATEK_BRAHIM_TRAKT_07_03	Najpierw muszę wiedzieć, co tam teraz jest zamiast niej. Idź traktem w stronę farm i popatrz na góry. Uważnie, to na mapę.
+DIA_WATEK_BRAHIM_BLASK_WROC_07_01	Niebieski mi się skończył. Dam zielony i dopiszę, że to z daleka.
+DIA_WATEK_BRAHIM_BLASK_WROC_07_03	Plama zostaje. To najuczciwsze miejsce na całej mapie. Masz za fatygę.
+DIA_WATEK_BRAHIM_TRAKT_WROC_07_01	Samo? Bez niczego? I ja mam to narysować?
+DIA_WATEK_BRAHIM_TRAKT_WROC_07_03	Genialne. Czterdzieści map i wystarczy nic nie robić. Masz, zasługujesz na współautora.
+DIA_WATEK_CIPHER_ZYJE_07_01	Ja byłem pewny, że jestem na bagnie i jest pięknie. Okazało się, że leżę pod stołem w karczmie.
+DIA_WATEK_CIPHER_ZYJE_07_02	Kto mnie zabijał, tego nie pamiętam. Ale paczki ziela przy sobie już nie miałem, więc podejrzewam wszystkich.

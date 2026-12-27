@@ -1,0 +1,40 @@
+# Drobiazgi ze swiata: kto moze wiedziec (karta, grupa, KAZDY)|rozdzialy|tekst
+KAZDY||Zawalona wieża w Starym Obozie dalej leży. Ptaki uznały ją za skończoną.
+KAZDY||Most przed obozem trzyma strażnik, który bierze opłatę i zapomina, od kogo wziął.
+KAZDY||Ktoś w nocy podmienił szyldy Fiska i Dextera. Obroty wzrosły u obu.
+KAZDY||Konwój z rudą jedzie do bramy, konwój z piwem od bramy. Ten drugi ma więcej ochotników do ochrony.
+KAZDY||Topielce z jeziora podchodzą pod Nowy Obóz, gdy Silas wylewa zlewki.
+KAZDY||Bariera dziś w nocy trzasnęła i zapaliła się na niebiesko. Stawiano zakłady, w co.
+KAZDY||Harpie na ruinach przy górach kradną buty. Zawsze jeden.
+KAZDY||Ktoś próbował przejść przez Barierę w hełmie po zupie. Hełm przeszedł.
+KAZDY||Król przysłał w transporcie wino, tkaniny i skrzynię z napisem „pilne". W środku był rachunek.
+KAZDY||W Starym Obozie widziano wilka z butem w pysku.
+KAZDY||Goblin z czarnej jaskini nauczył się machać na powitanie. Trzech ludzi odmachało z bliska.
+KAZDY||Pastopisarz podniósł cennik. Relacja z cieniostworem kosztuje teraz trzy bryłki.
+KAZDY||Na arenie nikt nie wygrał od tygodnia. Jeden zasnął, drugi się obraził.
+KAZDY||Ścierwojad wszedł do obozu, obszedł targ i wyszedł. Nikt nie wie, co kupił.
+KAZDY||Nowicjusze z bagna mówią, że błotny wąż zaczął uczęszczać na modlitwy.
+KAZDY||Ktoś rozpowiada, że za Barierą król już zapomniał, po co mu ta ruda.
+KAZDY|1-3|W Starej Kopalni znowu stuka coś, co nie jest kilofem.
+KAZDY|1-1|Na bagnie szukają kogoś, kto przyniesie jaja pełzaczy, i nie mówią, co się stało z poprzednim.
+KAZDY|2-3|O królowej pełzaczy mówią, że była wielka jak chata. Codziennie dobudowują jej pokój.
+KAZDY|3-|Orkowie podchodzą bliżej niż zwykle. Podobno czegoś szukają. Podobno kogoś.
+KAZDY|4-|Straż Gomeza stoi za zamkniętą bramą i krzyczy hasło do siebie nawzajem.
+KAZDY|5-|Ziemia czasem drży. Snaf twierdzi, że to potrawka dochodzi.
+KAZDY|II|Lehmar pożycza złoto z uśmiechem i odbiera bez.
+KAZDY|II|Kardif w porcie sprzedaje plotki na sztuki. Prawdziwe są droższe.
+KAZDY|II|Pod miastem widziano owcę bez pasterza i pasterza bez owcy. Każde szło w inną stronę.
+KAZDY|II|Moe spod karczmy portowej pilnuje, żeby nikt nie wchodził. Karczmarz go o to nie prosił.
+KAZDY|II|Bandyci pod miastem noszą listy gończe z rysunkiem kogoś z kucykiem. Nos wyszedł źle.
+KAZDY|II|Onar kazał policzyć najemnikom owce. Doliczyli się o cztery mniej i pieczeni o cztery więcej.
+KAZDY|II1-3|Paladyni kazali nie mówić o smokach. Od wczoraj wszyscy mówią o dużych jaszczurkach.
+KAZDY|II&!GREG_WROCIL|Greg, kapitan piratów, znowu przebrał się za rybaka. Rybacy udają, że nie widzą szabli.
+PALADYN|II&!ZAMEK_WOLNY|Orkowie mieli tablicę z rysunkiem, jak wchodzić na taran. Zwiał ją wiatr i od tamtej pory stoją pod murem i udają, że tak ma być.
+PALADYN|II|Garond umie chodzić dokładnie jak Hagen. Kto widział, ten do dziś nie może spokojnie patrzeć na Hagena.
+PALADYN|II|Kapelan mówi, że wino się skończyło, bo Innos też był spragniony.
+MIESZCZANIN|II&RUDA|Ktoś sprzedaje paladynom rudę na sztuki, prosto z kieszeni. Ponoć ma kucyk i nie wydaje reszty.
+MIESZCZANIN|II&GERBRANDT_WYGNANY|W górnym mieście taki jeden w zielonym skupuje domy. Mówi, że z sentymentu.
+KAZDY|B|Na placu wymian brakowało w tym miesiącu rudy. Woźnice wrócili w złym humorze.
+KAZDY|B|Ktoś w porcie znowu nie wrócił do domu na noc.
+KAZDY|B|Onar przegonił poborcę podatków psami.
+KAZDY|B|Woźnica słyszał, że skazańcy na dole pobili się o transport z góry. Szczegółów nie znał.

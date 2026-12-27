@@ -1,0 +1,936 @@
+# Kwestie zadań: wersja czysta, w tonie oryginału. Przebieg zadań jest w ..\watki.txt pod tymi samymi [NAZWAMI].
+# opcja= tekst na liście dialogowej, B: mówi bohater, N: mówi rozmówca, wpis= dziennik, napis= komunikat na ekranie
+# Po zmianie kwestii uruchom nagraj_glosy.bat
+
+[GAROND_ZA_WCZESNIE]
+opcja=Droga jest wolna. Co teraz?
+B: Droga jest wolna. Co teraz?
+N: Teraz potrzebuję decyzji Lorda Hagena, a on nie podejmie jej na podstawie plotek.
+N: Zanieś mu najpierw mój list. Gdy będzie wiedział o smokach, porozmawiamy o tym, co dalej.
+
+[GAROND_CO_TERAZ]
+opcja=Droga jest wolna. Co dalej?
+B: Droga przez przełęcz jest wolna. Co zamierzasz?
+N: Sam zadaję sobie to pytanie. Mam rudę, mam żołnierzy i po raz pierwszy mam wybór.
+N: Mogę zabrać skrzynie i wrócić do Khorinis. Mogę też zostać i posłać po Lorda Hagena.
+N: Jest i trzecia droga. Otworzyć kopalnię na nowo i trzymać dolinę.
+N: Nie byłoby mnie tu bez ciebie. Co byś zrobił na moim miejscu?
+wpis=Droga dla transportu rudy jest wolna. Garond pyta mnie o radę. Może wrócić z rudą do Khorinis, wezwać do Górniczej Doliny Lorda Hagena albo zostać i znów otworzyć kopalnię.
+
+[GAROND_WRACAJ]
+opcja=Zabierz rudę i wracaj do Khorinis.
+B: Zabierz rudę i wracaj do Khorinis. Zrobiłeś tu swoje.
+N: Wracać... Przestałem już wierzyć, że to możliwe.
+N: Oric przejmie dowództwo nad zamkiem. To dobry oficer, ludzie mu ufają.
+N: Wyruszę, gdy tylko skrzynie będą na wozach. Spotkamy się w ratuszu, u Lorda Hagena.
+wpis=Garond wraca z rudą do Khorinis. Dowództwo nad zamkiem obejmie Oric. Spotkam Garonda w ratuszu w górnym mieście.
+
+[GAROND_HAGEN]
+opcja=Lord Hagen powinien sam tu przyjechać.
+B: Lord Hagen powinien zobaczyć to na własne oczy.
+N: Prosiłem go o posiłki trzy razy. Trzy razy odpisał, że rozważa sytuację.
+B: Teraz droga jest wolna, a ruda leży spakowana. Mnie wysłucha.
+N: Więc idź do niego. Powiedz, że zamek stoi i że wciąż go bronimy.
+wpis=Mam przekonać Lorda Hagena, żeby sam wyruszył do Górniczej Doliny.
+
+[GAROND_HAGEN_POZNO]
+opcja=Jeszcze nie przekonałem Lorda Hagena.
+B: Lord Hagen jeszcze się nie zdecydował.
+N: Znam go. Potrzebuje czasu, a my mamy go coraz mniej. Porozmawiaj z nim znowu.
+
+[GAROND_KOPALNIA]
+opcja=Zostań i otwórz kopalnię.
+B: Zostań. Bez orków pod murem możesz znów wydobywać rudę.
+N: Na pustych złożach?
+B: Wasi kopacze szukali tam, gdzie było bezpiecznie. Najlepsze żyły zostały po orkowej stronie.
+N: To ma sens. Fajeth zna się na tej robocie, a moi ludzie wolą kilof od czekania na śmierć.
+N: Dostaniesz swoją część. Codziennie, dopóki kopalnia pracuje. Zawiadom tylko Lorda Hagena, żeby nie wziął tego za bunt.
+wpis=Garond zostaje w Górniczej Dolinie i otwiera kopalnię. Codziennie mogę odebrać u niego swój udział. Muszę jeszcze zawiadomić Lorda Hagena.
+
+[GAROND_POMYSLE]
+opcja=Zastanowię się.
+B: Muszę to przemyśleć.
+N: Tylko nie za długo. Orkowie też myślą.
+
+[GAROND_PAKUJE]
+opcja=Kiedy wyruszasz?
+B: Kiedy wyruszasz?
+N: Jeszcze dziś. Oric dostał klucze, a wozy stoją pod bramą.
+N: Straciłem w tej dolinie połowę ludzi. Każdego z nich umiem wymienić z imienia. Chcę, żeby ktoś w Khorinis usłyszał te imiona.
+
+[GAROND_MIASTO_1]
+opcja=Dotarłeś cało.
+B: Widzę, że dotarłeś w jednym kawałku.
+N: Na przełęczy straciliśmy koło od wozu. Ani jednego człowieka, ani jednej skrzyni.
+N: Najdziwniejsza jest cisza. Budzę się w nocy i nasłuchuję tarana.
+N: Lord Hagen przeczytał mój raport dwa razy. Chce z tobą mówić.
+
+[GAROND_MIASTO_2]
+opcja=Co teraz zrobisz?
+B: Co teraz zrobisz?
+N: Napiszę do rodzin poległych. Sam, bez pisarza.
+N: A potem poproszę Lorda Hagena, żeby pozwolił mi wrócić po Orica i resztę. Nikogo tam nie zostawię.
+
+[HAGEN_POWROT]
+opcja=Garond wrócił z rudą.
+B: Garond wrócił. Z rudą.
+N: Stał tu przede mną, chudszy o połowę, i podał mi spis skrzyń. Czytałem go i nie wierzyłem.
+N: Wysłałem go tam z garstką ludzi i nie przyszedłem mu z pomocą. Będę musiał z tym żyć.
+N: Za tę rudę wykujemy broń, na którą czeka cała armia. Zadanie jest wykonane, a twoja w tym zasługa.
+N: Przyjmij to złoto. I moje słowo, że nie zapomnę, komu je zawdzięczamy.
+wpis=Garond dowiózł rudę do Khorinis. Lord Hagen uznał jego zadanie za wykonane i hojnie mnie wynagrodził.
+
+[ORIC_DOWODCA]
+opcja=Teraz ty tu dowodzisz.
+B: Więc teraz ty dowodzisz zamkiem.
+N: Garond zostawił mi klucze, mapę i trzydziestu zmęczonych ludzi.
+N: Mój brat zginął w tej dolinie. Nie oddam jej orkom, dopóki stoję na nogach.
+N: Podwoiłem straże i kazałem naprawić bramę. Jeśli smoki znów uderzą, zastaną nas gotowych.
+
+[HAGEN_ZA_WCZESNIE]
+opcja=Garond prosi, żebyś przybył do Górniczej Doliny.
+B: Garond trzyma zamek i ma rudę. Prosi, żebyś przybył do Górniczej Doliny.
+N: Ma rudę? To najlepsza wiadomość od tygodni.
+N: Ale nie mogę teraz opuścić miasta. Po drogach krążą ludzie w czarnych szatach, a na mnie patrzy całe Khorinis.
+N: Najpierw muszę wiedzieć, z kim mamy do czynienia. Wróć do mnie, gdy sytuacja się wyjaśni.
+
+[HAGEN_BENNET]
+opcja=Garond wciąż na ciebie czeka.
+B: Garond wciąż na ciebie czeka.
+N: W więzieniu siedzi człowiek oskarżony o zabójstwo paladyna. Nie wyjadę, dopóki ta sprawa nie zostanie rozstrzygnięta.
+N: Sprawiedliwość nie może czekać na mój powrót.
+
+[HAGEN_RUSZA]
+opcja=Garond wciąż na ciebie czeka.
+B: Garond wciąż na ciebie czeka. Droga jest wolna, a ruda spakowana.
+N: Czytałem jego listy. Wszystkie. I za każdym razem znajdowałem powód, żeby poczekać.
+N: Dość tego. Kiedyś byłem gdzie indziej, gdy orkowie przyszli po moich bliskich. Drugi raz nie przyjdę za późno.
+N: Biorę trzech rycerzy i ruszam. Miasto zostawiam w rękach Lorda Andre.
+N: Szukaj mnie na dziedzińcu zamku.
+wpis=Lord Hagen wyrusza do Górniczej Doliny z trzema rycerzami. Spotkam go na dziedzińcu zamku.
+
+[HAGEN_DOLINA]
+opcja=A więc przybyłeś.
+B: A więc przybyłeś.
+N: Garond zasalutował mi, a potem musiał usiąść. Mój najtwardszy oficer.
+N: Obejrzałem umocnienia. Oblężenie trzyma się na jednym orku. Pozostali patrzą na niego przed każdym ruchem.
+N: To on dowodzi obozem pod murami. Zabij go, a uderzymy, zanim wybiorą następnego.
+B: Dlaczego ja?
+N: Bo gdy paladyni wyjdą za bramę, zbiegnie się cały obóz. Ty przejdziesz.
+wpis=Lord Hagen przybył do zamku. Mam zabić wodza, który dowodzi oblężeniem. Jego obóz leży pod murami zamku.
+
+[HAGEN_WODZ]
+opcja=W sprawie wodza orków...
+B: W sprawie wodza orków...
+N: Nadal żyje, widziałem go z muru. Moi ludzie są gotowi i czekają na twój znak.
+
+[HAGEN_WODZ_PADL]
+opcja=Wódz oblężenia nie żyje.
+B: Wódz oblężenia nie żyje.
+N: Widzieliśmy to z muru. Zaraz potem orkowie zaczęli zwijać namioty, a moi rycerze pomogli im w pośpiechu.
+N: Najdłuższe oblężenie, jakie pamiętam, skończyło się w jedno popołudnie.
+N: Garond wykonał swoje zadanie, a ty wykonałeś moje. Przyjmij nagrodę.
+N: Zostanę tu do końca. Dowódca powinien być tam, gdzie jego ludzie.
+wpis=Wódz padł, a orkowie odstąpili od zamku. Lord Hagen zostaje w Górniczej Dolinie ze swoimi ludźmi.
+
+[GAROND_O_HAGENIE]
+opcja=Lord Hagen jest na dziedzińcu.
+B: Lord Hagen jest na dziedzińcu.
+N: Wiem. Najpierw poszedł do rannych, dopiero potem do mnie. Zapamiętam mu to.
+N: Miałem przygotowaną przemowę. Pełną wyrzutów. Zobaczyłem go i nie powiedziałem ani słowa.
+
+[GAROND_PO_OBLEZENIU]
+opcja=Orkowie odeszli.
+B: Orkowie odeszli spod murów.
+N: Dziś po raz pierwszy otworzyliśmy okna od tamtej strony.
+N: Zostały jeszcze smoki. Ale człowiek, który przeżył to wszystko, nie boi się już tak łatwo.
+
+[GAROND_UDZIAL]
+opcja=Przyszedłem po swój udział.
+B: Przyszedłem po swój udział.
+N: Kopalnia pracuje. Oto twoja część.
+
+[HAGEN_KOPALNIA]
+opcja=Garond otwiera kopalnię.
+B: Garond nie wraca. Zostaje w dolinie i otwiera kopalnię.
+N: Bez mojego rozkazu?
+B: Ma pełne skrzynie, wolną drogę i ludzi, którzy chcą kopać.
+N: Gdyby zapytał, zabroniłbym mu. I popełniłbym błąd.
+N: Ma moją zgodę. Dostarczył więcej rudy, niż wymagał od nas król. Uważam zadanie za wykonane.
+N: To dla ciebie. Dopilnuj, żeby następnym razem do mnie napisał.
+wpis=Lord Hagen zgodził się na otwarcie kopalni i uznał zadanie Garonda za wykonane.
+
+[ORIC_KOPALNIA]
+opcja=Co sądzisz o kopalni?
+B: Co sądzisz o decyzji Garonda?
+N: Strategicznie? Ryzykowna. Każdy człowiek w szybie to jeden mniej na murze.
+N: Ale widziałem ich twarze, gdy wychodzili z kilofami. Pierwszy raz od tygodni szli dokądś, a nie tylko czekali.
+
+[HAGEN_STATEK]
+opcja=Zadanie jest wykonane. Potrzebuję okrętu.
+B: Obiecałeś, że użyczysz okrętu, gdy zadanie będzie wykonane.
+N: Obiecałem. I widzę, że nie przychodzisz po nagrodę, tylko dlatego, że musisz.
+B: Smoki miały pana. Płynę do niego.
+N: Zatem płyń. "Esmeralda" jest twoja, dopóki nie wrócisz. Ruda poczeka na brzegu, pod strażą.
+N: Wyślę rozkaz do straży na nabrzeżu. Girion może się dowiedzieć ostatni, posłaniec nie zawsze go znajduje.
+N: Niech Innos ma cię w opiece.
+napis=Lord Hagen użyczył ci okrętu
+
+[UDAR_1]
+opcja=Dużo stąd widać?
+B: Dużo stąd widać?
+N: Wystarczająco. Widziałem, jak szedłeś na hordę za palisadą. Sam.
+N: Liczyłem ich, dopóki nie zabrakło mi palców. Potem przestałem liczyć i zacząłem się modlić.
+N: Powiedziałem o tym Garondowi. Uznał, że zasnąłem na warcie jak Sengrath. Teraz patrzą na mnie, jakbym postradał rozum.
+B: Porozmawiam z nim.
+N: Zrób to. Kusznik, któremu nikt nie wierzy, nie jest na murze nic wart.
+wpis=Udar widział z muru moją walkę z hordą, ale Garond mu nie uwierzył. Obiecałem to wyjaśnić.
+
+[UDAR_GAROND]
+opcja=Chodzi o Udara.
+B: Chodzi o Udara. Twierdzisz, że zasnął na warcie.
+N: Meldował, że jeden człowiek poszedł na stu orków i wrócił. Co miałem pomyśleć?
+
+[UDAR_GAROND_PRAWDA]
+opcja=Udar mówił prawdę.
+B: Udar mówił prawdę. Co do jednego orka.
+N: Innosie... A ja kazałem mu się wyspać.
+N: Przeproszę go. Przy ludziach, tak samo jak go wyśmiałem.
+wpis=Garond uwierzył Udarowi i zamierza go publicznie przeprosić. Powinienem powiedzieć o tym Udarowi.
+
+[UDAR_GAROND_SKROMNIE]
+opcja=Trochę przesadził, ale nie kłamał.
+B: Może źle policzył. Ale nie spał i nie kłamał.
+N: Hm. Dobrze. Lepszy strażnik, który widzi za dużo, niż taki, który nie widzi nic.
+wpis=Garond nie wierzy we wszystko, co widział Udar, ale przestał go podejrzewać. Powinienem powiedzieć o tym Udarowi.
+
+[UDAR_2]
+opcja=Rozmawiałem z Garondem.
+B: Rozmawiałem z Garondem.
+N: Wiem. Przyszedł tu, na mur, przy całej straży. Podał mi rękę.
+N: Weź te bełty. Odkładałem je na najgorszy dzień, ale chyba mamy go za sobą.
+N: I jeszcze jedno. Gdy pójdziesz tam znowu, daj mi znać. Będę patrzył.
+wpis=Garond przeprosił Udara przy całej straży. Udar oddał mi swój zapas bełtów.
+
+[UDAR_2_SKROMNIE]
+opcja=Rozmawiałem z Garondem.
+B: Rozmawiałem z Garondem.
+N: Przestał się na mnie krzywić. Powiedział, że mam dobre oczy, tylko słabo liczę.
+N: Obaj wiemy, ilu ich było. Mnie to wystarczy. Weź kilka bełtów.
+wpis=Udar ma znowu spokój na murze.
+
+[DIEGO_SPOTKANIE]
+opcja=Kiedy ostatnio widziałeś pozostałych?
+B: Kiedy ostatnio siedzieliśmy razem? Ty, Milten, Gorn i Lester?
+N: Wszyscy czterej? Jeszcze pod Barierą. Mieliśmy swoje miejsce w kotlinie. Każdy coś przynosił i każdy wracał żywy.
+N: Teraz jeden siedzi u magów, drugi ugania się za orkami, a trzeci śpi pod gołym niebem.
+N: Pewnie nie zdołamy się zebrać. Ale ty i tak chodzisz wszędzie. Odwiedź ich i weź od każdego coś na stół. Resztą zajmę się ja.
+wpis=Diego tęskni za dawnymi spotkaniami czterech przyjaciół. Mam odwiedzić Miltena, Gorna i Lestera i przynieść od każdego coś na wspólny stół.
+
+[MILTEN_SPOTKANIE]
+opcja=Diego wspominał wasze spotkania.
+B: Diego wspominał wasze spotkania w kotlinie.
+N: Pamięta o tym? Zawsze mówił, że przychodzi tylko w interesach.
+N: Ja przynosiłem wino. Z zapasów Corrista, choć on chyba o tym wiedział. Nigdy nie powiedział ani słowa.
+N: Weź tę butelkę. I wypijcie też za niego.
+wpis=Milten dał mi butelkę wina na spotkanie.
+
+[GORN_SPOTKANIE]
+opcja=Diego wspominał wasze spotkania.
+B: Diego wspominał wasze spotkania w kotlinie.
+N: Ha! Milten zawsze zasypiał pierwszy, a Lester mówił do ogniska.
+N: Powiedz Diego, że wciąż jest mi winien jedną walkę na pięści.
+N: Masz, to na stół. Mocne. Nie pijcie tego przed bitwą.
+wpis=Gorn dał mi gorzałkę na spotkanie.
+
+[LESTER_SPOTKANIE]
+opcja=Diego wspominał wasze spotkania.
+B: Diego wspominał wasze spotkania w kotlinie.
+N: Tam było spokojnie. Żadnych głosów, żadnych snów. Tylko ogień i ci trzej.
+N: Od upadku Bariery nie przespałem dobrze ani jednej nocy. Ale tamte pamiętam.
+N: Zostało mi trochę ziela z dawnych czasów. Weź. Dla mnie i tak nie smakuje już tak samo.
+wpis=Lester dał mi swoje ostatnie ziele na spotkanie.
+
+[DIEGO_CZEKA]
+opcja=W sprawie spotkania...
+B: W sprawie spotkania...
+N: Brakuje jeszcze kogoś. Milten, Gorn, Lester. Odwiedź wszystkich trzech, inaczej to nie będzie to samo.
+
+[SPOTKANIE_KOMPLET]
+wpis=Byłem u wszystkich trzech. Pora wrócić do Diego.
+
+[DIEGO_FINAL]
+opcja=Byłem u wszystkich.
+B: Byłem u wszystkich. Wino od Miltena, gorzałka od Gorna, ziele od Lestera.
+N: Postaw tutaj. Tak właśnie to wyglądało.
+N: Wiesz, w kolonii powtarzałem każdemu nowemu, że bez przyjaciół tu nie przeżyje. Myślałem, że mówię o interesach.
+N: Tobie powiedziałem to samo pierwszego dnia. Dobrze, że wtedy słuchałeś.
+B: Za Corrista. Milten prosił.
+N: Za Corrista. I za to, żeby następnym razem przy stole siedziało nas pięciu.
+N: To dla ciebie. Trzymałem na czarną godzinę, ale ta godzina jest całkiem jasna.
+wpis=Wypiliśmy z Diego za dawne czasy i za następne spotkanie, już w piątkę.
+
+[DIEGO_FINAL_WYPITE]
+opcja=Byłem u wszystkich.
+B: Byłem u wszystkich. Ale... nie wszystko dowiozłem.
+N: Zgubiłeś po drodze czy sprzedałeś?
+B: To była długa droga.
+N: Nieważne. Liczy się, że każdy coś dał. Usiądź, mam własną butelkę.
+wpis=Nie dowiozłem wszystkich darów, ale Diego i tak wypił ze mną za przyjaciół.
+
+[MILTEN_PO_SPOTKANIU]
+opcja=Diego cię pozdrawia.
+B: Diego cię pozdrawia. Wypiliśmy za Corrista.
+N: Dziękuję ci. Jestem ostatnim z tamtych magów. Dobrze wiedzieć, że ktoś poza mną o nich pamięta.
+
+[GORN_PO_SPOTKANIU]
+opcja=Diego cię pozdrawia.
+B: Diego cię pozdrawia.
+N: I co z tą walką na pięści?
+B: Mówi, że wygrałby bez niej.
+N: Ha! Cały Diego. Następnym razem przyjdę osobiście.
+
+[LESTER_PO_SPOTKANIU]
+opcja=Diego cię pozdrawia.
+B: Diego cię pozdrawia. Mówi, że następnym razem siądziemy w piątkę.
+N: W piątkę... Śniło mi się dziś w nocy ognisko. Pierwszy dobry sen od dawna. Może to właśnie to.
+
+[LESTER_PATELNIA]
+opcja=Mówiłeś, że jestem ci coś winien.
+B: Mówiłeś, że jestem ci coś winien.
+N: Pamiętasz Bractwo? Pożyczyłeś ode mnie patelnię, żeby upiec trochę mięsa.
+B: I nie oddałem?
+N: Oddałeś. Czarną i pękniętą na pół. To była jedyna rzecz, jaką zabrałem z domu.
+N: Tamtej nic nie zwróci. Ale śpię pod skałą i jem zimne jagody. Zwykła patelnia byłaby już coś warta.
+wpis=Kiedyś zniszczyłem Lesterowi patelnię. Powinienem przynieść mu nową.
+
+[LESTER_PATELNIA_ODDAJ]
+opcja=Mam dla ciebie patelnię.
+B: Proszę. Patelnia. Cała.
+N: Naprawdę ją przyniosłeś... Ocaliłeś świat przed Śniącym, a chodzisz po wyspie z patelnią dla mnie.
+B: Dług to dług.
+N: Teraz jesteśmy kwita. Weź to, zostało mi po Bractwie. Rozjaśnia umysł, a mojemu to już nie pomoże.
+wpis=Lester ma nową patelnię. Jesteśmy kwita.
+
+[GORN_ORK]
+opcja=Słyszałeś o hordzie?
+B: Słyszałeś o hordzie za palisadą?
+N: Słyszałem? Cała dolina słyszała! A ty nie zaczekałeś na mnie!
+N: Dobrze, wybaczę ci. Ale jest tam jeszcze jeden, którego sam sobie upatrzyłem. Stoi na orkowym posterunku i łamie topory gołymi rękami.
+N: Biłem się z nim dwa razy i dwa razy ktoś nam przerwał. Ja stąd teraz nie odejdę, a on nie może tam stać bezkarnie.
+B: Mam się nim zająć?
+N: Zrób to. Tylko potem opowiedz mi wszystko. Dokładnie.
+wpis=Gorn ma porachunki z orkiem, którego nazywają Łamaczem Toporów. Stoi na orkowym posterunku w Górniczej Dolinie. Mam go pokonać i opowiedzieć Gornowi o walce.
+
+[GORN_ORK_PADL]
+opcja=Łamacz Toporów nie żyje.
+B: Łamacz Toporów nie żyje.
+N: Opowiadaj! Uderzył najpierw z góry, prawda?
+B: Z góry, a potem z prawej.
+N: Wiedziałem! Z prawej odsłaniał bok. Dwa razy to widziałem i dwa razy byłem o krok za wolny.
+N: Dobra robota. Napij się tego, przyda ci się siła. Następny jest mój.
+wpis=Opowiedziałem Gornowi o walce z Łamaczem Toporów. Następny ork należy do niego.
+
+[CAVALORN_DACH]
+opcja=Tęsknisz za swoją chatą?
+B: Tęsknisz za swoją chatą w Górniczej Dolinie?
+N: Częściej, niż bym chciał. To był mój pierwszy dom, z którego nikt nie mógł mnie wyrzucić.
+N: Dach zawsze przeciekał. Obiecywałem sobie, że go naprawię, a potem runęła Bariera.
+N: Gdybyś tam przechodził i miał przy sobie młotek... Wiem, to głupia prośba. Ale chciałbym, żeby stała, gdy wrócę.
+wpis=Cavalorn chciałby, żeby ktoś naprawił dach jego starej chaty w Górniczej Dolinie. Potrzebuję młotka.
+
+[CAVALORN_DACH_NAPRAWA]
+napis=Naprawiasz dach chaty Cavalorna
+wpis=Naprawiłem dach. Chata Cavalorna jeszcze trochę postoi.
+
+[CAVALORN_DACH_KONIEC]
+opcja=Naprawiłem twój dach.
+B: Naprawiłem dach twojej chaty.
+N: Naprawdę tam poszedłeś? Wśród orków i smoków, z młotkiem?
+B: Przecieka już tylko w rogu.
+N: Ten róg przeciekał od zawsze. Zostaw go, bez niego to nie byłaby moja chata.
+N: Weź strzały i trochę złota. A gdy to wszystko się skończy, przyjdź na pieczeń. Wiesz już, gdzie mieszkam.
+wpis=Cavalorn ma dokąd wrócić. Zaprosił mnie na pieczeń, gdy to wszystko się skończy.
+
+[LARES_RAPORT]
+opcja=Co słychać w porcie?
+B: Co słychać w porcie?
+N: Marynarze gadają, że ktoś nosi paladynom rudę całymi workami. Handlarze już podnoszą ceny.
+N: Widziałem kiedyś człowieka, który opróżnił skarbiec Gomeza. Miał podobny krok. Ile tego naprawdę jest?
+
+[LARES_PRAWDA]
+opcja=Dużo. Pełne skrzynie.
+B: Dużo. Pełne skrzynie, wszystko z Kolonii.
+N: Doceniam szczerość. W Nowym Obozie zebraliśmy kopiec rudy i nic nam z niego nie przyszło.
+N: Może twoja wreszcie komuś pomoże. Ode mnie nikt się o tym nie dowie.
+
+[LARES_MNIEJ]
+opcja=Kilka bryłek. Nic wielkiego.
+B: Kilka bryłek. Nic wielkiego.
+N: Rozumiem. Kilka bryłek. To właśnie będę powtarzał każdemu, kto zapyta.
+N: Trzymaj parę monet. W porcie dobrze wyglądać na biednego, ale nie na głodnego.
+
+[LARES_NIC]
+opcja=Nie wiem, o czym mówisz.
+B: Nie wiem, o czym mówisz.
+N: Dobra odpowiedź. Tak odpowiadali najlepsi z moich ludzi. Najgorsi też, ale oni się przy tym czerwienili.
+
+[LARES_DROGA_1]
+opcja=Jakieś nowiny?
+B: Jakieś nowiny?
+N: Widziałem wozy paladynów. Kiedyś policzyłbym straże i poczekał do zmroku.
+N: A dziś zdjąłem czapkę przed człowiekiem, który je przyprowadził. Starzeję się.
+
+[LARES_DROGA_2]
+opcja=Jakieś nowiny?
+B: Jakieś nowiny?
+N: Lord Hagen wyjechał z miasta przed świtem. Ludzie się boją, że już nie wróci.
+N: Ja myślę, że po raz pierwszy od przybycia zrobił coś, za co mógłbym go polubić.
+
+[LARES_DROGA_3]
+opcja=Jakieś nowiny?
+B: Jakieś nowiny?
+N: Paladyni szukają ludzi do kopalni. Uczciwa płaca, bez łańcuchów.
+N: Paru dawnych skazańców się zgłosiło. Z własnej woli wracają do tej dziury. Świat stanął na głowie.
+
+[VATRAS_KAZANIE]
+opcja=Mógłbym ci coś doradzić w sprawie kazań?
+B: Twoje kazania... Ludzie znają je już na pamięć.
+N: Powtarzam je, bo wciąż o nich zapominają. Ale może masz rację. O czym chcieliby dziś usłyszeć?
+
+[VATRAS_ORKOWIE]
+opcja=O zamku, który się nie poddał.
+B: O zamku w Górniczej Dolinie, który się nie poddał.
+N: O wytrwałości wobec siły, która wydaje się nie do pokonania. Tak, tego potrzebują.
+N: Opowiem im o tym jutro. Wróć i powiedz mi, czy słuchali.
+
+[VATRAS_PRZYJACIELE]
+opcja=O czterech przyjaciołach.
+B: O czterech przyjaciołach, których rozdzieliła Bariera, choć byli po tej samej stronie.
+N: Ogień, woda, miecz i cień. Różne drogi i jedna przyjaźń. Adanos lubi takie historie.
+N: Opowiem im o tym jutro. Wróć i powiedz mi, czy słuchali.
+
+[VATRAS_BEZ_ZMIAN]
+opcja=Właściwie niczego nie zmieniaj.
+B: Właściwie to niczego nie zmieniaj. Dobrze jest usłyszeć coś znajomego.
+N: Równowaga także potrzebuje stałości. Dziękuję ci, synu.
+
+[VATRAS_PO_ORKACH]
+opcja=Jak poszło kazanie?
+B: Jak poszło kazanie?
+N: Nikt nie odszedł przed końcem. Pewna kobieta zapytała, czy jej syn jest wśród obrońców zamku.
+N: Nie znałem odpowiedzi. Modliliśmy się razem. Weź te mikstury i zanieś tam trochę tej nadziei.
+
+[VATRAS_PO_PRZYJACIOLACH]
+opcja=Jak poszło kazanie?
+B: Jak poszło kazanie?
+N: Dwaj rybacy, którzy nie rozmawiali ze sobą od lat, wrócili razem na nabrzeże.
+N: Jedno pogodzenie waży więcej niż sto wysłuchanych słów. Weź te mikstury. Dla ciebie i dla tamtych czterech.
+
+[LEE_HORDA]
+opcja=Horda w Górniczej Dolinie została rozbita.
+B: Horda w Górniczej Dolinie została rozbita.
+N: Słyszałem. Dowodziłem armią i wiem, co znaczy stu orków. Na takiego wroga posyłałem trzy kompanie.
+N: Nie zapytam, jak to zrobiłeś. Zapytam, czy nie jesteś ranny.
+B: Nic poważnego.
+N: To dobrze. Mam niewielu ludzi, na których mogę liczyć.
+
+[LEE_DROGA_1]
+opcja=Garond wrócił do Khorinis.
+B: Garond wrócił do Khorinis z rudą.
+N: Garond... Pamiętam go jako młodego oficera. Mówił za dużo, ale nie zostawiał ludzi.
+N: Skoro ruda jest w porcie, okręt wkrótce odpłynie. To zmienia moje plany. Muszę się pospieszyć.
+
+[LEE_DROGA_2]
+opcja=Lord Hagen wyruszył do Górniczej Doliny.
+B: Lord Hagen wyruszył do Górniczej Doliny.
+N: Osobiście? Nie doceniłem go.
+N: W mieście zostało mniej paladynów niż kiedykolwiek. Dawniej uderzyłbym tej nocy.
+N: Ale nie wbija się noża w plecy komuś, kto poszedł ratować swoich. Poczekam.
+
+[LEE_DROGA_3]
+opcja=Garond otworzył kopalnię.
+B: Garond znów otworzył kopalnię.
+N: Każda bryłka z tej kopalni posłuży królowi, który zesłał mnie za Barierę.
+N: Ale posłuży też żołnierzom, a oni niczemu nie są winni. Dobrze zrobiłeś.
+
+[DIEGO_DROGA_1]
+opcja=Garond przywiózł rudę do miasta.
+B: Garond przywiózł rudę do miasta.
+N: Widziałem wozy. Wiesz, ile lat patrzyłem, jak ruda wyjeżdża z kolonii i nigdy nie wraca?
+N: Tym razem przynajmniej wiem, komu za nią dziękować.
+
+[DIEGO_DROGA_2]
+opcja=Lord Hagen wyjechał.
+B: Lord Hagen wyjechał z miasta.
+N: Górne miasto udaje, że nic się nie stało. Kupcy po cichu pakują srebra.
+N: Niech pakują. Ja kupuję ich domy.
+
+[DIEGO_DROGA_3]
+opcja=Garond otworzył kopalnię.
+B: Garond otworzył kopalnię w Górniczej Dolinie.
+N: Uważaj na zapasy. Kopalnia upada nie wtedy, gdy kończy się ruda, tylko gdy kończy się chleb.
+N: Powiedz mu to ode mnie. Przez dziesięć lat pilnowałem list dostaw i wiem, co mówię.
+
+[MILTEN_RUDA]
+opcja=Czujesz tę rudę?
+B: Garond ma już sporo rudy.
+N: Czuję ją przez ściany. Tyle magii w jednym miejscu widziałem tylko raz, w Nowym Obozie.
+N: Ładowałeś wtedy Uriziel, a ja byłem pewien, że obaj zginiemy. Spróbujmy tym razem niczego nie wysadzić.
+
+[MILTEN_HORDA]
+opcja=Horda za palisadą już nie istnieje.
+B: Horda za palisadą już nie istnieje.
+N: Tamtej nocy cała załoga zamku stała na murach. Nikt się nie odzywał.
+N: Modliłem się o cud, a potem zobaczyłem, że cud wraca sam, brudny i zmęczony. Cieszę się, że żyjesz.
+
+[GORN_DROGA]
+opcja=W Górniczej Dolinie sporo się zmieniło.
+B: W Górniczej Dolinie sporo się zmieniło.
+N: Wiem. Garond w końcu coś postanowił. Kiedy siedziałem u niego w lochu, nie umiał zdecydować nawet, co mi dać na kolację.
+N: To twoja robota, co? Przy tobie ludzie przestają czekać.
+
+# ---------------------------------------------------------------- male sprawy Khorinis
+
+[HANNA_MIOTLA]
+opcja=Potrzebujesz w czymś pomocy?
+B: Potrzebujesz w czymś pomocy?
+N: Skoro pytasz... Ktoś z gości zabrał mi miotłę. Codziennie wchodzą tu ludzie prosto z portu, a ja nie mam czym zamiatać.
+B: Rozejrzę się za jakąś.
+N: Zapłacę. Nie musi być nowa.
+wpis=Hanna z gospody potrzebuje miotły, bo swoją straciła. Każda się nada.
+
+[HANNA_MIOTLA_ODDAJ]
+opcja=Mam dla ciebie miotłę.
+B: Mam dla ciebie miotłę.
+N: Dziękuję. Mało kto pamięta o takich drobiazgach. Proszę, to dla ciebie.
+wpis=Hanna dostała miotłę.
+
+[LOBART_WILK]
+opcja=Masz jakieś kłopoty na farmie?
+B: Masz jakieś kłopoty na farmie?
+N: Wilk. Kręci się po polu i parobcy boją się wychodzić. Straż umie tylko zabierać plony, pomocy od niej nie doczekam.
+B: Zajmę się nim.
+N: Jeśli to zrobisz, dostaniesz uczciwą zapłatę.
+wpis=Po polu Lobarta kręci się wilk. Mam go zabić, żeby parobcy mogli pracować.
+
+[LOBART_WILK_PADL]
+opcja=Wilk nie żyje.
+B: Wilk nie żyje.
+N: Dobra robota. Ludzie wracają w pole, a ja dotrzymuję słowa. Trzymaj.
+wpis=Zabiłem wilka z pola Lobarta.
+
+[KARDIF_WODKA]
+opcja=Jak idzie interes?
+B: Jak idzie interes?
+N: Statki prawie nie przypływają, a marynarze piją za dwóch. Kończy mi się gorzałka. Przynieś trzy butelki, a zapłacę lepiej niż kupcy na targu.
+wpis=Kardifowi kończy się gorzałka. Mam mu przynieść trzy butelki.
+
+[KARDIF_WODKA_ODDAJ]
+opcja=Mam trzy butelki gorzałki.
+B: Mam trzy butelki gorzałki.
+N: W samą porę. Bez niej miałbym tu bójkę jeszcze przed zmrokiem. Oto pieniądze.
+wpis=Kardif ma zapas gorzałki.
+
+[BRAHIM_BLASK]
+opcja=Pracujesz nad nową mapą?
+B: Pracujesz nad nową mapą?
+N: Tak. Chcę zaznaczyć, skąd widać blask Bariery. Co jest za nią, tego nikt mi nie powie, ale sam blask można sprawdzić.
+B: Mam na to spojrzeć?
+N: Idź traktem w stronę farm, kawałek za miasto, i zapamiętaj, co widać nad górami. Ja nie mogę zostawić pracowni.
+wpis=Brahim chce wiedzieć, czy z traktu na farmy widać blask Bariery. Mam tam pójść i wrócić z odpowiedzią.
+
+[BRAHIM_TRAKT]
+opcja=Pracujesz nad nową mapą?
+B: Pracujesz nad nową mapą?
+N: Raczej poprawiam starą. Na każdej mapie nad górami zaznaczałem blask Bariery. Teraz jej nie ma i muszę wiedzieć, co naprawdę widać z traktu.
+B: Mogę to sprawdzić.
+N: Idź w stronę farm, kawałek za miasto, i popatrz na góry.
+wpis=Brahim poprawia mapy, bo Bariera znikła. Mam sprawdzić, co teraz widać z traktu na farmy.
+
+[BRAHIM_NA_MIEJSCU]
+wpis=Obejrzałem góry z traktu. Mogę wrócić do Brahima.
+
+[BRAHIM_BLASK_WROC]
+opcja=Byłem na trakcie.
+B: Byłem na trakcie. Blask widać wyraźnie, tuż nad granią.
+N: A więc aż stamtąd. Dobrze, zaznaczę to. Dziękuję, oto twoja zapłata.
+wpis=Brahim zaznaczył blask Bariery na mapie.
+
+[BRAHIM_TRAKT_WROC]
+opcja=Byłem na trakcie.
+B: Byłem na trakcie. Nad górami jest tylko niebo.
+N: Przez tyle lat rysowałem tam blask... Dziwnie będzie zostawić puste miejsce. Dziękuję, oto twoja zapłata.
+wpis=Brahim usunął Barierę ze swoich map.
+
+[GRIMES_PIWO]
+opcja=Brakuje ci czegoś z dawnych czasów?
+B: Brakuje ci czegoś z dawnych czasów?
+N: Bariery na pewno nie. Ale po szychcie siadaliśmy z chłopakami przy piwie. Większości z nich już nie ma. Wypiłbym za nich, tylko paladyni piwa nie dają.
+B: Ile ci potrzeba?
+N: Trzy wystarczą.
+wpis=Grimes chce wypić za kopaczy, z którymi pracował w Kolonii. Mam mu przynieść trzy piwa.
+
+[GRIMES_PIWO_ODDAJ]
+opcja=Przyniosłem piwo.
+B: Przyniosłem piwo.
+N: Za tych, którzy nie doczekali. Dobry z ciebie człowiek. Weź tę rudę, odłożyłem ją na czarną godzinę.
+wpis=Grimes wypił za dawnych towarzyszy.
+
+[DOBAR_KUZNIA]
+opcja=Jak idzie praca w kuźni?
+B: Jak idzie praca w kuźni?
+N: Pierwszy raz od tygodni mam z czego kuć. Miecz to godzina. Zbroja dwa razy tyle.
+N: Najpierw straż przy bramie, potem rycerze. Kiedy skończy się ruda, skończy się robota.
+B: A w nocy?
+N: W nocy śpię. Zmęczony kowal robi miecze, które pękają.
+
+[DOBAR_MIECZE]
+opcja=Dużo już wykułeś?
+B: Dużo już wykułeś?
+N: Przestałem liczyć po dziesiątym. Każdy z nich trafił do człowieka, który stoi na murze, zamiast pod nim leżeć.
+N: To także twoja zasługa. Dobre ostrze zaczyna się od dobrej rudy.
+
+[TANDOR_MIECZ]
+opcja=Słyszałem, że masz miecz z magicznej rudy.
+B: Podobno masz na sprzedaż miecz z magicznej rudy.
+N: Bywa. Nasi ludzie mają już swoje, więc Dobar czasem odkłada jeden dla mnie.
+N: Nie będzie tani. Złoto idzie na jedzenie dla zamku, a targować się nie zamierzam.
+
+[ORIC_KIEDY_PATROLE]
+opcja=Kiedy wyślecie patrole?
+B: Hordy już nie ma. Kiedy wyślecie patrole?
+N: Kiedy będę wiedział, że wrócą. Pod murami wciąż stoją orkowie.
+N: Niech zostanie ich garstka, a otworzę bramę jeszcze tego samego dnia.
+napis=Orkowie pod zamkiem: {o}
+
+[ORIC_PATROLE]
+opcja=Widziałem patrole poza murami.
+B: Widziałem wasze patrole poza murami.
+N: Dwie grupy po trzech ludzi. Jedna obchodzi zamek, druga pilnuje zachodniej drogi. Na noc wracają do bramy.
+N: Co kilka dni kolejna trójka rusza przez przełęcz do Khorinis, z rudą i meldunkiem.
+N: Zamek nie zostaje pusty. Tego błędu już nie popełnimy.
+
+[PATROL_SPOTKANIE]
+opcja=Coś się dzieje w Dolinie?
+B: Coś się dzieje w Dolinie?
+N: Wilki, zębacze i stare ślady orków. Po tym, co tu przeszliśmy, to prawie spokój.
+N: Dziwnie jest widzieć zamek z zewnątrz. Od środka wydawał się większy.
+
+[WYPRAWA_MIASTO]
+opcja=Przyjechaliście z Górniczej Doliny?
+B: Przyjechaliście z Górniczej Doliny?
+N: Dziś rano. Skrzynie są już pod strażą, a meldunek leży na stole w ratuszu.
+N: Zostaniemy dzień lub dwa i wracamy. Na zamku liczą każdego człowieka.
+B: Jak droga?
+N: Przeszliśmy ją bez jednego trupa. Miesiąc temu nikt by w to nie uwierzył.
+
+[HAGEN_MELDUNEK]
+opcja=Są wieści z Górniczej Doliny?
+B: Są wieści z Górniczej Doliny?
+N: Dotarli ludzie z zamku. Przywieźli rudę i pierwszy meldunek od dawna, w którym nie ma listy poległych.
+N: Przeczytałem go dwa razy.
+
+# ---------------------------------------------------------------- Przeszłość z Kolonii
+
+[DIEGO_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz. Sam widziałem ciało.
+N: Wielu tak myślało. Leżałem bez ruchu, aż zrobiło się cicho. W Kolonii cisza zawsze kiedyś przychodzi.
+N: Kto przeżył tam tyle lat co ja, umie też umrzeć na niby. Nie wracajmy do tego.
+
+[GORN_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Trzeba czegoś więcej, żeby mnie położyć na dobre. Obudziłem się pod stertą ciał i wyszedłem.
+N: Blizna została. Jak ktoś pyta, mówię, że ten drugi wygląda gorzej.
+
+[MILTEN_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Byłem bliżej Innosa, niż kiedykolwiek chciałem. Miałem przy sobie ostatni zwój leczenia. Zdążyłem go wymówić.
+N: Od tamtej pory modlę się dłużej. I zawsze noszę dwa zwoje.
+
+[LESTER_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Leżałem w ciemności i słyszałem głos, który mnie wołał. Nie poszedłem za nim.
+N: Śniący przyjmował każdego, kto się poddał. Ja się nie poddałem. Może dlatego dalej boli mnie głowa.
+
+[LEE_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Moi ludzie znieśli mnie z pola, zanim zrobił to ktoś inny. Riordian zszywał mnie całą noc.
+N: Mam jeszcze sprawę do króla. Z takim długiem człowiek nie umiera łatwo.
+
+[LARES_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: O to chodziło. Czasem najlepiej zniknąć tak, żeby nikt nie szukał.
+N: Płytka rana, dużo krwi, zero ruchu. Stara sztuczka z portu. Zostawmy to między nami.
+
+[CAVALORN_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Zwierzyna, która leży, nie zawsze jest martwa. Powinieneś to wiedzieć, sam cię uczyłem.
+N: Doczołgałem się do chaty i przeleżałem tam dwa tygodnie. Potem znaleźli mnie ludzie z Kręgu.
+
+[ANGAR_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Czasem sam nie jestem pewien. Pamiętam upadek, potem krzyk Śniącego. Od niego się ocknąłem.
+N: Moi ludzie leżeli wokół mnie. Żaden z nich już nie wstał. Dlaczego akurat ja, tego nie wiem.
+
+[WILK_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Pancerz z płytek pełzacza wytrzymuje więcej niż człowiek w środku. Tym razem wystarczyło.
+N: Kiedy się ocknąłem, w obozie było pusto. Zabrałem łuk i poszedłem.
+
+[BUSTER_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Też tak myślałem, kiedy leżałem w tym błocie. Ale błoto jest miękkie, a ja jestem uparty.
+N: Umiem upadać. Kto umie upadać, ten umie wstać.
+
+[JARVIS_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Najemnik dostaje swoje rany razem z żołdem. Tamta była głęboka, ale nie dość.
+N: Lee nie zostawia rannych. Dlatego dalej stoję tam, gdzie on każe.
+
+[TORLOF_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Przeżyłem bunt, sztorm i Barierę. Jeden cios więcej to nie koniec świata.
+N: Riordian mnie poskładał. Do dziś kuleję na deszcz, więc deszcz znam wcześniej niż inni.
+
+[CORD_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Dostałem cios, przed którym sam uczę się zasłaniać. Nauczyciel też czasem ma zły dzień.
+N: Wyciągnąłem z tego lekcję. Ty też powinieneś: zawsze sprawdzaj, czy przeciwnik nie oddycha.
+
+[CIPHER_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Prawie miałeś rację. Znalazł mnie ktoś z Bractwa i trzymał na zielu, dopóki rana się nie zamknęła.
+N: Od tamtej pory jeszcze bardziej cenię dobre ziele.
+
+[THORUS_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Strażnicy, którzy mnie nieśli do dołu, usłyszeli, że oddycham. Mieli szczęście, że to zauważyli.
+N: Nie będę cię pytał, co wtedy robiłeś. Ty nie pytaj mnie, co robię tutaj.
+
+[THORUS_KRUK]
+opcja=Kruk też miał nie żyć.
+B: Kruk też miał nie żyć. Widziałem go martwego.
+N: Wielu widziało. Wstał następnej nocy i nikt nie miał odwagi zapytać, kto mu pomógł.
+N: Od tamtej pory słucha głosu, którego my nie słyszymy. Beliar nie oddaje nikogo za darmo.
+
+[BLOODWYN_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Trzeba było sprawdzić dokładniej. Ja sprawdzam zawsze.
+N: Wylizałem rany i zapamiętałem twarze. Twoją też.
+
+[DEXTER_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Wielu na to liczyło. Miałem w torbie kilka mikstur, których nie sprzedałem. Dobrze, że były drogie.
+N: Interes to interes. Nie chowam urazy, dopóki mi się to opłaca.
+
+[FISK_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Strata była duża, ale nie całkowita. Przeżyłem, towar nie.
+N: Wtedy nauczyłem się trzymać plecami do ściany. Rozejrzyj się, gdzie stoi mój stragan.
+
+[HUNO_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Skórzany fartuch kowala jest grubszy niż niejedna zbroja. Uratował mi życie.
+N: Rany się zagoiły, ręce dalej trzymają młot. Więcej mi nie trzeba.
+
+[SNAF_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Leżałem przy kotle, a zapach gulaszu trzymał mnie przy życiu. Ktoś musiał go zamieszać.
+N: Kucharza trudno zabić. Zjadłem w życiu gorsze rzeczy niż jedno ostrze.
+
+[SCATTY_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Na arenie widziałem setki upadków. Wiem, kiedy leżeć i kiedy wstać.
+N: Ci, którzy stawiali na moją śmierć, przegrali. To była moja najlepsza walka.
+
+[FORTUNO_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Ciemno... Było ciemno. A potem ktoś mnie zawołał i kazał iść. Szedłem i szedłem.
+N: Nie pamiętam, czy umarłem. Nie pamiętam tylu rzeczy.
+
+[SATURAS_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Adanos nie był gotów mnie przyjąć. Moi bracia czuwali przy mnie całą noc i woda zrobiła swoje.
+N: Nie wracam do tamtych dni. Mamy teraz ważniejsze sprawy niż to, kto komu co jest winien.
+
+[CRONOS_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Straciłem wtedy wiele krwi, ale nie wiarę. Riordian przyszedł na czas.
+N: Mag Wody uczy się cierpliwości. Także wobec tych, którzy patrzyli, jak padam.
+
+[RIORDIAN_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Miałem przy pasie miksturę, którą warzyłem dla innych. Wystarczyła na jednego.
+N: Uzdrowiciel powinien raz spróbować własnego lekarstwa. Teraz robię je słodsze.
+
+[MERDARION_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Woda oddaje to, co do niej należy. Bracia znaleźli mnie na brzegu.
+N: Długo dochodziłem do siebie. Praca przy kamieniach pomaga nie myśleć o tamtym.
+
+[NEFARIUS_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Też byłem o tym przekonany. Obudziłem się w kręgu runicznym, a bracia czytali nade mną zaklęcie.
+N: Portal, który teraz badamy, przeraża mnie mniej niż tamta cisza.
+
+[MYXIR_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Dawni ludzie wierzyli, że umarli strażnicy mogą wskazywać drogę żywym. Teraz czytam o tym z większą uwagą.
+N: Bracia mnie odratowali. Pytania zostały.
+
+[GRIMES_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Zawalił się na mnie chodnik i przeżyłem. Potem było jeszcze parę takich chwil. Stary kopacz ma twardy kark.
+N: Wygrzebałem się. Ja zawsze się wygrzebuję.
+
+[URSHAK_ZYJE]
+opcja=Myślałem, że nie żyjesz.
+B: Myślałem, że nie żyjesz.
+N: Ur-Shak być szaman. Duchy przodków dotknąć rana i rana zasnąć.
+N: Obcy nie martwić się. Obcy być dalej przyjaciel.
+
+[LEE_NOWY]
+opcja=Byłem u ciebie w Nowym Obozie.
+B: Byłem u ciebie w Nowym Obozie.
+N: Wiem. Nie zapominam ludzi, którzy stali po mojej stronie, kiedy to coś kosztowało.
+N: Tutaj też jest dla ciebie miejsce. Zasady są te same, tylko pole większe.
+
+[LEE_STARY]
+opcja=W Kolonii byłem w Starym Obozie.
+B: W Kolonii byłem w Starym Obozie.
+N: Czyli staliśmy po dwóch stronach. Obozu już nie ma, Gomeza też nie.
+N: Oceniam ludzi po tym, co robią teraz. Ciebie też.
+
+[LEE_BRACTWO]
+opcja=W Kolonii byłem w Bractwie.
+B: W Kolonii byłem w Bractwie.
+N: Wasz guru chciał wolności dla wszystkich i prawie zgubił nas wszystkich. Nie winię cię za to.
+N: Ty przynajmniej skończyłeś to, co oni zaczęli.
+
+[LARES_NOWY]
+opcja=Pamiętasz Nowy Obóz?
+B: Pamiętasz Nowy Obóz? Byliśmy po tej samej stronie.
+N: Jasne, że pamiętam. Byłeś jednym z niewielu, którym nie musiałem dwa razy tłumaczyć roboty.
+N: W mieście nie mów o tym głośno. Tu nadal wieszają za mniej.
+
+[LARES_STARY]
+opcja=W Kolonii byłem w Starym Obozie.
+B: W Kolonii byłem w Starym Obozie.
+N: Czyli to wasze konwoje obrabialiśmy. Mam nadzieję, że nie stałeś wtedy przy żadnym wozie.
+N: Było, minęło. Dziś obaj wolimy, żeby nikt nie pytał, skąd jesteśmy.
+
+[DIEGO_STARY]
+opcja=Dobre były czasy w Starym Obozie.
+B: Dobre były czasy w Starym Obozie.
+N: Dobre dla tych, którzy umieli patrzeć pod nogi. Ty umiałeś.
+N: Wprowadziłem do obozu wielu ludzi. Niewielu z nich mogę dziś podać rękę.
+
+[DIEGO_NOWY]
+opcja=Poszedłem wtedy do Nowego Obozu.
+B: Poszedłem wtedy do Nowego Obozu, nie do was.
+N: Wiem. Powiedziałem ci pierwszego dnia, że masz trzy drogi. Wybrałeś sam i dobrze.
+N: Spotkaliśmy się i tak. Przyjaciele nie muszą spać w jednym obozie.
+
+[DIEGO_BRACTWO]
+opcja=Poszedłem wtedy do Bractwa.
+B: Poszedłem wtedy do Bractwa, nie do was.
+N: Dziwiłem się wtedy. Nie wyglądałeś na człowieka, który wierzy we wszystko, co usłyszy.
+N: Okazało się, że miałeś rację. Bez Bractwa nikt by nie zrozumiał, czym jest Śniący.
+
+[MILTEN_STARY]
+opcja=Pamiętasz Stary Obóz?
+B: Pamiętasz Stary Obóz?
+N: Pamiętam. Corristo, Torrez, Damarok... Zginęli w jeden dzień, bo Gomez wpadł w szał.
+N: Ty wtedy przeżyłeś, bo byłeś w drodze. Ja też. Myślę, że Innos miał w tym swój cel.
+
+[MILTEN_WODA]
+opcja=Byłem potem w Nowym Obozie.
+B: Byłem w Nowym Obozie, u Lee i Magów Wody.
+N: Magowie Wody przyjęli mnie, kiedy Stary Obóz zamknął bramy. Nie zapomnę im tego.
+N: Ogień czy woda, przy Śniącym to przestało mieć znaczenie.
+
+[GORN_NOWY]
+opcja=Brakuje ci Nowego Obozu?
+B: Brakuje ci Nowego Obozu?
+N: Karczmy na jeziorze tak. Szczurów i ryżu już nie.
+N: Najważniejsi ludzie i tak są tutaj. Lee, Wilk, Cord. I ty.
+
+[GORN_STARY]
+opcja=W Kolonii byłem w Starym Obozie.
+B: W Kolonii byłem w Starym Obozie.
+N: Nikt nie jest doskonały. Odbijałeś ze mną Wolną Kopalnię, więc już dawno ci to wybaczyłem.
+N: Liczy się, z kim stoisz, kiedy robi się gorąco.
+
+[LESTER_BRACTWO]
+opcja=Pamiętasz obóz na bagnie?
+B: Pamiętasz obóz na bagnie?
+N: Każdej nocy. Widzę świątynię, słyszę śpiew i wiem, co z tego wyszło.
+N: Ty też byłeś jednym z nas. Dobrze, że jest z kim o tym milczeć.
+
+[ANGAR_BRACTWO]
+opcja=Byłem w Bractwie, u ciebie.
+B: Byłem w Bractwie, u ciebie. Nie pamiętasz?
+N: Tak... Teraz widzę to wyraźnie. Stałeś przy mnie, kiedy Y'Berion umierał.
+N: Powierzyłem ci wtedy ostatnią nadzieję Bractwa. Dobrze zrobiłem.
+
+[ANGAR_KOLONIA]
+opcja=Przyniosłem wam almanach i kamień.
+B: Pomogłem wam w wielkim przywołaniu. Przyniosłem almanach i kamień ogniskujący. Nie pamiętasz?
+N: Kamień... Tak. Byłeś przy przywołaniu, kiedy Y'Berion upadł. Nie z naszego obozu, a jednak pomogłeś.
+N: Wybacz. Od upadku Bariery wspomnienia wracają do mnie po kawałku.
+
+[TORLOF_ZEGLARZ]
+opcja=Jesteś żeglarzem?
+B: Jesteś żeglarzem?
+N: Do diaska, w końcu ktoś zapytał. Tak, jestem żeglarzem. Dlaczego pytasz?
+B: Chcę popłynąć na pewną wyspę. Potrzebuję kapitana.
+N: Najpierw trzeba dostać się na okręt, a paladyni trzymają straż przy trapie.
+N: Jeszcze niedawno powiedziałbym, żeby wpuścić orków do zamku w Górniczej Dolinie. Ale zamek jest wolny i dobrze. Nie chciałbym mieć tych ludzi na sumieniu.
+N: Zrobimy to inaczej. Przynieś mi sześć butelek ginu. Znam żołnierzy. Nudna warta i pełna butelka zrobią resztę.
+wpis=Zamek w Górniczej Dolinie jest bezpieczny, więc Torlof ma inny plan. Mam mu przynieść sześć butelek ginu dla straży przy okręcie. Potem porozmawiamy o posadzie kapitana.
+
+[TORLOF_BRAMA]
+opcja=Bramy zamku nie otworzę.
+B: Bramy zamku nie otworzę. Orkowie zostali odparci.
+N: Słyszałem. Może to i lepiej. Kiepsko spałem, odkąd ci to zaproponowałem.
+N: Zrobimy to inaczej. Przynieś mi sześć butelek ginu. Zaniosę je straży przy trapie.
+B: Myślisz, że się skuszą?
+N: Stoją tam od tygodni i patrzą na wodę. Skuszą się.
+wpis=Zamek w Górniczej Dolinie jest bezpieczny, więc Torlof ma inny plan. Mam mu przynieść sześć butelek ginu dla straży przy okręcie. Potem porozmawiamy o posadzie kapitana.
+
+[TORLOF_GIN]
+opcja=Mam sześć butelek ginu.
+B: Mam sześć butelek ginu.
+N: Dobrze. Zajmę się tym jeszcze przed zmrokiem.
+N: Kiedy przyjdzie pora, nikt przy trapie nie zapyta, kto wchodzi na pokład. Teraz możemy pogadać o rejsie.
+wpis=Torlof dostał gin dla straży przy okręcie. Mogę z nim porozmawiać o rejsie na wyspę.

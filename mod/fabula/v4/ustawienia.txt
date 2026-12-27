@@ -1,0 +1,41 @@
+# Ustawienia wątku Garonda. Zmiany działają po ponownym uruchomieniu gry.
+# sprzedaż: ile złota Garond płaci za jedną bryłkę (bez doświadczenia); zwykły kupiec też daje około 30
+cena=30
+# oddanie na potrzeby wyprawy: złoto i doświadczenie za jedną bryłkę
+oddanie_zloto=10
+oddanie_pd=1
+# ile bryłek mieści jedna skrzynia
+skrzynia=50
+# od ilu skrzyń zaczynają się kolejne etapy fabuły
+prog1=20
+prog2=50
+prog3=100
+# ilu skrzyń zażądał król Rhobar (pełne zamówienie)
+prog4=200
+# ilu orków stoi za palisadą (tylko przy pierwszym wejściu do Górniczej Doliny)
+orkowie=100
+
+# ---- kuźnia na zamku (kto dostaje sprzęt: zamek.txt)
+# co która skrzynia trafia do kuźni; do zamówienia króla i tak się liczy
+kuznia_co_ktora=10
+# ile bryłek zużywa miecz i wzmocnienie zbroi
+miecz_ruda=25
+zbroja_ruda=50
+# ile minut gry trwa praca; kowal kuje tylko w tych godzinach
+miecz_minuty=60
+zbroja_minuty=120
+kowal_od=8
+kowal_do=20
+# o ile rośnie ochrona wzmocnionej zbroi
+zbroja_ochrona=20
+# handlarz: najwyżej tyle mieczy naraz i nowy najwcześniej po tylu dniach
+handlarz_miecze=2
+handlarz_dni=3
+
+# ---- patrole i wyprawy: ruszają, gdy horda zginie, a pod zamkiem zostanie najwyżej tylu orków
+orkowie_pod_zamkiem=10
+# co ile minut gry patrol idzie do następnego punktu
+patrol_minuty=60
+# co ile dni grupa rusza do Khorinis i ile dni tam zostaje
+wyprawa_co_dni=5
+wyprawa_postoj=2

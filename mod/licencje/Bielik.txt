@@ -1,0 +1,4 @@
+Modele jezykowe Bielik 11B v3.0 Instruct i Bielik Minitron 7B v3.0 Instruct
+Autor: SpeakLeash, https://huggingface.co/speakleash
+Licencja: Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
+Wersje Q4_K_M z biblioteki ollama.com, bez zmian.

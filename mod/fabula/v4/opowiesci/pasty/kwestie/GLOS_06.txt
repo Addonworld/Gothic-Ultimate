@@ -1,0 +1,6 @@
+# Kwestie (glos 06)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_HUNO_ZYJE_06_01	Kowal jest jak stal. Walą w niego, stygnie, a potem znowu się nadaje.
+DIA_WATEK_HUNO_ZYJE_06_02	Zahartowali mnie w beczce z wodą. Szukali wiadra, znaleźli mnie.
+DIA_WATEK_MERDARION_ZYJE_06_01	Wpadłem do wody, a Mag Wody w wodzie nie tonie. Tak głosi nauka. Sprawdziłem ją do połowy.
+DIA_WATEK_MERDARION_ZYJE_06_02	Potem mnie wyłowili. Nauka wymaga poprawek.

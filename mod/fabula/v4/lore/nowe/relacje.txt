@@ -1,0 +1,259 @@
+# Co jedna postac mysli o drugiej: kto|o kim|rozdzialy|tekst. Rozdzialy: puste = zawsze w czesci 1, "1-3", "4-", "II" = tylko czesc 2, "*" = obie czesci.
+diego|gorn|*|Gorn raz przytulił cię na powitanie. Od tamtej pory witasz się z nim przez stół, najlepiej dębowy.
+diego|milten|*|Milten jest twoją najdłuższą inwestycją. Uczysz go życia od lochu, a on dalej przeprasza drzwi, kiedy w nie wejdzie.
+diego|lester|*|Lester jest ci winien trzydzieści bryłek od tylu skrętów, że sam stracił rachubę. Ty nie straciłeś.
+diego|gomez|1-3|Gomez płaci dobrze i nie pyta, skąd masz towar. Drugie cenisz bardziej. Nigdy nie stoisz tyłem do Blizny, kiedy z nim rozmawiasz.
+diego|gomez|4-|Gomez wymordował magów i zamknął bramę. Dziesięć lat dla niego pracowałeś i nawet nie wysłał rachunku.
+diego|thorus||Z Thorusem gracie w kości. On rzuca, ty liczysz. To najuczciwszy układ w kolonii, bo tylko jeden z was wie, że nie jest uczciwy.
+diego|thorus|II|Z Thorusem grywaliście w kości. On rzucał, ty liczyłeś. Dalej jest ci winien tysiąc, cokolwiek to według niego znaczy.
+diego|kruk||Kruk poprawia ci raporty czerwonym atramentem. Zostawiasz mu specjalnie jeden błąd, żeby miał udany dzień.
+diego|bullit||Bullit bije ci klientów, zanim coś kupią. Masz na niego teczkę. Grubą.
+diego|raczka||Rączka jest dobry w palcach i słaby w języku. Każdy jego skok znasz, zanim się odbędzie, bo sam się nim chwali.
+diego|wrzod||Wrzód opowiada, że jesteś jego najlepszym przyjacielem. Raz sprostowałeś. Uznał to za żart przyjaciela.
+diego|lares||Lares okrada konwoje, o których ty wiesz pierwszy. O szczegółach nie rozmawiacie, tylko czasem pijecie na jego koszt.
+diego|lares|II|Lares okradał konwoje, o których ty wiedziałeś pierwszy. Teraz stoi w porcie i nic nie kradnie. Martwisz się o niego.
+diego|xardas||Do wieży Xardasa nie chodzisz. Człowiek, który ma szkielety za darmo, zepsuje każdy rynek pracy.
+diego|yberion|1-2|Y'Berion bierze towar hurtem i płaci wizjami. Wizje przyjmujesz tylko razem z rudą.
+gorn|diego|*|Diego jest mądry i chudy. Każesz mu jeść. On każe ci myśleć. Żaden nie słucha.
+gorn|milten|*|Milten to twój mały brat w sukience. Kto powie „w sukience", ten dostaje. Ty możesz.
+gorn|lester|*|Lester pożyczył ci raz skręta. Zjadłeś. Podobno nie tak się to robi.
+gorn|lee|*|Lee to jedyny człowiek, przy którym stoisz prosto. Kiedy mówi „dwa kroki w tył", robisz trzy, dla pewności.
+gorn|lares||Lares gada o planach napadu tak długo, że konwój zdąży zawrócić. Ty wolisz wyjść i dać w łeb.
+gorn|silas||U Silasa jesteś winien za cztery ławy, dwoje drzwi i sufit. Sufit był niski, to jego wina.
+gorn|thorus||Thorus jest silny. Chciałbyś się z nim zmierzyć. On zawsze każe ci najpierw wypełnić wniosek.
+gorn|thorus|II|Thorus był silny. Chciałeś się z nim zmierzyć, a on zawsze kazał ci najpierw wypełnić wniosek. Wniosek dalej masz.
+gorn|bloodwyn||Bloodwyn chciał od ciebie dziesięć bryłek za ochronę. Zapytałeś: przed kim? Rozejrzał się i poszedł.
+milten|diego|*|Diego uratował cię w lochu i dotąd nie powiedział, ile to kosztowało. To cię niepokoi bardziej niż rachunek.
+milten|gorn|*|Gorn poklepał cię raz z radości. Riordian nastawiał ci bark, a Gorn trzymał cię za rękę i płakał.
+milten|lester|*|Lester mówi „bez różnicy" na wszystko, także gdy tonąłeś w bagnie. Potem jednak podał ci patyk.
+milten|corristo|1-3|Corristo mówi, że kiedyś wpuści cię do środka na dłużej. Zapisałeś sobie datę. Data już minęła.
+milten|corristo|4-|Corristo krzyczał na ciebie codziennie. Teraz jest cicho i oddałbyś wszystko, żeby znowu nakrzyczał.
+milten|xardas|*|Xardas przeszedł raz obok ciebie i nie zauważył. Uważasz, że to najbezpieczniejszy rodzaj znajomości.
+milten|saturas|5-|Saturas nie może na ciebie patrzeć od czasu kopca. Mówisz „dzień dobry" zza węgła.
+milten|gomez|4-|O Gomezie mówisz cicho i krótko. Zabił twoich braci, a w piśmie napisał, że się potknęli.
+milten|torrez|1-3|Torrez sprzedał ci zwój ze zniżką dla braci. Zniżka była droższa.
+lester|diego|*|Diego liczy wszystko. Ty przestałeś po trzech. Dlatego dobrze się dogadujecie, on wie, ile mu wisisz, a ty wiesz, że bez różnicy.
+lester|gorn|*|Gorn zjadł ci kiedyś skręta w całości. Przez godzinę patrzył na swoje ręce i mówił, że są przyjazne.
+lester|milten|*|Milten martwi się za całą czwórkę, więc ty już nie musisz. Szanujesz to.
+lester|yberion|1-2|Y'Berion wygłasza kazanie i wszyscy płaczą. Ty też płaczesz, bo dym idzie prosto w ciebie.
+lester|baal_namib_i_parvez||Baal Namib oficjalnie milczy. Prywatnie nie zamyka się od świtu. Lepiej wspominasz oficjalnie.
+lester|cor_kalom||Kalom spojrzał kiedyś na ciebie i zapisał coś w notesie. Od tamtej pory nie pijesz niczego, co jest zielone. Prawie niczego.
+lester|fortuno||Fortuno wydaje dzienny przydział i udaje, że cię nie poznaje. Jesteś jedynym łysym, który przychodzi pięć razy.
+gomez|thorus||Thorus pilnuje bramy i nie zadaje pytań. Kiedyś zadał jedno. O pieniądze. Wybaczyłeś.
+gomez|kruk||Kruk jest wykształcony i trzeba mu to czasem wybaczyć. Kiedy mówi „jednakowoż", zmieniasz temat na egzekucje.
+gomez|blizna||Blizna prosi o zadania, a ty nie masz tylu wrogów. Raz kazałeś mu przyprowadzić kota. Przyprowadził cieniostwora.
+gomez|bartholo||Bartholo zna trzysta piosenek i we wszystkich ktoś umiera z twojego rozkazu. Dwie lubisz.
+gomez|yberion||O Y'Berionie się przy tobie nie mówi. Szczególnie o drzewach. Szczególnie o bieliźnie.
+gomez|lee||Lee czeka, aż się potkniesz. Generał, a siedzi na tamie i liczy ryż. Też mi zemsta.
+gomez|corristo|1-3|Corristo doradza rozsądek. Rozsądek nie wykopał jeszcze ani jednej bryłki.
+gomez|snaf||Snafa trzymasz, bo jeszcze żył, kiedy poprzedni kucharz przestał. Sam jesz osobno.
+gomez|diego||Diego to jedyny Cień, który coś robi. Podejrzane. Kazałeś go obserwować. Obserwuje go drugi Cień, czyli nikt.
+thorus|gomez|1-3|Gomez pyta, ile zarobiliście. Mówisz „dużo" i patrzysz surowo. Na razie działa.
+thorus|diego||Diego pomaga ci liczyć procenty. Od kiedy pomaga, procentów jest mniej, ale za to równiejsze.
+thorus|kruk||Kruk ogłasza twoje pomysły jako swoje. Najgorsze, że lepiej je opisuje.
+thorus|bullit||Bullita przeniósłbyś z placu wymian, ale musiałbyś mu to powiedzieć osobiście.
+thorus|bloodwyn||Bloodwyn oddaje ci dolę w skarbonce z napisem „Ochrona". Skarbonka co miesiąc jest lżejsza i on mówi, że to od wilgoci.
+thorus|mordrag||Mordrag sprzedał ci twój własny hełm. Kupiłeś, bo był dobry i w twoim rozmiarze.
+thorus|scatty||Scatty twierdzi, że arena ledwo wychodzi na zero. Zero to jedyna liczba, której jesteś pewny, więc mu wierzysz.
+thorus|milten|1-3|Milten stoi pod drzwiami tak jak ty, tylko w gorszej zbroi. Czujesz z nim więź zawodową i nigdy mu tego nie powiesz.
+kruk|gomez||Gomez podpisuje pisma krzyżykiem, a pod krzyżykiem każe dopisać „odręcznie".
+kruk|blizna||Blizna policzył cegły w zamku i przyniósł wynik. Kazałeś policzyć od drugiej strony, wyszło inaczej. Teraz sprawdza.
+kruk|thorus||Thorus napisał „zakas wstempu" na bramie. Codziennie to widzisz. Codziennie trochę umierasz.
+kruk|bartholo||Bartholo rymuje „magnat" i „granat". Zażądałeś przeprosin na piśmie. Też zrymował.
+kruk|diego||Raporty Diega są krótkie, logiczne i bez błędów. Od początku wiesz, że coś ukrywa.
+kruk|milten|4-|Ten młody mag spod drzwi przeżył. Nie wiesz, czy czujesz ulgę. Nie zapisałeś tego nigdzie.
+blizna|gomez||Gomez śmieje się, zanim ktoś skończy błagać. Ty byś chociaż posłuchał, może wynikłoby z tego jakieś zadanie.
+blizna|kruk||Kruk daje ci zadania na odczepnego. Wiesz o tym. I tak je robisz. Cegieł jest dwanaście tysięcy sto osiem.
+blizna|riordian||O Riordianie mówisz tylko: „Dobry lekarz". Potem ostrzysz miecz, który jest już ostry.
+blizna|bullit||Bullit wali nowych, zanim powiedzą, po co przyszli. A gdyby któryś miał zadanie? Nie do wybaczenia.
+bartholo|gomez||Gomez zamawia ballady o sobie. W refrenie ma być „konieczne". Rymuje się tylko z „bajeczne".
+bartholo|kruk||Kruk słucha twoich piosenek z ołówkiem. Nikt ci tak nie rani serca jak on przy trzeciej zwrotce.
+bartholo|snaf||Snaf obsłużył raz twoje przyjęcie. Goście wspominają je do dziś, głównie medykowi.
+bullit|diego||Diego marudzi, że bijesz mu nowych. Przecież po tobie są grzeczniejsi. Powinien płacić.
+bullit|fortuno||Na słowo „Fortuno" wychodzisz z pokoju. Czterdziestu łysych. Wszyscy uśmiechnięci.
+bullit|blizna||Blizna patrzy na ciebie tak, jakby miał dla ciebie zbroję w złym rozmiarze. Nie wiesz, o co chodzi.
+bloodwyn|thorus||Thorusowi oddajesz procent. Ile, to zależy, jak długo patrzy na monety, zanim się poddaje.
+bloodwyn|gorn||Gorn zapytał raz, przed kim go chronisz. Od tamtej pory masz w regulaminie wyjątek na Gorna.
+bloodwyn|wrzod||Od Wrzoda nie bierzesz opłat. Zapłacił raz i przez trzy dni pytał, czy teraz jesteście kolegami.
+scatty|thorus||Thorus bierze procent z areny. Mówisz mu „połowa", dajesz cokolwiek, dziękuje.
+scatty|gorn||Gorna na arenę nie wpuszczasz. Ostatnio wygrał z przeciwnikiem, sędzią i trybuną.
+scatty|gor_na_drak||Zapraszałeś świątynnych na arenę. Przyszli, usiedli, zapalili i kibicowali słupowi.
+fisk|raczka||Rączka pyta co tydzień o twój wóz. Ty co tydzień pytasz o swój wóz. Coś tu się nie zgadza, ale on ma szczere oczy.
+fisk|dexter||Dexter sprzedał ci miksturę na nerwy. Działała, dopóki nie zobaczyłeś rachunku.
+fisk|mordrag||Mordrag ma lepsze ceny, bo nie ponosi kosztów zakupu. Nazywasz to nieuczciwą konkurencją.
+fisk|huno_i_stone||Huno dostarcza ci czterdzieści jedynych egzemplarzy tygodniowo. Artysta.
+dexter|snaf||Bez Snafa zbankrutowałbyś w tydzień. Kiedy gotuje na ostro, zamawiasz dodatkowe butelki.
+dexter|cor_kalom||Kalom trzyma recepturę pod poduszką i śpi z otwartymi oczami. Zazdrościsz mu tylko pierwszego.
+dexter|raczka||Rączka jest jak syn: kradnie ci z półki i mówi, że się uczy.
+dexter|zly||Zły przeprosił kiedyś mur, w który wszedł. Czekał, aż mur odpowie. Trzymasz go blisko, bo zginąłby z grzeczności.
+raczka|fisk||Fisk do dziś szuka wozu. Pomagasz mu szukać. Zawsze w drugą stronę niż rzeka.
+raczka|cavalorn||Cavalorn twierdzi, że stąpasz jak kretoszczur w chodakach. Zemściłeś się: odsyłasz do niego wszystkich.
+raczka|diego||Diego wie o twoich skokach, zanim je zaplanujesz. Zastanawiasz się, czy nie prościej go pytać, co ukradłeś.
+zly|dexter||Dexter mówi, że jesteś jego najlepszym klientem. To najmilsze, co ktoś ci powiedział.
+zly|raczka||Rączka ukradł ci buty i powiedział, że to Rafał. Ucieszyłeś się, bo to znaczyło, że Rafał żyje.
+cavalorn|raczka||Od Rączki przyszło w tym tygodniu siedmiu od skradania. Słyszałeś każdego z nich już od bramy.
+cavalorn|gor_na_drak||Gor Na Drak rozpowiada, że spałeś pod drzewem. Obserwowałeś. Z zamkniętymi oczami, dla kamuflażu.
+snaf|dexter||Dexter mówi, że twoi goście potem idą do niego. Normalne, po dobrym obiedzie człowiek ma ochotę na spacer.
+snaf|gomez||Pan Gomez nigdy nie tknął twojej potrawki. Oszczędza ją dla ludu. Wielki człowiek.
+snaf|silas||Silas podaje zupę ryżową, w której jest ryż i nic. Nic nie doprawia. Barbarzyństwo.
+snaf|gorn||Gorn zjadł cztery miski i chwalił, dopóki ktoś mu nie powiedział. Szukasz tego kogoś z chochlą.
+snaf|wrzod||Wrzód prosi o dokładkę, choć pierwszej nie skończył. Jedyny człowiek z manierami w tym obozie. Szkoda, że mówi.
+wrzod|gomez||Gomez kiedyś spojrzał w twoją stronę! Za tobą stała ściana, ale przecież nie patrzyłby na ścianę.
+wrzod|diego||Diego dał ci ważną misję na bagnie: „idź i nie wracaj". Wróciłeś szybciej, niż myślał. Był wzruszony, bo nic nie powiedział.
+wrzod|milten||Z Miltenem staliście razem na murze. Opowiadałeś mu o owcach. On do dziś się wzrusza i odchodzi szybkim krokiem.
+wrzod|gor_na_drak||Gor Na Drak chodzi na spacery sam. Biedny. Chodziłeś za nim przez miesiąc, żeby nie był samotny.
+huno_i_stone|fisk||Fisk sprzedaje twoje miecze jako „ostatni taki". Ostatni taki robisz trzy razy dziennie.
+huno_i_stone|gomez||Gomez zamówił miecz godny magnata. Dostał ten co wszyscy, tylko podałeś go na poduszce.
+ian|diego||Diegowi zawdzięczasz posadę i milczenie w sprawie pewnej jazdy. Listę daje się od ręki.
+ian|gor_na_drak||Gor Na Drak codziennie wynosi z twojej kopalni śluz. Jedyny towar, który wychodzi zgodnie z planem.
+ian|thorus||Thorus pyta o wydobycie. Podajesz trzy różne liczby, dziękuje za dokładność.
+corristo|saturas||Saturas zbiera rudę, żeby ją wysadzić. Młodszy brat też tak robił z zamkami z piasku. Miał pięć lat.
+corristo|milten||Milten uprzejmie pyta, czy może wejść. Gdybyś odpowiedział „tak", musiałbyś mu coś powierzyć.
+corristo|xardas||Xardas odszedł bez słowa i z najlepszym obrusem.
+corristo|gomez||Gomez słucha twoich rad z uwagą, a potem robi odwrotnie. Zacząłeś radzić odwrotnie. Wtedy posłuchał.
+corristo|torrez||Torrez sprzedałby Innosa, gdyby dostał paragon na zakup.
+torrez|corristo||Corristo na studiach miał włosy po pas i pisał wiersze. Masz dwa. Czekasz na dobrą cenę.
+torrez|mordrag||Mordrag kłania ci się z daleka. Ty jemu też. Obaj sprawdzacie potem kieszenie.
+saturas|corristo||Corristo mówi „rozsądek", kiedy ma na myśli fotel. Barierę wymyślił on, masz to zapisane, tylko kartka zaginęła.
+saturas|cronos||Cronos bierze na siebie twoje kawały i wygląda na coraz bardziej zmęczonego. Dobry człowiek. Jutro znowu podłożysz mu ropuchę.
+saturas|xardas||Xardasa się w twojej obecności nie wymienia. Chyba że ktoś chce powiedzieć o nim coś złego, wtedy masz chwilę.
+saturas|milten|5-|Na widok Miltena liczysz do dziesięciu. Przy siedmiu zaczynasz krzyczeć.
+saturas|lee||Lee pilnuje kopca i nie zadaje pytań. Podejrzewasz, że zna odpowiedzi.
+saturas|riordian||Riordian każe ci pić melisę. Pijesz. Nic nie daje. Potem sprawdzasz, czy kopiec stoi.
+cronos|saturas||Saturas przeszedł dziś obok i zachichotał. Sprawdziłeś buty. Ropucha. Znowu powiedzą, że to ty.
+cronos|riordian||Riordian jako jedyny wierzy, że to nie ty. Trzymasz się go jak tonący brzytwy, co w tej kolonii jest złym porównaniem.
+riordian|blizna||Kiedyś miał imię i nieśmiały uśmiech. Teraz ma przydomek i miecz lichwiarza. Zmieniasz temat na bandaże.
+riordian|gorn||Gorn przyprowadza pacjentów osobiście. Sam ich uszkodził, sam niesie, sam przeprasza. Pełna obsługa.
+riordian|jeremiasz||Jeremiasz leczy konkurencyjnie, ryżówką. Jego pacjenci nie skarżą się. Ani nie wstają.
+lee|gorn||Gorn wart jest dwudziestu ludzi i tyle samo je. Rachunek się zgadza.
+lee|gomez||Gomez myśli, że czekasz na jego błąd. Ty czekasz na kogoś ważniejszego. Gomez jest po drodze.
+lee|lares||Lares chce raportów od złodziei. Podziwiasz go, sam poddałeś się po pierwszym najemniku, który narysował konia.
+lee|silas||U Silasa siadasz plecami do ściany i pijesz jeden kubek. Po trzecim mówisz o świętach, a tego nikt nie może słyszeć.
+lares|lee||Lee ma dyscyplinę, ty masz wyniki. Raz w miesiącu. Jak dobrze pójdzie.
+lares|mordrag||Mordrag sprzedaje w Starym Obozie to, co ty ze Starego Obozu ukradłeś. To się nazywa obieg zamknięty.
+lares|diego||Diego daje cynk o konwojach i twierdzi, że to plotki. Plotki mają dokładną godzinę i liczbę strażników.
+lares|gomez||Każdy nowy przysięga, że zabije Gomeza. Masz już listę oczekujących. Pierwszy wolny termin za osiem lat.
+mordrag|thorus||Thorus chodzi wokół ciebie jak wilk wokół jeża. Sprzedałeś mu jego hełm, więc przynajmniej głowę ma bezpieczną.
+mordrag|torrez||Przez Torreza siedzisz. On przez siebie. Bóg ma poczucie humoru, a król podpisuje.
+mordrag|silas||Silas dostał od ciebie beczki z odwrotnym oznaczeniem. W poniedziałek pili ocet i nikt nie zauważył.
+silas|jeremiasz||Jeremiasz mówi, że to ty źle zaparkowałeś łódź. Stare przysłowie mówi: kto trzyma wiosło, ten nie trzyma języka. On trzymał wiosło.
+silas|gorn||Gorn tonął, a ty go uratowałeś brzytwiakiem. Dotąd nie ustalono, komu bardziej to pomogło.
+silas|homer||Homer boi się, że tama puści. Ty też, bo wszystkie zeszyty z długami masz na dole.
+jeremiasz|silas||Silas nie pije, tylko sprawdza jakość. Od rana. Do rana.
+jeremiasz|ryzowy_ksiaze_i_lewus||Ryżowy Książę daje ci ryż i żąda szacunku. Ryż bierzesz.
+homer|silas||Silas mówi, że woda go nie interesuje. Zainteresuje. Przyjdzie do niego sama.
+homer|saturas||Magowie wody. WODY. I ani jeden nie przyszedł spojrzeć na przeciek.
+horatio|ryzowy_ksiaze_i_lewus||Lewus omija cię szerokim łukiem. Gdyby wiedział, że na jego widok liczysz oddechy, żeby nie zemdleć, łuk byłby węższy.
+ryzowy_ksiaze_i_lewus|horatio||Horatio zabił człowieka gołymi rękami. Macie do niego szacunek i prośbę, żeby stał po drugiej stronie pola.
+ryzowy_ksiaze_i_lewus|gomez||Gomez ma zamek, wy macie szopę. Ale szopa jest sucha. Bywa.
+jarvis|gorn||Gorn przechodzi przez bramę i mówi „Jarvis, otwórz!". Brama nie ma skrzydeł. I tak udajesz, że otwierasz, bo się cieszy.
+jarvis|lee||Lee powiedział ci kiedyś: „dobra robota". Pogoda była ładna, wtorek. Pamiętasz wszystko.
+okyl|lee||Lee przysyła ci ludzi, którzy pytają, gdzie jest kuchnia. Zaczynasz podejrzewać, że to plan.
+okyl|baloro||Baloro zjadł zapasy warty, a potem zapytał, co na kolację. Kopie za trzech. Je za wartę.
+baloro|okyl||Okyl zamknął spiżarnię na kłódkę. Uważasz, że to osobiste.
+baloro|snaf||O potrawce Snafa słyszałeś legendy. Trzech ludzi z niej wróciło. Poszedłbyś jutro.
+yberion|gomez||Gomez przyszedł na konkurs picia w zbroi i wyszedł bez. Uśmiechasz się i zmieniasz temat na wieczność.
+yberion|cor_kalom||Kalom robi najlepszy towar w dolinie i ma najgorszy charakter. Modlisz się, żeby nigdy nie zaczął mieć pomysłów.
+yberion|cor_angar||Angar melduje zagrożenia, zanim wystąpią. Większość nie występuje, bo zdążą się znudzić.
+cor_kalom|yberion|1-2|Y'Berion gada z tłumem, a do ciebie gada Śniący. Każdy ma taką publiczność, na jaką zasłużył.
+cor_kalom|gor_na_drak||Gor Na Drak przynosi wydzielinę i pyta, do czego służy. Raz odpowiedziałeś. Przez tydzień chodził naokoło.
+cor_kalom|fortuno||Fortuno rozdaje twoje dzieła jak rzepę na targu. Raz prosiłeś, żeby chociaż ściszał głos.
+cor_kalom|dexter||Dexter przysyła szpiegów po recepturę. Dajesz im zawsze tę samą, na zupę.
+cor_angar|cor_kalom|3-|Kalom odszedł i zabrał najlepszych ludzi. Mówisz o nim bez złości, a to u ciebie najgorszy znak.
+cor_angar|yberion|3-|Y'Berion umarł przy tobie. Potem wyszedłeś do ludzi i powiedziałeś, że wszystko będzie dobrze. Od tamtej pory boli cię głowa naprawdę.
+cor_angar|lester||Lester nadawałby się na zwiadowcę, gdyby pamiętał, dokąd idzie.
+baal_namib_i_parvez|lester||Lester to najlepszy uczeń: nie zadaje pytań, bo zapomina, o co chciał spytać.
+baal_namib_i_parvez|diego||Diego werbuje naprzeciwko was, na trzeźwo. Z góry przegrywa, a jednak ma lepsze wyniki.
+baal_netbek|lester||Lester pamięta te krzaki w Khorinis. Ty pamiętasz, że krzaki was lubiły.
+fortuno|cor_kalom||Kalom traktuje cię jak ladę z nogami. A kto by to wszystko podawał? On? On by rzucał.
+fortuno|bullit||Bullit do dziś nosi do ciebie urazę i ślad po trzydziestu dziewięciu łokciach.
+fortuno|lester||Lester przychodzi po przydział pięć razy dziennie i za każdym razem przedstawia się innym imieniem. Raz przedstawił się jako ty.
+gor_na_drak|wrzod||Wrzód szedł za tobą miesiąc i mówił. Uciekłeś na bagno, przyjąłeś wiarę i wytatuowałeś twarz. I tak cię poznał.
+gor_na_drak|cor_kalom||Kalom bierze śluz i nie mówi dziękuję. Raz powiedział „hm". Opowiadałeś o tym towarzyszowi. Nie odpowiedział.
+gor_na_drak|ian||Ian podpisuje ci odbiór śluzu w trzech egzemplarzach. Jeden zawsze się przykleja.
+gilbert|gomez||Powiedziałeś Gomezowi jedno zdanie. Miało cztery słowa. „Znam Y'Beriona, fajny gość". Mieszkasz teraz na skale.
+gilbert|snaf||Snaf kazał przynieść grzyby. Nie powiedział „piekielniki". Teraz mówi to każdemu, trzy razy.
+xardas|corristo||Corristo dziesięć lat doradza człowiekowi, który nie umie czytać. Do dziś czeka na wdzięczność.
+xardas|saturas||Saturas usypał kopiec tak wielki, że widać go z wieży. Machasz mu czasem. Nie wie, komu grozi pięścią.
+xardas|milten||Był tam jakiś młody pod drzwiami. Ukłonił się twojemu płaszczowi. Rokuje.
+xardas|cor_kalom||Kalom myśli, że Śniący go wybrał. Wybrał go tak, jak kleszcz wybiera psa.
+ur_shak_i_orkowie|xardas||Człowiek z wieży krzyczy na kości. Orkowie omijać. Kości smutne.
+wilk_i_gestath|lares||Lares prosi o raport z polowania. Napisałeś: „Poszedłem. Nie było". Odesłał do poprawki.
+wilk_i_gestath|gorn||Gorn chciał pancerz z pełzacza. Zabrakło pełzaczy.
+buster|gorn||Uczyłeś Gorna skakać. Skoczył. Tamę naprawiano dwa dni.
+pacho|thorus||Thorus miał cię zmienić po tygodniu. Nie powiedział, po którym.
+# czesc 2
+diego|xardas|II|Xardas wyciąga ludzi spod gruzów i nie tłumaczy, po co. Ty przynajmniej podałbyś cenę.
+gorn|xardas|II|Xardas to ten od kości. Nie lubisz walczyć z kośćmi. Nie ma ich gdzie poklepać.
+lee|xardas|II|Xardas wie za dużo i mówi za mało. Miałeś takich w sztabie. Zawsze przeżywali.
+milten|corristo|II|Wróciłeś do klasztoru jako jedyny z zamku. Kiedy ktoś pyta o Corristo, mówisz: „Był wymagający", i patrzysz w okno.
+kruk|gomez|II|Gomez miał kolonię i siedział na niej jak kura. Ty masz świątynię i głos, który wreszcie cię słucha.
+thorus|gomez|II|Przy Gomezie wiedziałeś, czyjej bramy pilnujesz. Teraz pilnujesz bandytów przed bandytami. Opłata bez zmian, dalej nie umiesz jej policzyć.
+thorus|kruk|II|Kruk siedzi pod ziemią i gada z mieczem. Raporty dalej poprawia.
+lares|lee|II|Lee siedzi na farmie Onara i czeka na statek do króla. Ty czekasz w porcie. W czekaniu jesteście najlepsi na wyspie.
+lee|lares|II|Lares pilnuje portu dla Pierścienia Wody. Złodziej na straży. Uczciwszego nie znajdą.
+snaf|gomez|II|Pan Gomez nie zdążył spróbować potrawki. Mówisz, że umarł głodny, i to jest w tej historii najsmutniejsze.
+saturas|milten|II|Miltena widziałeś ostatnio w Khorinis z daleka. Obaj przeszliście na drugą stronę ulicy. Tę samą.
+cavalorn|raczka|II|Ściga cię klątwa Rączki: nawet po upadku Bariery przychodzą do ciebie po naukę skradania.
+garond|hagen|II|Hagena parodiujesz lepiej, niż on sam siebie gra. Ale gdy naprawdę przychodzi list od niego, czytasz go trzy razy.
+garond|oric|II|Oric ma zawsze rację i mówi o tym w najgorszym momencie.
+garond|udar|II|Udar widzi rzeczy. Połowa z nich później okazuje się prawdą i nie wiesz, która.
+garond|gorn|II|Gorna trzymałeś w lochu. Zjadł zapasy na miesiąc i poklepał cię po plecach na pożegnanie. Nadal czujesz.
+garond|milten|II|Milten to dobry mag. Zawsze wiadomo, gdzie jest: przy drzwiach.
+hagen|garond|II|Garond pisze pesymistyczne listy ładnym charakterem pisma. Za pismo masz dla niego pochwałę.
+hagen|lee|II|Lee dowodził kiedyś lepiej od ciebie. Na Akademii uczono was z jego bitew. Nikomu tego nie mówisz.
+oric|garond|II|Garond słucha twoich planów z zamkniętymi oczami. Mówi, że tak lepiej widzi mapę.
+udar|garond|II|Garond kazał ci usiąść w cieniu. Usiadłeś. W cieniu też widziałeś orków.
+vatras|lares|II|Lares stoi w porcie i udaje próżniaka. Obawiasz się, że przestał udawać.
+milten|garond|II|Garond zapytał, czy umiesz wyczarować rudę. Od tamtej pory pyta codziennie, tylko innymi słowami.
+gorn|garond|II|Garond to ten od lochu. Dobre łóżko, mała dolewka. Lubisz go.
+lee|hagen|II|Hagen ułaskawiłby ciebie, ale nie twoich ludzi. Policzyłeś, ile trwałoby ich pilnowanie, i prawie się zgodziłeś.
+diego|hagen|II|Hagen ma okręt, rudę i skarbiec, a nie ma księgowego. Zostawiłeś wizytówkę u strażnika.
+# --- pamiec o pastach: druga strona tez wie, co sie stalo. Nie kazdy pamieta kazdego.
+gorn|baal_netbek|*|Netbek pokazał ci drzewo, które cię rozumie. Wzruszyłeś się. Kto o to zapyta, dostanie w zęby, po przyjacielsku.
+lester|baal_netbek|*|Z Netbekiem paliliście w krzakach pod Khorinis, zanim to było modne. On nie pamięta. Ty pamiętasz też za niego.
+gomez|baloro|4-|Twoi ludzie wzięli w Wolnej Kopalni jednego, który nie uciekał, bo nakładali jedzenie. Szanujesz to.
+thorus|bartholo||Bartholo mówi, że nie umiesz liczyć. Policzyłeś, ile razy to powiedział. Wyszło ci dużo.
+thorus|bartholo|II|Bartholo mówił, że nie umiesz liczyć. Policzyłeś, ilu dziś to mówi. Wyszło ci zero, bo Bartholo nie ma.
+snaf|blizna|4-|Blizna chorował dwa tygodnie po twoich chrząszczach. Uważasz, że to wina talerza.
+gomez|bullit|*|Bullit meldował o trzydziestu najemnikach na dwóch cieniostworach. Kazałeś szukać siodła.
+fisk|cavalorn||Cavalorn mówi o kimś, że skrada się jak twój wóz. Wozu już nie masz, więc skrada się teraz idealnie.
+fisk|cavalorn|II|Cavalorn mówił w Kolonii, że ktoś skrada się jak twój wóz. Wozu dawno nie masz, więc musiał skradać się idealnie.
+fortuno|cor_angar||Cor Angar wysyła do ciebie każdego, kto pyta o zioła. Trzy kroki. Sam ich nigdy nie zrobił.
+fortuno|cor_angar|II|Cor Angar wysyłał do ciebie każdego, kto pytał o zioła. Trzy kroki. To jedno pamiętasz, reszta jest we mgle.
+raczka|dexter|*|Dexter robi za waszego ojca, bo jest starszy o dwa lata. Kieszonkowego nie daje.
+thorus|dexter||Dexter ma u ciebie długi. Ile, tego nie wiesz, ale patrzysz na niego, jakbyś wiedział.
+thorus|dexter|II|Dexter miał u ciebie długi jeszcze w Kolonii. Ile, tego nie wiesz, ale dalej patrzyłbyś na niego, jakbyś wiedział.
+cor_kalom|diego|*|Diego bierze od ciebie towar i mówi, że to dla kolegi. Kolegą jest pół Starego Obozu.
+corristo|diego|*|Diego za każdym razem inaczej tłumaczy, czemu go nie wpuszczacie. Kolacja to była prawda. Wieża też.
+fisk|diego|*|Diego przyprowadził ci kiedyś kogoś, kto chciał tylko popatrzeć na miecz. Od tamtej pory w okolicy nie ma ścierwojadów.
+yberion|diego|*|Diego dostarczał ci towar, gdy Kalom nie patrzył. Nazywałeś to darem wiary.
+saturas|milten|5-|Milten śmiał się do łez, gdy przepadła moc kopca. Słyszałeś go przez trzy ściany.
+dexter|fisk||Fisk dalej pyta o swój wóz. Mówisz mu, że wozy odchodzą, takie jest życie.
+dexter|fisk|II|Fisk pytał o swój wóz do ostatniego dnia Bariery. Mówiłeś mu, że wozy odchodzą. Potem odeszła też Bariera.
+zly|fisk|*|Fisk szuka cię za wóz. Miesiąc siedziałeś przez to w cudzej skrzyni i nauczyłeś się odpowiadać za skrzynię.
+yberion|fortuno|*|Fortuno ma na kramie zioła dokładnie na twoją chorobę. Akurat wczoraj się skończyły.
+gomez|gilbert|*|Gilbert był o krok od Cienia i pochwalił się, że zna Y'Beriona. Do dziś nie wiesz, po co ci to powiedział.
+snaf|gilbert|*|Gilbert przyniósł ci złe grzyby. Pół obozu leżało, a drugie pół chciało dokładkę.
+yberion|gilbert|*|Jakiś Gilbert opowiada, że się znacie. Możliwe. Po rytuałach znasz wszystkich.
+kruk|huno_i_stone|4-|Stone siedzi w lochu, bo przestał kuć. Nie zabiłeś go, bo drugi kowal kuje jeden miecz od lat.
+diego|ian||Ian wydaje listę każdemu, kto powie twoje imię. Mówi, że tak stoi w regulaminie. Sam mu go napisałeś.
+diego|ian|II|Ian wydawał listę każdemu, kto powiedział twoje imię. Mówił, że tak stoi w regulaminie. Sam mu go napisałeś.
+gomez|lares|*|Każdy nowy szkodnik obiecuje Laresowi, że cię zabije. Lares prosi ich o listę od Diego. Dobrze zorganizowany człowiek.
+gomez|milten|1-3|Milten załatwił ci układ na ziele. Mógł wybrać straż, wybrał magów. Podobno i tak stoi na warcie.
+yberion|milten|*|Milten przyszedł od Gomeza po układ na ziele. Uprzejmy chłopak. Wychodząc, pytał, czy ktoś tu stoi na warcie.
+diego|wrzod||Wrzód znika po nocach. Mówi, że to lunatyzm. Lunatyk nie bierze ze sobą kanapek.
+diego|wrzod|II|Wrzód znikał po nocach. Mówił, że to lunatyzm. Lunatyk nie bierze ze sobą kanapek.
+xardas|wrzod||Po nocach przybiega do ciebie jeden z obozu i myśli, że nikt nie wie. Wiedzą wszyscy, łącznie z golemem.
+xardas|wrzod|II|W Kolonii po nocach przybiegał do ciebie jeden z obozu i myślał, że nikt nie wie. Wiedzieli wszyscy, łącznie z golemem.
+wrzod|raczka|*|Rączka wyrzucił cię z wozu w biegu. Uważasz, że to był pierwszy raz, gdy ktoś cię gdzieś podwiózł.
+gorn|riordian||Riordian leczy tych, których poklepiesz po plecach. Mówi, żebyś witał się z daleka.
+gorn|riordian|II|Riordian leczył w Nowym Obozie tych, których poklepałeś po plecach. Prosił, żebyś witał się z daleka.
+vatras|saturas|II|Saturas wstydzi się napisać, że zostawili cię w Khorinis samego. Czekasz na ten list dziesięć lat i masz gotową odpowiedź.
+saturas|vatras|II|Vatras został w Khorinis sam na dziesięć lat. Nie napisałeś ani słowa. Liczysz, że nie zauważył.
+lares|vatras|II|Nosisz wiadomości między Vatrasem a Saturasem. Każdy z nich myśli, że drugi o tobie nie wie.
+corristo|silas|*|Karczma Silasa przypłynęła kiedyś pod most. Silas prosił cię o pięć gwiazdek za podwózkę. Dałeś dwie, bo kołysało.
+bullit|thorus|*|Thorus zrobił ci rozmowę o biciu nowych. Pobiłeś tylko tego, co ją zapisywał.
+cor_kalom|xardas|5-|Xardas twierdzi, że od lat prowadził cię Śniący. Zazdrość. Jego prowadzą schody.
+gomez|wrzod|*|Podobno ktoś w obozie obiecuje ludziom, że się za nimi u ciebie wstawi. Imię brzmi jak choroba. Nie znasz człowieka.
+gomez|cor_angar|3-|Angar boi się, że zaatakujesz bagno. Nie planowałeś. Teraz się zastanawiasz.

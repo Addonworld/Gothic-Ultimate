@@ -1,0 +1,19 @@
+# Zamek w Górniczej Dolinie: kto dostaje sprzęt z dostarczonej rudy, kto chodzi na patrole i kto jeździ do Khorinis.
+# Liczby (tempo, ilość rudy, dni) są w ustawienia.txt. Zmiany działają po ponownym uruchomieniu gry.
+# kowal jest jeden: gdy zginie, kuźnia staje. handlarz ma na sprzedaż najwyżej kilka mieczy i dopiero po ludziach z zamku
+kowal=VLK_4106_DOBAR
+handlarz=PAL_260_TANDOR
+# kolejność ma znaczenie: najpierw straż, potem rycerze
+miecze=PAL_262_WACHE PAL_263_WACHE PAL_259_WACHE PAL_253_WACHE PAL_254_WACHE PAL_256_RITTER PAL_274_RITTER PAL_266_RITTER PAL_273_RITTER PAL_268_UDAR PAL_255_RITTER PAL_257_RITTER PAL_258_KEROLOTH PAL_267_SENGRATH PAL_261_GEROLD PAL_264_RITTER PAL_265_RITTER PAL_269_RITTER PAL_270_RITTER PAL_271_RITTER PAL_272_RITTER
+zbroje=PAL_262_WACHE PAL_263_WACHE PAL_259_WACHE PAL_253_WACHE PAL_254_WACHE PAL_256_RITTER PAL_274_RITTER PAL_266_RITTER PAL_273_RITTER PAL_268_UDAR PAL_255_RITTER PAL_257_RITTER
+# patrole: ludzie, potem punkty trasy, potem miejsce na noc
+patrol=PAL_256_RITTER VLK_4141_WAFFENKNECHT VLK_4146_WAFFENKNECHT
+trasa=OC1 OC4 OC6 OC8 OC9 OC10 OC11 OC12 OC13 OC14
+noc=OC_GATE_GUARD_01
+patrol=PAL_274_RITTER VLK_4140_WAFFENKNECHT VLK_4145_WAFFENKNECHT
+trasa=OC3 OC5 OW_PATH_3_01 OW_PATH_268 OW_PATH_OC_NC2 OW_PATH_268 OW_PATH_3_01 OC5
+noc=OC_GATE_GUARD_03
+# wyprawa z rudą i meldunkiem do miasta
+wyprawa=PAL_266_RITTER PAL_273_RITTER VLK_4147_WAFFENKNECHT
+wyprawa_zamek=OC_GATE_ROOM_IN
+wyprawa_miasto=NW_CITY_CITYHALL_07

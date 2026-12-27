@@ -1,0 +1,235 @@
+# Krotkie kwestie, ktore postacie mowia same, gdy widza, co robi gracz: kto|kiedy|rozdzialy|tekst. Wersja czysta. Opis pol jest w ..\..\lore\nowe\komentarze.txt
+# --- wszyscy
+# czesc 2: II3-4 = rozdzialy 3-4, II&KRUK_PADL = dopiero po tym wydarzeniu, II&!KRUK_PADL = przed nim (nazwy: bloki [S_...] w opowiesci/watki.txt)
+KAZDY|ZABIL|*|On go zabił! Trzymajcie się od niego z daleka.
+KAZDY|ZABIL|*|Tego już nic nie obudzi.
+KAZDY|ZABIL|*|Widziałem, co zrobiłeś.
+KAZDY|POBIL|*|To była uczciwa walka.
+KAZDY|POBIL|*|Zapamięta tę lekcję.
+KAZDY|POBIL|*|Lepiej z nim nie zaczynać.
+KAZDY|ZWIERZ|*|Dobry cios. To bydlę było groźne.
+KAZDY|ZWIERZ|*|Jedna bestia mniej.
+KAZDY|ZWIERZ|*|Widać, że nie pierwszy raz polujesz.
+KAZDY|BRON|*|Schowaj tę broń.
+KAZDY|BRON|*|Spokojnie. Nikt tu nie szuka kłopotów.
+KAZDY|BRON|*|Zamierzasz tego użyć?
+KAZDY|SKACZE|*|Co on wyprawia?
+KAZDY|SKACZE|*|Uważaj, bo skręcisz kark.
+KAZDY|SKRZYNIA|*|To nie należy do ciebie.
+KAZDY|SKRZYNIA|*|Ręce precz od tej skrzyni.
+KAZDY|LOZKO|*|To nie jest twoje łóżko.
+KAZDY|LOZKO|*|Śpij, skoro musisz. Ale nie tutaj.
+KAZDY|SMAZY|*|Pachnie nieźle. Dawno nie jadłem mięsa.
+KAZDY|SMAZY|*|Nie spal tego. Szkoda jedzenia.
+KAZDY|KUJE|*|Widzę, że znasz się na kowalstwie.
+KAZDY|KUJE|*|Równe uderzenia. Tak trzeba.
+KAZDY|WLAZL|*|Nie masz tu czego szukać.
+KAZDY|WLAZL|*|Kto ci pozwolił wejść?
+KAZDY|PODNOSI|*|Pewnie komuś tego zabraknie.
+KAZDY|PODNOSI|*|Bierzesz wszystko, co leży?
+KAZDY|ZBROJA|*|Dobra zbroja. Musiała sporo kosztować.
+KAZDY|ZBROJA|*|W tym pancerzu wyglądasz na kogoś ważnego.
+KAZDY|AWANS|*|Szybko do czegoś doszedłeś.
+KAZDY|AWANS|*|A więc teraz należysz do nich.
+KAZDY|POZIOM|*|Zmieniłeś się. Jesteś pewniejszy siebie.
+KAZDY|POZIOM|*|Nabierasz doświadczenia. To widać.
+KAZDY|RANNY|*|Krwawisz. Powinien cię ktoś opatrzyć.
+KAZDY|RANNY|*|Ledwo stoisz na nogach.
+KAZDY|LEZAL|*|Miałeś szczęście, że cię nie dobił.
+KAZDY|LEZAL|*|Następnym razem wybierz słabszego przeciwnika.
+KAZDY|NOC|*|O tej porze porządni ludzie śpią.
+KAZDY|NOC|*|Niebezpiecznie chodzić po nocy.
+KAZDY|MIJA||Kolejny dzień pod Barierą.
+KAZDY|MIJA||Uważaj na siebie. Tu nikt inny tego nie zrobi.
+KAZDY|MIJA|II|Ciężkie czasy.
+KAZDY|MIJA|II|Coraz mniej bezpiecznie na drogach.
+# --- przyjaciele
+diego|ZABIL|*|Mam nadzieję, że wiesz, co robisz.
+diego|POBIL|*|Nieźle. Szybko się uczysz.
+diego|ZBROJA|*|No proszę. Pamiętam, jak przyszedłeś tu w łachmanach.
+diego|RANNY|*|Znajdź uzdrowiciela, zanim będzie za późno.
+diego|MIJA|*|Miej oczy otwarte i nie ufaj byle komu.
+gorn|ZWIERZ|*|Dobry cios! Następne jest moje.
+gorn|POBIL|*|Ha! Dobrze mu tak.
+gorn|BRON|*|Jest z kim walczyć? Powiedz tylko słowo.
+gorn|RANNY|*|Trzymaj się! Widziałem gorsze rany.
+gorn|MIJA|*|Za spokojnie tu. Nie lubię tego.
+milten|ZABIL|*|Czy naprawdę nie było innego wyjścia?
+milten|RANNY|*|Poczekaj, nie forsuj się. Weź miksturę.
+milten|POZIOM|*|Twoja moc rośnie. Wyczuwam to.
+milten|MIJA|*|Niech Innos cię prowadzi.
+lester|RANNY|*|Usiądź na chwilę. Świat poczeka.
+lester|MIJA|*|Dobrze widzieć przyjazną twarz.
+lester|MIJA|II1-5|Znowu te sny. Nie dają mi spokoju.
+lee|POBIL|*|Czysta robota. Bez zbędnych ruchów.
+lee|MIJA|*|Dyscyplina i cierpliwość. Reszta przyjdzie sama.
+lares|SKRZYNIA|*|Ciszej. Zdradzają cię zawiasy.
+lares|MIJA|II1-5|W porcie dużo słychać, jeśli się milczy.
+cavalorn|ZWIERZ|*|Czysty strzał to szacunek dla zwierzyny. Pamiętaj o tym.
+vatras|ZABIL|*|Każda śmierć narusza równowagę.
+vatras|MIJA|*|Niech Adanos ma cię w opiece.
+garond|MIJA|II&!ZAMEK_WOLNY|Każdy dzień, który przetrwamy, to zwycięstwo.
+garond|MIJA|II&ZAMEK_WOLNY|Pierwszy raz od dawna śpię w nocy.
+hagen|MIJA|II|Los wielu ludzi zależy od tego, co zrobimy.
+oric|MIJA|II&!ZAMEK_WOLNY|Trzeba wzmocnić wschodni mur.
+oric|MIJA|II&ZAMEK_WOLNY|Mury zostały. Teraz trzeba odbudować resztę.
+udar|MIJA|II&!ZAMEK_WOLNY|Znowu się tam ruszają. Widzę ich ogniska.
+udar|MIJA|II&ZAMEK_WOLNY|Pusto. Żadnych ognisk. Nadal nie mogę się przyzwyczaić.
+udar|NOC|II|W nocy słychać bębny. Nigdy nie milkną.
+# --- grupy, czesc 1
+KOPACZ|MIJA||Jeszcze trochę rudy i wystarczy na chleb.
+KOPACZ|MIJA||Straż znowu podniosła opłaty.
+KOPACZ|AWANS||Teraz pewnie zapomnisz, skąd przyszedłeś.
+STRAZNIK|MIJA||Ruszaj dalej.
+STRAZNIK|BRON||Odłóż broń albo ja ci ją odbiorę.
+STRAZNIK|SKRZYNIA||Złodziei wieszamy. Pamiętaj o tym.
+CIEN|MIJA||Każdy tu czegoś chce. Pytanie, czego chcesz ty.
+SZKODNIK|MIJA||Dobra okazja nie czeka.
+SZKODNIK|SKRZYNIA||Nieźle ci idzie.
+NAJEMNIK|MIJA||Pilnujemy magów, a magowie obiecują nam wolność.
+ZBIERACZ|MIJA||Od świtu w wodzie, a w misce garść ryżu.
+NOWICJUSZ|MIJA||Śniący cię widzi.
+SWIATYNNY|MIJA||Zachowuj się godnie w obozie Bractwa.
+MAGOGNIA|MIJA||Innos wskazuje drogę tym, którzy patrzą.
+MAGWODY|MIJA||Kopiec rośnie. Nasz czas nadejdzie.
+# --- grupy, czesc 2
+MIESZCZANIN|MIJA|II|Odkąd przybyli paladyni, wszystko drożeje.
+MIESZCZANIN|MIJA|II|Moja siostrzenica boi się wychodzić po zmroku.
+MIESZCZANIN|WLAZL|II|Wynoś się z mojego domu, bo wezwę straż!
+STRAZ|MIJA|II|Mamy cię na oku.
+STRAZ|BRON|II|W mieście nie wyciąga się broni.
+STRAZ|SKRZYNIA|II|Za kradzież trafisz do celi.
+PALADYN|MIJA|II|Innos z tobą.
+PALADYN|MIJA|II|Czuwamy, żeby inni mogli spać.
+CHLOP|MIJA|II|Jeśli wojna tu dojdzie, plony przepadną.
+NOWICJUSZ|MIJA|II|Służba Innosowi wymaga cierpliwości.
+MAGOGNIA|MIJA|II|Cień rośnie. Musimy być czujni.
+NAJEMNIK|MIJA|II|Onar płaci, my pilnujemy. Proste.
+LOWCA|MIJA|II|Każdy z nas przyszedł tu po sławę. Większość znajdzie grób.
+BANDYTA|MIJA|II|Nie gap się.
+PIRAT|MIJA|II1-5|Bez statku pirat jest tylko głodnym człowiekiem.
+# --- postepy watku w czesci 2: nazwy P_... ustala opowiesci\watki.txt
+MIESZCZANIN|P_WIESCI|II|To ten, który chodzi do Górniczej Doliny. Mało kto stamtąd wraca.
+MIESZCZANIN|P_WIESCI|II|Podobno widział smoki. Oby się mylił.
+STRAZ|P_WIESCI|II|Przeszedłeś przez przełęcz i wróciłeś. Niejeden z nas by nie próbował.
+PALADYN|P_WIESCI|II|Przedarł się przez oblężenie. Sam.
+CHLOP|P_WIESCI|II|Skoro w Dolinie są orkowie, to kiedy przyjdą do nas?
+MIESZCZANIN|P_CZARNI|II|Człowiek w czarnej szacie pytał o ciebie. Uważaj.
+STRAZ|P_CZARNI|II|Ci zakapturzeni pojawili się znikąd. Nie wiemy, czego chcą.
+CHLOP|P_CZARNI|II|Zwierzęta boją się tych w czerni. Ja też.
+NAJEMNIK|P_CZARNI|II|Na drogach stoją jacyś czarni magowie. Bierz ze sobą broń.
+MAGOGNIA|P_CZARNI|II|Poszukiwacze służą Beliarowi. Nie patrz im w oczy.
+MIESZCZANIN|P_LOWCY|II|Łowcy smoków ruszyli do Doliny. Śmiali się. Już nikt się nie śmieje.
+NAJEMNIK|P_LOWCY|II|Wielu naszych poszło na smoki. Nie wszyscy wrócą.
+LOWCA|P_LOWCY|II|Myśleliśmy, że będzie łatwiej. Byliśmy głupcami.
+PALADYN|P_LOWCY|II|Smoki atakują coraz częściej. Potrzebujemy każdej pary rąk.
+MIESZCZANIN|P_SMOKI|II|Smoki nie żyją! To on je zabił!
+STRAZ|P_SMOKI|II|Pogromca smoków. Zaszczyt cię poznać.
+CHLOP|P_SMOKI|II|Moje dzieci znów mogą spać spokojnie. Dziękuję ci.
+LOWCA|P_SMOKI|II|Zrobiłeś to, po co wszyscy tu przyszliśmy.
+PALADYN|P_SMOKI|II|Innos kierował twoją ręką.
+PALADYN|P_KUZNIA|II|Dzięki twojej rudzie mamy wreszcie porządne ostrza.
+PALADYN|P_RUDA|II|Kapitan Garond znów patrzy ludziom w oczy. To twoja zasługa.
+PALADYN|P_RUDA|II|Straciliśmy tylu ludzi dla kilku skrzyń, a ty przyniosłeś więcej niż wszyscy razem.
+STRAZ|P_RUDA|II|Mówi się, że paladyni w końcu mają swoją rudę.
+MIESZCZANIN|P_RUDA|II|Jeśli paladyni dostaną rudę, może wreszcie odpłyną.
+udar|P_RUDA|II|Skrzynie rosną z dnia na dzień. Może jednak stąd wyjdziemy.
+PALADYN|P_HORDA|II|Stu orków. Nie uwierzyłbym, gdybym nie widział pobojowiska.
+PALADYN|P_HORDA|II|Gdy idziesz przez dziedziniec, ludzie milkną. Z szacunku.
+MIESZCZANIN|P_HORDA|II|Podobno rozbił całą hordę orków. Nie wygląda na takiego.
+NAJEMNIK|P_HORDA|II|Słyszałem o hordzie. Chciałbym cię mieć po swojej stronie.
+STRAZ|P_HORDA|II|Gdyby ta horda przeszła przez przełęcz, miasto by nie przetrwało.
+udar|P_HORDA|II|Za palisadą jest cicho. Pierwszy raz, odkąd tu stoję.
+gorn|P_HORDA|II|Cała horda! Przyjacielu, o tym będą śpiewać.
+MIESZCZANIN|P_GAROND|II|Wrócili żołnierze z Górniczej Doliny. Moja sąsiadka odnalazła wśród nich syna.
+STRAZ|P_GAROND|II|Kapitan Garond wrócił. Nikt już na to nie liczył.
+PALADYN|P_GAROND|II|Oric objął dowództwo nad zamkiem. Wytrwamy.
+NAJEMNIK|P_GAROND|II|Wozy z rudą dotarły do miasta. Teraz paladyni nie mają już po co tu siedzieć.
+CHLOP|P_GAROND|II|Żołnierze szli drogą, zmęczeni i ranni. Daliśmy im wody.
+MIESZCZANIN|P_HAGEN|II|Lord Hagen opuścił miasto. Kto nas teraz obroni?
+STRAZ|P_HAGEN|II|Lord Andre przejął dowodzenie. Podwoiliśmy straże.
+PALADYN|P_HAGEN|II|Lord Hagen przybył do nas osobiście. Teraz wiemy, że o nas nie zapomniano.
+PALADYN|P_OBLEZENIE|II|Orkowie odeszli. Wciąż nasłuchuję, czy nie wracają.
+PALADYN|P_OBLEZENIE|II|Dziś pochowaliśmy poległych poza murami. Tak jak na to zasłużyli.
+MIESZCZANIN|P_OBLEZENIE|II|Oblężenie zamku przerwane. Wreszcie jakaś dobra wiadomość.
+STRAZ|P_OBLEZENIE|II|Orkowie się rozproszyli. Musimy pilnować przełęczy.
+PALADYN|P_KOPALNIA|II|Kopalnia znów pracuje. Lepsze to niż czekanie na śmierć.
+MIESZCZANIN|P_KOPALNIA|II|Szukają rąk do kopalni. Mój brat się zgłosił.
+NAJEMNIK|P_KOPALNIA|II|Znowu kopią w Dolinie. Tym razem przynajmniej bez Bariery.
+STRAZ|P_KOPALNIA|II|Garond otworzył kopalnię. Przełęczą znów chodzą wozy.
+MIESZCZANIN|P_OKRET|II|Lord Hagen użyczył mu królewskiego okrętu. Musi mu bardzo ufać.
+STRAZ|P_OKRET|II|Mamy rozkaz wpuszczać cię na nabrzeże.
+PALADYN|P_OKRET|II|Dokądkolwiek płyniesz, niech Innos cię strzeże.
+# --- postepy: kazdy, kto nie ma wlasnej kwestii
+KAZDY|P_WIESCI|II|Mówią, że byłeś w Górniczej Dolinie. Mało kto wraca stamtąd żywy.
+KAZDY|P_CZARNI|II|Czarne szaty na drogach. Miej się na baczności.
+KAZDY|P_LOWCY|II|Łowcy smoków wyruszyli. Nie chciałbym być na ich miejscu.
+KAZDY|P_SMOKI|II|Smoki nie żyją. Długo nikt w to nie wierzył.
+KAZDY|P_SMOKI|II|Takich czynów ludzie nie zapominają.
+KAZDY|P_RUDA|II|Podobno paladyni dostają rudę od ciebie. Dobrze wiedzieć.
+KAZDY|P_RUDA|II|Król zażądał dwustu skrzyń. Ktoś wreszcie bierze to na siebie.
+KAZDY|P_HORDA|II|Słyszałem o orkach za palisadą. Dobra robota.
+KAZDY|P_HORDA|II|Sto orków. Trudno to sobie wyobrazić.
+KAZDY|P_GAROND|II|Garond wrócił. Wielu już go opłakało.
+KAZDY|P_HAGEN|II|Hagen ruszył do Doliny. Najwyższy czas.
+KAZDY|P_OBLEZENIE|II|Oblężenie przełamane. To zmienia wszystko.
+KAZDY|P_OBLEZENIE|II|Zamek jest wolny. Nie sądziłem, że tego dożyję.
+KAZDY|P_KOPALNIA|II|W Dolinie znowu wydobywają rudę. Oby tym razem skończyło się lepiej.
+KAZDY|P_OKRET|II|Masz okręt. Pytanie, dokąd nim popłyniesz.
+lee|P_HORDA|II|Setka orków w jednym miejscu. Dobry dowódca nie poszedłby tam sam. Ty wróciłeś.
+lee|P_HAGEN|II|Hagen wreszcie ruszył w pole. Tego się po nim spodziewałem.
+lee|P_OKRET|II|Królewski okręt. Od dziesięciu lat czekam na taką szansę.
+diego|P_RUDA|II|Ruda znowu płynie. Tym razem przynajmniej wiadomo, komu.
+diego|P_GAROND|II|Garond to uczciwy człowiek. Rzadkość wśród tych, którzy wydają rozkazy.
+lester|P_SMOKI|II|Smoki odeszły, a sny zostały. To jeszcze nie koniec.
+milten|P_OBLEZENIE|II|Modliliśmy się o ten dzień. Innos nas wysłuchał, a ty mu pomogłeś.
+vatras|P_HORDA|II|Tyle śmierci. Nawet gdy jest konieczna, waży tyle samo.
+lares|P_OKRET|II|Kapitanowie w porcie mówią tylko o tobie i tym okręcie.
+# --- dopoki stoi Bariera (rozdzial B)
+MIESZCZANIN|P_BARIERA|B|Ceny znowu poszły w górę. Statków jest coraz mniej.
+MIESZCZANIN|P_BARIERA|B|Woźnica z placu wymian mówił, że na dole rządzi jakiś Gomez. Więcej nie wiedział.
+MIESZCZANIN|P_BARIERA|B|Zza Bariery nikt nie wraca. Lepiej o niej nie mówić.
+STRAZ|P_BARIERA|B|Kto złamie prawo, idzie za Barierę. Zapamiętaj to sobie.
+STRAZ|P_BARIERA|B|Onar znów nie zapłacił podatku. To się źle skończy.
+STRAZ|P_BARIERA|B|Kolejny transport skazańców ruszył na przełęcz.
+CHLOP|P_BARIERA|B|W nocy widać blask nad górami. Wolę tam nie patrzeć.
+CHLOP|P_BARIERA|B|Straż zabiera nam plony, a potem dziwi się, że brakuje chleba.
+PALADYN|P_BARIERA|B|Nie wolno nam mówić, po co przypłynęliśmy.
+NOWICJUSZ|P_BARIERA|B|Modlimy się także za tych, którzy trafili za Barierę.
+MAGOGNIA|P_BARIERA|B|Bariera miała być więzieniem dla skazańców. Uwięziła też tych, którzy ją stworzyli.
+NAJEMNIK|P_BARIERA|B|Pilnujemy farmy. Reszta nas nie obchodzi.
+KAZDY|P_BARIERA|B|Podobno więźniowie podzielili się na obozy. Tyle słyszałem.
+KAZDY|P_BARIERA|B|Co się dzieje pod Barierą, wiedzą tylko ci, którzy tam siedzą.
+# --- tuz po upadku
+MIESZCZANIN|P_UPADEK|II|Bariera znikła w jedną noc. Nikt nie wie dlaczego.
+MIESZCZANIN|P_UPADEK|II|Od kiedy więźniowie uciekli, zamykam drzwi na dwa zamki.
+STRAZ|P_UPADEK|II|Pół Kolonii rozbiegło się po wyspie. Nie mamy dość ludzi.
+CHLOP|P_UPADEK|II|Widziałem ich, jak schodzili z gór. Obdarci i głodni.
+PALADYN|P_UPADEK|II|Dostawy rudy się skończyły. Król nie będzie czekał.
+KAZDY|P_UPADEK|II|Mówią o jakimś demonie pod ziemią. Nie wiem, ile w tym prawdy.
+KAZDY|P_UPADEK|II|Jeden z uciekinierów opowiadał o świątyni pod miastem orków. Pewnie bredził.
+
+# kuźnia na zamku, patrole i wyprawy
+PALADYN|P_KUZNIA|II|Dobar kuje od świtu do zmroku. Dawno nie słyszałem lepszego dźwięku.
+PALADYN|P_KUZNIA|II|Straż przy bramie ma już ostrza z magicznej rudy. Czuć różnicę.
+PALADYN|P_KUZNIA|II|Jeden kowal na cały zamek, a mimo to każdy doczeka się swojego miecza.
+MIESZCZANIN|P_KUZNIA|II|Podobno na zamku w Dolinie kują miecze z magicznej rudy.
+STRAZ|P_KUZNIA|II|Paladyni dostają nowe ostrza. Nam też by się przydały.
+NAJEMNIK|P_KUZNIA|II|Miecze z magicznej rudy. Za takie ostrze niejeden dałby się pociąć.
+KAZDY|P_KUZNIA|II|Z twojej rudy powstają miecze. Oby trafiły w dobre ręce.
+PALADYN|P_ZBROJE|II|Wzmocnione zbroje są cięższe, ale nikt nie narzeka.
+PALADYN|P_ZBROJE|II|Wczoraj taka zbroja uratowała mojego towarzysza.
+STRAZ|P_ZBROJE|II|Zbroje rycerzy z zamku wzmocniono magiczną rudą. Rozsądnie.
+KAZDY|P_ZBROJE|II|Mówią, że załoga zamku jest teraz lepiej opancerzona niż straż w mieście.
+PALADYN|P_PATROL|II|Patrole wracają w komplecie. Jeszcze niedawno brama była dla nas końcem świata.
+PALADYN|P_PATROL|II|Wyszedłem za mur i nikt do mnie nie strzelał. Trudno się przyzwyczaić.
+MIESZCZANIN|P_PATROL|II|Skoro w Dolinie chodzą patrole, to może najgorsze już za nami.
+STRAZ|P_PATROL|II|Paladyni znów patrolują Dolinę. Przełęcz jest bezpieczniejsza.
+NAJEMNIK|P_PATROL|II|Dolina bez orków. Nie sądziłem, że tego dożyję.
+udar|P_PATROL|II|Liczę ludzi, gdy wychodzą, i liczę, gdy wracają. Na razie liczby się zgadzają.
+MIESZCZANIN|P_WYPRAWA|II|Do miasta dotarli żołnierze z Doliny. Byli chudzi, ale szli prosto.
+MIESZCZANIN|P_WYPRAWA|II|Ludzie z zamku pytali na targu o świeży chleb. Nikt nie wziął od nich pieniędzy.
+STRAZ|P_WYPRAWA|II|Transport rudy z Doliny jest już w ratuszu. Pilnujemy go na zmianę.
+PALADYN|P_WYPRAWA|II|Nasi pojechali do Khorinis z rudą. Oby wrócili przed zmrokiem trzeciego dnia.
+CHLOP|P_WYPRAWA|II|Rycerze z Doliny szli dziś drogą. Pierwszy raz widziałem, żeby się uśmiechali.
+KAZDY|P_WYPRAWA|II|W mieście są ludzie z zamku. Mają wiele do opowiedzenia, ale mówią mało.

@@ -1,0 +1,22 @@
+# Kwestie (glos 05)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_VATRAS_KAZANIE_05_01	Powtarzam je, bo wciąż o nich zapominają. Ale może masz rację. O czym chcieliby dziś usłyszeć?
+DIA_WATEK_VATRAS_ORKOWIE_05_01	O wytrwałości wobec siły, która wydaje się nie do pokonania. Tak, tego potrzebują.
+DIA_WATEK_VATRAS_ORKOWIE_05_02	Opowiem im o tym jutro. Wróć i powiedz mi, czy słuchali.
+DIA_WATEK_VATRAS_PRZYJACIELE_05_01	Ogień, woda, miecz i cień. Różne drogi i jedna przyjaźń. Adanos lubi takie historie.
+DIA_WATEK_VATRAS_PRZYJACIELE_05_02	Opowiem im o tym jutro. Wróć i powiedz mi, czy słuchali.
+DIA_WATEK_VATRAS_BEZ_ZMIAN_05_01	Równowaga także potrzebuje stałości. Dziękuję ci, synu.
+DIA_WATEK_VATRAS_PO_ORKACH_05_01	Nikt nie odszedł przed końcem. Pewna kobieta zapytała, czy jej syn jest wśród obrońców zamku.
+DIA_WATEK_VATRAS_PO_ORKACH_05_02	Nie znałem odpowiedzi. Modliliśmy się razem. Weź te mikstury i zanieś tam trochę tej nadziei.
+DIA_WATEK_VATRAS_PO_PRZYJACIOLACH_05_01	Dwaj rybacy, którzy nie rozmawiali ze sobą od lat, wrócili razem na nabrzeże.
+DIA_WATEK_VATRAS_PO_PRZYJACIOLACH_05_02	Jedno pogodzenie waży więcej niż sto wysłuchanych słów. Weź te mikstury. Dla ciebie i dla tamtych czterech.
+DIA_WATEK_LOBART_WILK_05_01	Wilk. Kręci się po polu i parobcy boją się wychodzić. Straż umie tylko zabierać plony, pomocy od niej nie doczekam.
+DIA_WATEK_LOBART_WILK_05_03	Jeśli to zrobisz, dostaniesz uczciwą zapłatę.
+DIA_WATEK_LOBART_WILK_PADL_05_01	Dobra robota. Ludzie wracają w pole, a ja dotrzymuję słowa. Trzymaj.
+DIA_WATEK_GRIMES_PIWO_05_01	Bariery na pewno nie. Ale po szychcie siadaliśmy z chłopakami przy piwie. Większości z nich już nie ma. Wypiłbym za nich, tylko paladyni piwa nie dają.
+DIA_WATEK_GRIMES_PIWO_05_03	Trzy wystarczą.
+DIA_WATEK_GRIMES_PIWO_ODDAJ_05_01	Za tych, którzy nie doczekali. Dobry z ciebie człowiek. Weź tę rudę, odłożyłem ją na czarną godzinę.
+DIA_WATEK_NEFARIUS_ZYJE_05_01	Też byłem o tym przekonany. Obudziłem się w kręgu runicznym, a bracia czytali nade mną zaklęcie.
+DIA_WATEK_NEFARIUS_ZYJE_05_02	Portal, który teraz badamy, przeraża mnie mniej niż tamta cisza.
+DIA_WATEK_GRIMES_ZYJE_05_01	Zawalił się na mnie chodnik i przeżyłem. Potem było jeszcze parę takich chwil. Stary kopacz ma twardy kark.
+DIA_WATEK_GRIMES_ZYJE_05_02	Wygrzebałem się. Ja zawsze się wygrzebuję.

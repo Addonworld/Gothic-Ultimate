@@ -1,0 +1,6 @@
+# Kwestie (glos 17)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_HANNA_MIOTLA_17_01	Ukradli mi miotłę. Kto kradnie miotłę? Kto w tym mieście w ogóle wie, do czego ona służy?
+DIA_WATEK_HANNA_MIOTLA_17_03	W porcie? Prędzej ktoś nią wiosłuje. Znajdź mi jakąkolwiek. Goście zostawili tyle piachu, że jeden rozłożył na nim koc.
+DIA_WATEK_HANNA_MIOTLA_ODDAJ_17_01	Prawdziwa! Z włosiem! Skąd ją masz?
+DIA_WATEK_HANNA_MIOTLA_ODDAJ_17_03	Tak samo zniknęła moja. Nie pytam dalej. Masz tu parę monet i nie stawaj na mokrym.

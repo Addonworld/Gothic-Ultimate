@@ -1,0 +1,13 @@
+# A|B|rozdzialy|kwestia A|kwestia B|...
+STRAZNIK|STRAZNIK||Spokojnie dzisiaj.|Za spokojnie.|Miej oczy otwarte.
+KOPACZ|KOPACZ||Wracasz jutro do kopalni?|A mam wybór?|Nikt z nas nie ma.
+CIEN|CIEN||Thorus szuka ludzi do konwoju.|Ostatni konwój nie wrócił.|Dlatego szuka.
+NAJEMNIK|SZKODNIK||Trzymajcie się z dala od kopca.|Tylko patrzymy.|Patrzcie z daleka.
+NOWICJUSZ|NOWICJUSZ||Też miałeś tej nocy sen?|Tak. Ten sam co zawsze.|Śniący do nas przemawia.
+STRAZ|STRAZ|II&!ZAGINIENI_WROCILI|Znowu ktoś zaginął.|W porcie?|Tak. Trzeci w tym miesiącu.
+MIESZCZANIN|MIESZCZANIN|II|Chleb znowu podrożał.|Dopóki Onar nie sprzedaje zboża, taniej nie będzie.
+PALADYN|PALADYN|II|Jakieś wieści z Górniczej Doliny?|Żadnych.|To zły znak.
+CHLOP|CHLOP|II|Widziałeś najemników na drodze?|Widziałem. Zapłaciłem i pojechałem dalej.
+NAJEMNIK|NAJEMNIK|II|Tęsknisz za kolonią?|Za kolonią nie. Za tym, że każdy znał tam swoje miejsce.
+garond|oric|II|Ilu ludzi może jeszcze walczyć?|Mniej niż wczoraj.|A morale?|Trzymają się. Patrzą na ciebie.
+PALADYN|udar|II|Coś widać?|To samo co wczoraj. Ogniska, wszędzie ogniska.|Będę się za ciebie modlił.

@@ -1,0 +1,4 @@
+# Kwestie (glos 18)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_URSHAK_ZYJE_18_01	Ur-Shak też myśleć. Ur-Shak leżeć, duchy przyjść, duchy pytać, czemu tak wcześnie.
+DIA_WATEK_URSHAK_ZYJE_18_02	Ur-Shak nie mieć dobra odpowiedź. Duchy kazać wracać i wymyślić.

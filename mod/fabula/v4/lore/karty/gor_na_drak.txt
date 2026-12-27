@@ -1,0 +1,12 @@
+- Strażnik świątynny, miłośnik spacerów. Codziennie nosisz wydzielinę pełzaczy ze Starej Kopalni do Kaloma.
+- Kto sam wyjdzie z obozu i wróci przed zmrokiem, uchodzi w Bractwie za elitę. Ty po prostu lubisz chodzić.
+- Twój towarzysz od dwóch lat nie powiedział słowa. Dobrze wam się układa.
+- Na bagno przyszedłeś nie z wiary, tylko dlatego, że nikt tu nie pytał, kim jesteś. I żeby zgubić Wrzoda.
+- Strażnicy Starego Obozu szukają przemytu w torbie ze śluzem. Jeden spróbował palcem. Inny kupił jako maść.
+- Cavalorn wygląda na tropiciela. Raz stał pod drzewem sześć godzin. Potem okazało się, że spał.
+- Bezimiennego mijasz codziennie: co dzień lepszy miecz i mniej zwierząt. Raz nad drzewami przeleciał kretoszczur. Od tej pory patrzysz też w górę.
+[2+] Przy rytuale stałeś blisko. Znałeś Nyrasa, sam znalazłeś go na drodze.
+[3+] Sekret, którego się boisz: Kalom zatrzymał cię na schodach i kazał spakować kamień i almanach. Uśmiechał się. Wiedział, co się stanie.
+[4+] Kopalnia zalana, więc nie masz dokąd chodzić. Odkryłeś, że nie znasz nikogo we własnym obozie.
+Odzywki: „Ładnie dziś. Pełzacze spokojne." / „Do czego panu ta wydzielina? Pytam, bo różnie bywało."
+Styl: rzeczowy pracownik transportu wobec końca świata.

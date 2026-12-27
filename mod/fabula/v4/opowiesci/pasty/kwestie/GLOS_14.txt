@@ -1,0 +1,10 @@
+# Kwestie (glos 14)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_KARDIF_WODKA_14_01	Za to pytanie powinienem wziąć dziesięć sztuk złota. Gorzałka się kończy. Rozcieńczałem ją tak długo, że wczoraj ktoś umył w niej ręce i podziękował.
+DIA_WATEK_KARDIF_WODKA_14_03	Trzy butelki. Z tego zrobię trzydzieści.
+DIA_WATEK_KARDIF_WODKA_ODDAJ_14_01	Czysta? Nierozcieńczona? Człowieku, tego nie wolno tak podawać, ktoś mógłby się upić!
+DIA_WATEK_KARDIF_WODKA_ODDAJ_14_03	To interes. Masz zapłatę i nikomu nie mów, że widziałeś prawdziwą.
+DIA_WATEK_CORD_ZYJE_14_01	Pokazywałem uczniom, jak się nie zasłaniać. Pokaz wyszedł za dobrze.
+DIA_WATEK_CORD_ZYJE_14_02	Przeleżałem tydzień. Trzech uczniów poprosiło, żebym powtórzył, bo nie widzieli z tyłu.
+DIA_WATEK_SATURAS_ZYJE_14_01	Adanos strzeże równowagi. Ty zrobiłeś za dużo szkód, więc ktoś musiał zostać, żeby je liczyć.
+DIA_WATEK_SATURAS_ZYJE_14_02	Policzyłem. Kopiec jest na pierwszym miejscu. Moja śmierć dopiero na trzecim.

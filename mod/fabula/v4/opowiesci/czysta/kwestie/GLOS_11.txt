@@ -1,0 +1,37 @@
+# Kwestie (glos 11)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_ORIC_DOWODCA_11_01	Garond zostawił mi klucze, mapę i trzydziestu zmęczonych ludzi.
+DIA_WATEK_ORIC_DOWODCA_11_02	Mój brat zginął w tej dolinie. Nie oddam jej orkom, dopóki stoję na nogach.
+DIA_WATEK_ORIC_DOWODCA_11_03	Podwoiłem straże i kazałem naprawić bramę. Jeśli smoki znów uderzą, zastaną nas gotowych.
+DIA_WATEK_ORIC_KOPALNIA_11_01	Strategicznie? Ryzykowna. Każdy człowiek w szybie to jeden mniej na murze.
+DIA_WATEK_ORIC_KOPALNIA_11_02	Ale widziałem ich twarze, gdy wychodzili z kilofami. Pierwszy raz od tygodni szli dokądś, a nie tylko czekali.
+DIA_WATEK_DIEGO_SPOTKANIE_11_01	Wszyscy czterej? Jeszcze pod Barierą. Mieliśmy swoje miejsce w kotlinie. Każdy coś przynosił i każdy wracał żywy.
+DIA_WATEK_DIEGO_SPOTKANIE_11_02	Teraz jeden siedzi u magów, drugi ugania się za orkami, a trzeci śpi pod gołym niebem.
+DIA_WATEK_DIEGO_SPOTKANIE_11_03	Pewnie nie zdołamy się zebrać. Ale ty i tak chodzisz wszędzie. Odwiedź ich i weź od każdego coś na stół. Resztą zajmę się ja.
+DIA_WATEK_DIEGO_CZEKA_11_01	Brakuje jeszcze kogoś. Milten, Gorn, Lester. Odwiedź wszystkich trzech, inaczej to nie będzie to samo.
+DIA_WATEK_DIEGO_FINAL_11_01	Postaw tutaj. Tak właśnie to wyglądało.
+DIA_WATEK_DIEGO_FINAL_11_02	Wiesz, w kolonii powtarzałem każdemu nowemu, że bez przyjaciół tu nie przeżyje. Myślałem, że mówię o interesach.
+DIA_WATEK_DIEGO_FINAL_11_03	Tobie powiedziałem to samo pierwszego dnia. Dobrze, że wtedy słuchałeś.
+DIA_WATEK_DIEGO_FINAL_11_05	Za Corrista. I za to, żeby następnym razem przy stole siedziało nas pięciu.
+DIA_WATEK_DIEGO_FINAL_11_06	To dla ciebie. Trzymałem na czarną godzinę, ale ta godzina jest całkiem jasna.
+DIA_WATEK_DIEGO_FINAL_WYPITE_11_01	Zgubiłeś po drodze czy sprzedałeś?
+DIA_WATEK_DIEGO_FINAL_WYPITE_11_03	Nieważne. Liczy się, że każdy coś dał. Usiądź, mam własną butelkę.
+DIA_WATEK_DIEGO_DROGA_1_11_01	Widziałem wozy. Wiesz, ile lat patrzyłem, jak ruda wyjeżdża z kolonii i nigdy nie wraca?
+DIA_WATEK_DIEGO_DROGA_1_11_02	Tym razem przynajmniej wiem, komu za nią dziękować.
+DIA_WATEK_DIEGO_DROGA_2_11_01	Górne miasto udaje, że nic się nie stało. Kupcy po cichu pakują srebra.
+DIA_WATEK_DIEGO_DROGA_2_11_02	Niech pakują. Ja kupuję ich domy.
+DIA_WATEK_DIEGO_DROGA_3_11_01	Uważaj na zapasy. Kopalnia upada nie wtedy, gdy kończy się ruda, tylko gdy kończy się chleb.
+DIA_WATEK_DIEGO_DROGA_3_11_02	Powiedz mu to ode mnie. Przez dziesięć lat pilnowałem list dostaw i wiem, co mówię.
+DIA_WATEK_ORIC_KIEDY_PATROLE_11_01	Kiedy będę wiedział, że wrócą. Pod murami wciąż stoją orkowie.
+DIA_WATEK_ORIC_KIEDY_PATROLE_11_02	Niech zostanie ich garstka, a otworzę bramę jeszcze tego samego dnia.
+DIA_WATEK_ORIC_PATROLE_11_01	Dwie grupy po trzech ludzi. Jedna obchodzi zamek, druga pilnuje zachodniej drogi. Na noc wracają do bramy.
+DIA_WATEK_ORIC_PATROLE_11_02	Co kilka dni kolejna trójka rusza przez przełęcz do Khorinis, z rudą i meldunkiem.
+DIA_WATEK_ORIC_PATROLE_11_03	Zamek nie zostaje pusty. Tego błędu już nie popełnimy.
+DIA_WATEK_DIEGO_ZYJE_11_01	Wielu tak myślało. Leżałem bez ruchu, aż zrobiło się cicho. W Kolonii cisza zawsze kiedyś przychodzi.
+DIA_WATEK_DIEGO_ZYJE_11_02	Kto przeżył tam tyle lat co ja, umie też umrzeć na niby. Nie wracajmy do tego.
+DIA_WATEK_DIEGO_STARY_11_01	Dobre dla tych, którzy umieli patrzeć pod nogi. Ty umiałeś.
+DIA_WATEK_DIEGO_STARY_11_02	Wprowadziłem do obozu wielu ludzi. Niewielu z nich mogę dziś podać rękę.
+DIA_WATEK_DIEGO_NOWY_11_01	Wiem. Powiedziałem ci pierwszego dnia, że masz trzy drogi. Wybrałeś sam i dobrze.
+DIA_WATEK_DIEGO_NOWY_11_02	Spotkaliśmy się i tak. Przyjaciele nie muszą spać w jednym obozie.
+DIA_WATEK_DIEGO_BRACTWO_11_01	Dziwiłem się wtedy. Nie wyglądałeś na człowieka, który wierzy we wszystko, co usłyszy.
+DIA_WATEK_DIEGO_BRACTWO_11_02	Okazało się, że miałeś rację. Bez Bractwa nikt by nie zrozumiał, czym jest Śniący.

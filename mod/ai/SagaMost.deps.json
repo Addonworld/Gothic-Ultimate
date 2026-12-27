@@ -1,0 +1,244 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0/win-x64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {},
+    ".NETCoreApp,Version=v10.0/win-x64": {
+      "SagaMost/1.0.0": {
+        "dependencies": {
+          "Anthropic": "13.25.0",
+          "Microsoft.ML.OnnxRuntime.Managed": "1.24.4",
+          "NAudio": "3.4.0",
+          "Whisper.net": "1.9.6",
+          "org.k2fsa.sherpa.onnx": "1.13.8"
+        },
+        "runtime": {
+          "SagaMost.dll": {}
+        }
+      },
+      "Anthropic/13.25.0": {
+        "dependencies": {
+          "Microsoft.Extensions.AI.Abstractions": "11.1.0"
+        },
+        "runtime": {
+          "lib/net9.0/Anthropic.dll": {
+            "assemblyVersion": "13.25.0.0",
+            "fileVersion": "13.25.0.0"
+          }
+        }
+      },
+      "Microsoft.Extensions.AI.Abstractions/11.1.0": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.AI.Abstractions.dll": {
+            "assemblyVersion": "11.1.0.0",
+            "fileVersion": "11.100.26.60712"
+          }
+        }
+      },
+      "Microsoft.ML.OnnxRuntime.Managed/1.24.4": {
+        "dependencies": {
+          "System.Numerics.Tensors": "9.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.ML.OnnxRuntime.dll": {
+            "assemblyVersion": "1.24.4.0",
+            "fileVersion": "1.24.4.0"
+          }
+        }
+      },
+      "NAudio/3.4.0": {
+        "dependencies": {
+          "NAudio.Core": "3.4.0",
+          "NAudio.Midi": "3.4.0",
+          "NAudio.Wasapi": "3.4.0",
+          "NAudio.WinMM": "3.4.0"
+        },
+        "runtime": {
+          "lib/net9.0/NAudio.dll": {
+            "assemblyVersion": "3.4.0.0",
+            "fileVersion": "3.4.0.0"
+          }
+        }
+      },
+      "NAudio.Core/3.4.0": {
+        "dependencies": {
+          "System.Numerics.Tensors": "9.0.0"
+        },
+        "runtime": {
+          "lib/net9.0/NAudio.Core.dll": {
+            "assemblyVersion": "3.4.0.0",
+            "fileVersion": "3.4.0.0"
+          }
+        }
+      },
+      "NAudio.Midi/3.4.0": {
+        "dependencies": {
+          "NAudio.Core": "3.4.0"
+        },
+        "runtime": {
+          "lib/net9.0/NAudio.Midi.dll": {
+            "assemblyVersion": "3.4.0.0",
+            "fileVersion": "3.4.0.0"
+          }
+        }
+      },
+      "NAudio.Wasapi/3.4.0": {
+        "dependencies": {
+          "NAudio.Core": "3.4.0"
+        },
+        "runtime": {
+          "lib/net9.0/NAudio.Wasapi.dll": {
+            "assemblyVersion": "3.4.0.0",
+            "fileVersion": "3.4.0.0"
+          }
+        }
+      },
+      "NAudio.WinMM/3.4.0": {
+        "dependencies": {
+          "NAudio.Core": "3.4.0",
+          "NAudio.Midi": "3.4.0"
+        },
+        "runtime": {
+          "lib/net9.0/NAudio.WinMM.dll": {
+            "assemblyVersion": "3.4.0.0",
+            "fileVersion": "3.4.0.0"
+          }
+        }
+      },
+      "org.k2fsa.sherpa.onnx/1.13.8": {
+        "dependencies": {
+          "org.k2fsa.sherpa.onnx.runtime.win-x64": "1.13.8"
+        },
+        "runtime": {
+          "lib/net10.0/sherpa-onnx.dll": {
+            "assemblyVersion": "1.13.8.0",
+            "fileVersion": "1.13.8.0"
+          }
+        }
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-x64/1.13.8": {
+        "native": {
+          "runtimes/win-x64/native/onnxruntime.dll": {
+            "fileVersion": "1.28.2.0"
+          },
+          "runtimes/win-x64/native/sherpa-onnx-c-api.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "System.Numerics.Tensors/9.0.0": {
+        "runtime": {
+          "lib/net9.0/System.Numerics.Tensors.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.24.52809"
+          }
+        }
+      },
+      "Whisper.net/1.9.6": {
+        "dependencies": {
+          "Microsoft.Extensions.AI.Abstractions": "11.1.0"
+        },
+        "runtime": {
+          "lib/net10.0/Whisper.net.dll": {
+            "assemblyVersion": "1.9.6.0",
+            "fileVersion": "1.9.6.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SagaMost/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Anthropic/13.25.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Yev2OyKE2XROXyEjzpJreXgxS4q1rV13nx8lsKVwdPUqdTZyiQsz57qbDxtoc8UA/1bNY0/sIV+6LHu3iEOtMA==",
+      "path": "anthropic/13.25.0",
+      "hashPath": "anthropic.13.25.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.AI.Abstractions/11.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-LM+MEQoOk7r+QPXSWPePg6WY9qYKLa2kDyzsV6lkpoMCSifrrO5+XlqFmOPKRnqRQKjssVznBtRc2KkAC9U23A==",
+      "path": "microsoft.extensions.ai.abstractions/11.1.0",
+      "hashPath": "microsoft.extensions.ai.abstractions.11.1.0.nupkg.sha512"
+    },
+    "Microsoft.ML.OnnxRuntime.Managed/1.24.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-e5jsEo0HcCKDMkuRsMSievKoMv10Odv4MGmxbCin8SEm4Pto1qTpwti47xRwMtk9I/zVvfAiFIWquOq/0+22DA==",
+      "path": "microsoft.ml.onnxruntime.managed/1.24.4",
+      "hashPath": "microsoft.ml.onnxruntime.managed.1.24.4.nupkg.sha512"
+    },
+    "NAudio/3.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DbDVOA+LboKfdVhZQAuyjZi2aV1ofgdYi+D+8IV2WchlGufJXVRPBtfxfJE0u2JbqXoAJ4Q1/lpRnQw1aCAh4Q==",
+      "path": "naudio/3.4.0",
+      "hashPath": "naudio.3.4.0.nupkg.sha512"
+    },
+    "NAudio.Core/3.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-O3zk7vTHEqe1escA5HSZKf8AxLVnlJd53MHrfYVsq6ejnveksW7Yg4PJzb4T1tfiNBabAY75Xng1Bfa+XOXdMQ==",
+      "path": "naudio.core/3.4.0",
+      "hashPath": "naudio.core.3.4.0.nupkg.sha512"
+    },
+    "NAudio.Midi/3.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-H6WXg2BmVqT8VRz/2P+ZS1OpNm8b645s2oB7+P9m+0XSkl8UJkzvP0kRVyNMdtcpRmdSyLpsDFffqaKgCXxMvA==",
+      "path": "naudio.midi/3.4.0",
+      "hashPath": "naudio.midi.3.4.0.nupkg.sha512"
+    },
+    "NAudio.Wasapi/3.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-h7i7uyPSCQoYpI8rjmIeNRqmYNBVyhMERIXmkxvqbI8Sla82vIq6OsDmgZw8Zj3si1iutgIzyk/gCr+Pj9aM2A==",
+      "path": "naudio.wasapi/3.4.0",
+      "hashPath": "naudio.wasapi.3.4.0.nupkg.sha512"
+    },
+    "NAudio.WinMM/3.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6+AgTkt+XV63JWOLz51fNt2t0Q6Z3xa7CaiNNYiJBjHQSi1Tbh8ZQdmJ6koJNYI3xXoUgmYjPvWfHsi4Nap+Og==",
+      "path": "naudio.winmm/3.4.0",
+      "hashPath": "naudio.winmm.3.4.0.nupkg.sha512"
+    },
+    "org.k2fsa.sherpa.onnx/1.13.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CVBBX154lJ0STD8At5t0LvnSuOiXRwOI/8YeTvEEd+K1xwbtLZTQ4tQESyGEcfdIXTf+ucaGF4LMpHfI4R5yCw==",
+      "path": "org.k2fsa.sherpa.onnx/1.13.8",
+      "hashPath": "org.k2fsa.sherpa.onnx.1.13.8.nupkg.sha512"
+    },
+    "org.k2fsa.sherpa.onnx.runtime.win-x64/1.13.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qQS9IQTRet05fl82IlM93XLNnuhW50lhepOBR2qzbjxWKjSXFTvx8SlALAoCLDGyURrQ5iOgl97JZFEeIG9A9g==",
+      "path": "org.k2fsa.sherpa.onnx.runtime.win-x64/1.13.8",
+      "hashPath": "org.k2fsa.sherpa.onnx.runtime.win-x64.1.13.8.nupkg.sha512"
+    },
+    "System.Numerics.Tensors/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hyJB4UlpAi19Xr9AXzu2NuagKC4lPfHObNMEAA0HmqFz2rX7wKgzeYzO/jM/eBHDhnUGFFEjk5cOoJaxqg5J4A==",
+      "path": "system.numerics.tensors/9.0.0",
+      "hashPath": "system.numerics.tensors.9.0.0.nupkg.sha512"
+    },
+    "Whisper.net/1.9.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Kk/X4OZiDGbw2f/5e8oApZLSSCu1CK+t6yOUBIHsyrt/kID6KtbzHU2Us75Dqr7XUOE+sLWQFgXM2FxtNnebYA==",
+      "path": "whisper.net/1.9.6",
+      "hashPath": "whisper.net.1.9.6.nupkg.sha512"
+    }
+  }
+}

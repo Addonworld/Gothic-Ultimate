@@ -1,0 +1,6 @@
+{
+  "model": "SpeakLeash/bielik-11b-v3.0-instruct:Q4_K_M",
+  "ollama": "http://127.0.0.1:11434",
+  "mikrofon": "",
+  "silnik": "lokalny"
+}

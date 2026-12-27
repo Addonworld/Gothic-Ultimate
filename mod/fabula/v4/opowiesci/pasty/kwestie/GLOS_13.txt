@@ -1,0 +1,21 @@
+# Kwestie (glos 13)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_LESTER_SPOTKANIE_13_01	Zlot... Byłem na nim. Czy dopiero będę? Bez różnicy.
+DIA_WATEK_LESTER_SPOTKANIE_13_03	Przynosiłem cztery. Dochodziły dwa. Droga była długa, a ja uczciwie mówiłem, że to przez wilki.
+DIA_WATEK_LESTER_SPOTKANIE_13_04	Weź tego. Ostatni. Trzymałem go na koniec świata, ale ty te końce ciągle przekładasz.
+DIA_WATEK_LESTER_PO_SPOTKANIU_13_01	Który Diego?
+DIA_WATEK_LESTER_PO_SPOTKANIU_13_03	Aaa. Ten. Winny mu jestem trzydzieści bryłek od dwóch tysięcy skrętów temu. Powiedz, że mnie nie znalazłeś.
+DIA_WATEK_LESTER_PATELNIA_13_01	Patelnię.
+DIA_WATEK_LESTER_PATELNIA_13_03	MOJĄ patelnię. Całą noc smażyłeś na niej mięso. Liczyłem. Sto czterdzieści siedem kawałków. Nikogo nie poczęstowałeś.
+DIA_WATEK_LESTER_PATELNIA_13_05	Rano patelnia była czarna, wygięta i mówiła do mnie szeptem. Kupiłem przez ciebie miecz. Uratowałeś świat, więc jesteśmy prawie kwita. Prawie. Brakuje patelni.
+DIA_WATEK_LESTER_PATELNIA_ODDAJ_13_01	Nowa... Czysta... Smażyłeś na niej?
+DIA_WATEK_LESTER_PATELNIA_ODDAJ_13_03	Patrzysz na bok.
+DIA_WATEK_LESTER_PATELNIA_ODDAJ_13_05	Bez różnicy. I tak jest piękna. Weź tę miksturę. Guru mówił, że otwiera umysł. Mój jest otwarty od lat i tylko wieje.
+DIA_WATEK_LESTER_ZYJE_13_01	Też mi się tak wydawało. Leżałem i patrzyłem w niebo. Po godzinie zauważyłem, że niebo mruga.
+DIA_WATEK_LESTER_ZYJE_13_02	To byłem ja, mrugałem. Żywy, martwy... Bez różnicy, ale żywemu łatwiej zapalić.
+DIA_WATEK_BUSTER_ZYJE_13_01	Nie żyłem, ale z dobrym zeskokiem. Upadłem tak ładnie, że ktoś zaklaskał.
+DIA_WATEK_BUSTER_ZYJE_13_02	Akrobata zawsze wstaje. Czasem dopiero po tygodniu.
+DIA_WATEK_FORTUNO_ZYJE_13_01	Ja też myślałem... O czym to ja myślałem? Trzy kroki dalej ktoś leżał. Miał moją twarz.
+DIA_WATEK_FORTUNO_ZYJE_13_02	Zapytałem go o zioła. Powiedział, że już się skończyły.
+DIA_WATEK_LESTER_BRACTWO_13_01	Pamiętam, że pamiętałem. Były drzewa, chatki i ktoś ciągle mówił „przebudź się”.
+DIA_WATEK_LESTER_BRACTWO_13_02	Nikt się nie budził. Bez różnicy, spało się dobrze.

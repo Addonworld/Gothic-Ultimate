@@ -1,0 +1,18 @@
+# Kwestie (glos 01)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_TORLOF_ZYJE_01_01	Żeglarz może zginąć tylko na morzu. Tak mówi przesąd. Dlatego na lądzie padam, ale się nie liczy.
+DIA_WATEK_TORLOF_ZYJE_01_02	A jak odpłyniemy, to uważaj na mnie trochę bardziej. Tam już się liczy.
+DIA_WATEK_SNAF_ZYJE_01_01	Posmakowałem własnego gulaszu. Leżałem dwa dni i wszyscy myśleli, że to przez ciebie.
+DIA_WATEK_SNAF_ZYJE_01_02	Dobry był. Brakowało tylko soli i odtrutki.
+DIA_WATEK_SCATTY_ZYJE_01_01	Postawiłem na siebie, że wstanę. Kurs był dwanaście do jednego. Nikt mi nie wypłacił.
+DIA_WATEK_SCATTY_ZYJE_01_02	Dlatego tu jestem. Szukam bukmachera.
+DIA_WATEK_TORLOF_ZEGLARZ_01_01	No, nareszcie ktoś zapytał! Tak, do diaska, jestem żeglarzem! Tyle lat pilnowałem kopca i nikt nie zapytał! A co?
+DIA_WATEK_TORLOF_ZEGLARZ_01_03	Na wyspę! Najpierw paladyni. Siedzą przy okręcie i pilnują trapu, jakby sami umieli po nim zejść.
+DIA_WATEK_TORLOF_ZEGLARZ_01_04	Miałem świetny plan z zamkiem w Dolinie, ale podobno ktoś go URATOWAŁ. Zepsuł mi cały plan. Nie patrz tak na mnie, wiem, że to ty.
+DIA_WATEK_TORLOF_ZEGLARZ_01_05	Plan drugi: sześć butelek ginu. Zaniosę je straży przy trapie z pozdrowieniami od Lorda Andre. Kto pije, ten nie liczy, kto wchodzi. Tak zaczął się mój ostatni bunt.
+DIA_WATEK_TORLOF_BRAMA_01_01	Obronił się? Przecież orków było więcej! Liczyłem! Dwa razy!
+DIA_WATEK_TORLOF_BRAMA_01_02	Dobra, plan drugi: sześć butelek ginu. Zaniosę je straży przy trapie z pozdrowieniami od Lorda Andre. Kto pije, ten nie liczy, kto wchodzi.
+DIA_WATEK_TORLOF_BRAMA_01_04	Tak zaczął się mój ostatni bunt. Ja nie piłem, dlatego nic o nim nie wiedziałem.
+DIA_WATEK_TORLOF_GIN_01_01	Policzę. Sześć. Zgadza się. Pierwszy raz w życiu mam większość.
+DIA_WATEK_TORLOF_GIN_01_02	Zaniosę to przed zmrokiem. Rano straż przy trapie będzie bronić już tylko ławki.
+DIA_WATEK_TORLOF_GIN_01_03	Świetna wiadomość! Teraz już nic mnie nie zatrzyma. Zapytaj mnie o ten rejs jeszcze raz, porządnie, jak kapitana.

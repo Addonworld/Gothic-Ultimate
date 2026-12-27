@@ -1,0 +1,10 @@
+# Kwestie (glos 07)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_BRAHIM_BLASK_07_01	Tak. Chcę zaznaczyć, skąd widać blask Bariery. Co jest za nią, tego nikt mi nie powie, ale sam blask można sprawdzić.
+DIA_WATEK_BRAHIM_BLASK_07_03	Idź traktem w stronę farm, kawałek za miasto, i zapamiętaj, co widać nad górami. Ja nie mogę zostawić pracowni.
+DIA_WATEK_BRAHIM_TRAKT_07_01	Raczej poprawiam starą. Na każdej mapie nad górami zaznaczałem blask Bariery. Teraz jej nie ma i muszę wiedzieć, co naprawdę widać z traktu.
+DIA_WATEK_BRAHIM_TRAKT_07_03	Idź w stronę farm, kawałek za miasto, i popatrz na góry.
+DIA_WATEK_BRAHIM_BLASK_WROC_07_01	A więc aż stamtąd. Dobrze, zaznaczę to. Dziękuję, oto twoja zapłata.
+DIA_WATEK_BRAHIM_TRAKT_WROC_07_01	Przez tyle lat rysowałem tam blask... Dziwnie będzie zostawić puste miejsce. Dziękuję, oto twoja zapłata.
+DIA_WATEK_CIPHER_ZYJE_07_01	Prawie miałeś rację. Znalazł mnie ktoś z Bractwa i trzymał na zielu, dopóki rana się nie zamknęła.
+DIA_WATEK_CIPHER_ZYJE_07_02	Od tamtej pory jeszcze bardziej cenię dobre ziele.

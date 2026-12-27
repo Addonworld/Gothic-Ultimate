@@ -1,0 +1,38 @@
+# Kwestie (glos 11)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_ORIC_DOWODCA_11_01	Tak. Garond zostawił mi klucze, mapę i krzesło. Krzesło jest jeszcze ciepłe. Czekam, aż wystygnie.
+DIA_WATEK_ORIC_DOWODCA_11_02	Jako strateg doradzałem mu od samego przyjazdu, a on nie słuchał. Teraz doradzam sobie i też nie słucham.
+DIA_WATEK_ORIC_DOWODCA_11_03	Ale bramę kazałem naprawić. Pierwszy rozkaz w tym zamku, który ktoś wykonał.
+DIA_WATEK_ORIC_KOPALNIA_11_01	Ze strategicznego punktu widzenia jest to dziura.
+DIA_WATEK_ORIC_KOPALNIA_11_02	Ale ludzie wreszcie wychodzą rano do pracy. Wcześniej wychodzili tylko z siebie.
+DIA_WATEK_DIEGO_SPOTKANIE_11_01	Pamiętam. Lester przynosił skręty, Gorn ryżówkę, Milten wino, a ja jedzenie, bo nikt inny nie wpadł na to, że ludzie jedzą.
+DIA_WATEK_DIEGO_SPOTKANIE_11_02	Trzeba by to powtórzyć. Ale Miltenowi nie wolno opuszczać drzwi, Gorna wpuszczają tylko tam, gdzie nie ma ścian, a Lester zapomni, dokąd szedł.
+DIA_WATEK_DIEGO_SPOTKANIE_11_04	Jak każdy dobry interes: cudzymi nogami. Obejdziesz ich i weźmiesz od każdego jego działkę na stół. Ja będę koordynował. Na siedząco.
+DIA_WATEK_DIEGO_CZEKA_11_01	Jako koordynator widzę braki. Milten, Gorn, Lester, od każdego jedna sztuka. Koordynuję dalej.
+DIA_WATEK_DIEGO_FINAL_11_01	Niczego nie wypiłeś po drodze? Kim jesteś i co zrobiłeś z Bezimiennym?
+DIA_WATEK_DIEGO_FINAL_11_03	Tak, ścierwojady z okolicy Starego Obozu chętnie by o niej opowiedziały, gdyby jeszcze były.
+DIA_WATEK_DIEGO_FINAL_11_04	No dobrze. Siadaj. Zdrowie Miltena, który pilnuje. Zdrowie Gorna, który by to stłukł. I Lestera, który właśnie zapomniał, że nas zna.
+DIA_WATEK_DIEGO_FINAL_11_06	I Corrista. Nigdy mnie do siebie nie wpuścił. Miał rację, wyniósłbym mu świeczniki.
+DIA_WATEK_DIEGO_FINAL_11_07	Masz, za fatygę. Zwykle biorę trzydzieści procent, ale dziś policzyłem dwadzieścia dziewięć. Nie mów nikomu.
+DIA_WATEK_DIEGO_FINAL_WYPITE_11_01	A gdzie ta hojność?
+DIA_WATEK_DIEGO_FINAL_WYPITE_11_03	Wypiłeś.
+DIA_WATEK_DIEGO_FINAL_WYPITE_11_05	Wiedziałem. Dlatego mam własną butelkę i założyłem się sam ze sobą. Wygrałem. Siadaj, silna wolo.
+DIA_WATEK_DIEGO_DROGA_1_11_01	Widziałem. Dziesięć lat ruda wyjeżdżała, a wracało czerstwe pieczywo. Pierwszy raz widzę ten konwój od przodu.
+DIA_WATEK_DIEGO_DROGA_1_11_02	Zaproponowałem Garondowi przechowanie. Za trzydzieści procent. Zaśmiał się. Hagen się nie zaśmiał, ten umie liczyć.
+DIA_WATEK_DIEGO_DROGA_2_11_01	Górne miasto wpadło w panikę. Sprzedają domy za półdarmo, żeby zdążyć przed katastrofą.
+DIA_WATEK_DIEGO_DROGA_2_11_02	Kupiłem dwa. Katastrofą jestem ja.
+DIA_WATEK_DIEGO_DROGA_3_11_01	Wiem. Już wysłałem mu ofertę na chleb. Kopalnia bez chleba stoi dwa dni, a potem kopacze zaczynają myśleć.
+DIA_WATEK_DIEGO_DROGA_3_11_02	Ostatnim razem, jak zaczęli myśleć, ktoś ukradł dwa worki ziemniaków zamiast rudy. Do dziś mam o tym raport.
+DIA_WATEK_ORIC_KIEDY_PATROLE_11_01	Mam gotowy plan. Punkt pierwszy: wychodzimy. Punkt drugi: orkowie pod murem nas widzą. Na tym plan się kończy.
+DIA_WATEK_ORIC_KIEDY_PATROLE_11_02	Jak zostanie ich garstka, dopiszę punkt trzeci.
+DIA_WATEK_ORIC_PATROLE_11_01	To mój plan! Pierwszy, który wyszedł poza kartkę. I poza bramę.
+DIA_WATEK_ORIC_PATROLE_11_02	Jedna trójka chodzi dookoła zamku, druga na zachód i z powrotem. Trzecia jeździ do Khorinis z rudą. Wraca najedzona.
+DIA_WATEK_ORIC_PATROLE_11_03	Na noc wszyscy są w domu. Obiecałem Garondowi, że go samego nie zostawię.
+DIA_WATEK_DIEGO_ZYJE_11_01	Widziałeś ciało i kapelusz długów. Śmierć to najlepszy sposób, żeby wierzyciele przestali pytać.
+DIA_WATEK_DIEGO_ZYJE_11_02	Poleżałem do zmroku, wstałem i policzyłem kieszenie. Brakowało trzech bryłek. Nie pytam, kto był przy mnie ostatni.
+DIA_WATEK_DIEGO_STARY_11_01	Dobre? Przyjąłem cię, wyszkoliłem i poręczyłem za ciebie głową. Mam to wszystko na rachunku.
+DIA_WATEK_DIEGO_STARY_11_02	Dla starych Cieni jest zniżka. Rachunek pokażę ci w częściach.
+DIA_WATEK_DIEGO_NOWY_11_01	Pamiętam. Trzymałem dla ciebie miejsce, zbroję i kubek. Kubek kupił potem Fisk.
+DIA_WATEK_DIEGO_NOWY_11_02	Nie mam żalu. Mam tylko koszty.
+DIA_WATEK_DIEGO_BRACTWO_11_01	I całe szczęście. Miałem kogoś w środku, kto znał ceny u źródła.
+DIA_WATEK_DIEGO_BRACTWO_11_02	Że nic mi nie mówiłeś, to inna sprawa. Myślałeś, że się modlisz.

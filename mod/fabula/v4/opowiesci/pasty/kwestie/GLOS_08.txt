@@ -1,0 +1,20 @@
+# Kwestie (glos 08)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_CAVALORN_DACH_08_01	Za ciszą tęsknię. Za dachem nie. Przeciekał cztery razy. Za piątym przestałem nazywać to dachem.
+DIA_WATEK_CAVALORN_DACH_08_03	Bo gdy szedłem po deski, wracałem z uczniem. Rączka przysyłał mi każdego, kto umiał kucnąć.
+DIA_WATEK_CAVALORN_DACH_08_04	Jakbyś tamtędy szedł i miał młotek... Tylko się nie skradaj. Skradasz się jak wóz Fiska, jeszcze się reszta zawali.
+DIA_WATEK_CAVALORN_DACH_KONIEC_08_01	Szczelny?
+DIA_WATEK_CAVALORN_DACH_KONIEC_08_03	Czyli przecieka. Dobrze. Przyzwyczaiłem się do tego odgłosu, bez niego bym nie zasnął.
+DIA_WATEK_CAVALORN_DACH_KONIEC_08_04	Były w środku jakieś ślady? Ktoś tam mieszkał? Pytam, bo kuzyn miał zajrzeć.
+DIA_WATEK_CAVALORN_DACH_KONIEC_08_06	Żaden kuzyn. Masz strzały i złoto. O kuzynie nie rozmawialiśmy.
+DIA_WATEK_DOBAR_KUZNIA_08_01	Godzina na miecz, dwie na zbroję i cały dzień na tłumaczenie, dlaczego jeszcze nie gotowe.
+DIA_WATEK_DOBAR_KUZNIA_08_02	Każdy jest pierwszy w kolejce. Mam dwudziestu pierwszych.
+DIA_WATEK_DOBAR_KUZNIA_08_04	W nocy śpię. Garond przyszedł raz sprawdzić, jak to się robi.
+DIA_WATEK_DOBAR_MIECZE_08_01	Ponad dziesięć. Rycerze przychodzą teraz oddać do poprawki, bo za słabo błyszczą.
+DIA_WATEK_DOBAR_MIECZE_08_02	Jeden zapytał, czy jest w innym kolorze. Dałem mu młotek i powiedziałem, że to wersja podstawowa.
+DIA_WATEK_TANDOR_MIECZ_08_01	Ciszej. Mam jeden, czasem dwa. Dobar odkłada mi to, co zostanie, gdy wszyscy inni są już zadowoleni. Rzadko są.
+DIA_WATEK_TANDOR_MIECZ_08_02	Cena jest wysoka, bo go nie chcę sprzedać. Ale jak już ktoś kupi, to przynajmniej zapłaczę w złoto.
+DIA_WATEK_CAVALORN_ZYJE_08_01	Myśliwy leży nieruchomo i czeka. Pokazywałem ci to. Ty jeden pomyślałeś, że to koniec lekcji.
+DIA_WATEK_CAVALORN_ZYJE_08_02	Leżałem tak dobrze, że ścierwojad uwił na mnie gniazdo. Potem dach zaczął na nas kapać i wstałem.
+DIA_WATEK_WILK_ZYJE_08_01	Miałem na sobie pancerz z pełzacza. Sam szyłem. W środku jest tyle miejsca, że cios szukał mnie pół dnia.
+DIA_WATEK_WILK_ZYJE_08_02	Znalazł bok. Bok się zagoił. Pancerza szkoda.

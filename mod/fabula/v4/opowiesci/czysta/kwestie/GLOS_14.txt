@@ -1,0 +1,8 @@
+# Kwestie (glos 14)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_KARDIF_WODKA_14_01	Statki prawie nie przypływają, a marynarze piją za dwóch. Kończy mi się gorzałka. Przynieś trzy butelki, a zapłacę lepiej niż kupcy na targu.
+DIA_WATEK_KARDIF_WODKA_ODDAJ_14_01	W samą porę. Bez niej miałbym tu bójkę jeszcze przed zmrokiem. Oto pieniądze.
+DIA_WATEK_CORD_ZYJE_14_01	Dostałem cios, przed którym sam uczę się zasłaniać. Nauczyciel też czasem ma zły dzień.
+DIA_WATEK_CORD_ZYJE_14_02	Wyciągnąłem z tego lekcję. Ty też powinieneś: zawsze sprawdzaj, czy przeciwnik nie oddycha.
+DIA_WATEK_SATURAS_ZYJE_14_01	Adanos nie był gotów mnie przyjąć. Moi bracia czuwali przy mnie całą noc i woda zrobiła swoje.
+DIA_WATEK_SATURAS_ZYJE_14_02	Nie wracam do tamtych dni. Mamy teraz ważniejsze sprawy niż to, kto komu co jest winien.

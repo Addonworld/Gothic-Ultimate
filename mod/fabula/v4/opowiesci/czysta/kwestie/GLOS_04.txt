@@ -1,0 +1,66 @@
+# Kwestie (glos 04)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_HAGEN_POWROT_04_01	Stał tu przede mną, chudszy o połowę, i podał mi spis skrzyń. Czytałem go i nie wierzyłem.
+DIA_WATEK_HAGEN_POWROT_04_02	Wysłałem go tam z garstką ludzi i nie przyszedłem mu z pomocą. Będę musiał z tym żyć.
+DIA_WATEK_HAGEN_POWROT_04_03	Za tę rudę wykujemy broń, na którą czeka cała armia. Zadanie jest wykonane, a twoja w tym zasługa.
+DIA_WATEK_HAGEN_POWROT_04_04	Przyjmij to złoto. I moje słowo, że nie zapomnę, komu je zawdzięczamy.
+DIA_WATEK_HAGEN_ZA_WCZESNIE_04_01	Ma rudę? To najlepsza wiadomość od tygodni.
+DIA_WATEK_HAGEN_ZA_WCZESNIE_04_02	Ale nie mogę teraz opuścić miasta. Po drogach krążą ludzie w czarnych szatach, a na mnie patrzy całe Khorinis.
+DIA_WATEK_HAGEN_ZA_WCZESNIE_04_03	Najpierw muszę wiedzieć, z kim mamy do czynienia. Wróć do mnie, gdy sytuacja się wyjaśni.
+DIA_WATEK_HAGEN_BENNET_04_01	W więzieniu siedzi człowiek oskarżony o zabójstwo paladyna. Nie wyjadę, dopóki ta sprawa nie zostanie rozstrzygnięta.
+DIA_WATEK_HAGEN_BENNET_04_02	Sprawiedliwość nie może czekać na mój powrót.
+DIA_WATEK_HAGEN_RUSZA_04_01	Czytałem jego listy. Wszystkie. I za każdym razem znajdowałem powód, żeby poczekać.
+DIA_WATEK_HAGEN_RUSZA_04_02	Dość tego. Kiedyś byłem gdzie indziej, gdy orkowie przyszli po moich bliskich. Drugi raz nie przyjdę za późno.
+DIA_WATEK_HAGEN_RUSZA_04_03	Biorę trzech rycerzy i ruszam. Miasto zostawiam w rękach Lorda Andre.
+DIA_WATEK_HAGEN_RUSZA_04_04	Szukaj mnie na dziedzińcu zamku.
+DIA_WATEK_HAGEN_DOLINA_04_01	Garond zasalutował mi, a potem musiał usiąść. Mój najtwardszy oficer.
+DIA_WATEK_HAGEN_DOLINA_04_02	Obejrzałem umocnienia. Oblężenie trzyma się na jednym orku. Pozostali patrzą na niego przed każdym ruchem.
+DIA_WATEK_HAGEN_DOLINA_04_03	To on dowodzi obozem pod murami. Zabij go, a uderzymy, zanim wybiorą następnego.
+DIA_WATEK_HAGEN_DOLINA_04_05	Bo gdy paladyni wyjdą za bramę, zbiegnie się cały obóz. Ty przejdziesz.
+DIA_WATEK_HAGEN_WODZ_04_01	Nadal żyje, widziałem go z muru. Moi ludzie są gotowi i czekają na twój znak.
+DIA_WATEK_HAGEN_WODZ_PADL_04_01	Widzieliśmy to z muru. Zaraz potem orkowie zaczęli zwijać namioty, a moi rycerze pomogli im w pośpiechu.
+DIA_WATEK_HAGEN_WODZ_PADL_04_02	Najdłuższe oblężenie, jakie pamiętam, skończyło się w jedno popołudnie.
+DIA_WATEK_HAGEN_WODZ_PADL_04_03	Garond wykonał swoje zadanie, a ty wykonałeś moje. Przyjmij nagrodę.
+DIA_WATEK_HAGEN_WODZ_PADL_04_04	Zostanę tu do końca. Dowódca powinien być tam, gdzie jego ludzie.
+DIA_WATEK_HAGEN_KOPALNIA_04_01	Bez mojego rozkazu?
+DIA_WATEK_HAGEN_KOPALNIA_04_03	Gdyby zapytał, zabroniłbym mu. I popełniłbym błąd.
+DIA_WATEK_HAGEN_KOPALNIA_04_04	Ma moją zgodę. Dostarczył więcej rudy, niż wymagał od nas król. Uważam zadanie za wykonane.
+DIA_WATEK_HAGEN_KOPALNIA_04_05	To dla ciebie. Dopilnuj, żeby następnym razem do mnie napisał.
+DIA_WATEK_HAGEN_STATEK_04_01	Obiecałem. I widzę, że nie przychodzisz po nagrodę, tylko dlatego, że musisz.
+DIA_WATEK_HAGEN_STATEK_04_03	Zatem płyń. "Esmeralda" jest twoja, dopóki nie wrócisz. Ruda poczeka na brzegu, pod strażą.
+DIA_WATEK_HAGEN_STATEK_04_04	Wyślę rozkaz do straży na nabrzeżu. Girion może się dowiedzieć ostatni, posłaniec nie zawsze go znajduje.
+DIA_WATEK_HAGEN_STATEK_04_05	Niech Innos ma cię w opiece.
+DIA_WATEK_LEE_HORDA_04_01	Słyszałem. Dowodziłem armią i wiem, co znaczy stu orków. Na takiego wroga posyłałem trzy kompanie.
+DIA_WATEK_LEE_HORDA_04_02	Nie zapytam, jak to zrobiłeś. Zapytam, czy nie jesteś ranny.
+DIA_WATEK_LEE_HORDA_04_04	To dobrze. Mam niewielu ludzi, na których mogę liczyć.
+DIA_WATEK_LEE_DROGA_1_04_01	Garond... Pamiętam go jako młodego oficera. Mówił za dużo, ale nie zostawiał ludzi.
+DIA_WATEK_LEE_DROGA_1_04_02	Skoro ruda jest w porcie, okręt wkrótce odpłynie. To zmienia moje plany. Muszę się pospieszyć.
+DIA_WATEK_LEE_DROGA_2_04_01	Osobiście? Nie doceniłem go.
+DIA_WATEK_LEE_DROGA_2_04_02	W mieście zostało mniej paladynów niż kiedykolwiek. Dawniej uderzyłbym tej nocy.
+DIA_WATEK_LEE_DROGA_2_04_03	Ale nie wbija się noża w plecy komuś, kto poszedł ratować swoich. Poczekam.
+DIA_WATEK_LEE_DROGA_3_04_01	Każda bryłka z tej kopalni posłuży królowi, który zesłał mnie za Barierę.
+DIA_WATEK_LEE_DROGA_3_04_02	Ale posłuży też żołnierzom, a oni niczemu nie są winni. Dobrze zrobiłeś.
+DIA_WATEK_PATROL_SPOTKANIE_04_01	Wilki, zębacze i stare ślady orków. Po tym, co tu przeszliśmy, to prawie spokój.
+DIA_WATEK_PATROL_SPOTKANIE_04_02	Dziwnie jest widzieć zamek z zewnątrz. Od środka wydawał się większy.
+DIA_WATEK_HAGEN_MELDUNEK_04_01	Dotarli ludzie z zamku. Przywieźli rudę i pierwszy meldunek od dawna, w którym nie ma listy poległych.
+DIA_WATEK_HAGEN_MELDUNEK_04_02	Przeczytałem go dwa razy.
+DIA_WATEK_LEE_ZYJE_04_01	Moi ludzie znieśli mnie z pola, zanim zrobił to ktoś inny. Riordian zszywał mnie całą noc.
+DIA_WATEK_LEE_ZYJE_04_02	Mam jeszcze sprawę do króla. Z takim długiem człowiek nie umiera łatwo.
+DIA_WATEK_ANGAR_ZYJE_04_01	Czasem sam nie jestem pewien. Pamiętam upadek, potem krzyk Śniącego. Od niego się ocknąłem.
+DIA_WATEK_ANGAR_ZYJE_04_02	Moi ludzie leżeli wokół mnie. Żaden z nich już nie wstał. Dlaczego akurat ja, tego nie wiem.
+DIA_WATEK_JARVIS_ZYJE_04_01	Najemnik dostaje swoje rany razem z żołdem. Tamta była głęboka, ale nie dość.
+DIA_WATEK_JARVIS_ZYJE_04_02	Lee nie zostawia rannych. Dlatego dalej stoję tam, gdzie on każe.
+DIA_WATEK_BLOODWYN_ZYJE_04_01	Trzeba było sprawdzić dokładniej. Ja sprawdzam zawsze.
+DIA_WATEK_BLOODWYN_ZYJE_04_02	Wylizałem rany i zapamiętałem twarze. Twoją też.
+DIA_WATEK_CRONOS_ZYJE_04_01	Straciłem wtedy wiele krwi, ale nie wiarę. Riordian przyszedł na czas.
+DIA_WATEK_CRONOS_ZYJE_04_02	Mag Wody uczy się cierpliwości. Także wobec tych, którzy patrzyli, jak padam.
+DIA_WATEK_LEE_NOWY_04_01	Wiem. Nie zapominam ludzi, którzy stali po mojej stronie, kiedy to coś kosztowało.
+DIA_WATEK_LEE_NOWY_04_02	Tutaj też jest dla ciebie miejsce. Zasady są te same, tylko pole większe.
+DIA_WATEK_LEE_STARY_04_01	Czyli staliśmy po dwóch stronach. Obozu już nie ma, Gomeza też nie.
+DIA_WATEK_LEE_STARY_04_02	Oceniam ludzi po tym, co robią teraz. Ciebie też.
+DIA_WATEK_LEE_BRACTWO_04_01	Wasz guru chciał wolności dla wszystkich i prawie zgubił nas wszystkich. Nie winię cię za to.
+DIA_WATEK_LEE_BRACTWO_04_02	Ty przynajmniej skończyłeś to, co oni zaczęli.
+DIA_WATEK_ANGAR_BRACTWO_04_01	Tak... Teraz widzę to wyraźnie. Stałeś przy mnie, kiedy Y'Berion umierał.
+DIA_WATEK_ANGAR_BRACTWO_04_02	Powierzyłem ci wtedy ostatnią nadzieję Bractwa. Dobrze zrobiłem.
+DIA_WATEK_ANGAR_KOLONIA_04_01	Kamień... Tak. Byłeś przy przywołaniu, kiedy Y'Berion upadł. Nie z naszego obozu, a jednak pomogłeś.
+DIA_WATEK_ANGAR_KOLONIA_04_02	Wybacz. Od upadku Bariery wspomnienia wracają do mnie po kawałku.

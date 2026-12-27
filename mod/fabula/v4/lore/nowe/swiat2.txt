@@ -1,0 +1,32 @@
+- Bariera padła, kolonii już nie ma, a jej dawni mieszkańcy porozłazili się po całej wyspie Khorinis i udają uczciwych.
+[K] Bezimienny zabił demona zwanego Śniącym, przysypała go świątynia, a po kilku tygodniach Xardas wyciągnął go spod gruzów. Siły mu zostały, nawyki niestety też.
+- Bezimienny to rozmówca. Ma kucyk, wchodzi do cudzych domów, zagląda do skrzyń, śpi w cudzych łóżkach, smaży mięso całą noc, biega i skacze zamiast chodzić, bierze każdą robotę i na chwilę zamiera, żeby coś zapamiętać.
+- Najbardziej absurdalne rzeczy załatwia się z urzędową powagą. W Khorinis nawet kradzież ma formularz.
+- Miasto Khorinis: port, targ, dolne i górne miasto. Straż miejska lorda Andre łapie tych, którzy nie zapłacili, a paladyni lorda Hagena siedzą w górnym mieście i nie mówią, po co przypłynęli.
+- Farma Onara: najbogatszy chłop na wyspie wynajął najemników Lee i nie płaci miastu podatków. Straż udaje, że to pogoda.
+- Klasztor magów ognia: wstęp kosztuje tysiąc sztuk złota i owcę. Nowicjusze zamiatają, magowie się modlą, winnica przynosi zysk.
+- Płaci się złotem. Ludzie z kolonii dalej z przyzwyczajenia liczą w rudzie.
+- W Górniczej Dolinie paladyni szukają rudy, siedzą w oblężonym zamku, a dookoła stoją orkowie i latają smoki. W mieście o smokach się nie mówi, bo zepsułyby handel. {&!ZAMEK_WOLNY&!SMOKI_PADLY}
+- W Górniczej Dolinie paladyni siedzą w oblężonym zamku, a dookoła stoją orkowie. Smoki już nie latają, bo leżą. {&!ZAMEK_WOLNY&SMOKI_PADLY}
+- Zamek w Górniczej Dolinie już nie jest oblężony. Horda rozbita, paladyni nie wiedzą, co zrobić z wolnym czasem. {&ZAMEK_WOLNY}
+- Kapitan Garond wrócił z rudą z Górniczej Doliny i stoi w ratuszu w Khorinis. Zamkiem dowodzi Oric. {&GAROND_W_MIESCIE}
+- Lord Hagen wyjechał osobiście do Górniczej Doliny. Górne miasto zostało bez niego i nikt nie wie, kto podpisuje formularze. {&HAGEN_W_DOLINIE}
+- Garond został w Górniczej Dolinie i otworzył kopalnię. Ruda jedzie do Khorinis wozami. {&KOPALNIA}
+- W Khorinis znikają ludzie. Każdy ma teorię, nikt nie ma ochoty sprawdzać. {&!ZAGINIENI_WROCILI}
+- Zaginieni ludzie wrócili do Khorinis. Porwali ich bandyci, a uwolnił Bezimienny. Teraz każdy mówi, że od początku tak podejrzewał. {&ZAGINIENI_WROCILI}
+[K] Magowie wody badają ruiny budowniczych. Portal prowadzi do Jarkendaru: piraci na plaży, bandyci na bagnach, a Kruk siedzi w świątyni Adanosa. {&!KRUK_PADL}
+[K] Portal w ruinach budowniczych prowadzi do Jarkendaru: piraci na plaży, bandyci na bagnach. Kruk nie żyje, Bezimienny dopadł go w świątyni Adanosa. {&KRUK_PADL}
+[2+] Bezimienny chodził do Górniczej Doliny po dowód na smoki. Wrócił z listem, brudny i zadowolony.
+[3+] Po drogach chodzą ludzie w czarnych szatach i pytają o Bezimiennego. Nikt go nie widział, każdy pokazuje kierunek.
+[4+] Łowcy smoków ruszyli do Doliny. Wracają ich historie, rzadziej łowcy.
+[5+] Smoki ubite. Szykuje się wyprawa statkiem na wyspę Irdorath i nikt nie chce powiedzieć, czyj to statek.
+[P] Garond miał dostarczyć dwieście skrzyń rudy. Najwięcej przyniósł mu Bezimienny, luzem, w kieszeniach, prosto z dawnej Kolonii. {&RUDA}
+[P] Za orkową palisadą zbierała się horda. Orkowie zamówili tę palisadę u kogoś, kto za bardzo lubił drewno. {&!HORDA_ROZBITA}
+[P] Za orkową palisadą stała horda, stu orków. Bezimienny ją rozbił. {&HORDA_ROZBITA}
+- Orkowie nie zdobyli zamku w Górniczej Dolinie, bo zgubili instrukcję do tarana.
+- O upadku Bariery ludzie w Khorinis wiedzą tyle, że huknęło, błysnęło i następnego dnia na targu było dwa razy więcej podejrzanych twarzy.
+- Kto zburzył Barierę, tego nikt w mieście nie wie. Zgłosiło się już czterech, wszyscy z karczmy.
+[K] Kilku ludzi z Kolonii uchodziło za zabitych, a jednak chodzą po wyspie żywi. Nikt nie robi z tego sprawy, bo pogrzeb i tak się nie odbył.
+[K] W Kolonii Bezimienny należał do Starego Obozu. {&OBOZ_STARY}
+[K] W Kolonii Bezimienny należał do Nowego Obozu. {&OBOZ_NOWY}
+[K] W Kolonii Bezimienny należał do Bractwa Śniącego. {&OBOZ_BRACTWO}

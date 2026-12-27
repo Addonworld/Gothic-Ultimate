@@ -1,0 +1,27 @@
+# kto|o kim|rozdzialy|tekst, format jak w lore\nowe
+diego|gorn|*|Gorn jest porywczy, ale nie ma wierniejszego przyjaciela.
+diego|milten|*|Milten jest młody i zdolny. Czujesz się za niego odpowiedzialny.
+diego|lester|*|Lester widzi więcej, niż mówi. Ufasz mu.
+diego|gomez|1-3|Gomez jest niebezpieczny. Służysz mu, bo tak przeżywa się w tym obozie.
+diego|gomez|4-|Gomez wymordował magów. Nie chcesz mieć z nim nic wspólnego.
+gorn|diego|*|Diego zawsze ma plan. Ty wolisz topór, ale słuchasz go.
+gorn|milten|*|Milten jest odważniejszy, niż sam sądzi.
+gorn|lee|*|Lee to najlepszy dowódca, jakiego znasz. Poszedłbyś za nim wszędzie.
+gorn|garond|II|Garond trzymał cię w lochu. Nie masz do niego żalu, wykonywał swój obowiązek.
+milten|corristo|*|Corristo był surowym i dobrym mistrzem. Wiele mu zawdzięczasz.
+milten|diego|*|Diego pomógł ci przetrwać pierwsze dni w kolonii.
+milten|garond|II|Garond bierze na siebie winę za każdą stratę. To go niszczy.
+lester|gorn|*|Przy Gornie nawet na bagnie można spać spokojnie.
+lester|xardas|II|Xardas ci pomaga, ale nie mówi, w jakim celu.
+lee|gorn|*|Gorn jest wart dziesięciu ludzi, jeśli wskaże mu się kierunek.
+lee|hagen|II|Hagen jest człowiekiem honoru. Wierzysz, że cię wysłucha.
+lares|lee|*|Lee trzyma najemników w ryzach. Szanujesz go, choć działacie inaczej.
+lares|vatras|II|Vatras to jeden z niewielu ludzi, którym ufasz w tym mieście.
+vatras|lares|II|Lares ma przeszłość złodzieja i serce uczciwego człowieka.
+garond|hagen|II&!ZAMEK_WOLNY&!HAGEN_W_DOLINIE|Prosiłeś Hagena o pomoc wiele razy. Wciąż na nią liczysz.
+garond|oric|II|Oric jest twoim najlepszym oficerem.
+garond|udar|II|Udar ma dobre oczy i trzyma mur, choć stracił przyjaciela.
+hagen|garond|II|Wysłałeś Garonda z garstką ludzi. Czujesz ciężar tej decyzji.
+hagen|lee|II|Lee był wybitnym generałem. Skazano go niesłusznie.
+oric|garond|II|Garond dźwiga za dużo sam. Starasz się go odciążyć.
+udar|garond|II|Garond jest surowy, ale nie zostawi nikogo.

@@ -1,0 +1,17 @@
+# Kwestie (glos 03)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_MILTEN_SPOTKANIE_03_01	Zlot! Przyszedłbym, naprawdę. Ale stoję przy drzwiach. To bardzo odpowiedzialne drzwi.
+DIA_WATEK_MILTEN_SPOTKANIE_03_03	Do środka. A od środka na zewnątrz. Rozumiesz, że nie można ich tak zostawić.
+DIA_WATEK_MILTEN_SPOTKANIE_03_04	Proszę, wino. Corristo zawsze kazał mi go pilnować, a ja zawsze pilnowałem trochę za blisko. Wypijcie też za niego. Był wymagający.
+DIA_WATEK_MILTEN_PO_SPOTKANIU_03_01	To miło. On by powiedział, że za głośno i nie z tych kieliszków.
+DIA_WATEK_MILTEN_PO_SPOTKANIU_03_02	Brakuje mi tego. Od jego śmierci nikt mnie porządnie nie zjechał.
+DIA_WATEK_MILTEN_RUDA_03_01	Czuję ją przez ścianę. Włosy mi stają. Widzisz? To nie strach, to magia. Strach mam z drugiej strony.
+DIA_WATEK_MILTEN_RUDA_03_02	Ostatnim razem przy takiej kupie rudy naładowaliśmy ci miecz i Saturasowi opadły rękawy. Proszę, nie ładuj tu niczego. Pokój mam przy drzwiach.
+DIA_WATEK_MILTEN_HORDA_03_01	Wiem, zabezpieczałem ci tyły. Z zamku. Zza okna. Zza zasłony.
+DIA_WATEK_MILTEN_HORDA_03_02	Cały czas byłem z tobą duchem. Ciałem byłem pod stołem, na wszelki wypadek.
+DIA_WATEK_MILTEN_ZYJE_03_01	Trochę nie żyłem. Przed Innosem stoją wielkie drzwi. Zapytali, czy umiem pilnować. Powiedziałem, że tak.
+DIA_WATEK_MILTEN_ZYJE_03_02	Pilnowałem ich tak dobrze, że nikogo nie wpuściłem. Siebie też. No i wróciłem.
+DIA_WATEK_MILTEN_STARY_03_01	Każde drzwi! Te od zamku skrzypiały, te od magów miały trzy zasuwy. Corristo mówił, że jedna wystarczy.
+DIA_WATEK_MILTEN_STARY_03_02	Czasem w nocy wstaję i sprawdzam, czy zamknąłem. A tam już nie ma ani drzwi, ani obozu.
+DIA_WATEK_MILTEN_WODA_03_01	Wiem, stałem tam na warcie! Wpuszczałem cię. Raz zapomniałem hasła i sam siebie nie wpuściłem.
+DIA_WATEK_MILTEN_WODA_03_02	Saturas mówił o tobie bardzo dużo. Większości słów nie znałem.

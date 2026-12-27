@@ -1,0 +1,1187 @@
+# Przebieg zadań, wspólny dla obu wersji opowieści. Same słowa są w czysta\watki.txt i pasty\watki.txt pod tymi samymi [NAZWAMI].
+# Zmiany działają po ponownym uruchomieniu gry, bez budowania. Nazw bloków nie zmieniaj: trafiają do zapisów gry.
+#
+# kto=POSTAC [POSTAC2]   u kogo pojawia się opcja dialogowa      glos=NN   numer głosu tej postaci
+# typ=wybor              opcja widoczna tylko po bloku, który wymienia ją w "wybory="
+# typ=zdarzenie          bez rozmowy, dzieje się samo, gdy warunek jest spełniony
+# typ=filtr              chowa oryginalne opcje postaci, zostają tylko te z "zostaw="
+#                        z "ukryj=" chowa tylko wymienione opcje, reszta zostaje
+# typ=postep             o tym mówią przechodnie, słowa są w ai\lore*\nowe\komentarze.txt pod tą samą nazwą
+# typ=stan               stan świata dla programu AI: [S_NAZWA] włącza wiersze lore z dopiskiem &NAZWA, a wyłącza te z &!NAZWA
+# stale=tak              można powtarzać (inaczej blok działa raz)      nr=NN  kolejność na liście
+# Kilka bloków z tą samą opcją u jednej postaci pojawia się po kolei.
+#
+# warunek= wszystkie muszą być spełnione: nazwa, !nazwa, nazwa=N, <N, >N, <=N, >=N
+#   bariera (1 = jeszcze stoi) rozdzial etap(rudy, 0-4) skrzynie horda(1 połowa, 2 cała zgłoszona) zloto dzien godzina, własne nazwy z "skutek="
+#   ma:PRZEDMIOT  gra:ZMIENNA_SKRYPTU  wie:DIALOG  tu:POSTAC (żyje w tym świecie)  swiat:oldworld  blisko:PUNKT  padl_IMIE
+#   zginal_IMIE (leżał martwy w części 1)  oboz (dawny obóz bohatera: 1 Stary, 2 Nowy, 3 Bractwo)
+# skutek= po kolei: nazwa=N, nazwa+N, pd+N, zloto+N, zloto-N, ma:PRZEDMIOT+N, ma:PRZEDMIOT-N, gra:ZMIENNA=N, wie:DIALOG=1 (jakby już o tym rozmawiał)
+#   postac:swiat/POSTAC/PUNKT/STAN[/potem]   przenosi lub wstawia postać ("potem": gdy gracz wróci do tego świata)
+#   usun:swiat/POSTAC   znika, gdy gracz wyjdzie i wróci      stwor:swiat/POTWOR/PUNKT/NAPIS_Z_IMIENIEM/ILE
+#   rozgon:swiat/PUNKT/ZASIEG   orkowie uciekają
+# temat= zadanie w dzienniku      koniec=tak zamyka je
+
+# ---------------------------------------------------------------- Garond: co dalej z rudą i ludźmi
+
+[GAROND_ZA_WCZESNIE]
+kto=PAL_250_GAROND
+glos=10
+nr=8
+warunek=etap>=3 horda>=2 rozdzial<3 !droga
+
+[GAROND_CO_TERAZ]
+kto=PAL_250_GAROND
+glos=10
+nr=8
+stale=tak
+warunek=etap>=3 horda>=2 rozdzial>=3 !droga !hagen_zgoda
+wybory=GAROND_WRACAJ GAROND_HAGEN GAROND_HAGEN_POZNO GAROND_KOPALNIA GAROND_POMYSLE
+temat=Droga jest wolna
+
+[GAROND_WRACAJ]
+kto=PAL_250_GAROND
+typ=wybor
+glos=10
+skutek=droga=1 pd+1000 usun:oldworld/PAL_250_GAROND postac:oldworld/PAL_251_ORIC/OC_EBR_HALL_THRONE/ZS_STAND_ARMSCROSSED/potem postac:newworld/PAL_250_GAROND/NW_CITY_CITYHALL_10/ZS_STAND_ARMSCROSSED
+temat=Droga jest wolna
+
+[GAROND_HAGEN]
+kto=PAL_250_GAROND
+typ=wybor
+glos=10
+warunek=rozdzial<6 !hagen_prosba
+skutek=hagen_prosba=1
+temat=Droga jest wolna
+
+[GAROND_HAGEN_POZNO]
+kto=PAL_250_GAROND
+typ=wybor
+glos=10
+warunek=hagen_prosba
+stale=tak
+
+[GAROND_KOPALNIA]
+kto=PAL_250_GAROND
+typ=wybor
+glos=10
+skutek=droga=3 pd+1000 udzial=dzien
+temat=Droga jest wolna
+
+[GAROND_POMYSLE]
+kto=PAL_250_GAROND
+typ=wybor
+glos=10
+stale=tak
+
+# droga 1: Garond wraca do Khorinis
+
+[GAROND_PAKUJE]
+kto=PAL_250_GAROND
+glos=10
+nr=8
+warunek=droga=1 swiat:oldworld
+
+[GAROND_MIASTO_FILTR]
+kto=PAL_250_GAROND
+typ=filtr
+warunek=swiat:newworld
+zostaw=DIA_GAROND_DRAGONPLETTBERICHT DIA_GAROND_JANBECOMESMITH DIA_GAROND_ALLDRAGONDEAD DIA_GAROND_PMSCHULDEN DIA_GAROND_PETZMASTER DIA_GAROND_GORN DIA_GAROND_PAY
+
+[GAROND_MIASTO_1]
+kto=PAL_250_GAROND
+glos=10
+nr=8
+warunek=droga=1 swiat:newworld
+
+[GAROND_MIASTO_2]
+kto=PAL_250_GAROND
+glos=10
+nr=8
+warunek=droga=1 swiat:newworld misja
+skutek=pd+250
+
+[HAGEN_POWROT]
+kto=PAL_200_HAGEN
+glos=04
+nr=3
+warunek=droga=1 !misja tu:PAL_250_GAROND
+skutek=misja=1 pd+3000 zloto+3000
+temat=Droga jest wolna
+koniec=tak
+
+[ORIC_DOWODCA]
+kto=PAL_251_ORIC
+glos=11
+nr=3
+warunek=droga=1 !tu:PAL_250_GAROND
+skutek=pd+250
+
+# droga 2: Hagen rusza do Górniczej Doliny
+
+[HAGEN_ZA_WCZESNIE]
+kto=PAL_200_HAGEN
+glos=04
+nr=3
+warunek=hagen_prosba !hagen_zgoda rozdzial<4
+
+[HAGEN_BENNET]
+kto=PAL_200_HAGEN
+glos=04
+nr=3
+stale=tak
+warunek=hagen_prosba !hagen_zgoda !droga rozdzial>=4 gra:MIS_RESCUEBENNET=1
+
+[HAGEN_RUSZA]
+kto=PAL_200_HAGEN
+glos=04
+nr=3
+warunek=hagen_prosba !droga rozdzial>=4
+skutek=hagen_zgoda=1 droga=2 pd+1000 usun:newworld/PAL_200_HAGEN usun:newworld/PAL_206_RITTER usun:newworld/PAL_214_RITTER usun:newworld/PAL_215_RITTER postac:oldworld/PAL_200_HAGEN/OC_CENTER_02/ZS_STAND_ARMSCROSSED postac:oldworld/PAL_206_RITTER/OC_CENTER_03/ZS_STAND_GUARDING postac:oldworld/PAL_214_RITTER/OC_CENTER_04/ZS_STAND_GUARDING postac:oldworld/PAL_215_RITTER/OC_CENTER_05/ZS_STAND_GUARDING
+temat=Droga jest wolna
+
+[HAGEN_DOLINA_FILTR]
+kto=PAL_200_HAGEN
+typ=filtr
+warunek=swiat:oldworld
+zostaw=DIA_HAGEN_TEACH DIA_HAGEN_CANTEACH DIA_HAGEN_PMSCHULDEN DIA_HAGEN_PETZMASTER DIA_LORD_HAGEN_RINGEBRINGEN DIA_LORD_HAGEN_ANTIPALADINE DIA_LORD_HAGEN_NEEDSHIP DIA_LORD_HAGEN_KNIGHT
+
+[HAGEN_DOLINA]
+kto=PAL_200_HAGEN
+glos=04
+nr=3
+warunek=droga=2 swiat:oldworld !oblezenie
+skutek=oblezenie=1 stwor:oldworld/ORCELITE_ROAM/OC6/WATEK_WODZ/1
+temat=Droga jest wolna
+
+[HAGEN_WODZ]
+kto=PAL_200_HAGEN
+glos=04
+nr=3
+warunek=oblezenie=1 !misja !padl_WATEK_WODZ
+stale=tak
+
+[HAGEN_WODZ_PADL]
+kto=PAL_200_HAGEN
+glos=04
+nr=3
+warunek=oblezenie=1 !misja padl_WATEK_WODZ
+skutek=misja=1 oblezenie=2 pd+4000 zloto+3000 rozgon:oldworld/OC_CENTER_02/14000
+temat=Droga jest wolna
+koniec=tak
+
+[GAROND_O_HAGENIE]
+kto=PAL_250_GAROND
+glos=10
+nr=8
+warunek=droga=2 tu:PAL_200_HAGEN
+
+[GAROND_PO_OBLEZENIU]
+kto=PAL_250_GAROND
+glos=10
+nr=8
+warunek=droga=2 misja
+
+# w oryginale zgodę na wejście na statek daje Hagen w Khorinis, a tu go tam nie ma
+[STATEK_ZWIEDZANIE]
+typ=zdarzenie
+warunek=droga=2 rozdzial>=5 gra:MIS_SCVISITSHIP=0
+skutek=gra:MIS_SCVISITSHIP=1
+
+# droga 3: Garond zostaje i otwiera kopalnię
+
+[GAROND_UDZIAL]
+kto=PAL_250_GAROND
+glos=10
+nr=8
+stale=tak
+warunek=droga=3 dzien>udzial
+skutek=udzial=dzien zloto+150
+
+[HAGEN_KOPALNIA]
+kto=PAL_200_HAGEN
+glos=04
+nr=3
+warunek=droga=3 !misja
+skutek=misja=1 pd+3000 zloto+1500
+temat=Droga jest wolna
+koniec=tak
+
+[ORIC_KOPALNIA]
+kto=PAL_251_ORIC
+glos=11
+nr=3
+warunek=droga=3
+
+# wszystkie drogi: Hagen dotrzymuje słowa w sprawie okrętu
+
+[HAGEN_STATEK]
+kto=PAL_200_HAGEN
+glos=04
+nr=2
+warunek=misja rozdzial=5 gra:ITWR_SCREADSHALLSOFIRDORATH=1 gra:MIS_SHIPISFREE=0
+skutek=gra:MIS_SHIPISFREE=1 pd+1000
+
+# ---------------------------------------------------------------- Udar: świadek z muru
+
+[UDAR_1]
+kto=PAL_268_UDAR
+glos=09
+nr=4
+warunek=etap>=2 horda>=1
+skutek=udar=1
+temat=Świadek z muru
+
+[UDAR_GAROND]
+kto=PAL_250_GAROND
+glos=10
+nr=9
+warunek=udar=1
+wybory=UDAR_GAROND_PRAWDA UDAR_GAROND_SKROMNIE
+
+[UDAR_GAROND_PRAWDA]
+kto=PAL_250_GAROND
+typ=wybor
+glos=10
+skutek=udar=2 pd+500
+temat=Świadek z muru
+
+[UDAR_GAROND_SKROMNIE]
+kto=PAL_250_GAROND
+typ=wybor
+glos=10
+skutek=udar=3 pd+250
+temat=Świadek z muru
+
+[UDAR_2]
+kto=PAL_268_UDAR
+glos=09
+nr=4
+warunek=udar=2
+skutek=udar=4 pd+500 ma:ITRW_BOLT+50
+temat=Świadek z muru
+koniec=tak
+
+[UDAR_2_SKROMNIE]
+kto=PAL_268_UDAR
+glos=09
+nr=4
+warunek=udar=3
+skutek=udar=4 pd+250 ma:ITRW_BOLT+20
+temat=Świadek z muru
+koniec=tak
+
+# ---------------------------------------------------------------- Czterej przyjaciele: spotkanie
+
+[DIEGO_SPOTKANIE]
+kto=PC_THIEF_NW
+glos=11
+nr=4
+warunek=rozdzial>=3 rozdzial<6
+skutek=zlot=1
+temat=Spotkanie starych druhów
+
+[MILTEN_SPOTKANIE]
+kto=PC_MAGE_NW PC_MAGE_OW
+glos=03
+nr=4
+warunek=zlot=1
+skutek=zlot_milten=1 pd+200 ma:ITFO_WINE+1
+temat=Spotkanie starych druhów
+
+[GORN_SPOTKANIE]
+kto=PC_FIGHTER_OW PC_FIGHTER_DJG PC_FIGHTER_NW_VOR_DJG PC_FIGHTER_NW_NACH_DJG
+glos=12
+nr=4
+warunek=zlot=1
+skutek=zlot_gorn=1 pd+200 ma:ITFO_BOOZE+1
+temat=Spotkanie starych druhów
+
+[LESTER_SPOTKANIE]
+kto=PC_PSIONIC
+glos=13
+nr=4
+warunek=zlot=1
+skutek=zlot_lester=1 pd+200 ma:ITMI_JOINT+1
+temat=Spotkanie starych druhów
+
+[DIEGO_CZEKA]
+kto=PC_THIEF_NW
+glos=11
+nr=4
+stale=tak
+warunek=zlot=1 !zlot_komplet
+
+[SPOTKANIE_KOMPLET]
+typ=zdarzenie
+warunek=zlot=1 zlot_milten zlot_gorn zlot_lester
+skutek=zlot_komplet=1
+temat=Spotkanie starych druhów
+
+[DIEGO_FINAL]
+kto=PC_THIEF_NW
+glos=11
+nr=4
+warunek=zlot_komplet zlot=1 ma:ITFO_WINE ma:ITFO_BOOZE ma:ITMI_JOINT
+skutek=zlot=2 ma:ITFO_WINE-1 ma:ITFO_BOOZE-1 ma:ITMI_JOINT-1 pd+1500 ma:ITPO_PERM_DEX+1
+temat=Spotkanie starych druhów
+koniec=tak
+
+[DIEGO_FINAL_WYPITE]
+kto=PC_THIEF_NW
+glos=11
+nr=5
+warunek=zlot_komplet zlot=1
+skutek=zlot=3 pd+500
+temat=Spotkanie starych druhów
+koniec=tak
+
+[MILTEN_PO_SPOTKANIU]
+kto=PC_MAGE_NW PC_MAGE_OW
+glos=03
+nr=4
+warunek=zlot>=2
+skutek=pd+100
+
+[GORN_PO_SPOTKANIU]
+kto=PC_FIGHTER_OW PC_FIGHTER_DJG PC_FIGHTER_NW_VOR_DJG PC_FIGHTER_NW_NACH_DJG
+glos=12
+nr=4
+warunek=zlot>=2
+skutek=pd+100
+
+[LESTER_PO_SPOTKANIU]
+kto=PC_PSIONIC
+glos=13
+nr=4
+warunek=zlot>=2
+skutek=pd+100
+
+# ---------------------------------------------------------------- Lester: patelnia
+
+[LESTER_PATELNIA]
+kto=PC_PSIONIC
+glos=13
+nr=5
+warunek=wie:DIA_LESTER_HELLO
+skutek=patelnia=1
+temat=Dług u Lestera
+
+[LESTER_PATELNIA_ODDAJ]
+kto=PC_PSIONIC
+glos=13
+nr=5
+warunek=patelnia=1 ma:ITMI_PAN
+skutek=patelnia=2 ma:ITMI_PAN-1 pd+400 ma:ITPO_PERM_MANA+1
+temat=Dług u Lestera
+koniec=tak
+
+# ---------------------------------------------------------------- Gorn: godny przeciwnik
+
+[GORN_ORK]
+kto=PC_FIGHTER_OW PC_FIGHTER_DJG PC_FIGHTER_NW_VOR_DJG PC_FIGHTER_NW_NACH_DJG
+glos=12
+nr=5
+warunek=horda>=1
+skutek=gorn_ork=1 stwor:oldworld/ORCELITE_ROAM/OW_ORC_LOOKOUT_2_01/WATEK_TOPOR/1
+temat=Ork Gorna
+
+[GORN_ORK_PADL]
+kto=PC_FIGHTER_OW PC_FIGHTER_DJG PC_FIGHTER_NW_VOR_DJG PC_FIGHTER_NW_NACH_DJG
+glos=12
+nr=5
+warunek=gorn_ork=1 padl_WATEK_TOPOR
+skutek=gorn_ork=2 pd+800 ma:ITPO_PERM_STR+1
+temat=Ork Gorna
+koniec=tak
+
+# ---------------------------------------------------------------- Cavalorn: dach
+
+[CAVALORN_DACH]
+kto=BAU_4300_ADDON_CAVALORN
+glos=08
+nr=6
+warunek=wie:DIA_ADDON_CAVALORN_JUNGS
+skutek=dach=1
+temat=Chata Cavalorna
+
+[CAVALORN_DACH_NAPRAWA]
+typ=zdarzenie
+warunek=dach=1 swiat:oldworld blisko:OW_CAVALORN_01 ma:ITMI_HAMMER
+skutek=dach=2 pd+300
+temat=Chata Cavalorna
+
+[CAVALORN_DACH_KONIEC]
+kto=BAU_4300_ADDON_CAVALORN
+glos=08
+nr=6
+warunek=dach=2
+skutek=dach=3 pd+500 ma:ITRW_ARROW+100 zloto+200
+temat=Chata Cavalorna
+koniec=tak
+
+# ---------------------------------------------------------------- Lares: raport
+
+[LARES_RAPORT]
+kto=VLK_449_LARES
+glos=09
+nr=6
+warunek=etap>=1
+wybory=LARES_PRAWDA LARES_MNIEJ LARES_NIC
+
+[LARES_PRAWDA]
+kto=VLK_449_LARES
+typ=wybor
+glos=09
+skutek=lares=1 pd+200
+
+[LARES_MNIEJ]
+kto=VLK_449_LARES
+typ=wybor
+glos=09
+skutek=lares=2 pd+200 zloto+50
+
+[LARES_NIC]
+kto=VLK_449_LARES
+typ=wybor
+glos=09
+skutek=lares=3 pd+100
+
+[LARES_DROGA_1]
+kto=VLK_449_LARES
+glos=09
+nr=6
+warunek=lares droga=1
+
+[LARES_DROGA_2]
+kto=VLK_449_LARES
+glos=09
+nr=6
+warunek=lares droga=2
+
+[LARES_DROGA_3]
+kto=VLK_449_LARES
+glos=09
+nr=6
+warunek=lares droga=3
+
+# ---------------------------------------------------------------- Vatras: kazanie
+
+[VATRAS_KAZANIE]
+kto=VLK_439_VATRAS
+glos=05
+nr=40
+warunek=rozdzial>=2
+wybory=VATRAS_ORKOWIE VATRAS_PRZYJACIELE VATRAS_BEZ_ZMIAN
+
+[VATRAS_ORKOWIE]
+kto=VLK_439_VATRAS
+typ=wybor
+glos=05
+skutek=kazanie=1 kazanie_dzien=dzien pd+150
+
+[VATRAS_PRZYJACIELE]
+kto=VLK_439_VATRAS
+typ=wybor
+glos=05
+skutek=kazanie=2 kazanie_dzien=dzien pd+150
+
+[VATRAS_BEZ_ZMIAN]
+kto=VLK_439_VATRAS
+typ=wybor
+glos=05
+skutek=kazanie=3 pd+50
+
+[VATRAS_PO_ORKACH]
+kto=VLK_439_VATRAS
+glos=05
+nr=40
+warunek=kazanie=1 dzien>kazanie_dzien
+skutek=pd+200 ma:ITPO_HEALTH_03+2
+
+[VATRAS_PO_PRZYJACIOLACH]
+kto=VLK_439_VATRAS
+glos=05
+nr=40
+warunek=kazanie=2 dzien>kazanie_dzien
+skutek=pd+200 ma:ITPO_HEALTH_03+2
+
+# ---------------------------------------------------------------- Lee i pozostali o tym, co się dzieje
+
+[LEE_HORDA]
+kto=SLD_800_LEE
+glos=04
+nr=20
+warunek=horda>=2 !droga
+skutek=pd+200
+
+[LEE_DROGA_1]
+kto=SLD_800_LEE
+glos=04
+nr=20
+warunek=droga=1
+skutek=pd+200
+
+[LEE_DROGA_2]
+kto=SLD_800_LEE
+glos=04
+nr=20
+warunek=droga=2
+skutek=pd+200
+
+[LEE_DROGA_3]
+kto=SLD_800_LEE
+glos=04
+nr=20
+warunek=droga=3
+skutek=pd+200
+
+[DIEGO_DROGA_1]
+kto=PC_THIEF_NW
+glos=11
+nr=20
+warunek=droga=1
+
+[DIEGO_DROGA_2]
+kto=PC_THIEF_NW
+glos=11
+nr=20
+warunek=droga=2
+
+[DIEGO_DROGA_3]
+kto=PC_THIEF_NW
+glos=11
+nr=20
+warunek=droga=3
+
+[MILTEN_RUDA]
+kto=PC_MAGE_OW
+glos=03
+nr=20
+warunek=etap>=1
+
+[MILTEN_HORDA]
+kto=PC_MAGE_OW PC_MAGE_NW
+glos=03
+nr=20
+warunek=horda>=2
+
+[GORN_DROGA]
+kto=PC_FIGHTER_DJG PC_FIGHTER_NW_VOR_DJG PC_FIGHTER_NW_NACH_DJG
+glos=12
+nr=20
+warunek=droga
+
+# ---------------------------------------------------------------- Postępy, które komentują ludzie dookoła
+
+[P_UPADEK]
+typ=postep
+warunek=rozdzial<3
+
+[P_WIESCI]
+typ=postep
+warunek=rozdzial=2
+
+[P_CZARNI]
+typ=postep
+warunek=rozdzial=3
+
+[P_LOWCY]
+typ=postep
+warunek=rozdzial=4
+
+[P_SMOKI]
+typ=postep
+warunek=rozdzial>=5
+
+[P_RUDA]
+typ=postep
+warunek=etap>=1 !droga
+
+[P_HORDA]
+typ=postep
+warunek=horda>=2 !droga
+
+[P_GAROND]
+typ=postep
+warunek=droga=1
+
+[P_HAGEN]
+typ=postep
+warunek=droga=2 !misja
+
+[P_OBLEZENIE]
+typ=postep
+warunek=droga=2 misja
+
+[P_KOPALNIA]
+typ=postep
+warunek=droga=3
+
+[P_OKRET]
+typ=postep
+warunek=rozdzial=5 gra:MIS_SHIPISFREE=1
+
+# ---------------------------------------------------------------- male sprawy Khorinis: dostepne tez, gdy stoi Bariera (bariera = 1)
+# Ci ludzie nie wiedza nic o Kolonii. Kto wie wiecej, ma osobny blok z warunkiem.
+
+[HANNA_MIOTLA]
+kto=VLK_414_HANNA
+glos=17
+nr=50
+skutek=miotla=1
+temat=Miotła Hanny
+
+[HANNA_MIOTLA_ODDAJ]
+kto=VLK_414_HANNA
+glos=17
+nr=50
+warunek=miotla=1 ma:ITMI_BROOM
+skutek=miotla=2 ma:ITMI_BROOM-1 pd+100 zloto+30
+temat=Miotła Hanny
+koniec=tak
+
+[LOBART_WILK]
+kto=BAU_950_LOBART
+glos=05
+nr=50
+skutek=wilk=1 stwor:newworld/WOLF/NW_FARM1_FIELD_06/WATEK_WILK/1
+temat=Wilk na polu Lobarta
+
+[LOBART_WILK_PADL]
+kto=BAU_950_LOBART
+glos=05
+nr=50
+warunek=wilk=1 padl_WATEK_WILK
+skutek=wilk=2 pd+150 zloto+40
+temat=Wilk na polu Lobarta
+koniec=tak
+
+[KARDIF_WODKA]
+kto=VLK_431_KARDIF
+glos=14
+nr=50
+skutek=wodka=1
+temat=Zapas Kardifa
+
+[KARDIF_WODKA_ODDAJ]
+kto=VLK_431_KARDIF
+glos=14
+nr=50
+warunek=wodka=1 ma:ITFO_BOOZE>=3
+skutek=wodka=2 ma:ITFO_BOOZE-3 pd+100 zloto+60
+temat=Zapas Kardifa
+koniec=tak
+
+[BRAHIM_BLASK]
+kto=VLK_437_BRAHIM
+glos=07
+nr=50
+warunek=bariera
+skutek=blask=1
+temat=Blask na mapie
+
+[BRAHIM_TRAKT]
+kto=VLK_437_BRAHIM
+glos=07
+nr=50
+warunek=!bariera
+skutek=blask=1
+temat=Blask na mapie
+
+[BRAHIM_NA_MIEJSCU]
+typ=zdarzenie
+warunek=blask=1 swiat:newworld blisko:NW_CITY_TO_FARM2_10
+skutek=blask=2
+temat=Blask na mapie
+
+[BRAHIM_BLASK_WROC]
+kto=VLK_437_BRAHIM
+glos=07
+nr=50
+warunek=blask=2 bariera
+skutek=blask=3 pd+150 zloto+50
+temat=Blask na mapie
+koniec=tak
+
+[BRAHIM_TRAKT_WROC]
+kto=VLK_437_BRAHIM
+glos=07
+nr=50
+warunek=blask=2 !bariera
+skutek=blask=3 pd+150 zloto+50
+temat=Blask na mapie
+koniec=tak
+
+# ---------------------------------------------------------------- Grimes: dawny kopacz, pamieta Kolonie. Dopiero po upadku Bariery
+
+[GRIMES_PIWO]
+kto=VLK_4111_GRIMES
+glos=05
+nr=50
+warunek=wie:DIA_GRIMES_HALLO
+skutek=grimes=1
+temat=Piwo dla Grimesa
+
+[GRIMES_PIWO_ODDAJ]
+kto=VLK_4111_GRIMES
+glos=05
+nr=50
+warunek=grimes=1 ma:ITFO_BEER>=3
+skutek=grimes=2 ma:ITFO_BEER-3 pd+300 ma:ITMI_NUGGET+5
+temat=Piwo dla Grimesa
+koniec=tak
+
+# ---------------------------------------------------------------- kuźnia, patrole i wyprawy (kto i gdzie: zamek.txt, liczby: ustawienia.txt)
+# miecze zbroje towar: ile już zrobiono; patrole (1 = Dolina oczyszczona); wyprawa (1 = grupa jest w Khorinis); orkowie pod zamkiem
+
+[P_KUZNIA]
+typ=postep
+warunek=miecze>=1
+
+[P_ZBROJE]
+typ=postep
+warunek=zbroje>=1
+
+[P_PATROL]
+typ=postep
+warunek=patrole
+
+[P_WYPRAWA]
+typ=postep
+warunek=wyprawa
+
+[DOBAR_KUZNIA]
+kto=VLK_4106_DOBAR
+glos=08
+nr=40
+warunek=etap>=1
+
+[DOBAR_MIECZE]
+kto=VLK_4106_DOBAR
+glos=08
+nr=40
+warunek=miecze>=10
+
+[TANDOR_MIECZ]
+kto=PAL_260_TANDOR
+glos=08
+nr=40
+warunek=towar>=1
+
+[ORIC_KIEDY_PATROLE]
+kto=PAL_251_ORIC
+glos=11
+nr=40
+warunek=horda>=2 !patrole orkowie>0
+stale=tak
+
+[ORIC_PATROLE]
+kto=PAL_251_ORIC
+glos=11
+nr=41
+warunek=patrole
+
+[PATROL_SPOTKANIE]
+kto=PAL_256_RITTER
+glos=04
+nr=40
+warunek=patrole swiat:oldworld
+
+[WYPRAWA_MIASTO]
+kto=PAL_266_RITTER
+glos=09
+nr=40
+warunek=swiat:newworld
+
+[HAGEN_MELDUNEK]
+kto=PAL_200_HAGEN
+glos=04
+nr=40
+warunek=wyprawa swiat:newworld
+
+# ---------------------------------------------------------------- Przeszłość z Kolonii: zabici (zginal_IMIE) i dawny obóz (oboz: 1 Stary, 2 Nowy, 3 Bractwo). Ustawia to gra przy przejściu z części 1
+
+[DIEGO_ZYJE]
+kto=PC_THIEFOW PC_THIEF_NW
+glos=11
+nr=19
+warunek=zginal_diego
+
+[GORN_ZYJE]
+kto=PC_FIGHTER_DJG PC_FIGHTER_NW_VOR_DJG PC_FIGHTER_NW_NACH_DJG
+glos=12
+nr=19
+warunek=zginal_gorn
+
+[MILTEN_ZYJE]
+kto=PC_MAGE_OW PC_MAGE_NW
+glos=03
+nr=19
+warunek=zginal_milten
+
+[LESTER_ZYJE]
+kto=PC_PSIONIC
+glos=13
+nr=19
+warunek=zginal_lester
+
+[LEE_ZYJE]
+kto=SLD_800_LEE
+glos=04
+nr=19
+warunek=zginal_lee
+
+[LARES_ZYJE]
+kto=VLK_449_LARES
+glos=09
+nr=19
+warunek=zginal_lares
+
+[CAVALORN_ZYJE]
+kto=BAU_4300_ADDON_CAVALORN
+glos=08
+nr=19
+warunek=zginal_cavalorn
+
+[ANGAR_ZYJE]
+kto=DJG_705_ANGAR DJG_705_ANGAR_NW
+glos=04
+nr=19
+warunek=zginal_angar
+
+[WILK_ZYJE]
+kto=SLD_811_WOLF
+glos=08
+nr=19
+warunek=zginal_wilk
+
+[BUSTER_ZYJE]
+kto=SLD_802_BUSTER
+glos=13
+nr=19
+warunek=zginal_buster
+
+[JARVIS_ZYJE]
+kto=SLD_808_JARVIS
+glos=04
+nr=19
+warunek=zginal_jarvis
+
+[TORLOF_ZYJE]
+kto=SLD_801_TORLOF
+glos=01
+nr=19
+warunek=zginal_torlof
+
+[CORD_ZYJE]
+kto=SLD_805_CORD
+glos=14
+nr=19
+warunek=zginal_cord
+
+[CIPHER_ZYJE]
+kto=SLD_803_CIPHER DJG_703_CIPHER
+glos=07
+nr=19
+warunek=zginal_cipher
+
+[THORUS_ZYJE]
+kto=BDT_10014_ADDON_THORUS
+glos=12
+nr=19
+warunek=zginal_thorus
+
+[THORUS_KRUK]
+kto=BDT_10014_ADDON_THORUS
+glos=12
+nr=20
+warunek=zginal_kruk !gra:RAVENISDEAD
+
+[BLOODWYN_ZYJE]
+kto=BDT_1085_ADDON_BLOODWYN
+glos=04
+nr=19
+warunek=zginal_bloodwyn
+
+[DEXTER_ZYJE]
+kto=BDT_1060_DEXTER
+glos=09
+nr=19
+warunek=zginal_dexter
+
+[FISK_ZYJE]
+kto=BDT_1097_ADDON_FISK
+glos=12
+nr=19
+warunek=zginal_fisk
+
+[HUNO_ZYJE]
+kto=BDT_1099_ADDON_HUNO
+glos=06
+nr=19
+warunek=zginal_huno
+
+[SNAF_ZYJE]
+kto=BDT_1098_ADDON_SNAF
+glos=01
+nr=19
+warunek=zginal_snaf
+
+[SCATTY_ZYJE]
+kto=BDT_1086_ADDON_SCATTY
+glos=01
+nr=19
+warunek=zginal_scatty
+
+[FORTUNO_ZYJE]
+kto=BDT_1075_ADDON_FORTUNO
+glos=13
+nr=19
+warunek=zginal_fortuno
+
+[SATURAS_ZYJE]
+kto=KDW_1400_ADDON_SATURAS_NW KDW_14000_ADDON_SATURAS_ADW
+glos=14
+nr=19
+warunek=zginal_saturas
+
+[CRONOS_ZYJE]
+kto=KDW_1401_ADDON_CRONOS_NW KDW_14010_ADDON_CRONOS_ADW
+glos=04
+nr=19
+warunek=zginal_cronos
+
+[RIORDIAN_ZYJE]
+kto=KDW_1404_ADDON_RIORDIAN_NW KDW_14040_ADDON_RIORDIAN_ADW
+glos=10
+nr=19
+warunek=zginal_riordian
+
+[MERDARION_ZYJE]
+kto=KDW_1405_ADDON_MERDARION_NW KDW_14050_ADDON_MERDARION_ADW
+glos=06
+nr=19
+warunek=zginal_merdarion
+
+[NEFARIUS_ZYJE]
+kto=KDW_1402_ADDON_NEFARIUS_NW KDW_14020_ADDON_NEFARIUS_ADW
+glos=05
+nr=19
+warunek=zginal_nefarius
+
+[MYXIR_ZYJE]
+kto=KDW_1403_ADDON_MYXIR_NW KDW_14030_ADDON_MYXIR_ADW KDW_140300_ADDON_MYXIR_CITY
+glos=12
+nr=19
+warunek=zginal_myxir
+
+[GRIMES_ZYJE]
+kto=VLK_4111_GRIMES
+glos=05
+nr=19
+warunek=zginal_grimes
+
+[URSHAK_ZYJE]
+kto=NONE_110_URSHAK
+glos=18
+nr=19
+warunek=zginal_ur_shak
+
+[LEE_NOWY]
+kto=SLD_800_LEE
+glos=04
+nr=21
+warunek=oboz=2
+
+[LEE_STARY]
+kto=SLD_800_LEE
+glos=04
+nr=21
+warunek=oboz=1
+
+[LEE_BRACTWO]
+kto=SLD_800_LEE
+glos=04
+nr=21
+warunek=oboz=3
+
+[LARES_NOWY]
+kto=VLK_449_LARES
+glos=09
+nr=21
+warunek=oboz=2
+
+[LARES_STARY]
+kto=VLK_449_LARES
+glos=09
+nr=21
+warunek=oboz=1
+
+[DIEGO_STARY]
+kto=PC_THIEFOW PC_THIEF_NW
+glos=11
+nr=21
+warunek=oboz=1
+
+[DIEGO_NOWY]
+kto=PC_THIEFOW PC_THIEF_NW
+glos=11
+nr=21
+warunek=oboz=2
+
+[DIEGO_BRACTWO]
+kto=PC_THIEFOW PC_THIEF_NW
+glos=11
+nr=21
+warunek=oboz=3
+
+[MILTEN_STARY]
+kto=PC_MAGE_OW PC_MAGE_NW
+glos=03
+nr=21
+warunek=oboz=1
+
+[MILTEN_WODA]
+kto=PC_MAGE_OW PC_MAGE_NW
+glos=03
+nr=21
+warunek=oboz=2
+
+[GORN_NOWY]
+kto=PC_FIGHTER_DJG PC_FIGHTER_NW_VOR_DJG PC_FIGHTER_NW_NACH_DJG
+glos=12
+nr=21
+warunek=oboz=2
+
+[GORN_STARY]
+kto=PC_FIGHTER_DJG PC_FIGHTER_NW_VOR_DJG PC_FIGHTER_NW_NACH_DJG
+glos=12
+nr=21
+warunek=oboz=1
+
+[LESTER_BRACTWO]
+kto=PC_PSIONIC
+glos=13
+nr=21
+warunek=oboz=3
+
+[ANGAR_BRACTWO]
+kto=DJG_705_ANGAR DJG_705_ANGAR_NW
+glos=04
+nr=21
+warunek=oboz=3 wie:DIA_ANGARDJG_HALLO
+
+[ANGAR_KOLONIA]
+kto=DJG_705_ANGAR DJG_705_ANGAR_NW
+glos=04
+nr=21
+warunek=oboz>=1 oboz<=2 wie:DIA_ANGARDJG_HALLO
+
+# stan świata dla programu AI: typ=stan, nazwa bez S_ działa w ai\lore*\nowe jako &NAZWA albo &!NAZWA
+
+[ZAMEK_WOLNY_1]
+typ=zdarzenie
+warunek=droga=1
+skutek=zamek_wolny=1
+
+[ZAMEK_WOLNY_2]
+typ=zdarzenie
+warunek=droga=2 misja
+skutek=zamek_wolny=1
+
+[ZAMEK_WOLNY_3]
+typ=zdarzenie
+warunek=droga=3
+skutek=zamek_wolny=1
+
+[S_ZAMEK_WOLNY]
+typ=stan
+warunek=zamek_wolny
+
+[S_GAROND_W_MIESCIE]
+typ=stan
+warunek=droga=1
+
+[S_HAGEN_W_DOLINIE]
+typ=stan
+warunek=droga=2
+
+[S_KOPALNIA]
+typ=stan
+warunek=droga=3
+
+[S_KRUK_PADL]
+typ=stan
+warunek=gra:RAVENISDEAD
+
+[S_GREG_WROCIL]
+typ=stan
+warunek=gra:GREGISBACK
+
+[S_ZAGINIENI_WROCILI]
+typ=stan
+warunek=gra:MISSINGPEOPLERETURNEDHOME
+
+[S_GERBRANDT_WYGNANY]
+typ=stan
+warunek=gra:MIS_DIEGOSRESIDENCE=2
+
+[S_SMOKI_PADLY]
+typ=stan
+warunek=gra:MIS_ALLDRAGONSDEAD
+
+# Torlof chce otworzyć orkom bramę zamku, a ten jest już bezpieczny. Zamiast tego wymyśla inny sposób na okręt
+
+[TORLOF_BRAMA_FILTR]
+kto=SLD_801_TORLOF
+typ=filtr
+warunek=zamek_wolny gra:MIS_OCGATEOPEN=0
+ukryj=DIA_TORLOF_BEMYCAPTAIN
+
+[TORLOF_ZEGLARZ]
+kto=SLD_801_TORLOF
+glos=01
+nr=71
+warunek=zamek_wolny rozdzial=5 gra:MIS_SCKNOWSWAYTOIRDORATH=1 gra:SCGOTCAPTAIN=0 gra:MIS_OCGATEOPEN=0 !wie:DIA_TORLOF_BEMYCAPTAIN
+skutek=torlof=1 wie:DIA_TORLOF_BEMYCAPTAIN=1
+temat=Kto będzie dowodził moim okrętem?
+
+[TORLOF_BRAMA]
+kto=SLD_801_TORLOF
+glos=01
+nr=71
+warunek=zamek_wolny rozdzial=5 gra:SCGOTCAPTAIN=0 gra:MIS_OCGATEOPEN=0 wie:DIA_TORLOF_BEMYCAPTAIN !torlof
+skutek=torlof=1
+temat=Kto będzie dowodził moim okrętem?
+
+[TORLOF_GIN]
+kto=SLD_801_TORLOF
+glos=01
+nr=71
+warunek=torlof=1 ma:ITFO_BOOZE>=6
+skutek=torlof=2 ma:ITFO_BOOZE-6 wie:DIA_TORLOF_BEMYCAPTAIN2=1 pd+500
+temat=Kto będzie dowodził moim okrętem?
+
+[S_RUDA]
+typ=stan
+warunek=etap>=1
+
+[S_HORDA]
+typ=stan
+warunek=horda>=1
+
+[S_HORDA_ROZBITA]
+typ=stan
+warunek=horda>=2
+
+[S_OBOZ_STARY]
+typ=stan
+warunek=oboz=1
+
+[S_OBOZ_NOWY]
+typ=stan
+warunek=oboz=2
+
+[S_OBOZ_BRACTWO]
+typ=stan
+warunek=oboz=3

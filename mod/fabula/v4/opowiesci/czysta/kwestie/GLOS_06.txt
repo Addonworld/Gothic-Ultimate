@@ -1,0 +1,6 @@
+# Kwestie (glos 06)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_HUNO_ZYJE_06_01	Skórzany fartuch kowala jest grubszy niż niejedna zbroja. Uratował mi życie.
+DIA_WATEK_HUNO_ZYJE_06_02	Rany się zagoiły, ręce dalej trzymają młot. Więcej mi nie trzeba.
+DIA_WATEK_MERDARION_ZYJE_06_01	Woda oddaje to, co do niej należy. Bracia znaleźli mnie na brzegu.
+DIA_WATEK_MERDARION_ZYJE_06_02	Długo dochodziłem do siebie. Praca przy kamieniach pomaga nie myśleć o tamtym.

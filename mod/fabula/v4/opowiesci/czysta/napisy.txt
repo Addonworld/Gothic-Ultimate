@@ -1,0 +1,46 @@
+# Opcje dialogowe, komunikaty i dziennik. NUMER<TAB>TEKST. {n} {m} {z} to liczby wstawiane przez grę.
+FABULA_M_RUDA	Mam przy sobie rudę z Kolonii.
+FABULA_M_ZNOWU	Mam jeszcze trochę rudy.
+FABULA_M_STAN	Ile skrzyń rudy już mamy?
+FABULA_M_HORDA	Co z orkami za palisadą?
+FABULA_M_SPRZEDAJ	Sprzedaj bryłki rudy: {n} (złoto: {z})
+FABULA_M_SKRZYNIA	Oddaj rudę na jedną skrzynię: {n} (złoto: {z}, doświadczenie: {p})
+FABULA_M_SKRZYNIE	Oddaj wszystko na skrzynie: {n} (złoto: {z}, doświadczenie: {p})
+FABULA_M_WROC	WRÓĆ
+FABULA_P_SPRZEDANO	Sprzedane bryłki: {n}. Otrzymane złoto: {z}
+FABULA_P_ODDANO	Oddane bryłki: {n}. Otrzymane złoto: {z}
+FABULA_P_SKRZYNIE	Skrzynie rudy Garonda: {n}/{m}
+FABULA_P_HORDA	Zabici orkowie z hordy: {n}/{m}
+FABULA_ORK	Ork z hordy
+FABULA_ORK_ELITA	Wódz hordy
+FABULA_ORK_SZAMAN	Szaman hordy
+FABULA_T_RUDA	Ruda dla Garonda
+FABULA_D_START	Garond chce mojej rudy z Kolonii. Król Rhobar zażądał {m} skrzyń, a na jedną potrzeba {n} bryłek. Garond może rudę odkupić za pełną cenę albo przyjąć ją na potrzeby wyprawy: wtedy zwraca tylko koszty, ale zyskam szacunek jego ludzi. Tak czy inaczej ruda trafia do skrzyń.
+FABULA_D_PROG1	Garond ma już {n} z {m} skrzyń rudy. Co dziesiąta skrzynia idzie do kuźni, gdzie Dobar robi z niej miecze i wzmacnia zbroje załogi.
+FABULA_D_PROG3	Garond zebrał {n} z {m} skrzyń rudy, więcej niż wydobyły wszystkie trzy ekipy górników. Po raz pierwszy wierzy, że misja może się udać.
+FABULA_D_PROG4	Garond ma {n} skrzyń rudy. Zamówienie króla Rhobara, {m} skrzyń, jest wykonane.
+FABULA_T_HORDA	Za palisadą
+FABULA_D_PROG2	Za orkową palisadą zebrała się horda, około {n} orków. Dopóki tam stoi, ruda nie opuści Górniczej Doliny. Garond nagrodzi mnie, jeśli ją przerzedzę. Na wschód od zamku jest wyrwa w palisadzie, oznaczona płonącą pochodnią. Wystarczy chwilę przy niej postać.
+FABULA_D_POLOWA	Zabiłem już ponad połowę hordy. Garond dotrzymał słowa.
+FABULA_D_KONIEC	Horda za palisadą przestała istnieć. Droga dla transportu rudy jest wolna.
+FABULA_P_WYRWA	Przeciskasz się przez wyrwę w palisadzie...
+FABULA_P_ZLOTO	Otrzymane złoto: {n}
+FABULA_P_ZLOTO_MINUS	Oddane złoto: {n}
+WATEK_WODZ	Wódz oblężenia
+WATEK_TOPOR	Łamacz Toporów
+WATEK_WILK	Wilk z pola Lobarta
+# nazwy z drugiej wersji opowieści: potwór nazwany przed zmianą wersji nadal jest rozpoznawany
+WATEK_WODZ_INNA	Wódz, na którego wszyscy patrzą
+WATEK_WILK_INNA	Wilk nadzorca
+# co postać wie o sobie w rozmowie z AI
+FABULA_W_GAROND	Masz już {n} z {m} skrzyń rudy dla króla. Bezimienny może ci ją sprzedać za pełną cenę albo oddać za zwrot kosztów. Co dziesiąta skrzynia idzie do kuźni Dobara.
+FABULA_W_KOWAL	Jesteś jedynym kowalem na zamku. Z rudy przyniesionej przez Bezimiennego wykułeś już mieczy: {n}, a wzmocniłeś zbroi: {m}. Miecz zajmuje ci około godziny, zbroja dwie, w nocy śpisz.
+FABULA_W_BRAK_RUDY	Teraz czekasz na nową dostawę rudy.
+FABULA_W_TOWAR	Masz na sprzedaż miecz z magicznej rudy, wykuł go Dobar. Jest drogi.
+FABULA_W_TOWAR_BRAK	Miecz z magicznej rudy już sprzedałeś. Następny będzie najwcześniej za kilka dni.
+FABULA_W_MIECZ	Nosisz nowy miecz z magicznej rudy. Wykuł go Dobar, a rudę przyniósł Bezimienny.
+FABULA_W_MIECZ_BRAK	Miałeś nowy miecz z magicznej rudy, ale zginął i nie wiesz, kto go zabrał.
+FABULA_W_ZBROJA	Dobar wzmocnił ci zbroję.
+FABULA_W_PATROL	Orkowie spod zamku zniknęli, więc w dzień chodzisz na patrole po Dolinie, a na noc wracasz do bramy.
+FABULA_W_WYPRAWA	Co kilka dni ruszasz z grupą do Khorinis z rudą i meldunkiem. Teraz jesteś na zamku.
+FABULA_W_WYPRAWA_MIASTO	Przyjechałeś z zamku w Górniczej Dolinie do Khorinis z rudą i meldunkiem. Za dzień lub dwa wracasz.

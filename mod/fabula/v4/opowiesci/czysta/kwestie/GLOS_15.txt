@@ -1,0 +1,170 @@
+# Kwestie bohatera w wątku "Ruda dla Garonda"
+DIA_Fabula_Garond_Ruda_15_00	Mam przy sobie rudę. Z Kolonii.
+DIA_Fabula_Garond_Znowu_15_00	Mam jeszcze trochę rudy. Interesuje cię?
+DIA_Fabula_Garond_Skrzynie_15_00	Zapakuj ją w skrzynie. Złoto przyda się twoim ludziom.
+DIA_Fabula_Garond_Stan_15_00	Ile skrzyń rudy już mamy?
+DIA_Fabula_Garond_Horda_15_00	Chodzi o tych orków za palisadą...
+DIA_Fabula_Garond_HordaKoniec_15_04	To długa historia.
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_GAROND_ZA_WCZESNIE_15_00	Droga jest wolna. Co teraz?
+DIA_WATEK_GAROND_CO_TERAZ_15_00	Droga przez przełęcz jest wolna. Co zamierzasz?
+DIA_WATEK_GAROND_WRACAJ_15_00	Zabierz rudę i wracaj do Khorinis. Zrobiłeś tu swoje.
+DIA_WATEK_GAROND_HAGEN_15_00	Lord Hagen powinien zobaczyć to na własne oczy.
+DIA_WATEK_GAROND_HAGEN_15_02	Teraz droga jest wolna, a ruda leży spakowana. Mnie wysłucha.
+DIA_WATEK_GAROND_HAGEN_POZNO_15_00	Lord Hagen jeszcze się nie zdecydował.
+DIA_WATEK_GAROND_KOPALNIA_15_00	Zostań. Bez orków pod murem możesz znów wydobywać rudę.
+DIA_WATEK_GAROND_KOPALNIA_15_02	Wasi kopacze szukali tam, gdzie było bezpiecznie. Najlepsze żyły zostały po orkowej stronie.
+DIA_WATEK_GAROND_POMYSLE_15_00	Muszę to przemyśleć.
+DIA_WATEK_GAROND_PAKUJE_15_00	Kiedy wyruszasz?
+DIA_WATEK_GAROND_MIASTO_1_15_00	Widzę, że dotarłeś w jednym kawałku.
+DIA_WATEK_GAROND_MIASTO_2_15_00	Co teraz zrobisz?
+DIA_WATEK_HAGEN_POWROT_15_00	Garond wrócił. Z rudą.
+DIA_WATEK_ORIC_DOWODCA_15_00	Więc teraz ty dowodzisz zamkiem.
+DIA_WATEK_HAGEN_ZA_WCZESNIE_15_00	Garond trzyma zamek i ma rudę. Prosi, żebyś przybył do Górniczej Doliny.
+DIA_WATEK_HAGEN_BENNET_15_00	Garond wciąż na ciebie czeka.
+DIA_WATEK_HAGEN_RUSZA_15_00	Garond wciąż na ciebie czeka. Droga jest wolna, a ruda spakowana.
+DIA_WATEK_HAGEN_DOLINA_15_00	A więc przybyłeś.
+DIA_WATEK_HAGEN_DOLINA_15_04	Dlaczego ja?
+DIA_WATEK_HAGEN_WODZ_15_00	W sprawie wodza orków...
+DIA_WATEK_HAGEN_WODZ_PADL_15_00	Wódz oblężenia nie żyje.
+DIA_WATEK_GAROND_O_HAGENIE_15_00	Lord Hagen jest na dziedzińcu.
+DIA_WATEK_GAROND_PO_OBLEZENIU_15_00	Orkowie odeszli spod murów.
+DIA_WATEK_GAROND_UDZIAL_15_00	Przyszedłem po swój udział.
+DIA_WATEK_HAGEN_KOPALNIA_15_00	Garond nie wraca. Zostaje w dolinie i otwiera kopalnię.
+DIA_WATEK_HAGEN_KOPALNIA_15_02	Ma pełne skrzynie, wolną drogę i ludzi, którzy chcą kopać.
+DIA_WATEK_ORIC_KOPALNIA_15_00	Co sądzisz o decyzji Garonda?
+DIA_WATEK_HAGEN_STATEK_15_00	Obiecałeś, że użyczysz okrętu, gdy zadanie będzie wykonane.
+DIA_WATEK_HAGEN_STATEK_15_02	Smoki miały pana. Płynę do niego.
+DIA_WATEK_UDAR_1_15_00	Dużo stąd widać?
+DIA_WATEK_UDAR_1_15_04	Porozmawiam z nim.
+DIA_WATEK_UDAR_GAROND_15_00	Chodzi o Udara. Twierdzisz, że zasnął na warcie.
+DIA_WATEK_UDAR_GAROND_PRAWDA_15_00	Udar mówił prawdę. Co do jednego orka.
+DIA_WATEK_UDAR_GAROND_SKROMNIE_15_00	Może źle policzył. Ale nie spał i nie kłamał.
+DIA_WATEK_UDAR_2_15_00	Rozmawiałem z Garondem.
+DIA_WATEK_UDAR_2_SKROMNIE_15_00	Rozmawiałem z Garondem.
+DIA_WATEK_DIEGO_SPOTKANIE_15_00	Kiedy ostatnio siedzieliśmy razem? Ty, Milten, Gorn i Lester?
+DIA_WATEK_MILTEN_SPOTKANIE_15_00	Diego wspominał wasze spotkania w kotlinie.
+DIA_WATEK_GORN_SPOTKANIE_15_00	Diego wspominał wasze spotkania w kotlinie.
+DIA_WATEK_LESTER_SPOTKANIE_15_00	Diego wspominał wasze spotkania w kotlinie.
+DIA_WATEK_DIEGO_CZEKA_15_00	W sprawie spotkania...
+DIA_WATEK_DIEGO_FINAL_15_00	Byłem u wszystkich. Wino od Miltena, gorzałka od Gorna, ziele od Lestera.
+DIA_WATEK_DIEGO_FINAL_15_04	Za Corrista. Milten prosił.
+DIA_WATEK_DIEGO_FINAL_WYPITE_15_00	Byłem u wszystkich. Ale... nie wszystko dowiozłem.
+DIA_WATEK_DIEGO_FINAL_WYPITE_15_02	To była długa droga.
+DIA_WATEK_MILTEN_PO_SPOTKANIU_15_00	Diego cię pozdrawia. Wypiliśmy za Corrista.
+DIA_WATEK_GORN_PO_SPOTKANIU_15_00	Diego cię pozdrawia.
+DIA_WATEK_GORN_PO_SPOTKANIU_15_02	Mówi, że wygrałby bez niej.
+DIA_WATEK_LESTER_PO_SPOTKANIU_15_00	Diego cię pozdrawia. Mówi, że następnym razem siądziemy w piątkę.
+DIA_WATEK_LESTER_PATELNIA_15_00	Mówiłeś, że jestem ci coś winien.
+DIA_WATEK_LESTER_PATELNIA_15_02	I nie oddałem?
+DIA_WATEK_LESTER_PATELNIA_ODDAJ_15_00	Proszę. Patelnia. Cała.
+DIA_WATEK_LESTER_PATELNIA_ODDAJ_15_02	Dług to dług.
+DIA_WATEK_GORN_ORK_15_00	Słyszałeś o hordzie za palisadą?
+DIA_WATEK_GORN_ORK_15_04	Mam się nim zająć?
+DIA_WATEK_GORN_ORK_PADL_15_00	Łamacz Toporów nie żyje.
+DIA_WATEK_GORN_ORK_PADL_15_02	Z góry, a potem z prawej.
+DIA_WATEK_CAVALORN_DACH_15_00	Tęsknisz za swoją chatą w Górniczej Dolinie?
+DIA_WATEK_CAVALORN_DACH_KONIEC_15_00	Naprawiłem dach twojej chaty.
+DIA_WATEK_CAVALORN_DACH_KONIEC_15_02	Przecieka już tylko w rogu.
+DIA_WATEK_LARES_RAPORT_15_00	Co słychać w porcie?
+DIA_WATEK_LARES_PRAWDA_15_00	Dużo. Pełne skrzynie, wszystko z Kolonii.
+DIA_WATEK_LARES_MNIEJ_15_00	Kilka bryłek. Nic wielkiego.
+DIA_WATEK_LARES_NIC_15_00	Nie wiem, o czym mówisz.
+DIA_WATEK_LARES_DROGA_1_15_00	Jakieś nowiny?
+DIA_WATEK_LARES_DROGA_2_15_00	Jakieś nowiny?
+DIA_WATEK_LARES_DROGA_3_15_00	Jakieś nowiny?
+DIA_WATEK_VATRAS_KAZANIE_15_00	Twoje kazania... Ludzie znają je już na pamięć.
+DIA_WATEK_VATRAS_ORKOWIE_15_00	O zamku w Górniczej Dolinie, który się nie poddał.
+DIA_WATEK_VATRAS_PRZYJACIELE_15_00	O czterech przyjaciołach, których rozdzieliła Bariera, choć byli po tej samej stronie.
+DIA_WATEK_VATRAS_BEZ_ZMIAN_15_00	Właściwie to niczego nie zmieniaj. Dobrze jest usłyszeć coś znajomego.
+DIA_WATEK_VATRAS_PO_ORKACH_15_00	Jak poszło kazanie?
+DIA_WATEK_VATRAS_PO_PRZYJACIOLACH_15_00	Jak poszło kazanie?
+DIA_WATEK_LEE_HORDA_15_00	Horda w Górniczej Dolinie została rozbita.
+DIA_WATEK_LEE_HORDA_15_03	Nic poważnego.
+DIA_WATEK_LEE_DROGA_1_15_00	Garond wrócił do Khorinis z rudą.
+DIA_WATEK_LEE_DROGA_2_15_00	Lord Hagen wyruszył do Górniczej Doliny.
+DIA_WATEK_LEE_DROGA_3_15_00	Garond znów otworzył kopalnię.
+DIA_WATEK_DIEGO_DROGA_1_15_00	Garond przywiózł rudę do miasta.
+DIA_WATEK_DIEGO_DROGA_2_15_00	Lord Hagen wyjechał z miasta.
+DIA_WATEK_DIEGO_DROGA_3_15_00	Garond otworzył kopalnię w Górniczej Dolinie.
+DIA_WATEK_MILTEN_RUDA_15_00	Garond ma już sporo rudy.
+DIA_WATEK_MILTEN_HORDA_15_00	Horda za palisadą już nie istnieje.
+DIA_WATEK_GORN_DROGA_15_00	W Górniczej Dolinie sporo się zmieniło.
+DIA_WATEK_HANNA_MIOTLA_15_00	Potrzebujesz w czymś pomocy?
+DIA_WATEK_HANNA_MIOTLA_15_02	Rozejrzę się za jakąś.
+DIA_WATEK_HANNA_MIOTLA_ODDAJ_15_00	Mam dla ciebie miotłę.
+DIA_WATEK_LOBART_WILK_15_00	Masz jakieś kłopoty na farmie?
+DIA_WATEK_LOBART_WILK_15_02	Zajmę się nim.
+DIA_WATEK_LOBART_WILK_PADL_15_00	Wilk nie żyje.
+DIA_WATEK_KARDIF_WODKA_15_00	Jak idzie interes?
+DIA_WATEK_KARDIF_WODKA_ODDAJ_15_00	Mam trzy butelki gorzałki.
+DIA_WATEK_BRAHIM_BLASK_15_00	Pracujesz nad nową mapą?
+DIA_WATEK_BRAHIM_BLASK_15_02	Mam na to spojrzeć?
+DIA_WATEK_BRAHIM_TRAKT_15_00	Pracujesz nad nową mapą?
+DIA_WATEK_BRAHIM_TRAKT_15_02	Mogę to sprawdzić.
+DIA_WATEK_BRAHIM_BLASK_WROC_15_00	Byłem na trakcie. Blask widać wyraźnie, tuż nad granią.
+DIA_WATEK_BRAHIM_TRAKT_WROC_15_00	Byłem na trakcie. Nad górami jest tylko niebo.
+DIA_WATEK_GRIMES_PIWO_15_00	Brakuje ci czegoś z dawnych czasów?
+DIA_WATEK_GRIMES_PIWO_15_02	Ile ci potrzeba?
+DIA_WATEK_GRIMES_PIWO_ODDAJ_15_00	Przyniosłem piwo.
+DIA_WATEK_DOBAR_KUZNIA_15_00	Jak idzie praca w kuźni?
+DIA_WATEK_DOBAR_KUZNIA_15_03	A w nocy?
+DIA_WATEK_DOBAR_MIECZE_15_00	Dużo już wykułeś?
+DIA_WATEK_TANDOR_MIECZ_15_00	Podobno masz na sprzedaż miecz z magicznej rudy.
+DIA_WATEK_ORIC_KIEDY_PATROLE_15_00	Hordy już nie ma. Kiedy wyślecie patrole?
+DIA_WATEK_ORIC_PATROLE_15_00	Widziałem wasze patrole poza murami.
+DIA_WATEK_PATROL_SPOTKANIE_15_00	Coś się dzieje w Dolinie?
+DIA_WATEK_WYPRAWA_MIASTO_15_00	Przyjechaliście z Górniczej Doliny?
+DIA_WATEK_WYPRAWA_MIASTO_15_03	Jak droga?
+DIA_WATEK_HAGEN_MELDUNEK_15_00	Są wieści z Górniczej Doliny?
+DIA_WATEK_DIEGO_ZYJE_15_00	Myślałem, że nie żyjesz. Sam widziałem ciało.
+DIA_WATEK_GORN_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_MILTEN_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_LESTER_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_LEE_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_LARES_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_CAVALORN_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_ANGAR_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_WILK_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_BUSTER_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_JARVIS_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_TORLOF_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_CORD_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_CIPHER_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_THORUS_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_THORUS_KRUK_15_00	Kruk też miał nie żyć. Widziałem go martwego.
+DIA_WATEK_BLOODWYN_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_DEXTER_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_FISK_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_HUNO_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_SNAF_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_SCATTY_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_FORTUNO_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_SATURAS_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_CRONOS_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_RIORDIAN_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_MERDARION_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_NEFARIUS_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_MYXIR_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_GRIMES_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_URSHAK_ZYJE_15_00	Myślałem, że nie żyjesz.
+DIA_WATEK_LEE_NOWY_15_00	Byłem u ciebie w Nowym Obozie.
+DIA_WATEK_LEE_STARY_15_00	W Kolonii byłem w Starym Obozie.
+DIA_WATEK_LEE_BRACTWO_15_00	W Kolonii byłem w Bractwie.
+DIA_WATEK_LARES_NOWY_15_00	Pamiętasz Nowy Obóz? Byliśmy po tej samej stronie.
+DIA_WATEK_LARES_STARY_15_00	W Kolonii byłem w Starym Obozie.
+DIA_WATEK_DIEGO_STARY_15_00	Dobre były czasy w Starym Obozie.
+DIA_WATEK_DIEGO_NOWY_15_00	Poszedłem wtedy do Nowego Obozu, nie do was.
+DIA_WATEK_DIEGO_BRACTWO_15_00	Poszedłem wtedy do Bractwa, nie do was.
+DIA_WATEK_MILTEN_STARY_15_00	Pamiętasz Stary Obóz?
+DIA_WATEK_MILTEN_WODA_15_00	Byłem w Nowym Obozie, u Lee i Magów Wody.
+DIA_WATEK_GORN_NOWY_15_00	Brakuje ci Nowego Obozu?
+DIA_WATEK_GORN_STARY_15_00	W Kolonii byłem w Starym Obozie.
+DIA_WATEK_LESTER_BRACTWO_15_00	Pamiętasz obóz na bagnie?
+DIA_WATEK_ANGAR_BRACTWO_15_00	Byłem w Bractwie, u ciebie. Nie pamiętasz?
+DIA_WATEK_ANGAR_KOLONIA_15_00	Pomogłem wam w wielkim przywołaniu. Przyniosłem almanach i kamień ogniskujący. Nie pamiętasz?
+DIA_WATEK_TORLOF_ZEGLARZ_15_00	Jesteś żeglarzem?
+DIA_WATEK_TORLOF_ZEGLARZ_15_02	Chcę popłynąć na pewną wyspę. Potrzebuję kapitana.
+DIA_WATEK_TORLOF_BRAMA_15_00	Bramy zamku nie otworzę. Orkowie zostali odparci.
+DIA_WATEK_TORLOF_BRAMA_15_03	Myślisz, że się skuszą?
+DIA_WATEK_TORLOF_GIN_15_00	Mam sześć butelek ginu.

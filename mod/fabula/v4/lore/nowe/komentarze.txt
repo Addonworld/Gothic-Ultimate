@@ -1,0 +1,454 @@
+# Krotkie kwestie, ktore postacie mowia same, gdy widza, co robi gracz: kto|kiedy|rozdzialy|tekst
+# kto: karta postaci albo grupa (KOPACZ STRAZNIK CIEN SZKODNIK NAJEMNIK ZBIERACZ NOWICJUSZ SWIATYNNY MAGOGNIA MAGWODY; czesc 2: MIESZCZANIN STRAZ PALADYN CHLOP PIRAT BANDYTA LOWCA; KAZDY)
+# kiedy: ZABIL POBIL ZWIERZ BRON SKACZE SKRZYNIA LOZKO SMAZY KUJE WLAZL PODNOSI ZBROJA AWANS POZIOM RANNY LEZAL NOC MIJA
+# --- przyjaciele
+# czesc 2: II3-4 = rozdzialy 3-4, II&KRUK_PADL = dopiero po tym wydarzeniu, II&!KRUK_PADL = przed nim (nazwy: bloki [S_...] w opowiesci/watki.txt)
+diego|ZABIL|*|Pięknie. Teraz ktoś musi zapłacić za tego człowieka. Zgadnij, kto nie zapłaci.
+diego|POBIL|*|Zabrałeś mu rudę? Nie? To po co było się męczyć?
+diego|SKACZE|*|Skaczesz jak wtedy, gdy przerwałeś mi w pół zdania. Dalej to pamiętam.
+diego|SKRZYNIA|*|Nie patrzę. Nie widziałem. Trzydzieści procent.
+diego|ZWIERZ|*|Silna wola, tak? Miało już nie być lasu.
+diego|ZBROJA|*|Nowa zbroja. Ciekawe, kto dziś chodzi w samej koszuli.
+diego|BRON|*|Schowaj to. Przy mnie się handluje, nie macha.
+diego|MIJA||Dziesięć lat stoję w tym obozie i jeszcze nikt nie zapytał mnie, jak minął dzień. Drogo minął.
+diego|MIJA||Bullit znowu był pierwszy. Zaczynam mu wystawiać rachunki.
+diego|LEZAL|*|Leżałeś bardzo przekonująco. Prawie wziąłem twoje buty na pamiątkę.
+gorn|ZABIL|*|Nie wstaje! Znam to. Trzeba lżej na początku.
+gorn|POBIL|*|HA! Dobry cios! Teraz pomóż mu wstać i jeszcze raz!
+gorn|ZWIERZ|*|Zostawiłeś nogę? Nogę się bierze zawsze!
+gorn|SKACZE|*|Też kiedyś skoczyłem. Mostu już nie ma.
+gorn|SMAZY|*|Czuję mięso! Mówiłeś coś? Nieważne. Mięso!
+gorn|RANNY|*|Krwawisz. Mogę ci to nastawić! Czemu uciekasz?
+gorn|MIJA||WITAJ! To nie do ciebie, ćwiczę.
+gorn|MIJA||Cicho dziś. Uderzę w coś.
+milten|ZABIL|*|Ja tylko stałem obok. Proszę to zapamiętać, gdyby ktoś pytał.
+milten|BRON|*|Widzę broń. Zajmę pozycję. O tam, za beczką.
+milten|WLAZL|*|Nie wolno wchodzić bez... wszedł. Zawsze wchodzą.
+milten|POZIOM|*|Znowu umiesz więcej ode mnie. Gratuluję. Naprawdę. Już trzeci raz to mówię.
+milten|MIJA|1-3|Corristo mówił, że to tylko na chwilę. To było osiem miesięcy temu.
+milten|MIJA|1-3|Jeśli ktoś pyta, to pilnuję. Jeśli ktoś atakuje, to właśnie skończyłem zmianę.
+milten|MIJA|4-|Pusto tam teraz w środku. Dalej pytam drzwi, czy można.
+lester|ZABIL|*|No i leży. Wczoraj też leżał, tylko że wstał. Bez różnicy.
+lester|SMAZY|*|To moja patelnia? Poznaję ją po bólu.
+lester|SKACZE|*|Wszystko spada w dół. Ty po prostu robisz to częściej.
+lester|NOC|*|Noc jest po to, żeby... coś z gwiazdami. Miałem to.
+lester|MIJA||Widziałem dziś węża. Albo korzeń. Pomachał mi.
+lester|MIJA||Śniący śpi, ja nie śpię. Ktoś w tym układzie robi błąd.
+# --- Stary Oboz
+gomez|MIJA||Słyszałem, że ktoś w dolinie oddycha za darmo. Zbadać.
+gomez|BRON||Wyciągasz broń w mojej sali? To będzie konieczne. Dla ciebie.
+gomez|ZBROJA||Ładna zbroja. Ile na niej zarobimy?
+gomez|SKACZE||On skacze. W sali tronowej. Kruk, zapisz to. Albo nie zapisuj.
+thorus|WLAZL||Wejście bez wniosku. To jest jakieś... dużo bryłek.
+thorus|BRON||Schowaj to, bo wypełnię na ciebie formularz. Wolno piszę, będzie bolało.
+thorus|ZABIL||Trup przed moją bramą. Kto za niego zapłaci opłatę postojową?
+thorus|POBIL||Bójka bez zezwolenia. Trzy bryłki. Albo pięć. Ile było dwa i dwa?
+thorus|MIJA||Idzie. Już czuję, jak ubywa mi pieniędzy.
+thorus|MIJA||Ktoś dziś zasłaniał mi widok na bramę. Teraz oddycha ustami.
+thorus|AWANS||Awansował. Znowu. Ja na tę bramę czekałem dziewięć lat.
+kruk|WLAZL||Mówi się „dzień dobry". Dopiero potem się plądruje.
+kruk|MIJA||Ktoś napisał na murze „Gomes". Przez es. Nie zasnę.
+kruk|SKRZYNIA||Zanotowałem godzinę, skrzynię i brak manier.
+blizna|SKRZYNIA||Odejdź od tej skrzyni. Ja też mówiłem, że to ostatnia.
+blizna|MIJA||Dwanaście tysięcy sto osiem. Dwanaście tysięcy sto... Zagadałeś mnie. Od nowa.
+blizna|POZIOM||Pamiętam to uczucie. Potem przychodzi pustka i ostrzenie miecza.
+bartholo|MIJA||Znam kawał o strażniku i drabinie. Trwa dwie godziny. Siadaj.
+bartholo|ZABIL||O tym będzie ballada. Smutna. Z refrenem do klaskania.
+bullit|MIJA||Nowy? Nie nowy? Szkoda. Ręka mi stygnie.
+bullit|POBIL||Ładnie. Ale nadgarstek prosto. Tradycja wymaga formy.
+bullit|LEZAL||Witamy z powrotem w kolonii.
+bloodwyn|LEZAL||Widzisz? Gdybyś płacił, leżałbyś w lepszym miejscu.
+bloodwyn|ZBROJA||Ładna zbroja. Szkoda by było, gdyby miała ubezpieczenie. A nie ma.
+bloodwyn|MIJA||Pokaż sakiewkę. Nie biorę. Tylko tęsknię.
+bloodwyn|ZABIL||On miał zapłacone do piątku. Komu ja teraz oddam piątek?
+scatty|POBIL||I po co za darmo? Tam jest arena, tam są ludzie, tam są bilety!
+scatty|BRON||Stawiam dziesięć, że się skaleczysz. Ktoś przebija?
+scatty|MIJA||Dziś wielka walka. Kto wygra? Ja. Zawsze ja.
+fisk|KUJE||Wykuł. Sprzedał. Kupił dwa pręty. Czemu ja tak nie mogę?
+fisk|SKRZYNIA||Jeśli w środku są łyżki, to nie chcę o tym wiedzieć.
+fisk|ZBROJA||Tę zbroję już widziałem. Na kimś, kto miał u mnie dług.
+fisk|MIJA||Miecz, jedyny taki! Nie bierzesz? Trudno, wieczorem wystawię następny jedyny.
+fisk|PODNOSI||Podniósł. Jutro mi to sprzeda i będzie patrzył w oczy.
+dexter|RANNY||Mam na to coś w butelce. Płatne przed omdleniem.
+dexter|MIJA||Snaf dziś gotował na ostro. Proszę nie pchać się, mikstur starczy.
+dexter|ZWIERZ||Nie wyrzucaj zębów. Na wszystko znajdę chorobę.
+raczka|SKRZYNIA||Łokieć wyżej, oddech wolniej. Co ja robię, uczę go przy ludziach.
+raczka|PODNOSI||Bierze i nawet się nie rozgląda. Tyle talentu, zero wstydu.
+raczka|MIJA||Fisk pytał o wóz? Nie? To dobrze. O jaki wóz.
+zly|BRON|*|Przepraszam, jeśli to przeze mnie.
+zly|ZWIERZ||To nie był Rafał, prawda? Powiedz, że to nie był Rafał.
+zly|MIJA||Ktoś mi rano powiedział dzień dobry. Cały dzień o tym myślę.
+cavalorn|ZWIERZ||To był ostatni w okolicy. Znałem go z widzenia.
+cavalorn|SKACZE||Cała zwierzyna już wie, że idziesz. Sąsiednia dolina też.
+cavalorn|MIJA||Dach znowu przecieka. To już nie dziura, to okno.
+snaf|MIJA||Czujesz? To nie smród. To aromat szuka drogi.
+snaf|MIJA||Trzy chrząszcze, pięć piekielników. A nie cztery! Kto liczy inaczej, ten je sam.
+snaf|SMAZY||On smaży. Bez przypraw. Przy mnie. Trzymajcie mi chochlę.
+snaf|ZWIERZ||Kretoszczura zostaw plebsowi. Do garnka idzie tylko chrząszcz.
+snaf|RANNY||Blady jesteś. To z głodu. Miseczka i albo wstaniesz, albo przestanie boleć.
+wrzod|MIJA||O, idziesz! Ja też mogę iść! Popatrz, idę!
+wrzod|MIJA||Widziałem dziś chmurę podobną do mnie. Też wszyscy przed nią uciekli.
+wrzod|POBIL||Jego uderzyłeś, a mnie nie. Wiedziałem, że jestem wyjątkowy!
+wrzod|SKACZE||Też tak skakałem! Potem ławka się złamała. I ta druga.
+wrzod|ZWIERZ||Zwierzątko śpi? Śpi. Dobranoc, zwierzątko.
+wrzod|LEZAL||Pilnowałem cię, jak leżałeś! Trzymałem cię za rękę. Obie.
+huno_i_stone|KUJE||Zostaw ten młotek. Albo nie. Tylko powiedz, gdzie one się kończą.
+huno_i_stone|MIJA||Znowu ktoś przekuł mój miecz i poszedł na kolację. Od czterech lat ten sam miecz.
+ian|MIJA||Kto z was śpi w beczce numer siedem? Bo beczka właśnie wyjechała.
+ian|SKACZE||Nie skakać przy szybie! Poprzedni skakał. Długo spadał.
+corristo|WLAZL||Są drzwi. Jest człowiek pod drzwiami. A jednak tu stoisz.
+corristo|MIJA||Na chwilę zapadła cisza. Dziękuję. Kto to zrobił?
+corristo|BRON||Miecz w kaplicy. A mogłem zostać winiarzem.
+torrez|PODNOSI||To kosztuje. Patrzenie na to też, ale mniej.
+torrez|MIJA||Popiół błogosławiony, świeża dostawa. Wczorajsza. Z grilla.
+# --- Nowy Oboz
+lee|BRON|*|Broń wyciąga się raz. Potem się jej używa. Zastanów się.
+lee|MIJA||Dwa kroki dalej. O, tak. Teraz możemy udawać, że się nie widzieliśmy.
+lee|POBIL|*|Nogi za szeroko. Ale zamiar miałeś czysty.
+lares|SKRZYNIA||Z tego też poproszę raport. Datę, skrzynię i jak się czuła.
+lares|MIJA||Do napadu dwadzieścia trzy dni. Kto ma karty?
+lares|ZABIL||Zabiłeś go? A lista? Zabiłeś, a listy nie przyniosłeś?
+mordrag|MIJA||Świeże mięso, stare miecze, cudze buty. Zapraszam.
+mordrag|PODNOSI||Jak ci się znudzi, odkupię. A potem sprzedam poprzedniemu właścicielowi.
+silas|MIJA||Ja generalnie nie piję. To, co widzisz, to przelewanie.
+silas|LEZAL||Jak mówi przysłowie: kto leżał, ten widział sufit. Sam je ułożyłem, przed chwilą.
+silas|BRON||Miecze zostawiamy przy wejściu. Zęby można zatrzymać.
+silas|SKACZE||Skacz, skacz. Pod podłogą jezioro, a w jeziorze ostatni, który skakał.
+jeremiasz|MIJA||Stefan, dorzuć do ognia! Drugi Stefan, odejdź od ognia!
+jeremiasz|RANNY||Dwie butelki i zimna patelnia. Gdzie boli, to już wszystko jedno.
+homer|MIJA||Cicho. Słuchaj. Kap. Słyszałeś? To było wczoraj „kap, kap".
+homer|SKACZE||Nie skacz po tamie! Ja tu każdą belkę znam po imieniu!
+homer|ZWIERZ||To był topielec? Mój topielec? Pokaż zęby.
+horatio|BRON||Wdech. On tylko pokazuje. Wydech. Ładna broń. Wdech.
+horatio|POBIL||Przemoc to abdykacja intelektu. Ale kolano ustawiłeś poprawnie.
+horatio|MIJA||Dziś uczę się słowa „kontemplacja". Na razie doszedłem do „kon".
+ryzowy_ksiaze_i_lewus|MIJA||Co się tak patrzysz? Śmiejesz się? A czemu nie?
+ryzowy_ksiaze_i_lewus|ZBROJA||Nowa zbroja, a wody jak nie było, tak nie ma.
+jarvis|MIJA||Dokąd? A, to ty. Dokąd? Przepraszam, muszę zapytać dwa razy.
+jarvis|NOC||Noc, brama i ja. Jedno z nas ma tu perspektywy.
+okyl|MIJA||Obcy przy kotle. Kto jest dziś na warcie? Kocioł?
+saturas|MIJA|1-4|Jeszcze tylko tysiąc bryłek i będziemy wolni. Albo płascy.
+saturas|MIJA|5-|Nie mów do mnie. Nie patrz na kopiec. Kopca nie ma. Nie patrz tam, gdzie był.
+saturas|SKACZE||Każdy podskok przesuwa kopiec o włos. Mamy mało włosów.
+cronos|MIJA||Cokolwiek się stało, to nie ja. Jeszcze nie wiem co, ale nie ja.
+cronos|WLAZL||Hasło? Dobrze. To znaczy, źle, ale wszedłeś.
+riordian|RANNY|*|Usiądź, zanim się przewrócisz. To Gorn? Zwykle to Gorn.
+buster|SKACZE||Kolana! Mówiłem, kolana! Pięknie. Kolana!
+baloro|SMAZY||To dla mnie? Nie dla mnie. A mogłoby być dla mnie.
+baloro|MIJA||Zjadłbym konia. Mieliśmy konia. Mieliśmy.
+wilk_i_gestath|ZWIERZ||I ten też twój? Mieliśmy umowę. Ja miałem. Z lasem.
+wilk_i_gestath|MIJA||Dziś widziałem jednego wilka. Rozmawialiśmy. Też nikogo nie widział.
+gilbert|MIJA||Ser byś miał? Nie? Tak tylko, z ciekawości. Dużego nie masz?
+gilbert|SKRZYNIA||Nie przeszkadzaj sobie. Poprzedni też sobie nie przeszkadzał.
+pacho|MIJA||Dalej orkowie. O, ktoś mnie słucha. Dalej są orkowie!
+# --- Bractwo
+yberion|MIJA||Śniący milczy. Podajcie jeszcze jednego, zapytam głośniej.
+yberion|SKACZE||Dusza chce w górę, ciało wraca na dół. Darmowa lekcja.
+cor_kalom|WLAZL||Kto cię wpuścił? Drabina miała być zepsuta.
+cor_kalom|MIJA||Przeszkadzasz. Nie wiem jeszcze w czym, ale na pewno.
+cor_kalom|PODNOSI||Odłóż to. Poprzedni nie odłożył. Teraz jest odczynnikiem.
+cor_angar|BRON||Dobra postawa. Sam bym pokazał lepszą, ale muszę tu zostać.
+cor_angar|MIJA||Zaraz ruszam na patrol. Już. Za moment. Głowa mnie boli.
+fortuno|PODNOSI||Mój ulubiony klient! Odłóż. Mój ulubiony klient odkłada.
+fortuno|MIJA||Podam, zapakuję, doradzę. Zwrotu nie przyjmę. Kocham tę pracę.
+baal_netbek|MIJA||Uważaj na tulipana. Dopiero wstał.
+baal_netbek|SKACZE||Trawa mówi, że łaskocze.
+baal_namib_i_parvez|MIJA||Wolność ducha, bracie! Pokój! I darmowe ziele. O, zatrzymał się.
+gor_na_drak|MIJA||Ładny dzień na śluz. Towarzysz się zgadza. Tak myślę.
+gor_na_drak|ZWIERZ||Znowu lecą. Wczoraj w górę, dziś w bok.
+xardas|WLAZL||Schody były po to, żebyś się zastanowił. Nie zadziałały.
+xardas|MIJA||Koniec świata miał być we wtorek. Nikt już nie szanuje terminów.
+xardas|SKRZYNIA||Trzy dni otwierał to szkielet. Nie podpowiadaj mu.
+ur_shak_i_orkowie|MIJA||Człowiek z kucyk. Ork liczyć patrol. Jeszcze być cały.
+# --- grupy, czesc 1
+KOPACZ|ZABIL||Nie żyje! Kto pierwszy, ten ma jego miejsce w beczce!
+KOPACZ|ZABIL||Nic nie widziałem. Od urodzenia słabo widzę. Zwłaszcza od teraz.
+KOPACZ|POBIL||Dobrze mu tak. Mówię to dopiero teraz, bo leży.
+KOPACZ|POBIL||Rozeszli się? To ja też zapytam: ma ktoś jego buty?
+KOPACZ|BRON||Ja tu tylko stoję. Jakby co, to ja jestem słup.
+KOPACZ|SKACZE||Matka mówiła: kto skacze, ten nie kopie. I dobrze na tym wyszedł.
+KOPACZ|SKACZE||Znowu skacze. Pastopisarz! Dawaj pergamin!
+KOPACZ|SKRZYNIA||To moja skrzynia. Była. Dobra, bierz, i tak ją ktoś okradł w zeszły czwartek.
+KOPACZ|SKRZYNIA||Tam są tylko skarpetki. Proszę zostawić chociaż lewą.
+KOPACZ|LOZKO||Śpi w moim łóżku. Drugi tydzień śpię obok i udaję, że to on jest gościem.
+KOPACZ|LOZKO||Dziury po mieczach miał, a po drzemce ani śladu. Co oni w ten siennik wkładają?
+KOPACZ|SMAZY||Sześćdziesiąta sztuka. I nikogo nie poczęstuje, zobaczysz.
+KOPACZ|SMAZY||Patelnia nie moja, ognisko nie moje, a nerwy moje.
+KOPACZ|WLAZL||Zapraszam, niech pan wejdzie. A, już pan wszedł.
+KOPACZ|WLAZL||Puka się! Drzwi nie mam, ale można było w ścianę.
+KOPACZ|PODNOSI||Położyłem na chwilę. Na chwilę!
+KOPACZ|ZBROJA||Taka zbroja, a ja kopię w worku po rzepie.
+KOPACZ|AWANS||Przyszedł w poniedziałek, dziś jest kimś. Ja tu jestem od dwunastu lat i też jestem. W dziurze.
+KOPACZ|RANNY||Krew ci cieknie na moją rudę. Teraz będzie droższa.
+KOPACZ|LEZAL||Leżał, wstał, otrzepał się i pobiegł. Mnie po schodach boli tydzień.
+KOPACZ|NOC||Idź spać, człowieku. Kretoszczury też mają rodziny.
+KOPACZ|ZWIERZ||Dawniej się mówiło: uważaj na wilki. Teraz się mówi: uważajcie, wilki.
+KOPACZ|MIJA|1-3|Podobno kopalnia jest bezpieczna. Mówi to człowiek, który tam nie schodzi.
+KOPACZ|MIJA||Thorus liczył nas rano. Wyszło mu, że jest nas „wystarczy".
+KOPACZ|MIJA||Zapłaciłem za ochronę i pobili mnie o godzinę później. Ale z szacunkiem.
+KOPACZ|MIJA||U Snafa dziś potrawka. Wczoraj też była. Boję się zapytać, czy to ta sama.
+KOPACZ|MIJA||Mówią, że Gomez mruga, gdy jest zły. Mrugnął dziś do mnie. Pakuję się.
+KOPACZ|MIJA||Fisk sprzedał mi mój własny kubek. Poznałem po zębach.
+KOPACZ|MIJA|4-|Kopalni nie ma, a kilof dalej muszę oddać czysty.
+KOPACZ|MIJA|4-|Magowie potknęli się o miecze. Wszyscy naraz. Równo. Ja tam wierzę, bo chcę żyć.
+STRAZNIK|ZABIL||Trup na mojej zmianie. Przesuńcie go o trzy kroki, będzie na zmianie Pacha.
+STRAZNIK|ZABIL||Widziałem wszystko! Ile dasz, żebym nie widział?
+STRAZNIK|POBIL||Wstanie. A jak nie wstanie, to miał opłaconą złą ochronę.
+STRAZNIK|POBIL||Bijatyka! Rozejść się! Albo chociaż przesunąć, bo nie widzę.
+STRAZNIK|BRON||Schowaj to żelazo, bo będę musiał wstać.
+STRAZNIK|BRON||Jeszcze jeden ruch i zawołam kogoś odważniejszego.
+STRAZNIK|SKACZE||W obozie się chodzi! Dekretem Thorusa! Chyba. Nie doczytałem.
+STRAZNIK|SKRZYNIA||Ej! Ta skrzynia ma właściciela! Podzielimy się, to zapomnę którego.
+STRAZNIK|WLAZL||To cudza chata. Wyjdź normalnie, drzwiami, jak złodziej.
+STRAZNIK|PODNOSI||Podnosisz, płacisz. Nie mnie? Mnie.
+STRAZNIK|ZBROJA||Skąd ma lepszą zbroję niż ja? Ja mam swoją po trzech nieboszczykach.
+STRAZNIK|AWANS||Jeszcze wczoraj mu dałem po łbie, a dziś mam salutować. Ręka mi nie wchodzi tak wysoko.
+STRAZNIK|RANNY||Umierasz? To nie tutaj, tu świeżo zamiatane.
+STRAZNIK|NOC||Stój, kto idzie! A, ten. Idź. Nie skacz.
+STRAZNIK|LEZAL||Leżenie w przejściu, pięć bryłek. Wstanie w przejściu, gratis.
+STRAZNIK|MIJA||Zawaloną wieżę mamy posprzątać. Od ośmiu lat ustalamy, kto weźmie pierwszą cegłę.
+STRAZNIK|MIJA||Nek zdezerterował. Taka jest wersja. Kretoszczury też ją potwierdzają.
+STRAZNIK|MIJA||Widziałeś Mordraga? Ja też nie. Pachnie dziś jego karkówka.
+STRAZNIK|MIJA|4-|Brama zamknięta. Od środka czy od zewnątrz, tego nam nie powiedzieli.
+CIEN|MIJA||Jestem Cieniem. Robię to, co cień: leżę i zależę od pogody.
+CIEN|MIJA||Diego pracuje za wszystkich. Szanuję go za to i nie przeszkadzam.
+CIEN|SKRZYNIA||Zawodowo oceniam to na cztery. Za głośno, ale z sercem.
+CIEN|POBIL||Zapisałbym to w raporcie, ale musiałbym napisać raport.
+CIEN|SKACZE||Ten człowiek nigdy nie zostanie Cieniem. Cień się nie odrywa od ziemi.
+CIEN|ZABIL||Miał być nieprzytomny. Instrukcja mówi: nieprzytomny.
+SZKODNIK|SKRZYNIA||Hej, to miał być mój wieczór na tę skrzynię! Jest kolejka!
+SZKODNIK|POBIL||Teraz kieszenie. Od lewej. Amator, zaczął od prawej.
+SZKODNIK|ZABIL||Lares się wścieknie. Teraz trzeba wypełnić ten długi raport.
+SZKODNIK|BRON||Spokojnie, my tu wszyscy kradniemy. Nie ma się o co bić.
+SZKODNIK|SKACZE||Buster go uczył. Poznaję po tym, że nie patrzy, gdzie leci.
+SZKODNIK|MIJA||Okradli mnie dziś. Znam sprawcę, złoty chłopak, sam go uczyłem.
+SZKODNIK|MIJA||Silas podaje dziś „napoje". Lepiej nie dopytywać, z której beczki.
+SZKODNIK|MIJA||Konwój za tydzień. Pytanie, czy my na nich, czy oni na nas. Lares szuka kartki.
+SZKODNIK|NOC||Kto idzie? Swój? Swoich też okradamy, tylko grzeczniej.
+SZKODNIK|LOZKO||Wchodzi gospodarz, a on śpi. Klasyka. Aż się łezka kręci.
+NAJEMNIK|BRON||Odłóż to, bo zawołam Gorna. Przyjdzie z radością.
+NAJEMNIK|POBIL||Czysta robota. Lee powiedziałby coś o nogach.
+NAJEMNIK|ZABIL||Płacili ci za niego? Nie? To hobby.
+NAJEMNIK|MIJA||Pilnujemy kopca, którego nikt nie uniesie, przed złodziejami, z którymi mieszkamy.
+NAJEMNIK|MIJA||Gorn dziś poklepał drzwi. Szukamy drzwi.
+NAJEMNIK|MIJA||Lee patrzył na chleb całe śniadanie. Chleb pierwszy odwrócił wzrok.
+NAJEMNIK|RANNY||Dostałeś? Riordian przyjmuje po lewej, Jeremiasz przyjmuje wszystkich.
+ZBIERACZ|MIJA||Ryż, woda, plecy. W innej kolejności też próbowałem.
+ZBIERACZ|MIJA||Książę mówi, że nas kocha. Lewus to potem prostuje.
+ZBIERACZ|SKACZE||Po ryżu! On skacze po ryżu! To była nasza jutrzejsza zupa!
+ZBIERACZ|POBIL||Gdyby tak jeszcze Lewusa. Nic nie mówiłem! Kaszlnąłem.
+ZBIERACZ|BRON||Weź ryż! Weź wodę! Weź Stefana!
+NOWICJUSZ|SKACZE||Bracie, on lata! A nie. Już nie.
+NOWICJUSZ|SKACZE||Tak wysoko bez dymu. Marnuje talent.
+NOWICJUSZ|ZABIL||Obudził się po tamtej stronie. Dopalę za niego.
+NOWICJUSZ|POBIL||Leży tak spokojnie. Też bym tak chciał, tylko bez tego ciosu.
+NOWICJUSZ|BRON||Bracie, po co ta złość? Usiądź. Podaj. Nie miecz, tamto podaj.
+NOWICJUSZ|WLAZL||Wszedł po drabinie i żyje. Zapiszcie go na wybrańca.
+NOWICJUSZ|PODNOSI||To było moje ziele. Chyba. Albo ja byłem jego.
+NOWICJUSZ|MIJA||Miałem objawienie. Zapisałem na bibułce. Wypaliłem.
+NOWICJUSZ|MIJA||Ten wąż błotny patrzy na mnie, jakby znał moje sny. Są o wężu.
+NOWICJUSZ|MIJA||Kalom kogoś dziś przyjął na górze. Słyszałem, jak wychodził. Szybko i pionowo.
+NOWICJUSZ|MIJA|3-|Śniący to demon, mówią. A ja już mam tatuaż.
+NOWICJUSZ|NOC||Zbudź się, bracie. A nie, to ja śpię.
+SWIATYNNY|BRON||W imię Śniącego, schowaj broń. On dopiero zasnął.
+SWIATYNNY|ZABIL||Śniący to widział. Ja też, ale ja muszę to zgłosić.
+SWIATYNNY|SKACZE||Skacz dalej, kładka ma już sto lat i jedną deskę.
+SWIATYNNY|MIJA||Pilnujemy bramy. Muru nie ma, ale brama jest pilnowana wzorowo.
+SWIATYNNY|MIJA||Cor Angar zaraz wychodzi na patrol. Od wiosny.
+MAGOGNIA|BRON||Proszę to schować. Ostatni zapalił się sam. No, prawie sam.
+MAGOGNIA|WLAZL||Znowu ktoś minął Miltena. Rozważamy zastąpienie go wiadrem.
+MAGOGNIA|MIJA||Barierę wymyślił Saturas. Proszę to powtarzać, gdyby ktoś pytał.
+MAGOGNIA|PODNOSI||Odłóż, zanim się nawróci. Ta księga gryzie niewiernych.
+MAGWODY|MIJA|1-4|Kopiec rośnie. Nikt nie liczy, bo Saturas wtedy krzyczy.
+MAGWODY|MIJA||Barierę wymyślił Corristo. Mamy to na piśmie. Pismo wpadło do jeziora.
+MAGWODY|WLAZL||Hasło? A zresztą, wszyscy je znają. Wejdź i nic nie dotykaj.
+MAGWODY|BRON||Schowaj broń. Zamrażanie ludzi psuje nam posadzkę.
+# --- wszyscy
+KAZDY|SKACZE|*|Ziemia go parzy, czy co?
+KAZDY|SKACZE|*|Nogi ma zdrowe. Szkoda, że tylko nogi.
+KAZDY|BRON|*|Najpierw się mówi, potem się macha. Tak nas uczono. Pałką.
+KAZDY|BRON|*|O, wyciągnął. To ja sobie przypomniałem, że mam coś daleko stąd.
+KAZDY|ZABIL|*|Pytał, czy ma zadanie. Chyba ktoś mu dał.
+KAZDY|ZABIL|*|A taki był spokojny. Teraz jest jeszcze spokojniejszy.
+KAZDY|POBIL|*|Odpocznie i mu przejdzie. Sakiewki nie odzyska, ale przejdzie.
+KAZDY|POBIL|*|Tak się u nas mówi „nie zgadzam się z panem".
+KAZDY|ZWIERZ|*|Jeszcze jedno i będziemy zwierzynę rysować z pamięci.
+KAZDY|ZWIERZ|*|Ono miało plany na wieczór.
+KAZDY|SKRZYNIA|*|Zagląda, jakby zgubił tam klucze.
+KAZDY|SKRZYNIA|*|Cudza skrzynia, cudze rzeczy, a mina właściciela.
+KAZDY|LOZKO|*|Położył się i zasnął. W butach. W cudzym.
+KAZDY|SMAZY|*|On to będzie smażył do rana. Widziałem takich. Jednego. Jego.
+KAZDY|KUJE|*|Stuka i stuka. A potem mówi, że to bogactwo przyszło samo.
+KAZDY|WLAZL|*|Wszedł jak do siebie. Zaraz sprawdzi garnki.
+KAZDY|PODNOSI|*|Wszystko podniesie. Raz podniósł ławkę, na której siedziałem.
+KAZDY|ZBROJA|*|Patrzcie, przebrał się. Dalej biega tak samo.
+KAZDY|AWANS|*|Awansował, zanim zapamiętałem, że tu jest.
+KAZDY|POZIOM|*|Zamarł, popatrzył w pustkę i zmądrzał. Mnie to się nigdy nie udaje.
+KAZDY|RANNY|*|Blady jak ser. Zaraz coś wypije i pobiegnie dalej.
+KAZDY|LEZAL|*|Wstał! Dajcie spokój, już mu dzieliłem buty.
+KAZDY|NOC|*|Noc jest od spania. I od niego, najwyraźniej.
+# --- czesc 2
+STRAZ|BRON|II|Schowaj to, tu jest miasto! Tu się okrada na papierze.
+STRAZ|SKRZYNIA|II|To podlega pod kradzież. Albo pod podatek. Zapytam Andre.
+STRAZ|MIJA|II&!ZAGINIENI_WROCILI|W porcie ktoś znowu zniknął. Zapiszemy, że wyjechał. Tak jest taniej.
+STRAZ|MIJA|II&ZAGINIENI_WROCILI|Zaginieni wrócili. A mieliśmy już zapisane, że wyjechali. Kto to teraz przepisze?
+MIESZCZANIN|MIJA|II&ZAGINIENI_WROCILI|Sąsiad wrócił od bandytów. Chciał z powrotem swoje krzesło. No niestety.
+STRAZ|MIJA|II|Paladyni mówią, że czuwają. Ja mówię, że stoją.
+STRAZ|ZABIL|II|Trup w mieście. Przesuńcie go do portu, tam nikt nie zauważy.
+STRAZ|SKACZE|II|Jeszcze raz skoczysz na straganie, a pójdziesz do kolonii! A, nie ma już kolonii.
+PALADYN|MIJA|II|Innos czuwa. Ja też, ale On na siedząco.
+PALADYN|MIJA|II1-3|Smoki to plotka. Tak brzmi rozkaz. Nie patrz w górę.
+PALADYN|MIJA|II4-&!SMOKI_PADLY|Smoki już nie są plotką. Przyszedł nowy rozkaz. Teraz wolno patrzeć w górę.
+PALADYN|MIJA|II&SMOKI_PADLY|Smoki padły. Rozkaz mówi, że zawsze w nie wierzyliśmy.
+PALADYN|BRON|II|Broń przy boku, ręce na widoku, modlitwa na ustach. W tej kolejności.
+PALADYN|SKACZE|II|W pełnej zbroi też umiem. Raz. W dół.
+MIESZCZANIN|WLAZL|II|Kto to? Halo? On bierze nasz świecznik. Hanno, on bierze świecznik.
+MIESZCZANIN|SKRZYNIA|II|Proszę bardzo, niech pan weźmie, straż i tak napisze, że nic nie było!
+MIESZCZANIN|LOZKO|II|Obcy człowiek w łóżku. Matka mówiła, że w mieście tak będzie.
+MIESZCZANIN|MIJA|II|Od kiedy padła Bariera, drożeje chleb. Nie widzę związku, ale go czuję.
+MIESZCZANIN|MIJA|II|Statku z rudą nie ma, ryb nie ma, ale podatek przypłynął punktualnie.
+MIESZCZANIN|BRON|II|Straż! Straż! Zawsze ich nie ma, kiedy ich nie trzeba, i teraz też nie.
+MIESZCZANIN|SKACZE|II|Szedł normalnie, po czym podskoczył. Kto go wpuścił do górnego miasta?
+CHLOP|MIJA|II|Onar płaci najemnikom, żeby bronili nas przed strażą. A kto nas broni przed Onarem?
+CHLOP|SKACZE|II|Po rzepie! Skacze po rzepie! Ona ma uczucia i cenę!
+CHLOP|ZWIERZ|II|Wreszcie ktoś ubił to bydlę. Zjadło mi pół pola i brata. Brat przeżył.
+CHLOP|MIJA|II|Orkowie, smoki, bandyci. A pogoda, panie, też nie najlepsza.
+NOWICJUSZ|MIJA|II|Wstąpiłem do klasztoru, by służyć Innosowi. Służę miotle.
+NOWICJUSZ|SKACZE|II|Mistrz Parlan każe za to zamiatać. Skacz, to pozamiatamy razem.
+MAGOGNIA|MIJA|II|Ślubowałem milczenie, pokorę i winnicę. Winnica idzie najlepiej.
+NAJEMNIK|MIJA|II|Bariera padła i pracuję na farmie. Pilnuję owiec. Po to był ten cały wybuch.
+NAJEMNIK|MIJA|II|W kolonii była ryżówka. Tu jest widok na rzepę.
+PIRAT|MIJA|II&!GREG_WROCIL|Greg wróci. A jak nie wróci, to ja nic nie ruszałem z jego chaty.
+PIRAT|MIJA|II&GREG_WROCIL|Greg wrócił. Pytał, kto ruszał rzeczy w jego chacie. Wszyscy nagle łowią ryby.
+PIRAT|SKACZE|II|Tak się skacze na pokład. A pokład jest gdzie indziej, bratku.
+PIRAT|BRON|II|Uważaj, tym się otwiera beczki. I potem kolegów.
+BANDYTA|MIJA|II&!KRUK_PADL|Złoto w kopalni, Kruk w świątyni, ja w błocie. Ktoś źle podzielił.
+BANDYTA|MIJA|II&KRUK_PADL|Kruka nie ma, Szpona nie ma, a błoto zostało. Zawsze tak jest.
+BANDYTA|MIJA|II&KRUK_PADL|Nie ma już komu oddawać złota. Trzymam je w bucie. Kuleję, ale bogato.
+BANDYTA|BRON|II|Schowaj, bo Thorus przyjdzie policzyć, ilu nas zostało, i zejdzie do wieczora.
+BANDYTA|ZABIL|II|O, zwolniło się miejsce przy ogniu.
+MAGWODY|MIJA|II|Budowniczowie tych ruin nie zostawili instrukcji. Saturas uważa to za osobistą zniewagę.
+LOWCA|MIJA|II&!SMOKI_PADLY|Przyszedłem ubić smoka. Zobaczyłem smoka. Ubijam teraz czas.
+LOWCA|MIJA|II&SMOKI_PADLY|Smoków nie ma, a ja dalej łowca. Teraz łowię kogoś, kto mi za to zapłaci.
+diego|MIJA|II&!GERBRANDT_WYGNANY|Gerbrandt ma mój dom, moje złoto i jeszcze dobry humor. Tylko to ostatnie szybko mu przejdzie.
+diego|MIJA|II&GERBRANDT_WYGNANY|Gerbrandt wyjechał tak szybko, że zostawił kapcie. Za małe. Sprzedałem.
+gorn|MIJA|II1-4|Siedziałem w lochu! Znowu! Ściana ta sama, głowa twardsza.
+milten|MIJA|II1-5|Pilnuję tu czegoś ważnego. Nikt mi nie powiedział czego. Znajome uczucie.
+lester|MIJA|II|Śniącego nie ma, a głowa dalej boli. Może to nie był on. Bez różnicy.
+lares|MIJA|II1-5|Stoję w porcie i nic nie robię. Oficjalnie. Nieoficjalnie też trochę.
+lares|MIJA|II6-|Na lądzie marzyłem o morzu. Na morzu marzę o ścianie, o którą można się oprzeć.
+lee|MIJA|II1-5|Potrzebuję statku, wiatru i pięciu minut z królem. Statek jest najtrudniejszy.
+lee|MIJA|II6-|Statek jest, wiatr jest. Zostało pięć minut z królem. Najpierw smok, potem król.
+xardas|WLAZL|II|Uratowałem ci życie, a ty mi wycierasz buty o krąg przywołań.
+xardas|MIJA|II1-5|Smoki, demony, Beliar. A mówiłem, że to się źle skończy. Mówiłem to od dziecka.
+snaf|MIJA|II|Bagno, chrząszcze, piekielniki. Raj. Tylko klientela dalej umiera przed deserem.
+thorus|MIJA|II|Nowa brama, nowe opłaty. Dalej nie wiem, ile to tysiąc.
+# --- postepy nowego watku w czesci 2: nazwy P_... ustala opowiesci\watki.txt
+MIESZCZANIN|P_WIESCI|II|To ten, co lata do Górniczej Doliny i z powrotem. Biega, jakby mu płacili od kroku.
+MIESZCZANIN|P_WIESCI|II|Mówi, że widział smoki. W porcie też jeden widział, ale zapłacił za to siedem piw.
+STRAZ|P_WIESCI|II|Był w Górniczej Dolinie i wrócił. Trzeba będzie poprawić raport, już go skreśliliśmy.
+PALADYN|P_WIESCI|II|Przebiegł przez całe oblężenie i zapytał mnie, gdzie tu się śpi.
+CHLOP|P_WIESCI|II|Ten był w Górniczej Dolinie. A moja rzepa to co, za blisko na zwiedzanie?
+MIESZCZANIN|P_CZARNI|II|Jeden w kapturze pytał mnie o kogoś z kucykiem. Powiedziałem, że tu każdy ma jakiś kucyk.
+STRAZ|P_CZARNI|II|Ludzie w czarnych szatach? Mają pozwolenie? Nie pytałem. Dziwnie na mnie oddychał.
+CHLOP|P_CZARNI|II|Stoi taki czarny na drodze i mamrocze. Kruki od tego odlatują, to mi nawet pasuje.
+NAJEMNIK|P_CZARNI|II|Ci w kapturach szukają ciebie. Mogę im powiedzieć, gdzie jesteś? Dobrze płacą. Pytam z grzeczności.
+MAGOGNIA|P_CZARNI|II|Bracia mówią, żeby nie patrzeć im w oczy. Oni w ogóle mają oczy?
+MIESZCZANIN|P_LOWCY|II|Łowcy smoków wyszli rano, w pięknych zbrojach. Wieczorem wróciła jedna zbroja.
+NAJEMNIK|P_LOWCY|II|Pół farmy poszło na smoki. Wreszcie wolne miejsce przy stole.
+LOWCA|P_LOWCY|II|Ty bijesz te smoki naprawdę? My ustaliliśmy, że na razie je obserwujemy.
+PALADYN|P_LOWCY|II|Łowcy smoków zjedli nam zapasy i dali cenną radę: smok jest duży.
+MIESZCZANIN|P_SMOKI|II|Smoki nie żyją? A ja kupiłem kaptur od ognia. I kto mi to teraz odkupi?
+STRAZ|P_SMOKI|II|Zabił wszystkie smoki. A ja mu kiedyś wlepiłem karę za spanie w cudzym łóżku. Podwójną.
+CHLOP|P_SMOKI|II|Smoków nie ma, a cena owcy dalej jak za smoka.
+LOWCA|P_SMOKI|II|Wszystkie smoki? To my się trochę spóźniliśmy. O całą robotę.
+PALADYN|P_SMOKI|II|Ubił smoki i dalej pyta, czy ktoś ma jakieś zadanie. Dajcie mu coś, bo zacznie sprzątać.
+PALADYN|P_RUDA|II|Trzymał rudę w kieszeni obok kiełbasy. Najczystsza ruda na świecie, tylko trochę pachnie.
+PALADYN|P_RUDA|II|Garond uśmiechnął się dzisiaj. Dwóch ludzi poszło po medyka.
+PALADYN|P_KUZNIA|II|Mam nowy miecz z magicznej rudy. Boję się go wyjąć, jest droższy ode mnie.
+STRAZ|P_RUDA|II|Podobno ten tutaj nosi rudę workami. Powinienem go oclić, ale się nie dźwignę.
+MIESZCZANIN|P_RUDA|II|Sprzedaje rudę paladynom? A mnie w zeszłym tygodniu sprzedał trzy zardzewiałe miecze i łyżkę!
+udar|P_RUDA|II|Skrzynie stoją równo. Stąd widać. Stąd wszystko widać, tylko nikt nie pyta.
+PALADYN|P_HORDA|II|Sto orków. Liczyłem trupy i musiałem zdjąć but.
+PALADYN|P_HORDA|II|To on. Nie wpatruj się. Podobno horda też się wpatrywała.
+MIESZCZANIN|P_HORDA|II|Mówią, że pobił sto orków. A wczoraj uciekał przed moją gęsią.
+NAJEMNIK|P_HORDA|II|Sto orków sam, a nam Onar nie chce dać podwyżki, bo owca się zgubiła.
+STRAZ|P_HORDA|II|Sto orków? To będzie ze sto formularzy. Udajmy, że nie słyszeliśmy.
+udar|P_HORDA|II|Mówiłem! Mówiłem, że sam! Teraz wszyscy mówią, że oni też widzieli!
+gorn|P_HORDA|II|Sto orków beze mnie. Mam teraz sto pierwszego do pobicia i to jesteś ty. Żartuję! Chyba.
+MIESZCZANIN|P_GAROND|II|Wrócili paladyni z Górniczej Doliny. Jeden kupił ode mnie bułkę i płakał nad nią kwadrans.
+STRAZ|P_GAROND|II|Garond wrócił. Chodzi po ratuszu dokładnie jak Hagen. Hagen zaczął chodzić inaczej.
+PALADYN|P_GAROND|II|Oric dowodzi zamkiem. Pierwszego dnia wydał dwanaście planów. Dziesięć było o obiedzie.
+NAJEMNIK|P_GAROND|II|Wozy pełne rudy przejechały koło farmy, a my staliśmy grzecznie. Lee kazał. Bolało.
+CHLOP|P_GAROND|II|Paladyni przejechali mi wozem przez pole. Zapłacili! Usiadłem z wrażenia. Na rzepie.
+MIESZCZANIN|P_HAGEN|II|Lord Hagen wyjechał! Kto teraz będzie nam nie mówił, co się dzieje?
+STRAZ|P_HAGEN|II|Hagen pojechał i zostawił miasto Andre. Andre zostawił je nam. My zostawimy je do jutra.
+PALADYN|P_HAGEN|II|Lord Hagen pierwszego dnia zapytał, gdzie jest piwniczka. Pokazaliśmy mu dziurę po piwniczce.
+PALADYN|P_OBLEZENIE|II|Bez tarana nie mogę zasnąć. Kolega mi wieczorem puka w ścianę.
+PALADYN|P_OBLEZENIE|II|Otworzyłem bramę, wyszedłem, wróciłem. Zrobiłem to osiem razy. Nikt nie strzelał!
+MIESZCZANIN|P_OBLEZENIE|II|Oblężenie skończone? To czemu chleb dalej jest po cenie oblężonej?
+STRAZ|P_OBLEZENIE|II|Orkowie odeszli z Doliny. Oby nie do nas. Dziś mam wolne.
+PALADYN|P_KOPALNIA|II|Wczoraj paladyn, dziś kopacz. Matka mówiła: ucz się, synu, bo skończysz z kilofem.
+MIESZCZANIN|P_KOPALNIA|II|Szukają ludzi do kopalni. Szwagier się zgłosił. Cała rodzina odprowadziła go z orkiestrą.
+NAJEMNIK|P_KOPALNIA|II|Znowu otworzyli kopalnię? Dziesięć lat stamtąd uciekałem, a teraz tam dobrze płacą.
+STRAZ|P_KOPALNIA|II|To ten wspólnik Garonda. Uprzejmie, panowie, on zaraz będzie pytał, czy może nas kupić.
+MIESZCZANIN|P_OKRET|II|Hagen pożyczył mu okręt. Mnie sąsiad nie pożyczył taczki.
+STRAZ|P_OKRET|II|Okręt odpływa i podobno wszystko jest legalnie. Dlatego tak dziwnie się czuję.
+PALADYN|P_OKRET|II|Pozwolenie na okręt jest. Tylko Girion o nim nie wie. Nikt nie chce być tym, kto mu powie.
+KAZDY|P_HORDA|II|Setka orków. A chodzi, jakby szukał grzybów.
+KAZDY|P_RUDA|II|Brzęczy przy każdym kroku. Albo ruda, albo kolana.
+KAZDY|P_SMOKI|II|Wszystkie smoki, co do jednego. Zawsze musi po sobie wyczyścić talerz.
+KAZDY|P_GAROND|II|Garond wrócił i opowiada, jak było. Za każdym razem orków jest więcej.
+KAZDY|P_OBLEZENIE|II|Orkowie poszli do domu. Ciekawe, co powiedzą żonom.
+# --- dopoki stoi Bariera (rozdzial B): Khorinis zyje swoimi sprawami, o Kolonii slychac strzepy z placu wymian
+MIESZCZANIN|P_BARIERA|B|Woźnica z placu wymian mówi, że na dole ktoś zamówił sto worków ryżu. Sto! Co oni tam mają, wesele?
+MIESZCZANIN|P_BARIERA|B|Bariera znowu świeciła całą noc. Żona szyła przy oknie, oszczędziliśmy na świecy.
+MIESZCZANIN|P_BARIERA|B|Szwagier przysiągł, że na dole rządzi jakiś Gomez. Szwagier przysięgał też, że umie pływać.
+MIESZCZANIN|P_BARIERA|B|Chleb znowu podrożał. Piekarz mówi, że to wiatr.
+STRAZ|P_BARIERA|B|Skazańców zwozi się na przełęcz we wtorki. W środy nikt o nich nie pamięta. W czwartki mamy wolne.
+STRAZ|P_BARIERA|B|Mówi, że przyszedł zza Bariery. Zapisałem: pijany.
+STRAZ|P_BARIERA|B|Podatek od Onara? Pójdzie ten, kto przegra w kości. Gramy od miesiąca, nikt nie chce wygrać ani przegrać.
+CHLOP|P_BARIERA|B|Od strony Bariery kury niosą się bokiem. Tak mówi ojciec, a ojciec zna się na bokach.
+CHLOP|P_BARIERA|B|Kosić trzeba, a parobek patrzy w niebo i mówi, że ładnie buczy.
+PALADYN|P_BARIERA|B|Po co przypłynęliśmy, tego mówić nie wolno. Pytaj dalej, i tak miło, że ktoś pyta.
+NOWICJUSZ|P_BARIERA|B|Zamiatam od świtu. Bariera czy nie Bariera, liście spadają.
+MAGOGNIA|P_BARIERA|B|Bariera to dzieło uczonych magów. Że wyszła za duża, to inna sprawa.
+NAJEMNIK|P_BARIERA|B|Onar płaci, my stoimy. Co w górach, to w górach.
+KAZDY|P_BARIERA|B|Kto pyta o Kolonię, ten sam się tam prosi.
+KAZDY|P_BARIERA|B|Podobno na dole płacą kamykami. I ludzie to biorą!
+# --- tuz po upadku: wiesci dochodza powoli i po kawalku
+MIESZCZANIN|P_UPADEK|II|Huknęło, błysnęło i nie ma Bariery. A świecę znowu trzeba kupić.
+MIESZCZANIN|P_UPADEK|II|Od kiedy Bariera padła, na targu wszyscy mówią, że są z daleka. Nikt nie mówi, z jakiego daleka.
+STRAZ|P_UPADEK|II|Dziesięć lat skazani mieli siedzieć w jednym miejscu. Teraz mam ich szukać osobno.
+STRAZ|P_UPADEK|II|Czterech już się przyznało, że zburzyli Barierę. Wszyscy z karczmy i wszyscy chcą nagrody.
+CHLOP|P_UPADEK|II|Bariery nie ma, a kury dalej niosą się bokiem. Czyli to nie było od tego.
+KAZDY|P_UPADEK|II|Mówią, że w Kolonii był jakiś demon, co spał. I po to go budzili? Ja bym zostawił.
+KAZDY|P_UPADEK|II|Podobno wszyscy stamtąd uciekli. Zostały drzwi. Drzwi też już ktoś wziął.
+
+# kuźnia na zamku, patrole i wyprawy
+PALADYN|P_KUZNIA|II|Dobar kuje od rana. Wreszcie ktoś w tym zamku wali w żelazo, a nie w bramę.
+PALADYN|P_KUZNIA|II|Nowe miecze błyszczą tak, że Udar prosił, żeby nie machać mu pod słońce.
+PALADYN|P_KUZNIA|II|Kolejka do kowala jest dłuższa niż do kucharza. O wiele dłuższa.
+PALADYN|P_KUZNIA|II|Jeden już dał mieczowi imię. Drugi dał mu swoje, żeby było łatwiej zapamiętać.
+MIESZCZANIN|P_KUZNIA|II|Na zamku w Dolinie kują miecze z magicznej rudy. A mój nóż do chleba od roku tępy.
+STRAZ|P_KUZNIA|II|Paladyni mają nowe miecze. My mamy pismo, że też kiedyś dostaniemy.
+NAJEMNIK|P_KUZNIA|II|Miecz z magicznej rudy dla każdego rycerza? U nas nowe jest tylko błoto.
+KAZDY|P_KUZNIA|II|Podobno z jego rudy robią teraz miecze. Mam nadzieję, że najpierw ją umył.
+PALADYN|P_ZBROJE|II|Wzmocniona zbroja! Ork uderzył w ścianę obok i oboje się zdziwili.
+PALADYN|P_ZBROJE|II|Dobar dołożył blachy. Teraz jak usiądę, to już zostaję.
+PALADYN|P_ZBROJE|II|Nowa zbroja tak trzeszczy, że na warcie nie muszę wołać, kto idzie. To ja.
+STRAZ|P_ZBROJE|II|Rycerze na zamku dostali grubsze zbroje. Oby zmieścili się w bramie.
+KAZDY|P_ZBROJE|II|Paladyni w Dolinie chodzą w lepszych blachach. Słychać ich pewnie aż tutaj.
+PALADYN|P_PATROL|II|Patrol wyszedł i wrócił. W komplecie! Oric oprawi sobie ten raport.
+PALADYN|P_PATROL|II|Zgłosiłem się na patrol dla świeżego powietrza. Było trochę wilka.
+PALADYN|P_PATROL|II|Chodzimy dookoła zamku. Od tej strony widać, gdzie kucharz wylewa zupę.
+MIESZCZANIN|P_PATROL|II|W Górniczej Dolinie chodzą patrole. To kto teraz siedzi w oblężeniu?
+STRAZ|P_PATROL|II|Paladyni patrolują Dolinę. Mam nadzieję, że nikt nie wpadnie na to, żebyśmy im pomogli.
+NAJEMNIK|P_PATROL|II|Wyczyścił Dolinę z orków, a tamci teraz po niej spacerują. Sprytnie, bardzo sprytnie.
+udar|P_PATROL|II|Widzę patrol. Macham do niego. Nie odmachuje. Regulamin.
+MIESZCZANIN|P_WYPRAWA|II|Przyjechało trzech z Doliny. W piekarni zostały już tylko okruszki i piekarz.
+MIESZCZANIN|P_WYPRAWA|II|Ten z zamku pogłaskał kurę i się rozpłakał. Kura też.
+STRAZ|P_WYPRAWA|II|Ludzie z zamku przywieźli rudę do ratusza. Wpisałem ich jako towar, bo zabrakło rubryki.
+PALADYN|P_WYPRAWA|II|Trójka pojechała do Khorinis. Dostali listę zakupów dłuższą niż meldunek.
+CHLOP|P_WYPRAWA|II|Szli drogą rycerze z Doliny i zapytali, czy to moje pole. Pierwszy raz ktoś zapytał!
+KAZDY|P_WYPRAWA|II|Trzech paladynów z Doliny chodzi po mieście i dotyka drzwi. Mówią, że takich całych dawno nie widzieli.

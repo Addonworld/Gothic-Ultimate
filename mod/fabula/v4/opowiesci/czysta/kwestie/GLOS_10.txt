@@ -1,0 +1,69 @@
+# Kwestie Garonda w wątku "Ruda dla Garonda". NUMER<TAB>TEKST. Po zmianie uruchom nagraj_glosy.bat
+DIA_Fabula_Garond_Ruda_10_01	Z Kolonii? Chwila. Pokaż mi to bliżej...
+DIA_Fabula_Garond_Ruda_10_02	Na Innosa! To prawdziwa, czysta magiczna ruda. Moi górnicy giną za garść tego, a ty nosisz ją w kieszeni?
+DIA_Fabula_Garond_Ruda_10_03	Nie będę pytał, komu ją zabrałeś. Król zażądał dwustu skrzyń i tyle od ciebie wezmę. Mam dwie propozycje.
+DIA_Fabula_Garond_Ruda_10_04	Mogę ją odkupić. Król dał wyprawie złoto na rudę, bo bez niej przegra wojnę z orkami. Zapłacę uczciwie za każdą bryłkę.
+DIA_Fabula_Garond_Ruda_10_05	Ale z tej samej kasy idzie żołd i jedzenie. Jeśli oddasz rudę na potrzeby wyprawy, zwrócę ci tylko koszty. Reszta zostanie dla moich ludzi, a oni ci tego nie zapomną.
+DIA_Fabula_Garond_Znowu_10_01	Zawsze. Kładź na stół.
+DIA_Fabula_Garond_Sprzedaz_10_01	Umowa to umowa. Oto twoje złoto.
+DIA_Fabula_Garond_SprzedazDuza_10_01	Tysiąc bryłek... Skarbnik będzie to liczył do rana. Złoto jest twoje, uczciwie zarobione.
+DIA_Fabula_Garond_Skrzynie_10_01	Weź chociaż tyle, na drogę. Reszta złota zostanie dla moich ludzi i dowiedzą się, komu ją zawdzięczają.
+DIA_Fabula_Garond_Prog1_10_01	Wiesz, że to już więcej, niż przysłał mi Fajeth?
+DIA_Fabula_Garond_Prog1_10_02	Co dziesiąta skrzynia trafi do kuźni. Do zamówienia króla i tak ją policzę, bo te ostrza będą bronić pozostałych.
+DIA_Fabula_Garond_Prog1_10_03	Dobar jest jeden, więc to potrwa. Ale z każdym nowym mieczem orkom będzie trudniej wejść na mury.
+DIA_Fabula_Garond_Prog2_10_01	Skoro mam już czego bronić, wysłałem zwiadowcę pod orkową palisadę. Wrócił blady jak śmierć.
+DIA_Fabula_Garond_Prog2_10_02	Za palisadą zebrała się horda. Naliczył stu orków i przestał liczyć.
+DIA_Fabula_Garond_Prog2_10_03	Czekają na rozkaz do szturmu. Dopóki tam stoją, żadna skrzynia nie opuści doliny.
+DIA_Fabula_Garond_Prog2_10_04	Nie każę ci iść tam samemu. Ale gdyby ktoś ich przerzedził, umiałbym to docenić.
+DIA_Fabula_Garond_Prog3_10_01	Policzyłem dwa razy. W tym zamku leży teraz więcej rudy, niż wydobyły wszystkie trzy ekipy razem.
+DIA_Fabula_Garond_Prog3_10_02	Od tygodni pisałem w myślach list pożegnalny do żony. Dziś pierwszy raz widzę szansę, że ta misja się powiedzie.
+DIA_Fabula_Garond_Prog3_10_03	Koniec z czekaniem na śmierć. Kiedy droga będzie wolna, ruda pojedzie przez przełęcz, prosto na statek Lorda Hagena.
+DIA_Fabula_Garond_Prog3_10_04	Weź to. Z królewskiego skarbca, na mój rozkaz. Zasłużyłeś.
+DIA_Fabula_Garond_Prog4_10_01	Dwieście skrzyń. Dokładnie tyle, ilu zażądał król Rhobar, kiedy nas tu wysyłał.
+DIA_Fabula_Garond_Prog4_10_02	Straciłem wielu dobrych ludzi, żeby usłyszeć tę liczbę. Teraz przynajmniej wiem, że nie zginęli na darmo.
+DIA_Fabula_Garond_Prog4_10_03	Weź to złoto. Rozkaz króla jest wykonany, a wykonałeś go ty.
+DIA_Fabula_Garond_StanKomplet_10_01	Dwieście. Rozkaz króla wykonany. Czasem schodzę na dół tylko po to, żeby na nie popatrzeć.
+DIA_Fabula_Garond_Stan_10_01	Każda jest policzona i zamknięta na klucz. Śpię z tym kluczem pod poduszką.
+DIA_Fabula_Garond_StanDobry_10_01	Dość, żeby wrócić do Khorinis z podniesioną głową. Teraz potrzebuję już tylko wolnej drogi.
+DIA_Fabula_Garond_HordaDuzo_10_01	Zwiadowcy mówią, że wciąż jest ich tam zbyt wielu. Uważaj na siebie. Trupów mamy tu pod dostatkiem.
+DIA_Fabula_Garond_HordaPolowa_10_01	Widzieliśmy dym i słyszeliśmy wrzaski aż na murach. Połowa hordy? Sam? Na Innosa, kim ty jesteś?
+DIA_Fabula_Garond_HordaPolowa_10_02	Oto nagroda. Reszta z nich zaczyna się bać, a przestraszony ork to dobry ork.
+DIA_Fabula_Garond_HordaKoniec_10_01	Zwiadowca wrócił i nie chciałem mu wierzyć. Za palisadą nie ma już nikogo żywego.
+DIA_Fabula_Garond_HordaKoniec_10_02	Moi ludzie śpiewają. Pierwszy raz, odkąd tu przyszliśmy. Fałszują strasznie, ale nie mam serca im zabronić.
+DIA_Fabula_Garond_HordaKoniec_10_03	W raporcie dla króla twoje imię będzie na pierwszej stronie. Przypomnij mi tylko, jak ty się właściwie nazywasz?
+DIA_Fabula_Garond_Prog2_10_05	Mój człowiek znalazł wyrwę w palisadzie, na wschód od zamku. Zostawił tam płonącą pochodnię. Stań przy niej, a zdołasz się przecisnąć.
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_GAROND_ZA_WCZESNIE_10_01	Teraz potrzebuję decyzji Lorda Hagena, a on nie podejmie jej na podstawie plotek.
+DIA_WATEK_GAROND_ZA_WCZESNIE_10_02	Zanieś mu najpierw mój list. Gdy będzie wiedział o smokach, porozmawiamy o tym, co dalej.
+DIA_WATEK_GAROND_CO_TERAZ_10_01	Sam zadaję sobie to pytanie. Mam rudę, mam żołnierzy i po raz pierwszy mam wybór.
+DIA_WATEK_GAROND_CO_TERAZ_10_02	Mogę zabrać skrzynie i wrócić do Khorinis. Mogę też zostać i posłać po Lorda Hagena.
+DIA_WATEK_GAROND_CO_TERAZ_10_03	Jest i trzecia droga. Otworzyć kopalnię na nowo i trzymać dolinę.
+DIA_WATEK_GAROND_CO_TERAZ_10_04	Nie byłoby mnie tu bez ciebie. Co byś zrobił na moim miejscu?
+DIA_WATEK_GAROND_WRACAJ_10_01	Wracać... Przestałem już wierzyć, że to możliwe.
+DIA_WATEK_GAROND_WRACAJ_10_02	Oric przejmie dowództwo nad zamkiem. To dobry oficer, ludzie mu ufają.
+DIA_WATEK_GAROND_WRACAJ_10_03	Wyruszę, gdy tylko skrzynie będą na wozach. Spotkamy się w ratuszu, u Lorda Hagena.
+DIA_WATEK_GAROND_HAGEN_10_01	Prosiłem go o posiłki trzy razy. Trzy razy odpisał, że rozważa sytuację.
+DIA_WATEK_GAROND_HAGEN_10_03	Więc idź do niego. Powiedz, że zamek stoi i że wciąż go bronimy.
+DIA_WATEK_GAROND_HAGEN_POZNO_10_01	Znam go. Potrzebuje czasu, a my mamy go coraz mniej. Porozmawiaj z nim znowu.
+DIA_WATEK_GAROND_KOPALNIA_10_01	Na pustych złożach?
+DIA_WATEK_GAROND_KOPALNIA_10_03	To ma sens. Fajeth zna się na tej robocie, a moi ludzie wolą kilof od czekania na śmierć.
+DIA_WATEK_GAROND_KOPALNIA_10_04	Dostaniesz swoją część. Codziennie, dopóki kopalnia pracuje. Zawiadom tylko Lorda Hagena, żeby nie wziął tego za bunt.
+DIA_WATEK_GAROND_POMYSLE_10_01	Tylko nie za długo. Orkowie też myślą.
+DIA_WATEK_GAROND_PAKUJE_10_01	Jeszcze dziś. Oric dostał klucze, a wozy stoją pod bramą.
+DIA_WATEK_GAROND_PAKUJE_10_02	Straciłem w tej dolinie połowę ludzi. Każdego z nich umiem wymienić z imienia. Chcę, żeby ktoś w Khorinis usłyszał te imiona.
+DIA_WATEK_GAROND_MIASTO_1_10_01	Na przełęczy straciliśmy koło od wozu. Ani jednego człowieka, ani jednej skrzyni.
+DIA_WATEK_GAROND_MIASTO_1_10_02	Najdziwniejsza jest cisza. Budzę się w nocy i nasłuchuję tarana.
+DIA_WATEK_GAROND_MIASTO_1_10_03	Lord Hagen przeczytał mój raport dwa razy. Chce z tobą mówić.
+DIA_WATEK_GAROND_MIASTO_2_10_01	Napiszę do rodzin poległych. Sam, bez pisarza.
+DIA_WATEK_GAROND_MIASTO_2_10_02	A potem poproszę Lorda Hagena, żeby pozwolił mi wrócić po Orica i resztę. Nikogo tam nie zostawię.
+DIA_WATEK_GAROND_O_HAGENIE_10_01	Wiem. Najpierw poszedł do rannych, dopiero potem do mnie. Zapamiętam mu to.
+DIA_WATEK_GAROND_O_HAGENIE_10_02	Miałem przygotowaną przemowę. Pełną wyrzutów. Zobaczyłem go i nie powiedziałem ani słowa.
+DIA_WATEK_GAROND_PO_OBLEZENIU_10_01	Dziś po raz pierwszy otworzyliśmy okna od tamtej strony.
+DIA_WATEK_GAROND_PO_OBLEZENIU_10_02	Zostały jeszcze smoki. Ale człowiek, który przeżył to wszystko, nie boi się już tak łatwo.
+DIA_WATEK_GAROND_UDZIAL_10_01	Kopalnia pracuje. Oto twoja część.
+DIA_WATEK_UDAR_GAROND_10_01	Meldował, że jeden człowiek poszedł na stu orków i wrócił. Co miałem pomyśleć?
+DIA_WATEK_UDAR_GAROND_PRAWDA_10_01	Innosie... A ja kazałem mu się wyspać.
+DIA_WATEK_UDAR_GAROND_PRAWDA_10_02	Przeproszę go. Przy ludziach, tak samo jak go wyśmiałem.
+DIA_WATEK_UDAR_GAROND_SKROMNIE_10_01	Hm. Dobrze. Lepszy strażnik, który widzi za dużo, niż taki, który nie widzi nic.
+DIA_WATEK_RIORDIAN_ZYJE_10_01	Miałem przy pasie miksturę, którą warzyłem dla innych. Wystarczyła na jednego.
+DIA_WATEK_RIORDIAN_ZYJE_10_02	Uzdrowiciel powinien raz spróbować własnego lekarstwa. Teraz robię je słodsze.

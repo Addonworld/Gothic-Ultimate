@@ -1,0 +1,25 @@
+# Kwestie (glos 05)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_VATRAS_KAZANIE_05_01	Bo od dwudziestu lat nikt nie dotrwał do końca, synu. Czekam, aż ktoś zapyta, czym się to skończyło.
+DIA_WATEK_VATRAS_KAZANIE_05_03	Szczerze mówiąc, już nie pamiętam. Może rzeczywiście pora na coś nowego. O czym?
+DIA_WATEK_VATRAS_ORKOWIE_05_01	To jest dobre. Jest w tym równowaga: z jednej strony głupota i z drugiej strony głupota.
+DIA_WATEK_VATRAS_ORKOWIE_05_02	Jutro spróbuję. Wróć potem, powiesz mi, czy to było kazanie, czy skarga.
+DIA_WATEK_VATRAS_PRZYJACIELE_05_01	Złodziej, osiłek, mag od drzwi i człowiek z bagna. Adanos miałby z nimi pełne ręce roboty.
+DIA_WATEK_VATRAS_PRZYJACIELE_05_02	Jutro spróbuję. Imiona zmienię. Tego z bagna i tak nikt nie weźmie za prawdziwego.
+DIA_WATEK_VATRAS_BEZ_ZMIAN_05_01	Sen to też dar Adanosa. Będę mówił ciszej.
+DIA_WATEK_VATRAS_PO_ORKACH_05_01	Słuchali! Pierwszy raz widziałem ich oczy. Myślałem, że mają zamknięte od urodzenia.
+DIA_WATEK_VATRAS_PO_ORKACH_05_02	Na koniec ktoś zapytał, gdzie można kupić taran. Weź te mikstury. Miały być na moje gardło, ale chyba bardziej ty ich potrzebujesz.
+DIA_WATEK_VATRAS_PO_PRZYJACIOLACH_05_01	Trzech płakało, dwóch pogodziło się po latach, a jeden zapytał, gdzie rośnie to ziele.
+DIA_WATEK_VATRAS_PO_PRZYJACIOLACH_05_02	Znam odpowiedź i odmówiłem. Weź te mikstury, synu. I pozdrów maga od drzwi.
+DIA_WATEK_LOBART_WILK_05_01	Wilk mi stoi w polu. Nie poluje, nie wyje. Stoi i patrzy, jak robimy. Jak jakiś nadzorca!
+DIA_WATEK_LOBART_WILK_05_03	Parobcy zaczęli przy nim szybciej pracować. Wczoraj jeden poprosił go o wolne. Tak dalej być nie może, ja tu jestem gospodarzem!
+DIA_WATEK_LOBART_WILK_PADL_05_01	I dobrze! Choć przyznam, że rzepa przy nim lepiej rosła.
+DIA_WATEK_LOBART_WILK_PADL_05_03	Pies by chciał jeść. Masz, to miało być na jego wypłatę.
+DIA_WATEK_GRIMES_PIWO_05_01	Za Bariery było nas jedenastu na jedno piwo. Każdy wąchał, najstarszy pił. I nikt nie narzekał.
+DIA_WATEK_GRIMES_PIWO_05_03	Ja. Dlatego dobrze wspominam. Przynieś trzy. Zobaczę, jak to jest mieć własne.
+DIA_WATEK_GRIMES_PIWO_ODDAJ_05_01	Trzy na jednego. Tak to żył Gomez. Usiądź, powąchasz.
+DIA_WATEK_GRIMES_PIWO_ODDAJ_05_03	Ci młodzi... Masz pięć bryłek. Zbierałem je na starość, ale starość już mam.
+DIA_WATEK_NEFARIUS_ZYJE_05_01	Uznałem to za eksperyment. Wynik: umieranie jest nudne, a na końcu nikt nie odpowiada na pytania.
+DIA_WATEK_NEFARIUS_ZYJE_05_02	Drugiej próby nie planuję. Notatki mogę ci pokazać.
+DIA_WATEK_GRIMES_ZYJE_05_01	Za Bariery to się umierało! Porządnie, z ceremonią, a potem szło się na szychtę.
+DIA_WATEK_GRIMES_ZYJE_05_02	Dzisiejsi kopacze umrą raz i już im się nie chce wstać.

@@ -1,0 +1,91 @@
+# Krotkie wymiany zdan miedzy postaciami stojacymi blisko siebie: A|B|rozdzialy|kwestia A|kwestia B|kwestia A|...
+# A i B: karta postaci albo grupa
+gomez|kruk||Ile dziś zarobiliśmy?|Zależy, czy liczymy to, co ukradł Thorus.|A ile ukradł?|On sam nie wie.
+gomez|bartholo||Zagraj coś wesołego.|To o tym, jak kazałeś powiesić kucharza?|Tak. To zawsze poprawia mi humor.
+gomez|blizna||Czemu znowu tu stoisz?|Czekam na zadanie.|Oddychaj.|Mam to robić ciągle czy do odwołania?
+kruk|blizna||Skończyłeś liczyć cegły?|Tak. Jedna jest poluzowana.|I co zrobiłeś?|Pilnuję jej.
+bartholo|kruk||Znasz kawał o magnacie, który poszedł na bagno?|Nie.|Nikt nie zna, on nie chce opowiedzieć.|Proszę zmienić temat. Natychmiast.
+thorus|STRAZNIK||Ilu ludzi weszło dziś na zamek?|Wszyscy, którzy zapłacili, szefie.|Czyli ilu?|A to trzeba było liczyć?
+thorus|CIEN||Gdzie jest mój raport?|W drodze.|Raport leży u ciebie w kieszeni.|No mówię, w drodze.
+STRAZNIK|STRAZNIK||Ty, a czego my właściwie pilnujemy?|Bramy.|A przed kim?|Przed tymi, co wchodzą bramą.
+STRAZNIK|STRAZNIK||Thorus pytał, ile mam w sakiewce.|I co powiedziałeś?|Że dwanaście.|I co on na to?|Że to za dużo naraz.
+STRAZNIK|STRAZNIK||Widziałeś, co ten z kucykiem robił w nocy?|Smażył mięso.|A rano?|Sprzedawał mięso. Mojemu dowódcy. Moje mięso.
+STRAZNIK|STRAZNIK||Kto dziś idzie zmienić Pacha?|Jakiego Pacha?|Tego pod drzewem.|To my tam mamy człowieka?
+STRAZNIK|KOPACZ||Ochrona, dziesięć bryłek.|Wczoraj płaciłem.|Wczoraj cię nikt nie pobił?|Pobiliście mnie wy.|No widzisz. Sami swoi.
+STRAZNIK|KOPACZ||Ty, kopacz, czemu nie w kopalni?|Zasypało ją.|A zgłosiłeś?|Jestem pod spodem, piszę.
+KOPACZ|KOPACZ||Jadłeś dziś?|U Snafa.|I co było?|Coś, co na mnie patrzyło.
+KOPACZ|KOPACZ||Wiesz, że Bariera jest z magii?|A myślałem, że z nieba.|Niebo jest za nią.|To kto za nie płaci?
+KOPACZ|KOPACZ||Pożycz bryłkę.|Oddałeś mi poprzednią?|Nie.|To masz, jesteś chociaż przewidywalny.
+KOPACZ|KOPACZ||Ten nowy znowu był w mojej chacie.|I co zabrał?|Nic. Spojrzał, westchnął i zostawił mi bryłkę.
+KOPACZ|KOPACZ||Słyszałeś, że Gomez szuka człowieka z głową?|Do czego?|Nie powiedzieli. Tylko że potem odda resztę.
+KOPACZ|KOPACZ|2-|On zabił królową pełzaczy.|Sam?|Sam. A potem zapytał Iana, czy jest jeszcze jakaś robota.|I co Ian?|Usiadł.
+KOPACZ|KOPACZ|4-|Mówiłem, że to się zawali!|Mówiłeś, że w środę.|A kiedy się zawaliło?|W czwartek.|No to siadaj i nie wymądrzaj się.
+snaf|KOPACZ||Jak smakowało?|Panie Snaf, ja już nic nie czuję.|To znak, że podniebienie dojrzało.
+snaf|KOPACZ||Czego nie dojadasz?|Bo to się rusza.|To znaczy, że świeże!
+snaf|wrzod||Dokładkę?|Tak! I czy zjesz ze mną? I czy jesteśmy kolegami?|Weź całą miskę. I idź. Daleko.
+dexter|KOPACZ||Co ci dolega?|Potrawka.|Mała czy duża?|Dwie.|To poproszę z góry, bo różnie z tym bywa.
+dexter|raczka||Brakuje mi trzech mikstur.|A ile było?|Trzy.|To przynajmniej łatwo zapamiętać.
+fisk|raczka||Znalazłeś mój wóz?|Szukam. Byłem dziś nad rzeką.|Czemu nad rzeką?|Tak mi przyszło do głowy.
+fisk|dexter||Mój wóz wyjechał w waszą stronę.|Wozy tak robią.|I nie wrócił.|To już robią ludzie.
+fisk|KOPACZ||Kubek, porcelana królewska.|Tu jest moje imię wydrapane.|To jest podpis artysty.
+raczka|zly||Trzymaj wartę, ja wchodzę.|Dobrze. A jak ktoś przyjdzie?|To zagwiżdż.|A jak będzie miły?
+huno_i_stone|KOPACZ||Kto znowu tłukł w mój miecz?|Ja. Wychodzi prawie skończony.|On jest prawie skończony od czterech lat!
+diego|CIEN||Co dziś zrobiłeś dla obozu?|Nie przeszkadzałem.|Awansujesz.
+diego|KOPACZ||Masz moją rudę?|Jutro.|Wczoraj też mówiłeś „jutro".|I widzisz, trzymam się ustaleń.
+diego|wrzod||Nie.|Ale ja jeszcze nic nie powiedziałem!|Oszczędzam nam obu wieczór.
+wrzod|KOPACZ||Pójdziesz ze mną na spacer?|Mam złamaną nogę.|Od wczoraj?|Od teraz. Umówmy się, że od teraz.
+wrzod|STRAZNIK||Dzień dobry! Pan jest strażnik?|Odejdź.|Powiedział „odejdź"! I nie uderzył! Zapiszę sobie!
+scatty|KOPACZ||Stawiasz na Kirga czy na Kharima?|Na remis.|Remisu nie ma.|A na sędziego można?
+corristo|milten|1-3|Kto wszedł?|Nikt, mistrzu.|A ten, co wyszedł?|On już był w środku, mistrzu.
+corristo|torrez|1-3|Znowu sprzedałeś popiół jako relikwię?|Błogosławiony.|Przez kogo?|Przez nabywcę, kiedy zapłacił.
+MAGOGNIA|MAGOGNIA|1-3|Czyj był pomysł z Barierą?|Saturasa.|A kto to zapisał?|Ty.|To musi być prawda.
+saturas|cronos||Kto wpuścił ropuchę do mojej laski?|To nie ja.|Wiem. Ale zanotujmy, że ty.
+saturas|riordian||Czy kopiec nie wydaje ci się mniejszy?|Pij melisę, Saturasie.|Pytałem o kopiec.|A ja odpowiedziałem o tobie.
+cronos|riordian||Znowu wszyscy mówią, że to ja.|A to nie ty?|Nie!|Wierzę ci. Jestem jedyny, więc usiądź blisko.
+MAGWODY|MAGWODY|1-4|Skąd wiemy, że to wybuchnie na zewnątrz?|Saturas powiedział.|A skąd on wie?|Bo krzyczał.
+lee|gorn||Ilu ich było?|Sześciu!|Pytałem, ilu miałeś przyprowadzić żywych.|A! To zero.
+lee|NAJEMNIK||Kto dziś trzyma wartę?|Jarvis, generale.|A kto pilnuje Jarvisa?|Nuda, generale.
+lares|SZKODNIK||Gdzie raport z kradzieży?|Ukradli mi.|Kto?|O tym był raport.
+lares|SZKODNIK||Kto ma plan napadu?|Roscoe.|Roscoe mówi, że ty.|To znaczy, że mamy dwa. Albo żadnego.
+SZKODNIK|SZKODNIK||Oddaj mój nóż.|Skąd wiesz, że twój?|Bo ukradłem go tobie.|A, ten. To zaraz ci go z powrotem ukradnę.
+SZKODNIK|SZKODNIK||Podobno w Starym Obozie płacą za spokój.|Komu?|Tym, co robią hałas.|I my nazywamy się złodziejami?
+SZKODNIK|SZKODNIK||Gnat dalej pilnuje wejścia?|Z daleka.|Jak daleko?|Napisał list, że dojechał.
+NAJEMNIK|NAJEMNIK||Czemu Lee patrzy na ten chleb?|Stawiam pięć, że wróg.|Stawiam dziesięć, że kobieta.|W bochenku?
+NAJEMNIK|NAJEMNIK||Gorn dziś był cicho.|Śpi?|Je.|To mamy kwadrans.
+silas|SZKODNIK||Jeszcze jeden?|A z której beczki?|Stare przysłowie mówi: nie pytaj beczki o imię.|Nie ma takiego przysłowia.|Od dziś jest.
+silas|jeremiasz||To ty parkowałeś.|To ty piłeś.|Ja próbowałem jakości!|Całe dziewięć beczek?
+jeremiasz|SZKODNIK||Uwaga, świeża partia.|A bezpieczna?|Stefan próbował.|I co?|Który Stefan?
+ryzowy_ksiaze_i_lewus|ZBIERACZ||Czemu nie pracujesz?|Pracuję.|To czemu nie widać?|Bo stoi mi pan na ryżu.
+ZBIERACZ|ZBIERACZ||Jak plecy?|Których już nie czuję?|Szczęściarz.
+horatio|ZBIERACZ||Oddychaj. Świat to harmonia.|A pan naprawdę zabił człowieka?|Oddychaj ciszej.
+yberion|NOWICJUSZ|1-2|Widziałem twoją twarz we śnie.|A co robiłem, mistrzu?|Zbierałeś ziele. Szybciej niż teraz.
+cor_kalom|NOWICJUSZ|1-2|Spróbuj tego.|A co to jest, mistrzu?|To się właśnie okaże.
+cor_angar|SWIATYNNY||Meldunek.|Spokój, mistrzu.|Podejrzane. Podwoić straże.|Tam, gdzie nie ma muru?|Zwłaszcza tam.
+baal_namib_i_parvez|lester||Uczniu, o czym dziś medytowałeś?|O kolacji.|A jaki z tego wniosek?|Była krótka.
+fortuno|NOWICJUSZ||Przydział już był.|To był mój brat.|Trzeci dzisiaj.|Duża rodzina. Wszyscy łysi.
+NOWICJUSZ|NOWICJUSZ||A jeśli to my śnimy Śniącego?|To kto śni nas?|Czekaj. Miałem to.|Podaj, to może wróci.
+NOWICJUSZ|NOWICJUSZ||Słyszysz głos?|Tak.|Co mówi?|Że mam zejść z twojej nogi.
+NOWICJUSZ|NOWICJUSZ||Brat Harlok spadł z drabiny.|Znowu?|Mówi, że wchodził.|Śniący prowadzi różnymi drogami. Ta była szybka.
+NOWICJUSZ|SWIATYNNY||Czemu pilnujesz bramy?|Bo jest.|A obok niej?|Obok niej nie ma rozkazu.
+gor_na_drak|SWIATYNNY||Znowu cały w śluzie.|To praca.|A pachnie jak wiara.
+baloro|okyl||Co dziś na obiad?|To samo co wczoraj.|Wczoraj zjadłem wszystko.|No właśnie.
+STRAZ|STRAZ|II|Kto zapłacił wczoraj podatek?|Ten, co nie zdążył zamknąć drzwi.
+STRAZ|MIESZCZANIN|II|Okradli mnie!|Kiedy?|Teraz! On jeszcze jest w środku!|To proszę przyjść, jak skończy.
+MIESZCZANIN|MIESZCZANIN|II&!SMOKI_PADLY|Podobno w Górniczej Dolinie są smoki.|A drogo?
+MIESZCZANIN|MIESZCZANIN|II|Mój mąż poszedł do Onara po rzepę.|I co?|Wrócił najemnik i mówi, że to on jest rzepa.
+CHLOP|CHLOP|II|Onar podniósł czynsz.|A co na to rzepa?|Nic. Ona jedna go szanuje.
+NAJEMNIK|NAJEMNIK|II|Pamiętasz ryżówkę Jeremiasza?|Nie.|No, to była dobra.
+PALADYN|PALADYN|II&!SMOKI_PADLY&!HAGEN_W_DOLINIE|Kiedy ruszamy na smoki?|Gdy lord Hagen skończy się zastanawiać.|A nad czym?|Czy zaczął.
+NOWICJUSZ|NOWICJUSZ|II|Zapłaciłem tysiąc złotych i owcę, żeby tu zamiatać.|A ja dwie owce.|I masz lepszą miotłę?|Mam tęsknotę za owcami.
+PIRAT|PIRAT|II&!GREG_WROCIL|Kto wypił rum kapitana?|Kapitana nie ma.|To rumu też nie ma. Zgadza się.
+BANDYTA|BANDYTA|II|Dobra ta potrawka Snafa.|Co w niej jest?|Franko pytał.|I co?|Też w niej jest.
+garond|oric|II|Mamy plan?|Mamy.|Dobry?|Mamy.
+garond|milten|II|Czujesz tu jakąś magię?|Tak, z twojej skrzyni.|A coś groźnego?|Tak, z twojej kuchni.
+PALADYN|udar|II&HORDA|I co tam widać?|Jednego człowieka i stu orków.|Napij się wody.|Teraz tylko jednego człowieka!
+PALADYN|PALADYN|II&!HORDA_ROZBITA|Kto właściwie buduje orkom tę palisadę?|Podobno ktoś, kto kocha drewno.|A co na to drewno?|Stoi.
+PALADYN|PALADYN|II|Ile mamy skrzyń rudy?|Pełnych?|A są inne?|Są bardzo inne.
+NOWICJUSZ|NOWICJUSZ||Bracie, a ty pamiętasz tę łąkę?|Pamiętam kwiaty. Potem pamiętam żelki od Fortuna.|Dobre były.|Pierwsze trzy minuty, bracie. Pierwsze trzy minuty.
+SWIATYNNY|NOWICJUSZ||Znowu ktoś pytał, czemu stoimy na bagnie.|I co powiedziałeś?|Że Śniący wskazał. Nie powiedziałem, czym.
+SZKODNIK|SZKODNIK||Byłeś w karczmie, jak odpłynęła?|Byłem. Myślałem, że to ja się kołyszę.|A wysiadłeś kiedy?|Jak mnie strażnik mostu poprosił o bilet.
+KOPACZ|KOPACZ||Słyszałeś, z czego jest bagno?|Słyszałem. Od tamtej pory nie zazdroszczę im widoku.|A żelki byś zjadł?|Zależy, jak daleko do rowu.
+STRAZNIK|STRAZNIK||Ilu było tych najemników przy konwoju?|Trzydziestu. Na dwóch cieniostworach.|Wczoraj mówiłeś, że na trzech.|To się zmieścili wygodniej.

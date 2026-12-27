@@ -1,0 +1,4 @@
+# Kwestie (glos 18)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_URSHAK_ZYJE_18_01	Ur-Shak być szaman. Duchy przodków dotknąć rana i rana zasnąć.
+DIA_WATEK_URSHAK_ZYJE_18_02	Obcy nie martwić się. Obcy być dalej przyjaciel.

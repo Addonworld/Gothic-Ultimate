@@ -1,0 +1,64 @@
+# Kwestie (glos 04)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_HAGEN_POWROT_04_01	Zauważyłem. Wszedł tu, zrobił jakąś minę i trzymał ją przez kwadrans.
+DIA_WATEK_HAGEN_POWROT_04_02	Powiedział, że orków było tysiąc i że bił ich osobiście. Sprawdziłem. Miał czyste rękawiczki.
+DIA_WATEK_HAGEN_POWROT_04_04	Na Akademii uczono mnie, że sukces ma wielu ojców. Ten ma jednego i stoi przede mną cały w błocie.
+DIA_WATEK_HAGEN_POWROT_04_05	Masz tu złoto. I nie siadaj na niczym. Zadanie uważam za wykonane. Przeze mnie, ale z twoją pomocą.
+DIA_WATEK_HAGEN_ZA_WCZESNIE_04_01	Do Górniczej Doliny? Osobiście? Własnymi nogami?
+DIA_WATEK_HAGEN_ZA_WCZESNIE_04_02	Wykluczone. Po drogach chodzą zakapturzeni i zaczepiają ludzi, a ja mam twarz, którą się zaczepia.
+DIA_WATEK_HAGEN_ZA_WCZESNIE_04_03	Podejmuję szybką decyzję: nie teraz. Widzisz? Tego uczą na Akademii Paladynów. Wróć, gdy sytuacja będzie rozwojowa.
+DIA_WATEK_HAGEN_BENNET_04_01	A ja mam w więzieniu kowala, w ratuszu wdowę po świadku i świadka, który nie jest wdową. Pogubiłem się.
+DIA_WATEK_HAGEN_BENNET_04_02	Póki nie wiem, kto zabił mojego człowieka, nigdzie nie jadę. Tu akurat nie żartuję.
+DIA_WATEK_HAGEN_RUSZA_04_01	Mam jeszcze jedną. Zostawiłem ją gdzieś w biurku...
+DIA_WATEK_HAGEN_RUSZA_04_02	Nie. Dość. Kiedyś goniłem jedną bandę orków, a druga przyszła do mojego domu. Od tamtej pory dokładnie sprawdzam mapy. Za dokładnie.
+DIA_WATEK_HAGEN_RUSZA_04_03	Jadę. Biorę trzech rycerzy, jedną skrzynkę wina i zero ludzi od doradzania.
+DIA_WATEK_HAGEN_RUSZA_04_05	Miasto niech weźmie Andre. Zawsze chciał sprawdzić, czy to krzesło jest wygodne. Nie jest.
+DIA_WATEK_HAGEN_DOLINA_04_01	Przyjechałem. Garond zasalutował, zbladł i usiadł na swoim hełmie. Wciąż nie wie, że to był hełm.
+DIA_WATEK_HAGEN_DOLINA_04_02	Zrobiłem analizę oblężenia. Jest tam jeden wielki ork, na którego reszta patrzy. Gdy on się drapie, drapią się wszyscy.
+DIA_WATEK_HAGEN_DOLINA_04_04	Że jak go zabraknie, nie będą wiedzieli, gdzie swędzi. Zabij go. Na dyplomie nazywa się to zmiana w kadrze kierowniczej.
+DIA_WATEK_HAGEN_DOLINA_04_06	My będziemy cię wspierać. Z góry. Wzrokiem.
+DIA_WATEK_HAGEN_WODZ_04_01	Dalej kieruje. Przed chwilą się podrapał i trzydziestu orków zgubiło topory. Pospiesz się, bo zaczynam go podziwiać.
+DIA_WATEK_HAGEN_WODZ_PADL_04_01	Widzieliśmy! Najpierw stanęli. Potem każdy poszedł w swoją stronę, a jeden zapytał naszego wartownika o drogę.
+DIA_WATEK_HAGEN_WODZ_PADL_04_02	Oblężenie skończone przed obiadem. Garond płacze, ale mówi, że to od cebuli. Nie mamy cebuli.
+DIA_WATEK_HAGEN_WODZ_PADL_04_03	Zadanie uważam za wykonane. Oto złoto. I wino. Nie, wina nie ma. Kapelan się modlił.
+DIA_WATEK_HAGEN_WODZ_PADL_04_04	A ja tu zostanę. Okazuje się, że moi ludzie mają twarze. Z ratusza tego nie widać.
+DIA_WATEK_HAGEN_KOPALNIA_04_01	Bez pytania?
+DIA_WATEK_HAGEN_KOPALNIA_04_03	W każdym liście kazałem mu wykazać inicjatywę. Nie sądziłem, że to zrobi. Nie mam na to formularza.
+DIA_WATEK_HAGEN_KOPALNIA_04_04	Dobrze, szybka decyzja: pochwalam. A gdyby się zawaliło, to nigdy tego nie słyszałem.
+DIA_WATEK_HAGEN_KOPALNIA_04_05	Rudy jest więcej, niż zamówił król. Zadanie wykonane. Bierz złoto, zanim zacznę się zastanawiać.
+DIA_WATEK_HAGEN_STATEK_04_01	Mówiłem tak, bo byłem pewien, że nigdy nie skończymy.
+DIA_WATEK_HAGEN_STATEK_04_03	Słowo to słowo. Bierz "Esmeraldę". Tylko oddaj z tą samą liczbą masztów. Są trzy, liczyłem.
+DIA_WATEK_HAGEN_STATEK_04_04	Straż na nabrzeżu dostanie rozkaz. Miałem jeszcze komuś o tym powiedzieć... Komuś ważnemu, od tego okrętu... Nieważne. Na pewno się domyśli.
+DIA_WATEK_LEE_HORDA_04_01	Słyszałem. Dwa kroki w tył, proszę. Jeszcze masz na sobie kawałek tej hordy.
+DIA_WATEK_LEE_HORDA_04_02	Kiedyś na odbicie kopalni wysłałem dwóch ludzi i wszyscy mówili, że to pomyłka.
+DIA_WATEK_LEE_HORDA_04_03	Teraz widzę, że to faktycznie była pomyłka. O jednego za dużo.
+DIA_WATEK_LEE_DROGA_1_04_01	Garond. Służył kiedyś pod moim oficerem. Awansował, bo w porę powiedział, że zupa jest dobra.
+DIA_WATEK_LEE_DROGA_1_04_02	Jeśli ruda jest w porcie, okręt niedługo odpłynie. A ja mam plan na ten okręt od dziesięciu lat. Muszę go tylko znaleźć, zapisałem go na odwrocie czegoś.
+DIA_WATEK_LEE_DROGA_2_04_01	Sam? Bez komisji? Muszę usiąść.
+DIA_WATEK_LEE_DROGA_2_04_02	Miasto stoi prawie puste. Moi ludzie pytają, czemu nie atakujemy. Powiedziałem, że z honoru. Tak naprawdę połowa śpi, a druga połowa ich pilnuje.
+DIA_WATEK_LEE_DROGA_3_04_01	Czyli król będzie miał broń z mojej doliny. Zapamiętam to. Mam na to osobny zeszyt.
+DIA_WATEK_LEE_DROGA_3_04_02	Ale robotnikom płacą? Naprawdę? Nie mów tego głośno, bo mi najemnicy uciekną do uczciwej pracy.
+DIA_WATEK_PATROL_SPOTKANIE_04_01	Patrolujemy. Idziemy, patrzymy, idziemy dalej. Oric narysował nam mapę, więc trzymamy się dróg.
+DIA_WATEK_PATROL_SPOTKANIE_04_02	Wczoraj spotkaliśmy zębacza. On też patrolował. Każdy poszedł w swoją stronę i udajemy, że to był meldunek.
+DIA_WATEK_HAGEN_MELDUNEK_04_01	Są. Przyszło trzech ludzi z rudą i pismem. Czytam: „Żyjemy. Mamy miecze. Pozdrawiamy”. Zawsze prosiłem o zwięzłe raporty, ale nie sądziłem, że ktoś posłucha.
+DIA_WATEK_HAGEN_MELDUNEK_04_02	Zjedli mi śniadanie i ukłonili się przepisowo. Nie wiem, za co ich ukarać.
+DIA_WATEK_LEE_ZYJE_04_01	Król też tak myślał. Dwa razy. Generał nie ginie, generał się przegrupowuje. Ja przegrupowałem się na plecy.
+DIA_WATEK_LEE_ZYJE_04_02	Trzy dni leżałem i układałem plan zemsty. Na ciebie też był. Zgubiłem tę kartkę, więc masz szczęście.
+DIA_WATEK_ANGAR_ZYJE_04_01	Możliwe. Pamiętam światło i głos, który kazał mi wyjść. Odpowiedziałem, że zaraz.
+DIA_WATEK_ANGAR_ZYJE_04_02	Ja nigdy nie wychodzę od razu. Tym razem mi się opłaciło.
+DIA_WATEK_JARVIS_ZYJE_04_01	Stałem przy bramie, potem leżałem przy bramie. Nikt mnie nie zmienił, więc zostałem na posterunku.
+DIA_WATEK_JARVIS_ZYJE_04_02	Rano wstałem i stałem dalej. Nikt nie zauważył różnicy. Trochę mnie to zabolało.
+DIA_WATEK_BLOODWYN_ZYJE_04_01	Płaciłem sam sobie za ochronę. Dziesięć bryłek dziennie. Jak widzisz, działa.
+DIA_WATEK_BLOODWYN_ZYJE_04_02	A ty przestałeś płacić i popatrz, jak wyglądasz.
+DIA_WATEK_CRONOS_ZYJE_04_01	Coś mnie wtedy zabiło. To nie ja. Ja tylko stałem obok i nagle leżałem.
+DIA_WATEK_CRONOS_ZYJE_04_02	Hasło do zaświatów też się zmieniło. Nie znałem nowego, więc mnie odesłali.
+DIA_WATEK_LEE_NOWY_04_01	Pamiętam. Na liście płac stoisz między „inne” a „nie wiadomo”. Zaległy żołd też tam jest.
+DIA_WATEK_LEE_NOWY_04_02	Wypłacę, jak odzyskam królestwo. Do tego czasu możesz wziąć rzepę.
+DIA_WATEK_LEE_STARY_04_01	Wiem. Miałem na ciebie plan. Osobny, z mapą i strzałką.
+DIA_WATEK_LEE_STARY_04_02	Teraz ta strzałka wskazuje rzepę Onara. Uznajmy, że wojna skończona.
+DIA_WATEK_LEE_BRACTWO_04_01	Wasi nowicjusze przychodzili nawracać moich ludzi. Wracali bez ziela i bez butów.
+DIA_WATEK_LEE_BRACTWO_04_02	Buty mogę oddać. Ziele przeszło do historii razem z wartą na tamie.
+DIA_WATEK_ANGAR_BRACTWO_04_01	Czekaj... Ty chodziłeś po jaja królowej, a ja obiecałem, że pójdę z tobą. I nie poszedłem.
+DIA_WATEK_ANGAR_BRACTWO_04_02	Teraz pamiętam. Bolała mnie wtedy głowa. Kłamałem. Teraz mówię prawdę.
+DIA_WATEK_ANGAR_KOLONIA_04_01	Almanach... To ty! Przyniosłeś mi kamień, a ja miałem ci podziękować. Odłożyłem to na później.
+DIA_WATEK_ANGAR_KOLONIA_04_02	Dziękuję. Widzisz? U mnie nic nie ginie, tylko długo trwa.

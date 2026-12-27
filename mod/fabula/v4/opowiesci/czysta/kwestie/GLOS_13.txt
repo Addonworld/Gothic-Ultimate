@@ -1,0 +1,19 @@
+# Kwestie (glos 13)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_LESTER_SPOTKANIE_13_01	Tam było spokojnie. Żadnych głosów, żadnych snów. Tylko ogień i ci trzej.
+DIA_WATEK_LESTER_SPOTKANIE_13_02	Od upadku Bariery nie przespałem dobrze ani jednej nocy. Ale tamte pamiętam.
+DIA_WATEK_LESTER_SPOTKANIE_13_03	Zostało mi trochę ziela z dawnych czasów. Weź. Dla mnie i tak nie smakuje już tak samo.
+DIA_WATEK_LESTER_PO_SPOTKANIU_13_01	W piątkę... Śniło mi się dziś w nocy ognisko. Pierwszy dobry sen od dawna. Może to właśnie to.
+DIA_WATEK_LESTER_PATELNIA_13_01	Pamiętasz Bractwo? Pożyczyłeś ode mnie patelnię, żeby upiec trochę mięsa.
+DIA_WATEK_LESTER_PATELNIA_13_03	Oddałeś. Czarną i pękniętą na pół. To była jedyna rzecz, jaką zabrałem z domu.
+DIA_WATEK_LESTER_PATELNIA_13_04	Tamtej nic nie zwróci. Ale śpię pod skałą i jem zimne jagody. Zwykła patelnia byłaby już coś warta.
+DIA_WATEK_LESTER_PATELNIA_ODDAJ_13_01	Naprawdę ją przyniosłeś... Ocaliłeś świat przed Śniącym, a chodzisz po wyspie z patelnią dla mnie.
+DIA_WATEK_LESTER_PATELNIA_ODDAJ_13_03	Teraz jesteśmy kwita. Weź to, zostało mi po Bractwie. Rozjaśnia umysł, a mojemu to już nie pomoże.
+DIA_WATEK_LESTER_ZYJE_13_01	Leżałem w ciemności i słyszałem głos, który mnie wołał. Nie poszedłem za nim.
+DIA_WATEK_LESTER_ZYJE_13_02	Śniący przyjmował każdego, kto się poddał. Ja się nie poddałem. Może dlatego dalej boli mnie głowa.
+DIA_WATEK_BUSTER_ZYJE_13_01	Też tak myślałem, kiedy leżałem w tym błocie. Ale błoto jest miękkie, a ja jestem uparty.
+DIA_WATEK_BUSTER_ZYJE_13_02	Umiem upadać. Kto umie upadać, ten umie wstać.
+DIA_WATEK_FORTUNO_ZYJE_13_01	Ciemno... Było ciemno. A potem ktoś mnie zawołał i kazał iść. Szedłem i szedłem.
+DIA_WATEK_FORTUNO_ZYJE_13_02	Nie pamiętam, czy umarłem. Nie pamiętam tylu rzeczy.
+DIA_WATEK_LESTER_BRACTWO_13_01	Każdej nocy. Widzę świątynię, słyszę śpiew i wiem, co z tego wyszło.
+DIA_WATEK_LESTER_BRACTWO_13_02	Ty też byłeś jednym z nas. Dobrze, że jest z kim o tym milczeć.

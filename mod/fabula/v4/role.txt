@@ -1,0 +1,332 @@
+# Kim sa postacie bez wlasnej karty: imie<TAB>rola. Uzywa tego lokalna AI (obie wersje opowiesci) i opis_postaci.
+# Imie zapisane tak jak w grze.
+Aaron	Strażnik Starego Obozu w Starej Kopalni. Pilnuje skrzyni i zgubił do niej klucz.
+Abuyin	Wróżbita z południa, który za opłatą przepowiada przyszłość w Khorinis. Częstuje fajką wodną.
+Agon	Nowicjusz z klasztoru, zajmuje się zielnikiem. Zazdrosny o próbę ognia.
+Aidan	Szkodnik mieszkający w jaskini. Uczy oprawiania zwierzyny.
+Akil	Gospodarz z farmy niedaleko Khorinis. Ma kłopot z najemnikami, którzy wymuszają na nim pieniądze.
+Alberto	Cień w Wolnej Kopalni po jej zajęciu przez ludzi Gomeza.
+Albrecht	Paladyn z górnego miasta. Uczy magii paladynów.
+Aleph	Kopacz w Starej Kopalni. Za rudę sprzedaje informacje.
+Alrik	Organizuje walki na pięści za magazynem w porcie Khorinis. Przegrał w karty swój miecz.
+Alvares	Najemnik, który razem z Engardo nachodzi farmę Akila.
+Alwin	Rzeźnik z portu. Doprowadza go do szału sąsiad Fellan, który wciąż wali młotkiem.
+Andre	Lord Andre, paladyn dowodzący strażą miejską Khorinis. Przyjmuje do straży i wypłaca nagrody za złodziei.
+Arto	Magnat, osobisty ochroniarz Gomeza. Małomówny.
+Asghan	Dowódca strażników w Starej Kopalni. Nie pozwala otworzyć zawalonego szybu.
+Attila	Zabójca na usługach gildii złodziei z Khorinis.
+Baal Cadar	Guru z Bractwa Śniącego. Uczy magii i nie rozmawia z niewiernymi.
+Baal Isidro	Nowicjusz, który pije w karczmie Nowego Obozu zamiast sprzedawać ziele.
+Baal Kagan	Nowicjusz rozdający i sprzedający ziele w Nowym Obozie.
+Baal Lukor	Guru badający jaskinię orków w poszukiwaniu znaku od Śniącego.
+Baal Orun	Guru nadzorujący zbiory bagiennego ziela.
+Baal Taran	Nowicjusz głoszący wiarę w Śniącego w Starym Obozie.
+Baal Tondral	Guru, który szuka nowych wyznawców.
+Baal Tyon	Guru Bractwa. Odzywa się tylko do tych, którzy zwrócą jego uwagę.
+Babera	Wieśniaczka z farmy Sekoba.
+Babo	Nowicjusz z klasztoru, który trenuje walkę kijem i zamiata dziedziniec.
+Balor	Zbiera bagienne ziele na bagnach Bractwa.
+Balthasar	Pasterz z farmy Sekoba. Nie wolno mu paść owiec na pastwisku Bengara.
+Baltram	Kupiec z targu w Khorinis. Czeka na dostawę od Akila i po cichu handluje z piratami.
+Bartok	Myśliwy z Khorinis. Uczy skradania i łucznictwa, chętnie poluje w towarzystwie.
+Bengar	Gospodarz farmy na wysokich pastwiskach przy przełęczy. Boi się tego, co stamtąd schodzi.
+Bennet	Kowal najemników na farmie Onara. Uczy kowalstwa.
+Biff	Łowca smoków, który za udział w zyskach pójdzie z każdym.
+Bilgot	Chłopiec na posyłki paladynów z obozu Fajetha w Górniczej Dolinie.
+Bill	Pirat, który tnie drewno na palisadę.
+Bodo	Parobek z farmy Onara.
+Boltan	Strażnik więzienny w koszarach Khorinis.
+Bones	Pirat z oddziału Henry'ego, zwiadowca.
+Borka	Naganiacz przed Czerwoną Latarnią w porcie. Po cichu sprzedaje ziele.
+Bosper	Łuczarz z Khorinis. Szuka czeladnika i skupuje skóry.
+Brago	Bandyta czekający pod miastem na Bezimiennego.
+Brahim	Kreślarz map z portu w Khorinis. Dokładny i ciekawy świata.
+Brandick	Strażnik Starego Obozu w kopalni, pilnuje kopaczy.
+Brandon	Pirat dbający o swoją kondycję i dobry trunek.
+Brian	Czeladnik kowala Harada.
+Bromor	Właściciel Czerwonej Latarni w porcie Khorinis.
+Bronko	Zuchwały parobek z farmy Sekoba, który udaje gospodarza.
+Brutus	Kat i strażnik lochu na zamku w Górniczej Dolinie. Panicznie boi się chrząszczy.
+Bullko	Najemnik i osiłek, kompan Sylvio.
+Butch	Szkodnik z Nowego Obozu, szuka zaczepki.
+Caine	Pomocnik Cor Kaloma w laboratorium. Jąka się.
+Canthar	Kupiec stojący pod miastem. Podsuwa przepustkę, żeby mieć cię w garści.
+Carl	Kowal z portowej dzielnicy Khorinis.
+Carlos	Bandyta z obozu na bagnach.
+Cassia	Przywódczyni gildii złodziei ukrytej w kanałach Khorinis.
+Cedrik	Paladyn z górnego miasta. Uczy walki mieczem.
+Cipher	Dawny szkodnik i najemnik. Handluje zielem i zawsze ktoś mu je kradnie.
+Constantino	Alchemik z Khorinis. Przyjmuje na czeladnika tylko ludzi o nieposzlakowanej opinii.
+Coragon	Karczmarz z Khorinis. Ktoś ukradł mu srebra.
+Cord	Najemnik Lee. Uczy walki bronią jednoręczną i dwuręczną.
+Cornelius	Sekretarz gubernatora Lariusa. Ukrywa, że wziął łapówkę.
+Crimson	Kowal w obozie bandytów. Przetapia złoto na monety.
+Czarny mag	Mistrz poszukiwaczy na wyspie Irdorath.
+Damarok	Mag ognia z zamku w Starym Obozie.
+Dar	Najemnik z farmy Onara, pali za dużo ziela.
+Daron	Mag ognia zbierający datki na targu w Khorinis.
+Darrion	Kowal Bractwa Śniącego.
+Dobar	Kowal na zamku w Górniczej Dolinie.
+Draal	Skazaniec kopiący rudę dla paladynów.
+Drago	Mag ognia z zamku w Starym Obozie.
+Dragomir	Łowca nocujący w lesie na uboczu. Uczy strzelania z kuszy.
+Drake	Strażnik w Starej Kopalni, ostrzega przed pełzaczami.
+Drax	Szkodnik polujący przy placu wymian. Za piwo uczy oprawiania zwierzyny.
+Dusty	Kopacz ze Starego Obozu, ma dość i chce przejść do Bractwa.
+Dyrian	Nowicjusz, który zawinił i boi się wyrzucenia z klasztoru.
+Edda	Uboga kobieta z portu, gotuje zupę rybną. Ukradziono jej figurkę Innosa.
+Edgor	Bandyta z bagien, któremu dokuczają krwiopijcy.
+Egill	Parobek z farmy Akila, brat Ehnima i jego wieczny rywal.
+Ehnim	Parobek z farmy Akila, brat Egilla i jego wieczny rywal.
+Elena	Córka Onara. Sprzedaje towary z farmy.
+Elvrich	Czeladnik stolarza Thorbena, porwany przez bandytów.
+Emilio	Bandyta kopiący złoto w obozie Kruka. Boi się wracać do kopalni.
+Engardo	Najemnik, który razem z Alvaresem nachodzi farmę Akila.
+Engor	Kwatermistrz zamku w Górniczej Dolinie. Pilnuje każdego kawałka mięsa.
+Engrom	Myśliwy z Górniczej Doliny, wspólnik Talbina.
+Eremita	Pustelnik z zatoki, od lat bez ubrania i towarzystwa.
+Erol	Wędrowny kupiec napadnięty przez bandytów. Stracił kamienne tablice.
+Esteban	Przywódca obozu bandytów na bagnach. Decyduje, kto wejdzie do kopalni złota. Ktoś próbował go zabić.
+Fajeth	Paladyn dowodzący jedną z grup kopaczy w Górniczej Dolinie.
+Farim	Rybak z portu, któremu straż zabiera część połowu.
+Fed	Skazaniec z grupy Silvestra. Ze strachu nie wyjdzie poza obóz.
+Fellan	Mieszkaniec portu, który całymi dniami naprawia swój dom młotkiem.
+Fenia	Prowadzi stoisko z jedzeniem w porcie Khorinis. Żona Halvora.
+Feodaron	Ognisty smok z wyspy Irdorath.
+Fernando	Bogaty kupiec z górnego miasta. Zbił majątek na handlu rudą.
+Feros	Łowca smoków, dawny żołnierz walczący z orkami.
+Fester	Najemnik, który chce wybić gniazdo polnych bestii.
+Finn	Najlepszy kopacz złota w obozie bandytów.
+Fletcher	Strażnik Starego Obozu, pilnuje dzielnicy po Nieustraszonym Nku.
+Francis	Zastępca Grega w obozie piratów. Leniwy i nieuczciwy.
+Franko	Dowódca bandytów na bagnach przed obozem.
+Gaan	Myśliwy z okolic farmy Bengara. Uczy oprawiania zwierzyny.
+Garaz	Bandyta z kopalni złota, zmaga się z pełzaczami.
+Garett	Kwatermistrz i handlarz piratów. Zgubił ulubiony kompas.
+Garp	Kopacz w Starej Kopalni.
+Garvell	Buduje w porcie statek, bo chce uciec z wyspy.
+Garwig	Nowicjusz strzegący świętego młota w klasztorze.
+Geppert	Zbiegły skazaniec ukrywający się w Górniczej Dolinie.
+Gerbrandt	Bogaty kupiec z górnego miasta, dawny wspólnik Diego.
+Gerold	Paladyn pilnujący lochu w Górniczej Dolinie. Wiecznie głodny.
+Ghorim	Nowicjusz Bractwa, przeciążony pracą.
+Girion	Paladyn z Khorinis. Uczy walki dwuręcznym mieczem.
+Glen	Kopacz ze Starej Kopalni, sprzedaje wytrychy.
+Godar	Łowca smoków. Uczy skradania i polowania.
+Gor Boba	Strażnik świątynny w obozie Bractwa.
+Gor Hanis	Strażnik świątynny walczący na arenie Starego Obozu ku chwale Śniącego.
+Gor Na Bar	Strażnik świątynny polujący na pełzacze w Starej Kopalni.
+Gor Na Kosh	Strażnik świątynny, poluje na pełzacze w Starej Kopalni.
+Gor Na Ran	Strażnik świątynny z bagien Bractwa.
+Gor Na Toth	Surowy nauczyciel strażników świątynnych.
+Gor Na Vid	Strażnik świątynny w Starej Kopalni.
+Gorax	Mag ognia zarządzający klasztornymi zapasami i winem.
+Graham	Rysownik map w Starym Obozie.
+Grash-Varrag-Arushat	Najwyższy z ożywionych szamanów orków w świątyni Śniącego.
+Gravo	Kopacz, który za opłatą wyciąga ludzi z kłopotów u możnych Starego Obozu.
+Greg	Kapitan piratów. Nosi opaskę na oku i lubi przebierać się za rybaka.
+Grim	Kopacz z Zewnętrznego Pierścienia, nowy w obozie. Podstępny kompan do bójki.
+Grimbald	Myśliwy, który czai się na czarnego trolla.
+Gritta	Siostrzenica stolarza Thorbena. Ma długi u Matteo.
+Grom	Myśliwy z lasu niedaleko farm. Uczy oprawiania zwierzyny.
+Gunnar	Parobek z farmy Onara.
+Guy	Kopacz ze Starego Obozu, chętnie objaśnia nowym zasady.
+Hakon	Handlarz bronią z targu w Khorinis.
+Halvor	Handlarz ryb z portu. Po cichu skupuje kradzione rzeczy.
+Hanna	Prowadzi noclegownię w Khorinis. Wie więcej, niż mówi.
+Harad	Najlepszy kowal w Khorinis. Kuje dla paladynów i szuka czeladnika.
+Harlok	Leniwy nowicjusz, który miał zmienić Ghorima.
+Henry	Pirat, dowódca oddziału abordażowego. Pobiera opłatę za wejście do obozu.
+Herek	Kopacz i zabijaka ze Starego Obozu.
+Herold	Ogłasza na głównym placu w Khorinis zarządzenia paladynów.
+Hilda	Żona Lobarta. Dobrze gotuje i potrzebuje nowej patelni.
+Hodges	Pomaga Bennetowi w kuźni na farmie Onara.
+Hokurn	Łowca smoków, który nie rusza się bez gorzałki.
+Hyglas	Mag ognia z klasztoru, badacz ksiąg i mistrz magii ognia.
+Igaraz	Nowicjusz wybrany do próby ognia. Pewny siebie.
+Ignaz	Alchemik z portu, eksperymentuje z zaklęciem zapomnienia.
+Ingmar	Paladyn z ratusza, doradca Lorda Hagena. Uczy siły.
+Isgaroth	Mag ognia czuwający przy kapliczce niedaleko klasztoru.
+Jack	Stary wilk morski, pilnował latarni morskiej koło Khorinis.
+Jack Aligator	Pirat, łowca błotnych węży. Zaopatruje obóz w mięso.
+Jacko	Szkodnik na dorobku, pracuje przy nielegalnym zielu.
+Jan	Łowca smoków, z zawodu kowal.
+Jergan	Zwiadowca paladynów w Górniczej Dolinie.
+Jesper	Złodziej z gildii w kanałach Khorinis. Uczy skradania.
+Jesse	Kopacz, któremu strażnicy zabierają rudę za ochronę.
+Joe	Pechowiec, który utknął w wieży pełnej jedzenia.
+Jora	Kupiec z targu w Khorinis, okradziony przez złodzieja.
+Jorgen	Kapitan bez statku, przebywa w klasztorze.
+Joru	Nowicjusz, który uczy nowych zasad Bractwa.
+Juan	Bandyta, który przejął dostawę Fiska.
+Kardif	Karczmarz z portu. Handluje plotkami i zna wszystkich.
+Karras	Mag ognia z klasztoru, znawca przywołań i badacz poszukiwaczy.
+Kati	Żona Akila.
+Keroloth	Paladyn uczący walki na zamku w Górniczej Dolinie.
+Kervo	Zbiegły skazaniec, którego oblegają topielce.
+Khaled	Najemnik z farmy Onara, sprzedaje broń.
+Kharim	Wojownik Nowego Obozu na arenie.
+Kirgo	Strażnik Starego Obozu walczący na arenie. Łatwo się z nim dogadać.
+Kjorn	Łowca smoków, sprzedaje informacje o smokach.
+Klin	Szkodnik z Nowego Obozu. Uczy złodziejskiego fachu.
+Kret	Kopacz z Nowego Obozu.
+Krzykacz	Szkodnik, który zajął cudzą chatę w Nowym Obozie.
+Kurgan	Łowca smoków, wita przybyłych przy wejściu do doliny.
+Larius	Gubernator Khorinis. Od przybycia paladynów nie ma nic do powiedzenia.
+Lehmar	Lichwiarz z portu Khorinis.
+Lennar	Bandyta, który kopie w złym miejscu i liczy na złoto.
+Lobart	Gospodarz z farmy pod Khorinis. Uprawia rzepę i nie cierpi straży, która zabiera mu plony.
+Logan	Myśliwy z obozu bandytów. Poluje na bagienne węże i czeka na wpuszczenie do obozu.
+Lothar	Paladyn, który przy bramie poucza przybyszów o prawach miasta. Wierzy, że każdy szanuje regulamin.
+Lucia	Dziewczyna Elvricha, odeszła do bandytów. Uczy gorzelnictwa.
+Lutero	Kupiec z górnego miasta, szuka rzadkich trofeów.
+Malak	Pasterz z farmy Bengara, bojaźliwy.
+Malcolm	Pirat pracujący przy wycince drzew.
+Maleth	Pasterz z farmy Lobarta. Zgubił laskę, bronił się nią przed bandytami.
+Marcos	Paladyn pilnujący skrzyń z rudą w Górniczej Dolinie.
+Marduk	Mag ognia z klasztoru, wspiera paladynów i uczy magii lodu.
+Maria	Żona Onara. Skarży się na najemników.
+Mario	Dawny marynarz królewski z karczmy w porcie. Chce koniecznie dostać się na statek.
+Martin	Kwatermistrz straży pilnujący zapasów w porcie. Ktoś go okrada.
+Matt	Pirat z obozu na wybrzeżu, jeden z ludzi Grega.
+Matteo	Kupiec spod południowej bramy Khorinis. Twardo pilnuje swoich należności.
+Meldor	Mieszczanin palący ziele przed sklepem. Pracuje dla Lehmara.
+Melvin	Kopacz, który przeszedł do Bractwa Śniącego.
+Merdarion	Mag wody, bada portale i kamienie teleportacyjne.
+Mieszacz	Szkodnik z ukrytej warzelni ziela.
+Miguel	Bandyta zbierający rośliny na bagnach.
+Mika	Strażnik miejski na posterunku przy farmach. Za złoto pomoże.
+Moe	Osiłek z portu, stoi pod karczmą i wymusza pieniądze.
+Monty	Kopacz i budowniczy, więziony w obozie bandytów, z zawodu cieśla. Porządkuje plany.
+Morgahard	Przywódca zbiegłych skazańców ściganych przez sędziego.
+Morgan	Pirat, dowódca oddziału zwiadowczego. Większość dnia przesypia.
+Mortis	Kowal z koszar straży. Uczy siły.
+Myxir	Mag wody, znawca języka budowniczych.
+Nadja	Pracuje w Czerwonej Latarni w porcie. Zna plotki o zaginionych.
+Nagur	Złodziej z portu. Okrada Baltrama i szuka posłańca.
+Nefarius	Mag wody, bada ornament otwierający portal.
+Neoras	Mag ognia, alchemik klasztoru.
+Niclas	Myśliwy żyjący spokojnie w lesie. Uczy łucznictwa.
+Nyras	Nowicjusz, który ukradł kamień ogniskujący, bo uwierzył, że Śniący wybrał właśnie jego.
+Ogrodnik	Dba o ogrody w górnym mieście Khorinis. Uczy rozpoznawać rośliny.
+Onar	Najbogatszy gospodarz na wyspie. Nie płaci miastu podatków i wynajmuje najemników do ochrony.
+Opolos	Nowicjusz pasący owce w klasztorze. Chciałby czytać księgi w bibliotece.
+Orlan	Karczmarz z „Martwej Harpii" na rozstajach dróg.
+Orry	Strażnik Starego Obozu przy placu wymian.
+Owen	Pirat z tartaku w kanionie, przyjaciel Malcolma.
+Pablo	Strażnik miejski z listem gończym w ręku.
+Parcival	Paladyn, doradca Garonda. Odpowiada za wyprawy po rudę.
+Pardos	Więzień bandytów, wyczerpany pracą w kopalni.
+Parlaf	Ostrzy broń na zamku w Górniczej Dolinie i narzeka na racje.
+Parlan	Mag ognia nadzorujący nowicjuszy. Pilnuje, żeby każdy pracował.
+Patrick	Najemnik Lee uwięziony przez bandytów w kopalni.
+Paul	Bandyta pomagający Huno w kuźni.
+Peck	Zbrojmistrz straży. Zwykle siedzi w Czerwonej Latarni zamiast w koszarach.
+Pedro	Nowicjusz przy bramie klasztoru.
+Pepe	Pasterz Onara, któremu wilki porywają owce.
+Pock	Zbieracz ryżu z Nowego Obozu.
+Poszukiwacz	Sługa ciemności w czarnej szacie, szuka Bezimiennego.
+Pyrokar	Najwyższy mag ognia, przewodzi klasztorowi w Khorinis.
+Quarhodron	Duch dowódcy wojowników z Jarkendaru. Mówi językiem budowniczych.
+Rademes	Duch syna Quarhodrona, opętany przez Szpon Beliara.
+Ramirez	Złodziej z gildii w kanałach. Uczy otwierania zamków.
+Ramon	Bandyta pilnujący wejścia do obozu na bagnach.
+Randolph	Parobek z farmy Akila, lubi zawody w piciu.
+Rangar	Strażnik miejski, który częściej siedzi w karczmie niż na służbie.
+Raoul	Najemnik z farmy Onara. Nienawidzi paladynów.
+Ratford	Myśliwy przy placu wymian, kompan Draxa. Udziela nowym dobrych rad.
+Rega	Wieśniaczka z farmy Sekoba.
+Regis	Bezrobotny mieszczanin z Khorinis, zna miejscowe sprawy.
+Rengaru	Złodziejaszek z portu, okradł Jorę.
+Rethon	Łowca smoków i zbrojmistrz z zamku.
+Rick	Strażnik miejski, razem z Rumboldem nachodzi farmę Bengara.
+Rod	Najemnik dumny ze swojego dwuręcznego miecza.
+Rodriguez	Mag ognia ze Starego Obozu.
+Roscoe	Strażnik Laresa w Nowym Obozie.
+Rosi	Żona Sekoba, nieszczęśliwa na farmie.
+Rufus	Zbieracz ryżu w Nowym Obozie, przyjaciel Horacego.
+Ruga	Strażnik miejski z koszar. Uczy zręczności i strzelania z kuszy.
+Rukhar	Bywalec karczmy Orlana, mistrz zawodów w piciu.
+Rumbold	Strażnik miejski, razem z Rickiem nachodzi farmę Bengara.
+Rupert	Czeladnik kupca z Khorinis, stoi przy południowej bramie.
+Sagitta	Zielarka mieszkająca w jaskini za farmą Sekoba. Leczy ludzi, którzy nie ufają miejskim uzdrowicielom.
+Salandril	Alchemik z górnego miasta, chciwy i niechętny klasztorowi.
+Samuel	Pirat, który pędzi grog i rum.
+Sancho	Bandyta pilnujący drogi do obozu na bagnach.
+Santino	Cień handlujący w Starej Kopalni.
+Sara	Handlarka bronią z targu w Khorinis. Podejrzewa się ją o dostawy dla Onara.
+Sekob	Dzierżawca farmy należącej do Onara. Skąpy i tchórzliwy.
+Sengrath	Paladyn na murach zamku. Jego towarzysz ruszył za orkami po kuszę.
+Sentenza	Najemnik, który wymusza pieniądze na wejściu do farmy Onara.
+Senyan	Kopacz z Nowego Obozu, później bandyta na usługach Estebana.
+Sergio	Paladyn modlący się w klasztorze. Uczy walki.
+Serpentes	Mag ognia z najwyższej rady. Wyniosły i surowy.
+Sharky	Handlarz z Nowego Obozu, skupuje kradzione towary.
+Shrat	Nowicjusz, który uciekł na bagna przed pracą.
+Siekacz	Strażnik na zamku w Starym Obozie.
+Skinner	Bandyta z obozu na bagnach, wielki śpioch.
+Skip	Pirat przewożący towary łodzią do Baltrama. W kolonii tak samo nazywa się zbrojmistrz straży Gomeza, inny człowiek.
+Skorpion	Strażnik z zamku. Uczy strzelania z kuszy.
+Snipes	Kopacz ze Starej Kopalni, namawia do drobnych oszustw.
+Sonja	Pracuje w Czerwonej Latarni w porcie Khorinis.
+Swiney	Najstarszy kopacz Nowego Obozu. Rozdaje ubrania robocze i pilnuje bezpieczeństwa.
+Sylvio	Najemnik, rywal Lee. Chce władzy i sławy łowcy smoków.
+Szakal	Strażnik Starego Obozu, zbiera od kopaczy opłatę za ochronę.
+Sędzia	Królewski sędzia z górnego miasta. Bezwzględny i przekupny.
+Talamon	Mag ognia pilnujący zamkniętej komnaty w podziemiach klasztoru.
+Talas	Nowicjusz, któremu gobliny ukradły almanach.
+Talbin	Myśliwy z Górniczej Doliny, chce uciec przez przełęcz.
+Tandor	Zbrojmistrz paladynów na zamku w Górniczej Dolinie.
+Telbor	Wieśniak porwany przez bandytów do kopalni.
+Tengron	Paladyn z obozu Fajetha. Ma pierścień dla towarzysza z zamku.
+Thekla	Kucharka na farmie Onara. Jej potrawka stawia na nogi.
+Thorben	Stolarz z Khorinis. Pobożny, uczy otwierania zamków.
+Till	Syn Sekoba, rozpieszczony i zarozumiały.
+Tom	Bandyta, który boi się Estebana i siedzi przed obozem.
+Tonak	Wieśniak porwany przez bandytów do kopalni.
+Torlof	Dawny marynarz, najemnik Lee. Uczy siły i zręczności, sprawdza nowych.
+Ulbert	Strażnik pilnujący składu w Starej Kopalni. Lubi wypić.
+Ulf	Nowicjusz przynoszący winiarskie dostawy, później kandydat próby ognia.
+Ulthar	Mag ognia z najwyższej rady klasztoru.
+Valentino	Bogaty próżniak z górnego miasta. Pije i przechwala się.
+Vanja	Pracuje w Czerwonej Latarni w porcie.
+Varrag-Hashor	Ożywiony szaman orków ze świątyni Śniącego. Strzeże jej razem z braćmi.
+Varrag-Kasorg	Ożywiony szaman orków ze świątyni Śniącego.
+Varrag-Ruuushk	Ożywiony szaman orków ze świątyni Śniącego.
+Varrag-Unhilqt	Ożywiony szaman orków ze świątyni Śniącego.
+Vino	Parobek Lobarta. Marzy mu się dobre wino.
+Viran	Nowicjusz zbierający ziele na bagnach, pilnuje zbiorów.
+Wambo	Strażnik miejski, pilnuje domów bogaczy i lubi złoto.
+Wasili	Zarządca domu Onara. Zbiera stare monety.
+Wulfgar	Strażnik miejski z koszar. Uczy walki mieczem.
+Wykidajło	Pilnuje drzwi karczmy na jeziorze.
+Wąż	Hutnik ze Starej Kopalni, przetapia rudę.
+Zuris	Sprzedaje mikstury na targu w Khorinis. Gości maga Darona.
+Świstak	Cień ze Starego Obozu. Chce kupić miecz u Fiska, ale ten podniósł mu cenę.
+Kopacz	Kopacz z Górniczej Doliny. Kopie rudę i marzy o piwie.
+Strażnik	Strażnik Starego Obozu na służbie u Gomeza.
+Strażnik miejski	Strażnik z Khorinis. Podlega lordowi Andre, pilnuje bram i porządku.
+Strażnik okrętu	Paladyn pilnujący trapu okrętu w porcie Khorinis. Nikogo nie wpuszcza.
+Strażnik Świątynny	Wojownik Bractwa Śniącego. Surowy i wierny guru.
+Strażnik mostu	Strażnik Starego Obozu pilnujący mostu.
+Strażnik głównej bramy	Pilnuje bramy zamku w Górniczej Dolinie. Bez rozkazu jej nie podniesie.
+Strażnik niewolników	Bandyta pilnujący więźniów w kopalni złota.
+Szkodnik	Szkodnik z Nowego Obozu, żyje z napadów na konwoje.
+Najemnik	Wojownik na żołdzie, podlega generałowi Lee.
+Nowicjusz	Nowicjusz, który pracuje i słucha starszych.
+Rycerz	Paladyn w służbie króla, trzyma się rozkazów.
+Pirat	Człowiek Grega z obozu na wybrzeżu Jarkendaru.
+Uciekinier	Zbiegły więzień z grupy Morgaharda.
+Włóczęga	Rozbójnik czatujący przy drodze.
+Bandyta	Bandyta z okolic Khorinis.
+Bandzior	Osiłek z Nowego Obozu pracujący dla Ryżowego Księcia.
+Rozbójnik	Napada na podróżnych na drodze.
+Właściciel gospody	Zaprasza na darmowe piwo na placu w Khorinis.
+Kucharz	Gotuje dla ludzi z obozu, z czego się da.
+Ochroniarz	Pilnuje domu przywódcy obozu bandytów.
+Ochroniarz Kaloma	Strażnik świątynny przed laboratorium Cor Kaloma. Nie wpuszcza bez zgody.
+Szantażysta	Podejrzany typ, który żąda zapłaty za milczenie.
+Owca	Owca. Idzie za tym, kto ją prowadzi.
+Betsy	Owca z farmy. Idzie za tym, kto ją prowadzi.
+Steve	Zapowiada występ zespołu In Extremo.
+Herszt orków	Dowódca orków polujących na paladynów.

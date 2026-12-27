@@ -1,0 +1,5 @@
+# Kwestie (glos 17)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_HANNA_MIOTLA_17_01	Skoro pytasz... Ktoś z gości zabrał mi miotłę. Codziennie wchodzą tu ludzie prosto z portu, a ja nie mam czym zamiatać.
+DIA_WATEK_HANNA_MIOTLA_17_03	Zapłacę. Nie musi być nowa.
+DIA_WATEK_HANNA_MIOTLA_ODDAJ_17_01	Dziękuję. Mało kto pamięta o takich drobiazgach. Proszę, to dla ciebie.

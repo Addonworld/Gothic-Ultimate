@@ -1,0 +1,36 @@
+# Kwestie (glos 09)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_UDAR_1_09_01	Wszystko! I na tym polega moja tragedia.
+DIA_WATEK_UDAR_1_09_02	Widziałem, jak wchodzisz sam w stu orków. Widziałem, jak wychodzisz. Orków już nie widziałem.
+DIA_WATEK_UDAR_1_09_03	Pobiegłem do Garonda i mówię: panie kapitanie, jeden człowiek na stu orków! A on na to: Udar, ty masz udar.
+DIA_WATEK_UDAR_1_09_04	Od rana wszyscy przynoszą mi wodę i każą siedzieć w cieniu. Kucharz położył mi na głowie kapustę.
+DIA_WATEK_UDAR_1_09_06	Błagam. Ta kapusta zaczyna mi doradzać.
+DIA_WATEK_UDAR_2_09_01	Był tu! Przeprosił przy wszystkich, zabrał kapustę i powiedział, że od dziś wierzy we wszystko, co widzę.
+DIA_WATEK_UDAR_2_09_02	Więc mu powiedziałem, że raz z dwudziestu metrów trafiłem w orka, a wyszedł jeleń. Popatrzył i powiedział: jeleń też się liczy.
+DIA_WATEK_UDAR_2_09_03	Masz bełty. Połowa jest prosta. Druga połowa zaskakuje przeciwnika.
+DIA_WATEK_UDAR_2_SKROMNIE_09_01	Powiedział, że jestem zdrowy, tylko głupi. Nie wiem, czy ci dziękować.
+DIA_WATEK_UDAR_2_SKROMNIE_09_02	Ale kapustę zdjęli. Weź parę bełtów. I następnym razem bij ich wolniej, to policzę.
+DIA_WATEK_LARES_RAPORT_09_01	Słychać, że ktoś nosi Garondowi rudę workami, a ja nie mam w tej sprawie żadnego raportu.
+DIA_WATEK_LARES_RAPORT_09_02	Dziesięć lat prowadziłem szkodników i nikt nie składał raportów. Byłbyś pierwszy. Ile tego jest?
+DIA_WATEK_LARES_PRAWDA_09_01	Pełne skrzynie... My na konwój chodziliśmy raz w miesiącu, a ty wyniosłeś całą Kolonię na własnych plecach.
+DIA_WATEK_LARES_PRAWDA_09_02	To najpiękniejszy raport, jaki słyszałem. Jest krótki, prawdziwy i mnie obraża. Przyjmuję.
+DIA_WATEK_LARES_MNIEJ_09_01	Znalazłeś. A Garond zamawia u cieśli nowe skrzynie. Na te kilka bryłek.
+DIA_WATEK_LARES_MNIEJ_09_02	Raport fałszywy, ale staranny. Oto premia. Kłamać też trzeba umieć.
+DIA_WATEK_LARES_NIC_09_01	O, klasyka. W Nowym Obozie mieliśmy na to osobną rubrykę. Była najdłuższa.
+DIA_WATEK_LARES_DROGA_1_09_01	Wozy z rudą przejechały mi pod nosem. Powoli. Dwóch strażników, jeden spał.
+DIA_WATEK_LARES_DROGA_1_09_02	Wiesz, ile mnie kosztowało, żeby tylko stać? Trzymałem się latarni. Latarnia może poświadczyć.
+DIA_WATEK_LARES_DROGA_2_09_01	Hagen wyjechał, a straż zgubiła klucz do zbrojowni. Znalazłem go. Z przyzwyczajenia.
+DIA_WATEK_LARES_DROGA_2_09_02	Oddałem. Też z przyzwyczajenia, tylko nowszego. Nie podoba mi się, dokąd to zmierza.
+DIA_WATEK_LARES_DROGA_3_09_01	Paladyni szukają ochotników do kopalni. OCHOTNIKÓW. Do KOPALNI.
+DIA_WATEK_LARES_DROGA_3_09_02	Zgłosiło się dwunastu dawnych skazańców. Mówią, że w wolnym świecie nie ma rozkładu dnia.
+DIA_WATEK_WYPRAWA_MIASTO_09_01	Jestem, ale nie mów głośno, bo każą mi wracać. Przywieźliśmy rudę i meldunek. Meldunek ma jedną stronę, ruda więcej.
+DIA_WATEK_WYPRAWA_MIASTO_09_02	Tu jest chleb. Rozumiesz? Z chrupiącą skórką. Kolega się wzruszył i pocałował piekarza.
+DIA_WATEK_WYPRAWA_MIASTO_09_04	Dzień, może dwa. Zależy, jak szybko znajdą nas w piekarni.
+DIA_WATEK_LARES_ZYJE_09_01	I bardzo dobrze. Trup nie płaci podatku, nikt go nie szuka i może spokojnie stać w porcie.
+DIA_WATEK_LARES_ZYJE_09_02	Złodziej, który umie ukraść wszystko, ukradł sobie śmierć. Nikomu nie mów, bo każą oddać.
+DIA_WATEK_DEXTER_ZYJE_09_01	Handlarz bez towaru też tak wygląda. Leżałem, a ludzie podchodzili i pytali, po ile buty.
+DIA_WATEK_DEXTER_ZYJE_09_02	Butów nie sprzedałem. Wstałem, bo kurs był zły.
+DIA_WATEK_LARES_NOWY_09_01	Pewnie. Wisisz mi za ryżówkę. Cały obóz mi wisi, ale tylko ty stoisz akurat przede mną.
+DIA_WATEK_LARES_NOWY_09_02	Tamten obóz miał jedną zaletę: straż miejska nie miała do niego wstępu.
+DIA_WATEK_LARES_STARY_09_01	Czyli chodziłeś z konwojami. To mamy dużo wspólnego. Ja też do nich chodziłem.
+DIA_WATEK_LARES_STARY_09_02	Dziękuję za wszystkie dostawy. Nigdy nie było okazji.

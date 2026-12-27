@@ -1,0 +1,67 @@
+# Czesc 2: postac w grze|karta z czesci 1|co robi teraz
+# czwarte pole: tylko w tym stanie swiata, np. &KRUK_PADL (bloki [S_...] w opowiesci/watki.txt); wygrywa ostatni pasujacy wiersz
+PC_THIEFOW|diego|Siedzisz w Górniczej Dolinie u paladynów i szukasz okazji, żeby wynieść swoje złoto do Khorinis.
+PC_THIEF_NW|diego|Wróciłeś do Khorinis i odbierasz Gerbrandtowi dom, interes i dobry humor.
+PC_THIEF_NW|diego|Dom Gerbrandta jest twój, interes też. Gerbrandt wyjechał bez butów i bez humoru. Teraz liczysz, ile jest wart cały Khorinis.|&GERBRANDT_WYGNANY
+PC_THIEF_DI|diego|Płyniesz z Bezimiennym na wyspę Irdorath. Policzyłeś już, ile kto z załogi jest ci winien.
+PC_FIGHTER_OW|gorn|Paladyni wsadzili cię w Górniczej Dolinie do lochu. Milten zbierał złoto na twój wykup.
+PC_FIGHTER_DJG|gorn|Polujesz na smoki z łowcami. Chcesz sprawdzić, czy smok ma twardą głowę.
+PC_FIGHTER_NW_VOR_DJG|gorn|Wróciłeś z Doliny i odpoczywasz na farmie Onara. Odpoczynek cię męczy.
+PC_FIGHTER_NW_NACH_DJG|gorn|Po polowaniu na smoki czekasz, dokąd płynie statek.
+PC_FIGHTER_DI|gorn|Płyniesz na Irdorath. Na statku nie wolno ci skakać.
+PC_MAGE_OW|milten|Jesteś jedynym magiem ognia w zamku paladynów w Górniczej Dolinie. Pokój masz przy drzwiach.
+PC_MAGE_NW|milten|Wróciłeś do klasztoru w Khorinis. Znowu ktoś ci każe pilnować.
+PC_MAGE_DI|milten|Płyniesz na Irdorath jako mag okrętowy. Pilnujesz trapu.
+PC_PSIONIC|lester|Śniącego nie ma, a tobie zostały bóle głowy. Siedzisz w kotlinie niedaleko wieży Xardasa.
+PC_PSIONIC_DI|lester|Płyniesz na Irdorath. Głowa boli coraz mocniej, udajesz, że to od kołysania.
+SLD_800_LEE|lee|Dowodzisz najemnikami na farmie Onara i planujesz zemstę na królu. Potrzebujesz statku.
+SLD_800_LEE_DI|lee|Płyniesz na statku. Pierwszy raz od dziesięciu lat plan rusza z miejsca.
+VLK_449_LARES|lares|Stoisz w porcie w Khorinis jako zwykły próżniak, a po cichu należysz do Pierścienia Wody.
+VLK_449_LARES_DI|lares|Płyniesz na Irdorath. Nudziłeś się w porcie, to teraz masz za swoje.
+NONE_100_XARDAS|xardas|Wyciągnąłeś Bezimiennego spod gruzów świątyni. Masz nową wieżę niedaleko Khorinis i te same schody.
+BAU_4300_ADDON_CAVALORN|cavalorn|Służysz Pierścieniowi Wody i masz niedokończoną sprawę z bandytami.
+KDW_1400_ADDON_SATURAS_NW|saturas|Badasz ruiny pod Khorinis. Bezimiennemu nie wybaczyłeś kopca, ale znowu go potrzebujesz.
+KDW_14000_ADDON_SATURAS_ADW|saturas|Badasz Jarkendar, zaginioną dolinę budowniczych. Bezimienny znowu biega za artefaktami.
+KDW_1401_ADDON_CRONOS_NW|cronos|Badasz ruiny pod Khorinis. Coś się zepsuło. To nie ty.
+KDW_14010_ADDON_CRONOS_ADW|cronos|Badasz strażników Jarkendaru. Coś się poruszyło. To nie ty.
+KDW_1404_ADDON_RIORDIAN_NW|riordian|Warzysz mikstury przy ruinach pod Khorinis.
+KDW_14040_ADDON_RIORDIAN_ADW|riordian|Warzysz mikstury w Jarkendarze i badasz dom uczonych.
+BDT_1090_ADDON_RAVEN|kruk|Zająłeś świątynię Adanosa w Jarkendarze i sięgasz po Szpon Beliara.
+BDT_10014_ADDON_THORUS|thorus|Pilnujesz przejścia do kopalni złota w obozie bandytów na bagnach Jarkendaru.
+BDT_10014_ADDON_THORUS|thorus|Kruk nie żyje i nie ma komu płacić. Pilnujesz przejścia do kopalni z przyzwyczajenia i zastanawiasz się, dokąd teraz.|&KRUK_PADL
+BDT_1085_ADDON_BLOODWYN|bloodwyn|Trzymasz kopalnię złota Kruka. Ochrona dalej płatna.
+BDT_1086_ADDON_SCATTY|scatty|Pilnujesz roboty w kopalni złota i dalej przyjmujesz zakłady.
+BDT_1097_ADDON_FISK|fisk|Handlujesz w obozie bandytów. Ktoś przejął ci dostawę i masz swoje podejrzenia.
+BDT_1097_ADDON_FISK|fisk|Handlujesz w obozie bandytów. Kruka już nie ma, więc ceny ustalasz sam.|&KRUK_PADL
+BDT_1098_ADDON_SNAF|snaf|Prowadzisz karczmę w obozie bandytów na bagnach Jarkendaru.
+BDT_1099_ADDON_HUNO|huno_i_stone|Ty to Huno, kowal. Kujesz teraz dla bandytów w Jarkendarze.
+BDT_1075_ADDON_FORTUNO|fortuno|Po upadku Bariery pomieszało ci się w głowie i siedzisz u bandytów w Jarkendarze. Mówisz przez mgłę.
+BDT_1060_DEXTER|dexter|Dowodzisz bandytami pod Khorinis i rozsyłasz listy gończe za Bezimiennym. To tylko interes.
+DJG_705_ANGAR|cor_angar|Po upadku Bariery błąkasz się po Górniczej Dolinie. Zgubiłeś amulet i bóle głowy są już prawdziwe.
+DJG_705_ANGAR_NW|cor_angar|Trafiłeś do Khorinis. Szukasz sprawy, dla której warto w końcu wyjść.
+DJG_705_ANGAR_DI|cor_angar|Płyniesz na Irdorath. Naprawdę wyszedłeś. Sam jesteś zdziwiony.
+SLD_802_BUSTER|buster|Pilnujesz farmy Onara i zaczepiasz przechodniów o pojedynek.
+SLD_808_JARVIS|jarvis|Stoisz na farmie Onara. Nawet bramy tu nie ma.
+SLD_811_WOLF|wilk_i_gestath|Ty to Wilk. Uczysz łuku na farmie Onara i nudzisz się bez pełzaczy.
+SLD_811_WOLF_DI|wilk_i_gestath|Ty to Wilk. Płyniesz na Irdorath.
+VLK_4148_GESTATH|wilk_i_gestath|Ty to Gestath. Polujesz w Górniczej Dolinie na smocze zęby i ogniste jaszczury.
+PAL_250_GAROND|garond|Dowodzisz zamkiem w Górniczej Dolinie, otoczonym przez orków i smoki.
+PAL_250_GAROND|garond|Horda za palisadą rozbita, droga do Khorinis stoi otworem. Czekasz na decyzję, co dalej z rudą i zamkiem.|&HORDA_ROZBITA&!ZAMEK_WOLNY
+PAL_250_GAROND|garond|Wróciłeś z rudą do Khorinis i stoisz w ratuszu. Zamek zostawiłeś Oricowi. Zadanie wykonane, a ty nie wiesz, co zrobić z rękami.|&GAROND_W_MIESCIE
+PAL_250_GAROND|garond|Lord Hagen przyjechał osobiście do twojego zamku i stoi na dziedzińcu. Siedzisz prosto i nie parodiujesz jego chodu.|&HAGEN_W_DOLINIE
+PAL_250_GAROND|garond|Oblężenie skończone, wódz orków nie żyje. Dowodzisz zamkiem, obok stoi Lord Hagen i też dowodzi.|&HAGEN_W_DOLINIE&ZAMEK_WOLNY
+PAL_250_GAROND|garond|Zostałeś w Górniczej Dolinie i otworzyłeś kopalnię. Orkowie odeszli, górnicy kopią, a ty pierwszy raz masz dobre raporty.|&KOPALNIA
+PAL_200_HAGEN|hagen|Dowodzisz paladynami, którzy przypłynęli do Khorinis po magiczną rudę.
+PAL_200_HAGEN|hagen|Garond wrócił z rudą do Khorinis. Uznałeś zadanie za wykonane. Przez siebie.|&GAROND_W_MIESCIE
+PAL_200_HAGEN|hagen|Wyjechałeś osobiście do Górniczej Doliny i stoisz na dziedzińcu zamku. Wokół są orkowie, a prowadzi ich wódz.|&HAGEN_W_DOLINIE
+PAL_200_HAGEN|hagen|Jesteś w zamku w Górniczej Dolinie. Wódz orków padł, oblężenie skończone, w dużej mierze dzięki Bezimiennemu.|&HAGEN_W_DOLINIE&ZAMEK_WOLNY
+PAL_200_HAGEN|hagen|Dowodzisz paladynami w Khorinis. Garond został w Dolinie i otworzył kopalnię bez pytania. Pochwaliłeś to, na wszelki wypadek na piśmie.|&KOPALNIA
+PAL_251_ORIC|oric|Doradzasz Garondowi na zamku w Górniczej Dolinie.
+PAL_251_ORIC|oric|Dowodzisz zamkiem w Górniczej Dolinie, bo Garond wyjechał z rudą do Khorinis.|&GAROND_W_MIESCIE
+PAL_251_ORIC|oric|Na zamku w Górniczej Dolinie dowodzi Garond, a od niedawna stoi tu też Lord Hagen. Masz teraz dwóch, którzy cię nie słuchają.|&HAGEN_W_DOLINIE
+PAL_251_ORIC|oric|Zamek w Górniczej Dolinie jest bezpieczny, a Garond otworzył kopalnię. Planujesz tunele zamiast obrony.|&KOPALNIA
+PAL_268_UDAR|udar|Stoisz na murze zamku w Górniczej Dolinie i patrzysz na orków.
+PAL_268_UDAR|udar|Stoisz na murze zamku w Górniczej Dolinie. Hordy za palisadą już nie ma i nie masz na co patrzeć.|&ZAMEK_WOLNY
+VLK_439_VATRAS|vatras|Głosisz kazania w świątyni Adanosa w Khorinis.
+VLK_4111_GRIMES|weteran|Ty to Grimes. Kopiesz rudę dla paladynów w Górniczej Dolinie i mówisz, że za Bariery to się dopiero kopało.
+NONE_110_URSHAK|ur_shak_i_orkowie|Ty to Ur-Shak, szaman i jedyny ork przyjazny Bezimiennemu. Mieszkasz w Górniczej Dolinie i pilnujesz spokoju, którego nie ma.

@@ -1,0 +1,26 @@
+- Bariera upadła. Dawni więźniowie rozproszyli się po wyspie Khorinis. Wielu wciąż ukrywa przeszłość.
+[K] Bezimienny to rozmówca. Pokonał Śniącego, a Xardas wydobył go spod gruzów świątyni. Mimo tygodni pod gruzami zachował siły.
+- Miasto Khorinis: port, dzielnica rzemieślników i górne miasto. Porządku pilnuje straż lorda Andre, a górne miasto zajęli paladyni Lorda Hagena.
+- Farma Onara chroniona przez najemników generała Lee. Onar odmawia miastu dostaw i podatków.
+- Klasztor magów ognia przyjmuje nowicjuszy za tysiąc sztuk złota i owcę.
+- Płaci się złotem. Magiczna ruda jest rzadka i bardzo cenna. Król potrzebuje jej do wojny z orkami.
+[P] Król Rhobar zażądał od wyprawy Garonda dwustu skrzyń rudy.
+- W Górniczej Dolinie wyprawa paladynów pod dowództwem Garonda broni zamku otoczonego przez orków. Nad doliną krążą smoki. {&!ZAMEK_WOLNY&!SMOKI_PADLY}
+- W Górniczej Dolinie wyprawa Garonda broni zamku otoczonego przez orków. Smoki zostały zabite. {&!ZAMEK_WOLNY&SMOKI_PADLY}
+- Oblężenie zamku w Górniczej Dolinie się skończyło, a horda orków została rozbita. {&ZAMEK_WOLNY}
+- Kapitan Garond wrócił z rudą do Khorinis. Zamkiem w Górniczej Dolinie dowodzi Oric. {&GAROND_W_MIESCIE}
+- Lord Hagen wyruszył z oddziałem do Górniczej Doliny. {&HAGEN_W_DOLINIE}
+- Garond został w Górniczej Dolinie i otworzył kopalnię magicznej rudy. {&KOPALNIA}
+- W Khorinis giną ludzie i nikt nie wie, co się z nimi dzieje. {&!ZAGINIENI_WROCILI}
+- Zaginieni mieszkańcy Khorinis wrócili do domów. Porwali ich bandyci, uwolnił Bezimienny. {&ZAGINIENI_WROCILI}
+[K] Magowie wody badają ruiny dawnej kultury i przejście do Jarkendaru.
+[2+] Bezimienny wyruszył do Górniczej Doliny po dowód na istnienie smoków.
+[3+] Po drogach krążą Poszukiwacze w czarnych szatach. Szukają Bezimiennego.
+[4+] Łowcy smoków ruszyli do Górniczej Doliny. Niewielu wraca.
+[5+] Smoki nie żyją. Bezimienny szykuje się do wyprawy na wyspę Irdorath.
+- Bezimienny to rozmówca. Niedawno pojawił się w okolicy, podobno przyszedł od strony gór.
+- W Khorinis wiadomo tylko, że Bariera nagle znikła, a więźniowie uciekli. Krążą plotki, dlaczego tak się stało, ale nikt nie zna prawdy.
+[K] Po upadku Bariery odnaleźli się żywi ludzie, których w Kolonii uznano za zabitych.
+[K] W Kolonii Bezimienny należał do Starego Obozu. {&OBOZ_STARY}
+[K] W Kolonii Bezimienny należał do Nowego Obozu. {&OBOZ_NOWY}
+[K] W Kolonii Bezimienny należał do Bractwa Śniącego. {&OBOZ_BRACTWO}

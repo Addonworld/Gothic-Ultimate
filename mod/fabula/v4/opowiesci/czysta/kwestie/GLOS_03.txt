@@ -1,0 +1,16 @@
+# Kwestie (glos 03)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_MILTEN_SPOTKANIE_03_01	Pamięta o tym? Zawsze mówił, że przychodzi tylko w interesach.
+DIA_WATEK_MILTEN_SPOTKANIE_03_02	Ja przynosiłem wino. Z zapasów Corrista, choć on chyba o tym wiedział. Nigdy nie powiedział ani słowa.
+DIA_WATEK_MILTEN_SPOTKANIE_03_03	Weź tę butelkę. I wypijcie też za niego.
+DIA_WATEK_MILTEN_PO_SPOTKANIU_03_01	Dziękuję ci. Jestem ostatnim z tamtych magów. Dobrze wiedzieć, że ktoś poza mną o nich pamięta.
+DIA_WATEK_MILTEN_RUDA_03_01	Czuję ją przez ściany. Tyle magii w jednym miejscu widziałem tylko raz, w Nowym Obozie.
+DIA_WATEK_MILTEN_RUDA_03_02	Ładowałeś wtedy Uriziel, a ja byłem pewien, że obaj zginiemy. Spróbujmy tym razem niczego nie wysadzić.
+DIA_WATEK_MILTEN_HORDA_03_01	Tamtej nocy cała załoga zamku stała na murach. Nikt się nie odzywał.
+DIA_WATEK_MILTEN_HORDA_03_02	Modliłem się o cud, a potem zobaczyłem, że cud wraca sam, brudny i zmęczony. Cieszę się, że żyjesz.
+DIA_WATEK_MILTEN_ZYJE_03_01	Byłem bliżej Innosa, niż kiedykolwiek chciałem. Miałem przy sobie ostatni zwój leczenia. Zdążyłem go wymówić.
+DIA_WATEK_MILTEN_ZYJE_03_02	Od tamtej pory modlę się dłużej. I zawsze noszę dwa zwoje.
+DIA_WATEK_MILTEN_STARY_03_01	Pamiętam. Corristo, Torrez, Damarok... Zginęli w jeden dzień, bo Gomez wpadł w szał.
+DIA_WATEK_MILTEN_STARY_03_02	Ty wtedy przeżyłeś, bo byłeś w drodze. Ja też. Myślę, że Innos miał w tym swój cel.
+DIA_WATEK_MILTEN_WODA_03_01	Magowie Wody przyjęli mnie, kiedy Stary Obóz zamknął bramy. Nie zapomnę im tego.
+DIA_WATEK_MILTEN_WODA_03_02	Ogień czy woda, przy Śniącym to przestało mieć znaczenie.

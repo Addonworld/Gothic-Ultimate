@@ -1,0 +1,71 @@
+# Kwestie Garonda w wątku "Ruda dla Garonda", wersja w stylu past. NUMER<TAB>TEKST. Po zmianie uruchom nagraj_glosy.bat
+DIA_Fabula_Garond_Ruda_10_01	Z Kolonii? Daj no tu. Bliżej. Nie, nie oddam zaraz, tylko patrzę.
+DIA_Fabula_Garond_Ruda_10_02	Na Innosa, to ruda! Trzy ekipy górników, tygodnie roboty, dziesięć skrzyń. A ty to nosisz luzem, między serem a pochodnią!
+DIA_Fabula_Garond_Ruda_10_03	Nie pytam, skąd masz. Jak zapytam, będę musiał to wpisać do raportu. Król chce dwieście skrzyń, więc tyle biorę. Dwieście pierwszą postawisz sobie w salonie.
+DIA_Fabula_Garond_Ruda_10_04	Mogę ją kupić. Król dał nam złoto na rudę, a w oblężonym zamku nie ma ani jednego sklepu. Płacę uczciwie, bo nie mam już pomysłu, jak inaczej.
+DIA_Fabula_Garond_Ruda_10_05	Albo oddaj ją na potrzeby wyprawy. Dostaniesz mało złota i dużo szacunku. Szacunku mam pełną piwnicę, a złoto idzie na żołd i na to coś, co kucharz nazywa obiadem.
+DIA_Fabula_Garond_Znowu_10_01	Kładź. Tylko cicho, bo kucharz usłyszy i wrzuci do gara.
+DIA_Fabula_Garond_Sprzedaz_10_01	Proszę, złoto. Nie przeliczaj przy mnie, bo to krępujące.
+DIA_Fabula_Garond_SprzedazDuza_10_01	Tysiąc... Ty masz jeszcze w ogóle spodnie pod tymi kieszeniami? Bierz złoto. Skarbnik zemdleje, ale on mdleje codziennie.
+DIA_Fabula_Garond_Skrzynie_10_01	Masz parę sztuk, żeby nie było, że za darmo. Resztę dostaną ludzie. Powiem im, że to od ciebie, bo w moją hojność i tak nie uwierzą.
+DIA_Fabula_Garond_Prog1_10_01	Wiesz, że Fajeth przysłał mi mniej? Za to dołączył dłuższy list.
+DIA_Fabula_Garond_Prog1_10_02	Co dziesiąta skrzynia idzie do kuźni. Królowi i tak ją policzę, przecież nie będzie ważył. Moi ludzie dostaną ostrza, bo do tej pory straszyli orków głównie nazwiskami.
+DIA_Fabula_Garond_Prog2_10_01	Skoro mam już czego bronić, wysłałem zwiadowcę pod palisadę. Wrócił bez butów i bez poczucia humoru.
+DIA_Fabula_Garond_Prog2_10_02	Za palisadą stoi horda. Naliczył stu, potem jeden mu pomachał i przestał liczyć.
+DIA_Fabula_Garond_Prog2_10_03	Czekają na rozkaz do szturmu. Zdaje się, że u nich też nikt nie umie podjąć decyzji. Ale kiedyś im się uda.
+DIA_Fabula_Garond_Prog2_10_04	Nie każę ci iść tam samemu. Ja tylko głośno myślę, stojąc przodem do ciebie, z sakiewką w ręku.
+DIA_Fabula_Garond_Prog2_10_05	Na wschód od zamku jest wyrwa w palisadzie. Mój człowiek zostawił przy niej pochodnię. Specjalnie. Tak mówi.
+DIA_Fabula_Garond_Prog3_10_01	Policzyłem dwa razy. Potem kazałem policzyć komuś, kto umie. W tym zamku jest więcej rudy niż jedzenia.
+DIA_Fabula_Garond_Prog3_10_02	Od tygodni pisałem w głowie list pożegnalny. Miał już cztery strony i piękne zakończenie. A teraz co, mam przeżyć?
+DIA_Fabula_Garond_Prog3_10_03	Koniec z czekaniem na śmierć! Teraz będziemy czekać na wolną drogę. To zupełnie inne czekanie.
+DIA_Fabula_Garond_Prog3_10_04	Masz, z królewskiego skarbca. Na mój rozkaz. Brzmi dobrze, co? Na mój rozkaz.
+DIA_Fabula_Garond_Prog4_10_01	Dwieście. Dwieście skrzyń! Rhobar napisał dwieście, a ja byłem pewien, że to literówka.
+DIA_Fabula_Garond_Prog4_10_02	Trzy ekipy, trzy tygodnie, dziesięć skrzyń. I przychodzi jeden taki z kucykiem i kieszeniami. Jak ja to opiszę w raporcie?
+DIA_Fabula_Garond_Prog4_10_03	Masz złoto. Tylko nie mów królowi, że tak szybko poszło, bo zamówi trzysta.
+DIA_Fabula_Garond_StanKomplet_10_01	Dwieście. Co do sztuki. Jedną odwróciłem, bo krzywo stała, i teraz boję się oddychać.
+DIA_Fabula_Garond_Stan_10_01	Policzona, zamknięta na klucz, a klucz pod poduszką. Poduszkę mam na sobie. Pod zbroją.
+DIA_Fabula_Garond_StanDobry_10_01	Tyle, że mogę wrócić do Khorinis i nikt mnie nie zapyta, co tu właściwie robiłem. Brakuje tylko drogi.
+DIA_Fabula_Garond_HordaDuzo_10_01	Zwiadowcy mówią, że dalej ich tam pełno. Jeden już rozpoznaje naszego zwiadowcę i pyta o zdrowie.
+DIA_Fabula_Garond_HordaPolowa_10_01	Połowa hordy? Sam? Udar mówił, że coś widział, ale kazaliśmy mu usiąść w cieniu.
+DIA_Fabula_Garond_HordaPolowa_10_02	Oto nagroda. Reszta orków zaczęła chodzić parami. To dobry znak.
+DIA_Fabula_Garond_HordaKoniec_10_01	Zwiadowca wrócił i mówi, że nie ma na co patrzeć. Zwolnił się. Powiedział, że bez hordy to nie to samo.
+DIA_Fabula_Garond_HordaKoniec_10_02	Moi ludzie śpiewają. Wolałem taran, ale im tego nie powiem.
+DIA_Fabula_Garond_HordaKoniec_10_03	Napiszę o tobie królowi, na pierwszej stronie! Tylko powiedz, jak się nazywasz. Halo? Czemu wszyscy zawsze odchodzą przy tym pytaniu?
+DIA_Fabula_Garond_Prog1_10_03	Kowala mam jednego. Miecz robi w godzinę, a potem chce spać, jak jakiś cywil. Prosiłem, żeby przestał. Spać, nie kuć.
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_GAROND_ZA_WCZESNIE_10_01	Teraz poproszę o decyzję z góry. Ja tu tylko dowodzę.
+DIA_WATEK_GAROND_ZA_WCZESNIE_10_02	Zanieś Hagenowi mój list. Bez listu nie uwierzy w smoki, a w wolną drogę to już w ogóle.
+DIA_WATEK_GAROND_ZA_WCZESNIE_10_04	Czekał. Jestem w tym najlepszy w całej armii.
+DIA_WATEK_GAROND_CO_TERAZ_10_01	Nie wiem. Przygotowałem się na śmierć. Na sukces nikt mi nie dał instrukcji.
+DIA_WATEK_GAROND_CO_TERAZ_10_02	Mogę wrócić z rudą do Khorinis i chodzić po ratuszu, jakbym to wszystko zaplanował.
+DIA_WATEK_GAROND_CO_TERAZ_10_03	Mogę posłać po Hagena, niech raz zobaczy coś, czego nie ma na mapie.
+DIA_WATEK_GAROND_CO_TERAZ_10_04	Albo zostanę i otworzę kopalnię. Wymyśl coś. Jak się uda, powiem, że to był mój pomysł.
+DIA_WATEK_GAROND_WRACAJ_10_01	Bohater... Muszę poćwiczyć minę. Taka jest dobra? A taka?
+DIA_WATEK_GAROND_WRACAJ_10_03	Zamek zostawiam Oricowi. Ma plan na każdą okazję. Na większość okazji to jest ten sam plan.
+DIA_WATEK_GAROND_WRACAJ_10_04	Do zobaczenia w ratuszu. Jakby Hagen pytał, było ich tysiąc i wszystkich biłem osobiście.
+DIA_WATEK_GAROND_HAGEN_10_01	Hagen? Tu? Przecież tu nie ma gdzie schłodzić wina!
+DIA_WATEK_GAROND_HAGEN_10_02	Trzy razy prosiłem o posiłki. Za pierwszym przysłał modlitwę, za drugim dłuższą modlitwę, a za trzecim pytanie, czy pomogło.
+DIA_WATEK_GAROND_HAGEN_10_04	Idź. Tylko nie mów, że go naśladuję przy żołnierzach. Zwłaszcza tego, jak chodzi.
+DIA_WATEK_GAROND_HAGEN_POZNO_10_01	To i tak postęp. Zwykle najpierw zastanawia się, czy się zastanowić.
+DIA_WATEK_GAROND_KOPALNIA_10_01	Trzy ekipy kopały tu tygodniami i wykopały głównie doły.
+DIA_WATEK_GAROND_KOPALNIA_10_03	To wyjaśnia... wszystko. Nikt mi tego nie powiedział. Nikt o to też nie zapytał.
+DIA_WATEK_GAROND_KOPALNIA_10_04	Dobrze. Wspólnicy? Ty masz pomysły, ja mam ludzi, którzy je przypłacają. Codziennie odbierasz swoją część. A Hagenowi powiedz sam. Ja mam dziś zajęty dzień.
+DIA_WATEK_GAROND_POMYSLE_10_01	Tylko nie rób tego jak Hagen. Chciałbym dożyć.
+DIA_WATEK_GAROND_PAKUJE_10_01	Jak znajdę drugi but. Pierwszy spakowałem do skrzyni z rudą, ale nie pamiętam, do której.
+DIA_WATEK_GAROND_PAKUJE_10_02	I przestań na mnie tak patrzeć. Przy ludziach się nie pakuję. Wyjdź, wróć, a mnie już nie będzie.
+DIA_WATEK_GAROND_MIASTO_1_10_01	Na przełęczy odpadło koło. Dwunastu ludzi miało plan, jak je założyć. To był najdłuższy postój w historii.
+DIA_WATEK_GAROND_MIASTO_1_10_02	W ratuszu wszyscy mi gratulują. Jeden radny zapytał, czy w dolinie ładnie.
+DIA_WATEK_GAROND_MIASTO_1_10_04	Że widoki są, tylko strzelają. Idź do Hagena, czeka na ciebie i udaje, że nie czeka.
+DIA_WATEK_GAROND_MIASTO_2_10_01	Dali mi biurko. Siedzę przy nim i czekam, aż coś w nie uderzy.
+DIA_WATEK_GAROND_MIASTO_2_10_02	W nocy budzi mnie cisza. Wynająłem chłopaka, żeby walił w bramę. Śpię jak dziecko.
+DIA_WATEK_GAROND_O_HAGENIE_10_01	Wiem! Chodzi tam i z powrotem! Dokładnie tak, jak pokazywałem ludziom!
+DIA_WATEK_GAROND_O_HAGENIE_10_02	Trzech musiało zejść z muru, żeby się wyśmiać. On myśli, że to ze wzruszenia.
+DIA_WATEK_GAROND_PO_OBLEZENIU_10_01	Poszli. Zostawili taran. Udar chce go zatrzymać na pamiątkę, a Oric szuka do niego instrukcji.
+DIA_WATEK_GAROND_PO_OBLEZENIU_10_02	Zostały już tylko smoki. Powiedziałem „tylko smoki". Słyszysz, co ty ze mną zrobiłeś?
+DIA_WATEK_GAROND_UDZIAL_10_01	Proszę. Policzone dwa razy. Raz przeze mnie i raz przez kogoś, kto umie.
+DIA_WATEK_UDAR_GAROND_10_01	Biedny chłopak. Słońce. Mówi, że jeden człowiek poszedł na stu orków, wrócił i miał przy tym kucyk.
+DIA_WATEK_UDAR_GAROND_PRAWDA_10_01	Chwileczkę. Czyli mam na murze jedynego człowieka, który widzi, co się dzieje, i kazałem mu siedzieć w cieniu?
+DIA_WATEK_UDAR_GAROND_PRAWDA_10_03	To była nasza ostatnia kapusta. Pójdę go przeprosić. I po kapustę.
+DIA_WATEK_UDAR_GAROND_SKROMNIE_10_01	Czyli jest zdrowy, tylko nie umie liczyć? Thorus z tym samym dowodził kiedyś strażą na tym zamku. Niech wraca na mur.
+DIA_WATEK_RIORDIAN_ZYJE_10_01	Uzdrowiciel leczy siebie na końcu. Kolejka była długa, ale w końcu przyszła moja pora.
+DIA_WATEK_RIORDIAN_ZYJE_10_02	Smak mikstury dalej mam w ustach. Teraz rozumiem, czemu wszyscy się krzywią.

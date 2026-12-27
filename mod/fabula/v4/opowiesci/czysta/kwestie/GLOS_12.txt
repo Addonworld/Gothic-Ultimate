@@ -1,0 +1,30 @@
+# Kwestie (glos 12)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_GORN_SPOTKANIE_12_01	Ha! Milten zawsze zasypiał pierwszy, a Lester mówił do ogniska.
+DIA_WATEK_GORN_SPOTKANIE_12_02	Powiedz Diego, że wciąż jest mi winien jedną walkę na pięści.
+DIA_WATEK_GORN_SPOTKANIE_12_03	Masz, to na stół. Mocne. Nie pijcie tego przed bitwą.
+DIA_WATEK_GORN_PO_SPOTKANIU_12_01	I co z tą walką na pięści?
+DIA_WATEK_GORN_PO_SPOTKANIU_12_03	Ha! Cały Diego. Następnym razem przyjdę osobiście.
+DIA_WATEK_GORN_ORK_12_01	Słyszałem? Cała dolina słyszała! A ty nie zaczekałeś na mnie!
+DIA_WATEK_GORN_ORK_12_02	Dobrze, wybaczę ci. Ale jest tam jeszcze jeden, którego sam sobie upatrzyłem. Stoi na orkowym posterunku i łamie topory gołymi rękami.
+DIA_WATEK_GORN_ORK_12_03	Biłem się z nim dwa razy i dwa razy ktoś nam przerwał. Ja stąd teraz nie odejdę, a on nie może tam stać bezkarnie.
+DIA_WATEK_GORN_ORK_12_05	Zrób to. Tylko potem opowiedz mi wszystko. Dokładnie.
+DIA_WATEK_GORN_ORK_PADL_12_01	Opowiadaj! Uderzył najpierw z góry, prawda?
+DIA_WATEK_GORN_ORK_PADL_12_03	Wiedziałem! Z prawej odsłaniał bok. Dwa razy to widziałem i dwa razy byłem o krok za wolny.
+DIA_WATEK_GORN_ORK_PADL_12_04	Dobra robota. Napij się tego, przyda ci się siła. Następny jest mój.
+DIA_WATEK_GORN_DROGA_12_01	Wiem. Garond w końcu coś postanowił. Kiedy siedziałem u niego w lochu, nie umiał zdecydować nawet, co mi dać na kolację.
+DIA_WATEK_GORN_DROGA_12_02	To twoja robota, co? Przy tobie ludzie przestają czekać.
+DIA_WATEK_GORN_ZYJE_12_01	Trzeba czegoś więcej, żeby mnie położyć na dobre. Obudziłem się pod stertą ciał i wyszedłem.
+DIA_WATEK_GORN_ZYJE_12_02	Blizna została. Jak ktoś pyta, mówię, że ten drugi wygląda gorzej.
+DIA_WATEK_THORUS_ZYJE_12_01	Strażnicy, którzy mnie nieśli do dołu, usłyszeli, że oddycham. Mieli szczęście, że to zauważyli.
+DIA_WATEK_THORUS_ZYJE_12_02	Nie będę cię pytał, co wtedy robiłeś. Ty nie pytaj mnie, co robię tutaj.
+DIA_WATEK_THORUS_KRUK_12_01	Wielu widziało. Wstał następnej nocy i nikt nie miał odwagi zapytać, kto mu pomógł.
+DIA_WATEK_THORUS_KRUK_12_02	Od tamtej pory słucha głosu, którego my nie słyszymy. Beliar nie oddaje nikogo za darmo.
+DIA_WATEK_FISK_ZYJE_12_01	Strata była duża, ale nie całkowita. Przeżyłem, towar nie.
+DIA_WATEK_FISK_ZYJE_12_02	Wtedy nauczyłem się trzymać plecami do ściany. Rozejrzyj się, gdzie stoi mój stragan.
+DIA_WATEK_MYXIR_ZYJE_12_01	Dawni ludzie wierzyli, że umarli strażnicy mogą wskazywać drogę żywym. Teraz czytam o tym z większą uwagą.
+DIA_WATEK_MYXIR_ZYJE_12_02	Bracia mnie odratowali. Pytania zostały.
+DIA_WATEK_GORN_NOWY_12_01	Karczmy na jeziorze tak. Szczurów i ryżu już nie.
+DIA_WATEK_GORN_NOWY_12_02	Najważniejsi ludzie i tak są tutaj. Lee, Wilk, Cord. I ty.
+DIA_WATEK_GORN_STARY_12_01	Nikt nie jest doskonały. Odbijałeś ze mną Wolną Kopalnię, więc już dawno ci to wybaczyłem.
+DIA_WATEK_GORN_STARY_12_02	Liczy się, z kim stoisz, kiedy robi się gorąco.

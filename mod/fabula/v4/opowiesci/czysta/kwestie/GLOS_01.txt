@@ -1,0 +1,17 @@
+# Kwestie (glos 01)
+# --- ponizej: z watki.txt, nie edytuj tutaj
+DIA_WATEK_TORLOF_ZYJE_01_01	Przeżyłem bunt, sztorm i Barierę. Jeden cios więcej to nie koniec świata.
+DIA_WATEK_TORLOF_ZYJE_01_02	Riordian mnie poskładał. Do dziś kuleję na deszcz, więc deszcz znam wcześniej niż inni.
+DIA_WATEK_SNAF_ZYJE_01_01	Leżałem przy kotle, a zapach gulaszu trzymał mnie przy życiu. Ktoś musiał go zamieszać.
+DIA_WATEK_SNAF_ZYJE_01_02	Kucharza trudno zabić. Zjadłem w życiu gorsze rzeczy niż jedno ostrze.
+DIA_WATEK_SCATTY_ZYJE_01_01	Na arenie widziałem setki upadków. Wiem, kiedy leżeć i kiedy wstać.
+DIA_WATEK_SCATTY_ZYJE_01_02	Ci, którzy stawiali na moją śmierć, przegrali. To była moja najlepsza walka.
+DIA_WATEK_TORLOF_ZEGLARZ_01_01	Do diaska, w końcu ktoś zapytał. Tak, jestem żeglarzem. Dlaczego pytasz?
+DIA_WATEK_TORLOF_ZEGLARZ_01_03	Najpierw trzeba dostać się na okręt, a paladyni trzymają straż przy trapie.
+DIA_WATEK_TORLOF_ZEGLARZ_01_04	Jeszcze niedawno powiedziałbym, żeby wpuścić orków do zamku w Górniczej Dolinie. Ale zamek jest wolny i dobrze. Nie chciałbym mieć tych ludzi na sumieniu.
+DIA_WATEK_TORLOF_ZEGLARZ_01_05	Zrobimy to inaczej. Przynieś mi sześć butelek ginu. Znam żołnierzy. Nudna warta i pełna butelka zrobią resztę.
+DIA_WATEK_TORLOF_BRAMA_01_01	Słyszałem. Może to i lepiej. Kiepsko spałem, odkąd ci to zaproponowałem.
+DIA_WATEK_TORLOF_BRAMA_01_02	Zrobimy to inaczej. Przynieś mi sześć butelek ginu. Zaniosę je straży przy trapie.
+DIA_WATEK_TORLOF_BRAMA_01_04	Stoją tam od tygodni i patrzą na wodę. Skuszą się.
+DIA_WATEK_TORLOF_GIN_01_01	Dobrze. Zajmę się tym jeszcze przed zmrokiem.
+DIA_WATEK_TORLOF_GIN_01_02	Kiedy przyjdzie pora, nikt przy trapie nie zapyta, kto wchodzi na pokład. Teraz możemy pogadać o rejsie.
